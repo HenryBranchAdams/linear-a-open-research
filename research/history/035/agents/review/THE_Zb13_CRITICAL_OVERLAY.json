@@ -1,0 +1,208 @@
+{
+  "schema": "authored_critical_overlay_v1",
+  "object": "THEZb13",
+  "crosswalk": {
+    "Karnava2018_catalogue": "I2",
+    "Akrotiri_inventory": "A8534",
+    "first_edition_excavation_catalogue": "8534"
+  },
+  "not_equivalent_to": [
+    "THEZb6",
+    "N69",
+    "N70",
+    "N74"
+  ],
+  "raw_snapshot_path": "iteration34/data/discovery_snapshot.json",
+  "raw_snapshot_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "raw_entry_verbatim": {
+    "support": "Clay vessel",
+    "transliteratedWords": [
+      "QI-VIN+TE",
+      "120",
+      "KA-A-SI-TE",
+      "120"
+    ],
+    "words": [
+      "𐘏𐛻",
+      "𐄙𐄑",
+      "𐘾𐘇𐘤𐝫𐘃",
+      "𐄙𐄑"
+    ]
+  },
+  "raw_entry_mutated": false,
+  "source_order_reading_conservative": "AB21? | A588 | 120? | AB77?-08-41?-[[unreadable-unreadable-04]]",
+  "reading_string_kind": "Authored uncertainty-preserving description; not a new critical edition or a replacement for source typography.",
+  "components": [
+    {
+      "component": "Initial mark",
+      "first_edition": "AB21 doubtful; unusual reversed form and dots",
+      "later_source": "Notti leaves unidentified; possible later addition",
+      "status": "uncertain_sign_and_relative_time",
+      "source_pages": {
+        "REV35-S04": [
+          219,
+          220,
+          221
+        ],
+        "REV35-S03": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "component": "Ligature",
+      "first_edition": "A588 = AB131+04; parallel KN Zb34",
+      "later_source": "Notti retains A588",
+      "status": "best_supported_shared_component_modifier_unassigned",
+      "source_pages": {
+        "REV35-S04": [
+          220,
+          224
+        ],
+        "REV35-S03": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "component": "Horizontal strokes",
+      "first_edition": "120 doubtful; shallow, squeezed between other signs; possible later addition",
+      "later_source": "Notti proposes erasure/correction to100; Karnava2018 proposes possible one-by-one correspondence with seal impressions",
+      "status": "quantity_and_order_contested",
+      "source_pages": {
+        "REV35-S04": [
+          219,
+          220,
+          221
+        ],
+        "REV35-S03": [
+          3,
+          5
+        ],
+        "REV35-S01": [
+          176
+        ]
+      }
+    },
+    {
+      "component": "Rectangle with three dots",
+      "first_edition": "AB77 tentative; reported Olivier rival100 with added120 giving220",
+      "later_source": "Notti proposes100 replacing120",
+      "status": "number_or_syllabogram_contested",
+      "source_pages": {
+        "REV35-S04": [
+          221
+        ],
+        "REV35-S03": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "component": "Remaining group",
+      "first_edition": "AB08, AB41 tentative, two unreadable erased components, partly erased AB04",
+      "status": "damaged_group_no_stable_complete_designation",
+      "source_pages": {
+        "REV35-S04": [
+          219,
+          220,
+          221
+        ],
+        "REV35-S03": [
+          3
+        ]
+      }
+    },
+    {
+      "component": "Trailing120 in frozen input",
+      "first_edition": null,
+      "status": "unresolved_raw_source_discrepancy_no_corresponding_second_quantity_in_first_edition_transcription",
+      "source_pages": {
+        "REV35-S04": [
+          219,
+          220,
+          221
+        ]
+      }
+    }
+  ],
+  "physical_partial_order": [
+    {
+      "before": "incision_ensemble",
+      "after": "paint_application",
+      "basis": "Original investigators report paint within incision edges and sides.",
+      "source": "REV35-S04",
+      "page": 219,
+      "scope": "Reported ensemble observation; no separate autopsy of every mark."
+    },
+    {
+      "before": "seal_impressions",
+      "after": "paint_application",
+      "basis": "Original investigators report impressions preceding paint.",
+      "source": "REV35-S04",
+      "page": 219,
+      "scope": "Reported observation."
+    },
+    {
+      "before": "affected_inscription_marks",
+      "after": "wet_clay_deformation",
+      "basis": "Erased/remnant signs occur in and next to the deformed area.",
+      "source": "REV35-S04",
+      "page": 219,
+      "scope": "Directly concerns the affected marks."
+    },
+    {
+      "before": "paint_application",
+      "after": "wet_clay_deformation",
+      "basis": "Yellowish clay is visible at the deepest part of the deformation.",
+      "source": "REV35-S04",
+      "page": 219,
+      "scope": "Original investigators interpretation of exposed clay and paint."
+    },
+    {
+      "before": "wet_clay_deformation",
+      "after": "firing",
+      "basis": "Plastic deformation while the clay was wet; authors explicitly place firing last.",
+      "source": "REV35-S04",
+      "page": 219,
+      "scope": "Standard physical firing sequence described by original investigators."
+    },
+    {
+      "before": "incision_ensemble",
+      "after": "firing",
+      "basis": "Explicit prefiring execution statement supported by paint and wet-clay deformation observations.",
+      "source": "REV35-S04",
+      "page": 219,
+      "scope": "Narrow promoted physical execution constraint."
+    }
+  ],
+  "excluded_total_order_edge": {
+    "before": "every_inscribed_mark",
+    "after": "every_seal_impression",
+    "reason": "Authors total order is probabilistic; p221 permits later first sign/numerals; Karnava2018p176 proposes interleaving."
+  },
+  "fragment_count_discrepancy": {
+    "REV35-S04_p214": "initial fragment plus three joining sherds",
+    "REV35-S01_p164": "three joining sherds",
+    "REV35-S01_p335": "four joined sherds"
+  },
+  "strongest_excluded_mechanism": "The whole surviving inscription was first created only after this vessel had been fired, for example on receipt of an already fired finished vessel.",
+  "compatible_mechanisms": [
+    "maker or workshop record",
+    "commission or intended recipient designation before firing",
+    "recipient involvement before firing",
+    "account or classification record",
+    "successive mnemonic tally",
+    "later unmarked delivery/use/acceptance",
+    "one or multiple mark-makers"
+  ],
+  "participant_role": null,
+  "word_meaning": null,
+  "complete_designation_stable": false,
+  "event_relation_supported": "The inscription has a prefiring execution phase, as reported for the ensemble; this does not independently date every component.",
+  "claim_scope": "A material execution-phase constraint; no linguistic or participant-role assignment and no claim that every shallow numerical stroke is separately dated.",
+  "later_additions_universally_excluded": false
+}

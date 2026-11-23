@@ -1,0 +1,35 @@
+{
+  "method": "Screen frozen Younger HTML for apparent empty numeral fields.\n\nDiscovery only: rows are editorial representations, not ancient slots. Exact\nancient omissions require the source ledger. Nested HTML tables are not counted\ntwice; alternate/reconstruction tables remain in the editorial coverage count,\nwhich is not an ancient opportunity denominator. No missing value is converted\nto zero or one.\n",
+  "screens": {
+    "ht": {
+      "input": "younger_ht.html",
+      "source_url": "https://web.archive.org/web/20240109172638/http://people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "sha256": "934a10a25a1aa84db650bd20d41946f540e7c7888481416ac0266c0246d1bcba",
+      "raw_html_tables": 181,
+      "own_five_cell_rows": 1563,
+      "counts": {
+        "editorial_column_header": 142,
+        "quantity_field_nonempty_including_damage_or_other_text": 821,
+        "damage_erasure_vacancy_or_editorial_text": 408,
+        "no_designation_or_commodity": 139,
+        "apparent_blank_quantity_requires_source_audit": 53
+      },
+      "denominator_warning": "Editorial table rows, not physical objects or eligible ancient opportunities. Counts include source alternate tables. Use curated ledger for eligibility."
+    },
+    "misc": {
+      "input": "younger_misc.html",
+      "source_url": "https://web.archive.org/web/20240109172456/http://people.ku.edu/~jyounger/LinearA/misctexts.html",
+      "sha256": "6e81b4be7d7c23bc0b41f51f2d20c6a76eb26a1a608d25be66f6603e1e877cf5",
+      "raw_html_tables": 319,
+      "own_five_cell_rows": 1392,
+      "counts": {
+        "editorial_column_header": 180,
+        "damage_erasure_vacancy_or_editorial_text": 569,
+        "quantity_field_nonempty_including_damage_or_other_text": 482,
+        "no_designation_or_commodity": 140,
+        "apparent_blank_quantity_requires_source_audit": 21
+      },
+      "denominator_warning": "Editorial table rows, not physical objects or eligible ancient opportunities. Counts include source alternate tables. Use curated ledger for eligibility."
+    }
+  }
+}

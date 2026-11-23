@@ -1,0 +1,190 @@
+{
+  "written_objects": [
+    {
+      "object_id": "HT6a",
+      "inventory": "HM8",
+      "source": "GORILA_I",
+      "printed_pages": [
+        12,
+        13
+      ],
+      "support": "clay tablet",
+      "physical_line": "3, quantity continues in 4",
+      "local_sequence": "MA-*321 10",
+      "preceding_syllabograms": [
+        "MA"
+      ],
+      "preceding_word_boundary": "entry begins after preceding fraction",
+      "right_boundary": "numeral 10, across line break",
+      "word_end_observed": true,
+      "separate_commodity_after": null,
+      "A321_status": "accepted",
+      "picture": "Small open/tapering top, three horizontal levels with short ticks, stem and foot; facsimile more schematic than TY/ZA."
+    },
+    {
+      "object_id": "TY3a",
+      "inventory": "HM1373+1375",
+      "source": "GORILA_I",
+      "printed_pages": [
+        326,
+        327
+      ],
+      "support": "clay tablet",
+      "physical_line": "1",
+      "local_sequence": "]ZA-*321 OLE+KI 15 [fraction sign retained without needing numerical value]",
+      "preceding_syllabograms": [
+        "ZA"
+      ],
+      "preceding_word_boundary": "left broken",
+      "right_boundary": "separate oil-compound logogram",
+      "word_end_observed": true,
+      "separate_commodity_after": "OLE+KI",
+      "A321_status": "accepted",
+      "picture": "Arch/frame, two transverse bars, several short vertical ticks, lower stem and foot."
+    },
+    {
+      "object_id": "ZA18a",
+      "inventory": "Face a: HM1631+1634+1635+1643+1646+1647+14 fragments; face b separate HM1632+2 fragments",
+      "source": "GORILA_III",
+      "printed_pages": [
+        190,
+        191
+      ],
+      "support": "clay tablet",
+      "physical_line": "1",
+      "local_sequence": "KU-*321 · GRA+PA 2 [two fraction signs]",
+      "preceding_syllabograms": [
+        "KU"
+      ],
+      "preceding_word_boundary": "preceding lost text and divider retained separately",
+      "right_boundary": "word-divider then separate grain-compound logogram",
+      "word_end_observed": true,
+      "separate_commodity_after": "GRA+PA",
+      "A321_status": "accepted",
+      "picture": "Arch/frame, two transverse bars, internal short marks, long stem and foot; very close to sistrum structure."
+    },
+    {
+      "object_id": "IOZa7",
+      "inventory": "HM3784",
+      "source": "GORILA_V",
+      "printed_pages": [
+        28,
+        29
+      ],
+      "support": "fragmentary stone libation table",
+      "physical_line": "single extant line",
+      "local_sequence": "A-TA-I-*301-WA-JA · JA-TI-*321[",
+      "preceding_syllabograms": [
+        "JA",
+        "TI"
+      ],
+      "preceding_word_boundary": "divider after first formulaic group",
+      "right_boundary": "broken immediately after sign; end of word NOT preserved",
+      "word_end_observed": false,
+      "separate_commodity_after": null,
+      "A321_status": "accepted but damaged at right edge",
+      "picture": "Partly lost frame and bars near broken edge, stem/foot; standardized index form is not additional surviving ancient detail."
+    },
+    {
+      "object_id": "HT102",
+      "inventory": "HM1320",
+      "source": "GORILA_I",
+      "printed_pages": [
+        168,
+        169
+      ],
+      "support": "clay tablet",
+      "physical_line": "MA at end 3, disputed sign at start 4",
+      "local_sequence": "MA-ZỤ 3 [GORILA normalization] OR MA-*321̣ 3 [Montecchi 2024 proposal]",
+      "preceding_syllabograms": [
+        "MA"
+      ],
+      "preceding_word_boundary": "entry after preceding numeral 10",
+      "right_boundary": "numeral 3",
+      "word_end_observed": true,
+      "separate_commodity_after": null,
+      "A321_status": "disputed; optional fifth occurrence only",
+      "picture": "Round/arched top and bars visible; lower half substantially damaged. Possible A321 outline resembles other examples but is not a secure additional token."
+    }
+  ],
+  "material_comparators": [
+    {
+      "object_id": "Archanes-Phourni-sistrum",
+      "inventory": "HM Π 27695",
+      "sources": [
+        "MONTECCHI2024",
+        "PHILLIPS2008"
+      ],
+      "context": "Burial Building9, southern room3, middle burial layer beside a child burial in pithoid vessel; catalogue date MM IA(–B?) context, MM IA object.",
+      "material": "clay",
+      "dimensions_cm": {
+        "length": 18,
+        "max_width": 6.9,
+        "frame_height": 10
+      },
+      "observed_or_catalogued_features": [
+        "flat handle",
+        "oval/arched frame",
+        "two holes each side",
+        "three separate perforated discs"
+      ],
+      "restoration": "wooden crossbars lost and restored; cannot count visible restored wood as surviving ancient component",
+      "inscribed_A321": false,
+      "join_class": "typological/pictorial comparator, no same-object writing/content join"
+    },
+    {
+      "object_id": "Mochlos-sistrum",
+      "inventory": "HMN 14398 in Montecchi fig. 9.12; analytical paragraph does not repeat inventory",
+      "sources": [
+        "MONTECCHI2024",
+        "FERRENCE_GIUMLIAMAIR2014",
+        "MOCHLOS_PROJECT"
+      ],
+      "context": "Late MinoanI; Merchant’s Hoard in published analytical account. A cache ready for trade is the authors’ interpretation, not a transaction independently identified in Linear A.",
+      "material": "copper-based metal with differentiated crosspin/disc alloys",
+      "image_features": [
+        "closed elongate frame",
+        "handle",
+        "two crosspins with projecting bent ends",
+        "remaining disc"
+      ],
+      "reported_component_analyses_mass_percent": {
+        "crosspins": {
+          "Ag": 8,
+          "Sn": 5
+        },
+        "discs": {
+          "Ag": 5,
+          "Sn": 5
+        },
+        "handle": {
+          "Sn_approx": 2
+        }
+      },
+      "analytical_independence": "2014 repeats2011 results; counted as one analytical source family",
+      "inscribed_A321": false,
+      "join_class": "pictorial comparator with independently studied instrument construction; no object inscription"
+    }
+  ],
+  "A74_comparators": {
+    "source": "WEINGARTEN2025",
+    "figures": [
+      13,
+      14
+    ],
+    "chain_proposed_by_author": "CH045 → A74 → B*235; separate from Linear B ZE",
+    "Linear_B_contexts_reported_by_author": [
+      "KN K740.5",
+      "KN R1562+1563"
+    ],
+    "original_Melena 1987_read": false,
+    "raw_material_seal_bridge_prior_exposed": "CMS VS1A169 and the *164/A301/A74 document association already considered in prior campaigns; not new or independently replicated by2025 paper.",
+    "serious_operational_alternatives": [
+      "wool plucking",
+      "preparing fibres for spinning",
+      "weft beating",
+      "other toothed tool or conventional symbol"
+    ],
+    "independent_comparator_scope": "Nosch/Ulanowska 2021 discusses actual seal-image contexts for multifunctional combs; no direct identification of those comb motifs with CH045 or A74 is claimed here."
+  }
+}

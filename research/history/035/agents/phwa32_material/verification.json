@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "checked_at_date_utc": "2026-10-17",
+  "checks": {
+    "all_retained_acquisition_sha256_match": true,
+    "all_observations_role_assignment_null": true,
+    "all_source_references_resolve": true,
+    "raw_files_modified_only_in_this_branch": true,
+    "no_original1994_apparatus_claimed_read": true,
+    "reading_branches_retained": true,
+    "material_attachment_or_direction_promotions": 0
+  },
+  "retained_acquisitions_checked": 31,
+  "file_hash_checks": [
+    {
+      "path": "raw/Madrid2025_abstracts.pdf",
+      "expected_sha256": "4b6d4db0759c233bd8074a396fedf2e8c5d16c14a674b0c2826843aee9a3a8d5",
+      "actual_sha256": "4b6d4db0759c233bd8074a396fedf2e8c5d16c14a674b0c2826843aee9a3a8d5",
+      "matches": true
+    },
+    {
+      "path": "raw/Girella2010_MMIIIA.pdf",
+      "expected_sha256": "fef6ffc59a8e91ecd91cbabe9fc84837647f6e8f69d9d993b4f5ec4abdf4355d",
+      "actual_sha256": "fef6ffc59a8e91ecd91cbabe9fc84837647f6e8f69d9d993b4f5ec4abdf4355d",
+      "matches": true
+    },
+    {
+      "path": "raw/Paito_Festos.html",
+      "expected_sha256": "f190d75309a4877709e6c8ed7d23e6c7fb3a7d52b704651cc7e548a732a5f42d",
+      "actual_sha256": "f190d75309a4877709e6c8ed7d23e6c7fb3a7d52b704651cc7e548a732a5f42d",
+      "matches": true
+    },
+    {
+      "path": "raw/Paito_ClassW.html",
+      "expected_sha256": "0251d380a8e17420d52ee4100741e4bb1fcbc39d348c5114f711c96734d89770",
+      "actual_sha256": "0251d380a8e17420d52ee4100741e4bb1fcbc39d348c5114f711c96734d89770",
+      "matches": true
+    },
+    {
+      "path": "raw/PH_Wa32_lato_a.jpg",
+      "expected_sha256": "4017b026dc9e892b412377f94a16870e8f9422cecde29459f283f52959658727",
+      "actual_sha256": "4017b026dc9e892b412377f94a16870e8f9422cecde29459f283f52959658727",
+      "matches": true
+    },
+    {
+      "path": "raw/PH_Wa32_seal.jpg",
+      "expected_sha256": "416d3240f5c7217c31e80f5d7577bcfc485272f59f2488589f61d957c8f0220e",
+      "actual_sha256": "416d3240f5c7217c31e80f5d7577bcfc485272f59f2488589f61d957c8f0220e",
+      "matches": true
+    },
+    {
+      "path": "raw/PH_Wa32_inferior.jpg",
+      "expected_sha256": "8302d32b03aad1f6799286b337b9c226f11b58a3160a0af08da18072698e019d",
+      "actual_sha256": "8302d32b03aad1f6799286b337b9c226f11b58a3160a0af08da18072698e019d",
+      "matches": true
+    },
+    {
+      "path": "raw/Militello2014_Atena.pdf",
+      "expected_sha256": "6a1dd5e2c3cb3f90f821e704b7aa9de565dd16487ee575f323e4771ac81a523a",
+      "actual_sha256": "6a1dd5e2c3cb3f90f821e704b7aa9de565dd16487ee575f323e4771ac81a523a",
+      "matches": true
+    },
+    {
+      "path": "raw/Militello1994_repository.html",
+      "expected_sha256": "e1fafa5159f8a69f5029df36bebd4876ff0b4f0284527842a50ebacd128bfadf",
+      "actual_sha256": "e1fafa5159f8a69f5029df36bebd4876ff0b4f0284527842a50ebacd128bfadf",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_volume.html",
+      "expected_sha256": "d0240b07f8dfccb66ba55d39b3378df890d3474d07cd3c26ae14b5876fd7a8c0",
+      "actual_sha256": "d0240b07f8dfccb66ba55d39b3378df890d3474d07cd3c26ae14b5876fd7a8c0",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_summary.html",
+      "expected_sha256": "4e9a9319832729570c65f621396ab7f6250362799e636431960ddcd76153577c",
+      "actual_sha256": "4e9a9319832729570c65f621396ab7f6250362799e636431960ddcd76153577c",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_contents1.html",
+      "expected_sha256": "adf0d7946aa02842bcb2aee52e3418904344f16d3bdff4498a7076c48f7afcd1",
+      "actual_sha256": "adf0d7946aa02842bcb2aee52e3418904344f16d3bdff4498a7076c48f7afcd1",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_contents2.html",
+      "expected_sha256": "1a016d1390ec3d10717ae7594adc25db03a59760471e39a0c92b8e7e2aede292",
+      "actual_sha256": "1a016d1390ec3d10717ae7594adc25db03a59760471e39a0c92b8e7e2aede292",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_contents1.jpg",
+      "expected_sha256": "67bc5f961f4b689b03de84fdc87c9cb7152643c192c4cc31cc5610e164d2284f",
+      "actual_sha256": "67bc5f961f4b689b03de84fdc87c9cb7152643c192c4cc31cc5610e164d2284f",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_contents2.jpg",
+      "expected_sha256": "7821dcf3c8a5f5f6c0775341415bed844d4a4be1e73731973a9f1bb43103f90e",
+      "actual_sha256": "7821dcf3c8a5f5f6c0775341415bed844d4a4be1e73731973a9f1bb43103f90e",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p190.jpg",
+      "expected_sha256": "b724ce7f15adc9c2e28944bc2397ae249cb08b3a525eb5a9ac4f298285a1c6f0",
+      "actual_sha256": "b724ce7f15adc9c2e28944bc2397ae249cb08b3a525eb5a9ac4f298285a1c6f0",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p210.jpg",
+      "expected_sha256": "a480738bc4a620715721e3f5b053a31c12013841fe4d4b887b6cb03ac2ec0d10",
+      "actual_sha256": "a480738bc4a620715721e3f5b053a31c12013841fe4d4b887b6cb03ac2ec0d10",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p230.jpg",
+      "expected_sha256": "5b9d890d021df75768f92c01a5bdcbf714203a510977fd5f96a761e770a57bec",
+      "actual_sha256": "5b9d890d021df75768f92c01a5bdcbf714203a510977fd5f96a761e770a57bec",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p90.jpg",
+      "expected_sha256": "b790052815c9cdd2def4a66a29aa1394e3afb4946c4764453d025fc89a08d38a",
+      "actual_sha256": "b790052815c9cdd2def4a66a29aa1394e3afb4946c4764453d025fc89a08d38a",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p95.jpg",
+      "expected_sha256": "a6c4725738db8db8568854eb1fe493264340e9f2ba2cfb85aaa1d342d0d10258",
+      "actual_sha256": "a6c4725738db8db8568854eb1fe493264340e9f2ba2cfb85aaa1d342d0d10258",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p89.jpg",
+      "expected_sha256": "50eb091d3b3a3c77797ad54bfaa39199e7e8d75a37d5457e86c9ab8b18c61cec",
+      "actual_sha256": "50eb091d3b3a3c77797ad54bfaa39199e7e8d75a37d5457e86c9ab8b18c61cec",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p223.jpg",
+      "expected_sha256": "d27f5332008686c340fcc4ed1181bc992b6dbdd3d5fd7de0ad690c4ed533cdea",
+      "actual_sha256": "d27f5332008686c340fcc4ed1181bc992b6dbdd3d5fd7de0ad690c4ed533cdea",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p224.jpg",
+      "expected_sha256": "dfa0aab46ea7e0fcf1276f44e6dda130767e08791c396f0de25487039ebe7891",
+      "actual_sha256": "dfa0aab46ea7e0fcf1276f44e6dda130767e08791c396f0de25487039ebe7891",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p234.jpg",
+      "expected_sha256": "f967d571ef65d9e0bec862095f8eec5ea19dfdd91895bd7f7fdbcd2c38e33d1f",
+      "actual_sha256": "f967d571ef65d9e0bec862095f8eec5ea19dfdd91895bd7f7fdbcd2c38e33d1f",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p221.jpg",
+      "expected_sha256": "6d9fb19ff24df6d1b831789397156648ac26d9f631c4ebb720b2eae2eb2b911d",
+      "actual_sha256": "6d9fb19ff24df6d1b831789397156648ac26d9f631c4ebb720b2eae2eb2b911d",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p238.jpg",
+      "expected_sha256": "d0e440821fe93791476612858c8407d428abc92570b8cad9239b042ca736ec0b",
+      "actual_sha256": "d0e440821fe93791476612858c8407d428abc92570b8cad9239b042ca736ec0b",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_II_selector75_printed13.jpg",
+      "expected_sha256": "44f11fbe5e05e34fb5f308a26a9c2e2074b413272af1d4b1507f73528eea875d",
+      "actual_sha256": "44f11fbe5e05e34fb5f308a26a9c2e2074b413272af1d4b1507f73528eea875d",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p219.jpg",
+      "expected_sha256": "9e64a4cd3204e0e2a40b577dd2549fa2d79f10569d42c5aa670e9a26622d2124",
+      "actual_sha256": "9e64a4cd3204e0e2a40b577dd2549fa2d79f10569d42c5aa670e9a26622d2124",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p220.jpg",
+      "expected_sha256": "a944d5ee635e29dcb0e49d57c5659953ab953d6df464675891c13ef54bfa0407",
+      "actual_sha256": "a944d5ee635e29dcb0e49d57c5659953ab953d6df464675891c13ef54bfa0407",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_V_p239.jpg",
+      "expected_sha256": "df11705d3f0b340489aa60a8e6370013a68722c1a534712c093acdb33783956f",
+      "actual_sha256": "df11705d3f0b340489aa60a8e6370013a68722c1a534712c093acdb33783956f",
+      "matches": true
+    },
+    {
+      "path": "raw/GORILA_II_selector77.jpg",
+      "expected_sha256": "e3fbbf02445cc6b344ffb762973633c89f7b476c736c35d473eedba95f06a8cd",
+      "actual_sha256": "e3fbbf02445cc6b344ffb762973633c89f7b476c736c35d473eedba95f06a8cd",
+      "matches": true
+    }
+  ],
+  "portable_authored_files": [
+    "ANALYSIS_PLAN.md",
+    "audit.md",
+    "source_ledger.json",
+    "observations.json",
+    "acquisition_log.json",
+    "verification.json",
+    "THE_Zb13_INDEPENDENT_TIMING_REVIEW.md"
+  ],
+  "scratch_only": [
+    "raw/",
+    "text/",
+    "rendered/",
+    "fetch_sources.py",
+    "build_audit_records.py"
+  ],
+  "limitations": [
+    "Validation checks source-link and retained-file integrity, not truth of archaeological assertions.",
+    "Source images were visually inspected at decisive pages; this is not object autopsy."
+  ],
+  "independent_timing_review": {
+    "file": "THE_Zb13_INDEPENDENT_TIMING_REVIEW.md",
+    "source": "Karnava and Nikolakopoulou2005, original pp219-221 / PDFpages7-9",
+    "url": "https://smea.ispc.cnr.it/wp-content/uploads/2016/02/Karnava-Nikolakopoulou_A-pithos-fragment-with-a-Linear-A-inscription-from-Akrotiri-Thera.pdf",
+    "shared_source_pdf_sha256": "6d17d735c380b3356db5872a3ab6189b8044fe6e9ee317275620d490b5aacf26",
+    "shared_source_path": "../review/raw/KarnavaNikolakopoulou2005_Pithos.pdf",
+    "source_hash_match": true,
+    "conclusion": "Pre-firing execution constraint supported as a narrow exclusion of wholly post-firing first inscription; staged execution, reading and participant/contents/production roles remain unresolved."
+  }
+}

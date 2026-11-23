@@ -110,24 +110,30 @@ function noPrivateIdentity(text) {
   assert.doesNotMatch(text, /private-subject-[abc]|owner@example\.test|oai-authenticated-user-id|"(?:user|actor|email)"\s*:/);
 }
 
-test('current public record carries C044, its caveats, original campaign bytes and the GitHub source link', async t => {
+test('current public record carries C048, its caveats, original campaign bytes and the GitHub source link', async t => {
   const {env} = fixture(t);
   for (const path of ['/', '/research', '/contribute', '/release', '/questions']) {
     const response = await get(path, env);
     assert.equal(response.status, 200, path);
     const text = await response.text();
-    assert.match(text, /campaign 044/i, path);
+    assert.match(text, /C048|campaign\s+048/i, path);
     assert.match(text, /https:\/\/github\.com\/HenryBranchAdams\/linear-a-open-research/, path);
     assert.doesNotMatch(text, /through investigation 37|The complete Flouda study<\/h3>/i, path);
   }
   const ht31 = await (await get('/findings/ht31', env)).text();
-  assert.match(ht31, /material-neutral conventional category/);
-  assert.match(ht31, /No unused linguistic validation/);
+  assert.match(ht31, /conventional vessel category spanning materials remains a substantive rival/);
+  assert.match(ht31, /Exclusive bronze meaning, PU-KO and the transaction remain unestablished/);
   const research = await (await get('/research', env)).text();
-  assert.match(research, /C045 is available and has not been created/);
-  assert.match(research, /No candidate or semantic experiment is active/);
+  assert.doesNotMatch(research, /C045 is the next available campaign number|Campaign 045 has not been created/);
+  const status = await (await get('/files/research/campaigns/registry/current_status.json', env)).json();
+  assert.equal(status.research_through, 48);
+  assert.equal(status.mission_achieved, false);
+  assert.equal(status.active_semantic_experiments, 0);
+  assert.equal(status.next_iteration_number, 49);
+  assert.equal(status.next_iteration_created, false);
   const publication = await get('/files/research/campaigns/PUBLISHED_FILES.json', env);
   const manifest = await publication.json();
+  assert.equal(String(manifest.research_through).replace(/^0+/, ''), '48');
   for (const entry of manifest.files) {
     const response = await get('/files/research/campaigns/' + entry.path, env);
     assert.equal(response.status, 200, entry.path);
@@ -600,30 +606,30 @@ test('anonymous drafts, portable templates and journal reading survive a coordin
     const consent = html.match(/<input[^>]+name="rights"[^>]*>/)?.[0];
     assert.ok(consent);
     assert.doesNotMatch(consent, /checked/);
-    for (const path of ['/files/CONTRIBUTION_TEMPLATE.md', '/api/contributions/schema', '/journal', '/journal/c044', '/journal/c043', '/journal/c042', '/journal/feed.xml']) {
+    for (const path of ['/files/CONTRIBUTION_TEMPLATE.md', '/api/contributions/schema', '/journal', '/journal/c048', '/journal/c047', '/journal/c046', '/journal/c045', '/journal/c044', '/journal/c043', '/journal/c042', '/journal/feed.xml']) {
       assert.equal((await get(path, runtime)).status, 200, path);
     }
   }
   const unavailable = await get('/api/contributions/export', {});
   assert.equal(unavailable.status, 503);
   assert.match((await unavailable.json()).error, /temporarily unavailable/);
-  assert.match(await (await get('/journal/c044', {})).text(), /What kind of vessel is drawn on HT31/);
+  assert.match(await (await get('/journal/c044', {})).text(), /What kind of vessel is drawn on HT\s*31/);
 });
 
 test('journal notes cite preserved campaign evidence, share finding discussions and expose a public feed', async t => {
   const {env, sqlite} = fixture(t);
   const entries = JSON.parse(fs.readFileSync(new URL('../content/journal.json', import.meta.url), 'utf8'));
-  assert.deepEqual(entries.map(entry => entry.id), ['c044', 'c043', 'c042']);
+  assert.deepEqual(entries.map(entry => entry.id), ['c048', 'c047', 'c046', 'c045', 'c044', 'c043', 'c042']);
   const index = await (await get('/journal', env)).text();
-  assert.match(index, /No semantic experiment is active/);
-  assert.doesNotMatch(index, /C045 (?:has begun|is active|started|is complete)/);
+  assert.match(index, /C048|campaign\s+048/i);
+  assert.doesNotMatch(index, /C045 is the next available campaign number|Campaign 045 has not been created/);
   for (const entry of entries) {
     const page = await get('/journal/' + entry.id, env);
     assert.equal(page.status, 200);
     const html = await page.text();
     assert.ok(html.includes(entry.findingPath));
     for (const source of entry.sources) {
-      assert.ok(html.includes('/files/' + source.path), source.path);
+      assert.ok(html.includes('/files/' + source.path) || html.includes('/record?path=' + encodeURIComponent(source.path)), source.path);
       const publicSource = await get('/files/' + source.path, env);
       assert.equal(publicSource.status, 200, source.path);
       assert.equal(sha256(Buffer.from(await publicSource.arrayBuffer())), sha256(fs.readFileSync(new URL('../' + source.path, import.meta.url))), source.path);
@@ -639,7 +645,7 @@ test('journal notes cite preserved campaign evidence, share finding discussions 
   assert.equal(feed.status, 200);
   assert.match(feed.headers.get('Content-Type'), /application\/rss\+xml/);
   const xml = await feed.text();
-  assert.equal((xml.match(/<item>/g) || []).length, 3);
+  assert.equal((xml.match(/<item>/g) || []).length, entries.length);
   for (const entry of entries) assert.ok(xml.includes(origin + '/journal/' + entry.id));
   assert.doesNotMatch(xml, /<pubDate>/, 'documentation dates must not be represented as new publication timestamps');
 });
@@ -656,4 +662,94 @@ test('legacy submissions retain dashboard feedback without inventing public cont
   assert.ok(html.includes('/contributions/' + current.id));
   assert.equal((await get('/api/contributions/old-unlinked-submission', env)).status, 404);
   assert.equal(sqlite.prepare('SELECT count(*) n FROM contribution_records').get().n, 1);
+});
+
+test('the research hub publishes real registry records, their relationships, and available campaign reports', async t => {
+  const {env} = fixture(t);
+  const response = await get('/api/research', env);
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get('Content-Type'), /application\/json/);
+  const hub = await response.json();
+  assert.equal(hub.schemaVersion, 1);
+  assert.equal(hub.latestCampaign, 'C048');
+  assert.equal(hub.updated, '2026-11-18');
+  assert.equal(hub.missionAchieved, false);
+  assert.equal(hub.currentActivity.activeSemanticExperiments, 0);
+  const ids = new Set();
+  for (const kind of ['claims', 'experiments', 'sources']) {
+    const registry = JSON.parse(fs.readFileSync(new URL('../research/campaigns/registry/' + kind + '.json', import.meta.url), 'utf8'));
+    const source = Array.isArray(registry) ? registry : registry[kind];
+    assert.equal(hub.counts[kind], source.length, kind + ' count');
+    assert.deepEqual(hub.evidence[kind].map(item => item.id).sort(), source.map(item => item.id).sort(), kind + ' records');
+    for (const item of hub.evidence[kind]) {
+      assert.ok(!ids.has(item.id), 'globally unique evidence ID: ' + item.id);
+      ids.add(item.id);
+      for (const path of [...(item.paths || []), ...(item.evidence || [])]) {
+        assert.equal((await get('/files/' + path, env)).status, 200, item.id + ': ' + path);
+      }
+    }
+  }
+  for (const relationship of hub.evidence.links) {
+    assert.ok(ids.has(relationship.source), 'relationship source: ' + relationship.source);
+    assert.ok(ids.has(relationship.target), 'relationship target: ' + relationship.target);
+    assert.ok(relationship.type, 'typed relationship');
+  }
+  assert.deepEqual(hub.coverage.missingCampaigns, ['C001', 'C002']);
+  assert.equal(hub.counts.campaigns, hub.coverage.availableCampaigns.length);
+  assert.equal(hub.counts.archiveEntries, hub.campaigns.length);
+  for (const campaign of hub.campaigns) {
+    const report = await get('/files/' + campaign.reportPath, env);
+    assert.equal(report.status, 200, campaign.id + ': ' + campaign.reportPath);
+    assert.equal(sha256(Buffer.from(await report.arrayBuffer())), sha256(fs.readFileSync(new URL('../' + campaign.reportPath, import.meta.url))), campaign.id);
+  }
+  const latest = hub.evidence.claims.find(item => item.id === 'LA-048-001');
+  assert.match(latest.text, /six-tens|six tens/i);
+  assert.match(latest.text, /common unit/i);
+  assert.match(latest.limits, /lower reading/i);
+  const detail = await (await get('/evidence?type=claims&id=LA-048-001', env)).text();
+  assert.ok(detail.includes(latest.limits), 'claim limits must be visible in its evidence page');
+  noPrivateIdentity(JSON.stringify(hub));
+  assert.doesNotMatch(JSON.stringify(hub), /libfile_|oai-library:\/\/|library_file_id/);
+});
+
+test('hub pages and report reader remain public during a contribution-service outage and reject invalid records', async t => {
+  const {env} = fixture(t);
+  const hub = JSON.parse(fs.readFileSync(new URL('../content/hub.json', import.meta.url), 'utf8'));
+  const reportPath = 'research/campaigns/iterations/048/REPORT.md';
+  for (const runtime of [env, {}]) {
+    for (const path of ['/', '/live', '/board', '/programs', '/evidence', '/evidence?type=sources', '/archive', '/record?path=' + encodeURIComponent(reportPath), ...hub.programs.map(p => '/programs/' + p.id)]) {
+      assert.equal((await get(path, runtime)).status, 200, path);
+    }
+    for (const path of ['/programs/no-such-program', '/evidence?type=claims&id=not-a-claim', '/record?path=constructor', '/record?path=__proto__', '/record?path=../../.env', '/files/constructor', '/files/__proto__']) {
+      assert.equal((await get(path, runtime)).status, 404, path);
+    }
+  }
+  const query = '<script>searchAttack()</script>';
+  for (const base of ['/board', '/evidence', '/archive']) {
+    const html = await (await get(base + '?q=' + encodeURIComponent(query), env)).text();
+    assert.match(html, /&lt;script&gt;searchAttack\(\)&lt;\/script&gt;/, base);
+    assert.doesNotMatch(html, /<script>searchAttack\(\)<\/script>/, base);
+  }
+});
+
+test('activity preserves contribution visibility and distinguishes a service outage from an empty community', async t => {
+  const {env} = fixture(t);
+  for (const who of [USER_A, USER_B, STEWARD]) await profile(env, who);
+  const parent = await submitStructured(env, {title: 'Activity parent marker'});
+  const child = await submitStructured(env, {mission: 'review', title: 'Activity child marker', target: parent.url, relatedId: parent.id, method: 'Independent reading of the supplied source.'}, USER_B);
+  const first = await (await get('/api/activity', env)).json();
+  assert.equal(first.communityAvailable, true);
+  assert.equal(first.researchUpdated, '2026-11-18');
+  assert.ok(first.community.some(item => item.id === parent.id));
+  assert.ok(first.community.some(item => item.id === child.id));
+  noPrivateIdentity(JSON.stringify(first));
+  assert.equal((await post('/actions/moderate', {target: parent.id, action: 'hide_post', note: 'Private activity moderation reason'}, env, STEWARD)).status, 303);
+  const hidden = await (await get('/api/activity', env)).json();
+  assert.equal(hidden.communityAvailable, true);
+  assert.deepEqual(hidden.community, []);
+  assert.doesNotMatch(JSON.stringify(hidden), /Activity parent marker|Activity child marker|Private activity moderation reason/);
+  const outage = await (await get('/api/activity', {})).json();
+  assert.equal(outage.communityAvailable, false);
+  assert.deepEqual(outage.community, []);
+  assert.ok(outage.research.length > 0, 'dated research remains available');
 });

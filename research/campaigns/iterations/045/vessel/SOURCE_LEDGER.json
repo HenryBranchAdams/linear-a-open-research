@@ -1,0 +1,259 @@
+{
+  "date": "2026-11-11",
+  "phase": "C045 vessel track",
+  "starting_repository_commit": "62064db9a1e07916959930ac7a8bec97434e2cdb",
+  "exposure": "C044 and source catalogue descriptions read before candidate figure inspection; CERAMIC_COMPARISON_BRIEF.md fixes fields before new candidate pixels. Source-led selection; not blind or held-out.",
+  "entries": [
+    {
+      "id": "V01",
+      "source": "Vandenabeele 1974, BCH98.1,5-21, DOI10.3406/bch.1974.2094",
+      "status": "selected original page preview pixels acquired and inspected",
+      "new_evidence": false,
+      "lineage": "Same original-source controls used in C044; identical page-image hashes, separate reinspection only.",
+      "locators": [
+        "printed18 Fig2 HT31.1",
+        "printed21 Fig21 Malia Quartier Mu3068"
+      ],
+      "urls": [
+        "https://www.persee.fr/doc/bch_0007-4217_1974_num_98_1_2094",
+        "https://www.persee.fr/renderPage/bch_0007-4217_1974_num_98_1_2094/bch_0007-4217_1974_num_98_1_T1_0018_0000_710.jpg",
+        "https://www.persee.fr/renderPage/bch_0007-4217_1974_num_98_1_2094/bch_0007-4217_1974_num_98_1_T1_0021_0000_710.jpg"
+      ],
+      "captures": [
+        {
+          "path": "Vandenabeele1974_p18.jpg",
+          "bytes": 90660,
+          "sha256": "b8b4a96b4ea1c18a3bd031c9d1ef9ba8246adda732cc7720779d76bcc22d390a",
+          "kind": "image/jpeg",
+          "scope": "710px page preview"
+        },
+        {
+          "path": "Vandenabeele1974_p21.jpg",
+          "bytes": 79708,
+          "sha256": "7898bbfad92dd1cc4629c2f2d302c6b327f7229f273f5ac39bb0d096d5ab86b7",
+          "kind": "image/jpeg",
+          "scope": "710px page preview"
+        }
+      ],
+      "limits": "Publication images, not autopsy; no leg section can be measured from sign-stroke width."
+    },
+    {
+      "id": "V02",
+      "source": "Macdonald and Knappett 2007 Fig3.32 no532, reproduced Knappett2025 Fig9a, DOI10.1177/13591835251390166",
+      "status": "exact figure pixels and caption inspected",
+      "new_evidence": true,
+      "lineage": "Later reproduction of original excavation drawing by coauthor; not two independent objects. Fig9b Palaikastro no177 excluded from shallow-bowl comparison.",
+      "urls": [
+        "https://journals.sagepub.com/doi/full/10.1177/13591835251390166",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662597/",
+        "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0eb1/12662597/f3952d4b4115/10.1177_13591835251390166-fig9.jpg"
+      ],
+      "web_refs": [
+        "turn34view1",
+        "turn64search3",
+        "turn65view0"
+      ],
+      "captures": [
+        {
+          "path": "Knappett2025_Fig9_PMC.jpg",
+          "bytes": 57746,
+          "sha256": "ec92c7435353630cf318ec20130f6656ef8f6c8f1aab48f31f6a72e86d97d05d",
+          "kind": "image/jpeg",
+          "scope": "Full published two-panel Fig9; only a/no532 is new comparator"
+        }
+      ],
+      "acquisition": "Ordinary PMC public browser page displayed actual pixels; exact visible img src extracted; ordinary urllib fetch200 image/jpeg; local image independently viewed.",
+      "limits": "Dashed portions not treated as extant; no complete preservation catalogue acquired; no Linear A inscription on this specimen established."
+    },
+    {
+      "id": "V03",
+      "source": "Betancourt and Brogan, Pottery, in Apostolakou/Brogan/Betancourt eds Alatzomouri Pefka, copyright2020, catalogue534=PAI616 p73 Fig71",
+      "status": "indexed primary catalogue text inspected; object drawing not acquired",
+      "new_evidence": true,
+      "urls": [
+        "https://repository.cyi.ac.cy/bitstream/CyI/1134/1/AlatzomouriPefka_9781623034252.pdf",
+        "https://repository.cyi.ac.cy/handle/CyI/1134"
+      ],
+      "web_refs": [
+        "turn31search6",
+        "turn104search14",
+        "turn109search9",
+        "turn97view0"
+      ],
+      "captures": [],
+      "limits": "No claim Fig71 pixels inspected or combined morphology ruled out. Thin oval section is reported catalogue information, not a measured frontal outline. No writing linkage established."
+    },
+    {
+      "id": "V04",
+      "source": "Palaima contribution excerpt from Alatzomouri Pefka; UT Austin author host",
+      "status": "57-page PDF acquired; no Fig71, no catalogue534",
+      "new_evidence": false,
+      "url": "https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2023/02/2020-TGP-Linear-B-murex.pdf",
+      "web_refs": [
+        "turn75view0",
+        "turn80view0"
+      ],
+      "captures": [
+        {
+          "path": "Pefka_Palaima2020.pdf",
+          "bytes": 1788181,
+          "sha256": "57ce4adacbf99e9995d10018d08701fcae53e72a981777f39a07bfae98fe6c8b",
+          "kind": "application/pdf",
+          "scope": "Front matter, Palaima chapter and other excerpt material; not full volume or Fig71"
+        }
+      ],
+      "limits": "Figure list points to71 but is not figure71; not used to corroborate534 geometry."
+    },
+    {
+      "id": "V05",
+      "source": "Kanta, Nakassis, Palaima and Perna 2024, An archaeological and epigraphical overview ... Anetaki plot",
+      "status": "full17-page publisher PDF acquired; relevant primary text pp38-41 inspected",
+      "new_evidence": false,
+      "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1841/1751/3474",
+      "web_refs": [
+        "turn119view0",
+        "turn119view1"
+      ],
+      "captures": [
+        {
+          "path": "KantaEtAl2024_Anetaki.pdf",
+          "bytes": 3104974,
+          "sha256": "87dad27b79ee3ef4539b844d7ed30a0069ac14acdd2ff75eed160f9baadf57d2",
+          "kind": "application/pdf",
+          "scope": "17page overview; not full epigraphic edition"
+        }
+      ],
+      "lineage": "Already acquired and inspected within C042; here a primary crosswalk control for new derivative index audit.",
+      "limits": "Ring KNZg57 and handle KNZg58 kept separate. Tripod/no-ligature is authors reported observation; ritual account narrative is interpretation, not decoded action. No independently identified ceramic referents."
+    },
+    {
+      "id": "V06",
+      "source": "Navarre-AI/linear-a derivative corpus",
+      "status": "repository corpus inspected and reproducibly queried",
+      "new_evidence": "new source-index audit; not new ancient evidence",
+      "url": "https://github.com/Navarre-AI/linear-a",
+      "commit": "e4cb48bce98ba9f0979511774b5fa4338e64be35",
+      "input": "navarre-corpus/linear_a/data/corpus.json",
+      "input_sha256": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8",
+      "result": {
+        "path": "A410_CROSSWALK_RESULT.json",
+        "bytes": 3613,
+        "sha256": "d2672a7ec7d8cb4f3b887d07b6dfe973447d1f76fb6c89149ff955f8eca80323",
+        "kind": "application/json",
+        "scope": "Literal/raw-codepoint/index-carrier comparison plus PU-KO exact-word matches"
+      },
+      "limits": "3rows are2parent carriers; ring layers identical and explicitly unread. Do not promote placeholders to edited attestations."
+    },
+    {
+      "id": "V07",
+      "source": "Duhoux2003 Un nom du bronze en lineaire A ?, Briciaka/Cretan Studies9,17-26 section4.1.2",
+      "status": "unacquired",
+      "new_evidence": false,
+      "url": "https://www.researchgate.net/publication/327727807_Un_nom_du_bronze_en_lineaire_A_dans_Y_DUHOUX_ed_Briciaka_A_Tribute_to_WC_Brice_Amsterdam_Adolph_M_Hakkert_2003_pp_17-26",
+      "web_refs": [
+        "turn2view0"
+      ],
+      "failure_capture": {
+        "path": "duhoux2003_public_record.html",
+        "bytes": 17,
+        "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+        "kind": "failed HTTP response",
+        "scope": "17byte error text; NOT publication or author full text"
+      },
+      "limits": "No claim based on unread section; metadata/access failure not archaeological evidence."
+    },
+    {
+      "id": "V08",
+      "source": "Godart and Olivier, GORILA I (1976), printed58-59 HT31",
+      "status": "original edition page pixels inspected from derivative-hosted scan",
+      "new_evidence": false,
+      "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "upstream_pdf": "../corpus/sources/GORILA-Vol1.pdf",
+      "upstream_bytes": 43784992,
+      "upstream_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+      "page_mapping": "Printed p -> zero-based PDF p+35; printed58=PDFindex93, printed59=94",
+      "captures": [
+        {
+          "path": "GORILA_I_HT31-094.jpg",
+          "bytes": 84740,
+          "sha256": "1b1c6925e6f08025b8ba0e18ed54e58187b5c734c151d1368100358d083d05ca",
+          "kind": "image/jpeg",
+          "scope": "Printed58 photograph,110dpi rendered"
+        },
+        {
+          "path": "GORILA_I_HT31-095.jpg",
+          "bytes": 47634,
+          "sha256": "1b2eda901a04f6878f128fe7a69da3c89836b26a340d8606a2dfb8aafc18a719",
+          "kind": "image/jpeg",
+          "scope": "Printed59 drawing and apparatus,110dpi rendered"
+        }
+      ],
+      "limits": "Independent target source reinspection; no new autopsy or newly discovered witness."
+    }
+  ],
+  "access_failures": [
+    {
+      "resource": "Sage full article/figure",
+      "route": "ordinary public publisher URL, HTTP/browser",
+      "outcome": "HTTP403 HTML; browser Cloudflare verification persisted after1reload; reported and stopped site",
+      "retained": {
+        "path": "Knappett2025_Fig9_Sage_FAILED.html",
+        "bytes": 6485,
+        "sha256": "b78f0bd8719938ecfc466fd71ec2b1c18dade27c6289df1e83f1a67b7b6dc947",
+        "kind": "text/html",
+        "scope": "Failed publisher image response; not image"
+      }
+    },
+    {
+      "resource": "PMC PDF",
+      "route": "public PDF link observed in DOM",
+      "outcome": "HTTP200 text/html; not PDF",
+      "retained": {
+        "path": "Knappett2025_PMC_pdf_FAILED.html",
+        "bytes": 21531,
+        "sha256": "c205df53412340e88700f82f4328b3f0fd01872d067c5a761f5c346b0bebd0b4",
+        "kind": "text/html",
+        "scope": "Failed PDF response; not publicationPDF"
+      }
+    },
+    {
+      "resource": "PMC image browser downloadMedia",
+      "route": "documented browser download",
+      "outcome": "30second execution timeout and kernelreset; not counted as download; image later obtained from exact DOMURL by ordinary HTTP"
+    },
+    {
+      "resource": "Pefka CyI PDF",
+      "route": "web open",
+      "outcome": "File17394903bytes exceeds tool limit"
+    },
+    {
+      "resource": "Pefka CyI PDF",
+      "route": "ordinary urllib",
+      "outcome": "HTTP403; no bytes of publication acquired"
+    },
+    {
+      "resource": "Pefka CyI PDF",
+      "route": "ordinary browser",
+      "outcome": "net::ERR_BLOCKED_BY_CLIENT; no safeguard bypass"
+    },
+    {
+      "resource": "Pefka GoogleBooks preview",
+      "route": "publisher-listed public preview",
+      "url": "https://books.google.com/books?id=cCOzEAAAQBAJ&printsec=frontcover",
+      "outcome": "Unusualtraffic challenge persists after1reload; reported, no CAPTCHA interaction"
+    },
+    {
+      "resource": "Pefka authorAcademia profile",
+      "route": "public author page",
+      "url": "https://independent.academia.edu/ViliApostolakou/Papers",
+      "outcome": "Chapter references only; no acquired catalogue534/figure71"
+    },
+    {
+      "resource": "Pefka JSTOR",
+      "route": "public book record",
+      "url": "https://www.jstor.org/stable/j.ctv13nb70f",
+      "outcome": "Book access explicitly unavailable to institution; no download/bypass attempted"
+    }
+  ],
+  "source_claim_policy": "Only primary publication text and pixels used for archaeological claims; derivative corpora used for indexing audit. No source access result counts as decipherment. No contacts, purchases or publishing."
+}

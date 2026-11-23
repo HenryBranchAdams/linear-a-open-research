@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0",
+  "campaign": 47,
+  "scope": "Source access and inspection, including limited or failed access. Twenty entries are not twenty independent ancient witnesses.",
+  "sources": [
+    {
+      "id": "C047-S01",
+      "iteration": 47,
+      "authors": [
+        "Yves Duhoux"
+      ],
+      "title": "Linear A, in A History of Ancient Greek",
+      "year": 2007,
+      "source_url": "https://www.researchgate.net/publication/327728135_Linear_A_dans_A-F_CHRISTIDIS_ed_A_History_of_Ancient_Greek_From_the_Beginnings_to_Late_Antiquity_Cambridge_Cambridge_University_Press_2007_pp_229-234_364",
+      "locator": "pp.229–234; bibliography p.364 reported, not present in extracted upload",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Author-uploaded chapter narrative and selected texts read in full web extraction; no separate bibliography inspection. Numerical inventory and absence of a recognized zero sign do not establish an omission convention.",
+      "authored_record": "comparanda/COMPARANDA_AND_METHOD.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S02",
+      "iteration": 47,
+      "authors": [
+        "Anna Corazza",
+        "Silvia Ferrara",
+        "Barbara Montecchi",
+        "Fabio Tamburini",
+        "Miguel Valério"
+      ],
+      "title": "The mathematical values of fraction signs in the Linear A script",
+      "year": 2021,
+      "source_url": "https://cris.unibo.it/retrieve/e1dcb336-9b0e-7715-e053-1705fe0a6cc9/Montecchi_JAS_125_2021.pdf",
+      "locator": "Journal of Archaeological Science 125, 105214; DOI10.1016/j.jas.2020.105214",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full paper read. Attestation-count zeros distinguished from written values; mathematical/typological assumptions kept explicit. Prior C045 fraction conclusions preserved.",
+      "authored_record": "analysis/corazza_audit_note.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S03",
+      "iteration": 47,
+      "authors": [
+        "Jörg Weilhartner"
+      ],
+      "title": "Missing Numerals: A Neglected Phenomenon in the Linear B Documents",
+      "year": 2022,
+      "source_url": "https://www.academia.edu/85422677/Missing_Numerals_A_Neglected_Phenomenon_in_the_Linear_B_Documents",
+      "locator": "TA-U-RO-QO-RO, pp.243–258; PY Ma123 pp.249–250",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full author-uploaded extracted text, appendix, notes and bibliography read. Separate PDF unavailable. Edition-mediated cases, not artifact autopsies. Retrospective ablation of Ma123; earlier scholarly interpretation credited.",
+      "authored_record": "comparanda/COMPARANDA_AND_METHOD.md",
+      "retained_files": [
+        "comparanda/sources/weilhartner_figure_2.jpg"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": [
+        {
+          "path": "comparanda/sources/weilhartner_figure_2.jpg",
+          "bytes": 116139,
+          "sha256": "02c9c5ede067d69f351af190eb1d371a61e6ae7a6039f1bacc07e9037e4624c2"
+        }
+      ]
+    },
+    {
+      "id": "C047-S04",
+      "iteration": 47,
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "title": "Recueil des inscriptions en linéaire A, volume 2 (GORILA II)",
+      "year": 1979,
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+      "locator": "GO1 p.2; HT roundels pp.72–78; PH41 p.95; ZA2 p.98",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full scan obtained for navigation; listed photographs, facsimiles and editions inspected. Selected plates retained; no autopsy or claim to inspect all objects in the volume.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [
+        "roundels/GORILA_II-064.png",
+        "roundels/GORILA_II-132.png",
+        "roundels/GORILA_II-133.png",
+        "roundels/GORILA_II-134.png",
+        "roundels/GORILA_II-135.png",
+        "roundels/GORILA_II-136.png",
+        "roundels/GORILA_II-137.png",
+        "roundels/GORILA_II-138.png",
+        "roundels/GORILA_II-155.png",
+        "roundels/GORILA_II-158.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": [
+        {
+          "path": "roundels/GORILA_II-064.png",
+          "bytes": 419885,
+          "sha256": "1dffa100f116d214e28a1779363d51134a53bde857b9d5857a40833f6322b346"
+        },
+        {
+          "path": "roundels/GORILA_II-132.png",
+          "bytes": 415092,
+          "sha256": "606a74ffa763ea74cf756750331d2d7520a214b1ac475694d76da758bbcb8249"
+        },
+        {
+          "path": "roundels/GORILA_II-133.png",
+          "bytes": 537661,
+          "sha256": "6557c40c853752f341ad09649b7a442e793660d021d1b48e2ed5e8e37b3ab83b"
+        },
+        {
+          "path": "roundels/GORILA_II-134.png",
+          "bytes": 540661,
+          "sha256": "15f4fbe99a730ddbc233618fb75f185941cdc181a7c016efef1d0fb41c17ded4"
+        },
+        {
+          "path": "roundels/GORILA_II-135.png",
+          "bytes": 413125,
+          "sha256": "436c01e01c72aed8c854f03f3d80f7ff0073a7810d6ecd8f6188c272c6ff72d6"
+        },
+        {
+          "path": "roundels/GORILA_II-136.png",
+          "bytes": 496552,
+          "sha256": "67950f5104a31446aa3fe3507cbf2574377c18ed4927fb1c5c2ce69b7eaeaf69"
+        },
+        {
+          "path": "roundels/GORILA_II-137.png",
+          "bytes": 458311,
+          "sha256": "5aff2b03ed21ac1a9ea916e408beeaf7c00e04693a8b93192df286086cd794cd"
+        },
+        {
+          "path": "roundels/GORILA_II-138.png",
+          "bytes": 392112,
+          "sha256": "d28e94966e32e1a0d67f6e8f21dfe891626769d00c212f77d76f99c4f12c92df"
+        },
+        {
+          "path": "roundels/GORILA_II-155.png",
+          "bytes": 490076,
+          "sha256": "dcb1ab30e5705f743d27d629df8f1c92364034b2083fba297ca7a47654940e78"
+        },
+        {
+          "path": "roundels/GORILA_II-158.png",
+          "bytes": 337391,
+          "sha256": "2c5bb922ba5be4ce60e6c949da1fb59d0773a97c4a6ada26b1f47092f8de0bb0"
+        }
+      ]
+    },
+    {
+      "id": "C047-S05",
+      "iteration": 47,
+      "authors": [
+        "Massimo Perna"
+      ],
+      "title": "The Roundels of Haghia Triada",
+      "year": 1994,
+      "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+      "locator": "Kadmos33, pp.93–141; quantitative table pp.102–104, matched catalogues and plates",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full author-uploaded text read. Published autopsy descriptions provide rim and preservation information; selected GORILA images independently inspected. Replacement/addition alternatives, matched groups, patches and disputed numeral readings tracked separately.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S06",
+      "iteration": 47,
+      "authors": [
+        "Erik Hallager",
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "title": "La rondelle en linéaire A d'Haghia Triada Wc3024 (HM1110)",
+      "year": 1989,
+      "source_url": "https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733",
+      "locator": "BCH113.2, pp.431–437; DOI10.3406/bch.1989.4733; face photograph/drawing p.432, patch p.433, discussion pp.436–437",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "All seven page texts and images accessed through Persée after direct PDF failure. Selected face and patch illustrations inspected and retained. Seven-to-six stamp reconstruction is published; relative order of written6 and patch remains unknown.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [
+        "roundels/sources/HTWc3024_pageurls.json",
+        "roundels/sources/HTWc3024_pages_manifest.json",
+        "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_1.png",
+        "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_3.png",
+        "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0433_0000_4.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": [
+        {
+          "path": "roundels/sources/HTWc3024_pageurls.json",
+          "bytes": 786,
+          "sha256": "38c396981a244474327bee6c3f7bfe26e782ade3b462db6372443484e2c1cb4f"
+        },
+        {
+          "path": "roundels/sources/HTWc3024_pages_manifest.json",
+          "bytes": 2925,
+          "sha256": "90f85b24b95f0ea601425dcd825a001bbeed0a76cadbb2dfeecc00ce876cae0c"
+        },
+        {
+          "path": "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_1.png",
+          "bytes": 123549,
+          "sha256": "19ce8e2e3b0444f9a613e3f7b433939015df72a0ab05fa570bbf91e61d0f48d8"
+        },
+        {
+          "path": "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_3.png",
+          "bytes": 30253,
+          "sha256": "c94d943c671a57a16ce5cab684a09b281bcffde657563c560b53a576ca32facb"
+        },
+        {
+          "path": "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0433_0000_4.png",
+          "bytes": 59098,
+          "sha256": "bdc314b815da9054cb88c55cde32c87d22681bbd004bda153ed23eedc12480ec"
+        }
+      ]
+    },
+    {
+      "id": "C047-S07",
+      "iteration": 47,
+      "authors": [
+        "John G. Younger"
+      ],
+      "title": "The Myrtos–Pyrgos and Gournia Roundels Inscribed in Linear A: Suffixes, Prefixes, and a Journey to Syme",
+      "year": 2015,
+      "source_url": "https://kuscholarworks.ku.edu/bitstreams/6cf62483-41ba-4ce8-8f57-d2c682aab777/download",
+      "locator": "In C.F.Macdonald, E.Hatzaki and S.Andreou (eds), The Great Islands: Studies of Crete and Cyprus Presented to Gerald Cadogan, pp.67–70",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Institutional full text read via cached web extraction; direct re-fetch intermittently403. GO1 and PYR4 observations separated from speculative direction, morphology and journey. A working-note date1997 was corrected to2015 during release bibliography checking.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "bibliographic_correction": "2015, not1997; primary text references post1997 work and later primary bibliography confirms2015.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S08",
+      "iteration": 47,
+      "authors": [
+        "Maria Anastasiadou"
+      ],
+      "title": "Names on Roundels? The ‘Special’ Case of Neopalatial Roundels with Incised Numerals on the Faces",
+      "year": 2026,
+      "source_url": "https://nepub.lib.uoa.gr/index.php/aura/article/view/2642/",
+      "locator": "In Salgarella and Petrakis (eds), The Wor(l)ds of Linear A, pp.35–42; figs.1.2–1.4",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full chapter and figures read from publisher PDF and author upload. Publisher lists online release9January2026; volume title-page date2025 retained as bibliographic variation. Face-numeral/A-initial claim expanded with GO3; ZA2 terminal reading and contradictory two/four stamp statements remain explicit.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [
+        "comparanda/sources/Anastasiadou_page_36.png",
+        "comparanda/sources/Anastasiadou_page_37.png",
+        "comparanda/sources/Anastasiadou_page_38.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "full_text_url": "https://nepub.lib.uoa.gr/index.php/aura/article/download/2642/pdf_73/5535",
+      "retained_file_hashes": [
+        {
+          "path": "comparanda/sources/Anastasiadou_page_36.png",
+          "bytes": 263597,
+          "sha256": "5ae4d50f367c3ba2118ad6e721a53e4c9ae56aa328a98b79ba388a990732e501"
+        },
+        {
+          "path": "comparanda/sources/Anastasiadou_page_37.png",
+          "bytes": 316001,
+          "sha256": "6f59f5172ded0bdbd5d7a6bad7c5dac906df735296fe37d42417d7e32f9332bf"
+        },
+        {
+          "path": "comparanda/sources/Anastasiadou_page_38.png",
+          "bytes": 205764,
+          "sha256": "0d41499b2e2d0e9a1851c7ac5415fae3799464dd9df6f4600f076482b56661de"
+        }
+      ]
+    },
+    {
+      "id": "C047-S09",
+      "iteration": 47,
+      "authors": [
+        "L.Vance Watrous and colleagues",
+        "John G. Younger (inscriptions section)"
+      ],
+      "title": "Excavations at Gournia, 2010–2012",
+      "year": 2015,
+      "source_url": "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+      "locator": "Hesperia84.3, pp.397–465; GO Wc3 pp.446–448 and fig.33, PDF p.52",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Author-uploaded full PDF obtained. GO3 photograph, drawing and description inspected. Separate face numerical groups retained; no scalar22 or A-initial word supplied. A footnote's region description of HT3019 does not override the original rim catalogue.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [
+        "roundels/GO3_primary-52.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "author_upload": "https://www.researchgate.net/publication/281443284_Excavations_at_Gournia_2010-2012",
+      "retained_file_hashes": [
+        {
+          "path": "roundels/GO3_primary-52.png",
+          "bytes": 623374,
+          "sha256": "f7ace2cd72b077b488f149a22e66d55d466b2029dd1ddb08f94cbc08a40e5b00"
+        }
+      ]
+    },
+    {
+      "id": "C047-S10",
+      "iteration": 47,
+      "authors": [
+        "Massimo Perna"
+      ],
+      "title": "The Roundel in Linear A from Zakro Wc2 (HM84)",
+      "year": 1994,
+      "source_url": "https://www.academia.edu/2077118/The_Roundel_in_Linear_A_from_Zakro_Wc_2_HM_84_",
+      "locator": "Kadmos33, pp.29–37; ZA2 pp.31–33; PH41 correction pp.36–37",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full author-uploaded text read, including published autopsy-based numeral2 reading. Challenger independently rechecked PH41 two-impression correction. Segmentation into words/commodity and ration model remain hypotheses.",
+      "authored_record": "ADJUDICATION.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S11",
+      "iteration": 47,
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "title": "Recueil des inscriptions en linéaire A. Volume 1: Tablettes éditées avant 1970",
+      "year": 1976,
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "locator": "92–93; 96–97; 134–135; 140–141; 168–169; 200–201; 292–293; 318–319",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. No artifact autopsy and no claim that all pages were inspected.",
+      "authored_record": "source/SOURCE_INSPECTION.md",
+      "retained_files": [
+        "source/sources/GORILA-Vol1.pdf",
+        "source/GORILA1_bibliography_5.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "edition": "Études crétoises XXI, 1; École française d’Athènes; Librairie orientaliste Paul Geuthner",
+      "inherited_source_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+      "objects_inspected": [
+        "HT49a",
+        "HT50",
+        "HT86a/b",
+        "HT89",
+        "HT102",
+        "HT118",
+        "PH6",
+        "PH(?)31a/b"
+      ],
+      "retained_file_hashes": [
+        {
+          "path": "source/sources/GORILA-Vol1.pdf",
+          "bytes": 43784992,
+          "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4"
+        },
+        {
+          "path": "source/GORILA1_bibliography_5.png",
+          "bytes": 59326,
+          "sha256": "7ff7b89d22e624a140361276a92db2888fe8e08abf4ff49068f0e28cde930b35"
+        }
+      ]
+    },
+    {
+      "id": "C047-S12",
+      "iteration": 47,
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "title": "Recueil des inscriptions en linéaire A. Volume 3: Tablettes, nodules et rondelles édités en 1975 et 1976",
+      "year": 1976,
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+      "locator": "24–25; 28–29; 36–37; 38–39; 146; 182–185",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. KH Wc2113 inspection covers its face, not a rim montage. No artifact autopsy and no claim that all pages were inspected.",
+      "authored_record": "source/SOURCE_INSPECTION.md",
+      "retained_files": [
+        "source/sources/GORILA-Vol3.pdf",
+        "source/GORILA3_bibliography_6.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "edition": "Études crétoises XXI, 3; École française d’Athènes; Librairie orientaliste Paul Geuthner",
+      "inherited_source_sha256": "b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae",
+      "objects_inspected": [
+        "KH5",
+        "KH7a",
+        "KH10",
+        "KH11",
+        "KH Wc2113 face",
+        "ZA15a/b"
+      ],
+      "retained_file_hashes": [
+        {
+          "path": "source/sources/GORILA-Vol3.pdf",
+          "bytes": 27125845,
+          "sha256": "b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae"
+        },
+        {
+          "path": "source/GORILA3_bibliography_6.png",
+          "bytes": 60292,
+          "sha256": "703fa6cb4ae86d284087d0a9afa4b7e4e36c748678d290193a6416d0b9fc91d2"
+        }
+      ]
+    },
+    {
+      "id": "C047-S13",
+      "iteration": 47,
+      "authors": [
+        "John G. Younger"
+      ],
+      "title": "Archived Linear A web editions: Hagia Triada and Other Texts",
+      "year": 2024,
+      "source_url": "https://web.archive.org/web/20240109172638/http://people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "locator": "Wayback9January2024 captures; page updates July/August2023; 500 tables, 2955 five-cell rows",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Frozen HTML screened in full for the specified table structure; selected entries and commentary read. Modern missing fields, alternative reconstructions and multiple representations remain separate from ancient opportunities. PH31 modifier suggestion is Younger's following Fontán-Tejeiro2010 corrections.",
+      "authored_record": "source/SOURCE_INSPECTION.md",
+      "retained_files": [
+        "source/younger_ht.html",
+        "source/younger_misc.html"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "additional_source_url": "https://web.archive.org/web/20240109172456/http://people.ku.edu/~jyounger/LinearA/misctexts.html",
+      "retained_file_hashes": [
+        {
+          "path": "source/younger_ht.html",
+          "bytes": 480855,
+          "sha256": "934a10a25a1aa84db650bd20d41946f540e7c7888481416ac0266c0246d1bcba"
+        },
+        {
+          "path": "source/younger_misc.html",
+          "bytes": 501356,
+          "sha256": "6e81b4be7d7c23bc0b41f51f2d20c6a76eb26a1a608d25be66f6603e1e877cf5"
+        }
+      ]
+    },
+    {
+      "id": "C047-S14",
+      "iteration": 47,
+      "authors": [
+        "Judith Weingarten"
+      ],
+      "title": "When One Equals One: The Minoan Roundel",
+      "year": 2017,
+      "source_url": "https://www.academia.edu/115162799/Non_scribal_Communication_Media_in_the_Bronze_Age_Aegean_and_Surrounding_Areas",
+      "locator": "In Jasink, Weingarten and Ferrara (eds), Non-scribal Communication Media, relevant pp.99–108, especially p.101 n.6",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Chapter read in downloaded full volume. Explicit alternative fractional rules and proposed incoming-production interpretation examined. These are published hypotheses, not independent proof of direction.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "full_text_url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/78/07/2020717807/2020717807.pdf",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S15",
+      "iteration": 47,
+      "authors": [
+        "Erik Hallager"
+      ],
+      "title": "Roundels among Sealings in Minoan Administration: A Comprehensive Analysis of Function",
+      "year": 1990,
+      "source_url": "https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%205%20%281990%29.%20Aegean%20Seals%2C%20Sealings%20and%20Administration/Hallager.pdf",
+      "locator": "Aegaeum5; especially p.127 on KH Wc2113",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full text accessible through web extraction, including p.127; direct download failed and no valid local full PDF was claimed. Rim addition sequence remains publication-mediated because the inspected GORILA plate shows only the face.",
+      "authored_record": "source/SOURCE_INSPECTION.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S16",
+      "iteration": 47,
+      "authors": [
+        "John Bennet"
+      ],
+      "title": "Reading Between the Lines: The Worlds of Linear B, in Codebreakers and Groundbreakers",
+      "year": 2017,
+      "source_url": "https://fitz-cms-images.s3.eu-west-2.amazonaws.com/codebreakers.pdf",
+      "locator": "Fitzwilliam Museum publication, p.37 fig.6; PDF page52",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full PDF obtained for source inspection; Ma123 photograph visually checked at publication resolution. Selected page/figure images retained; full publication linked rather than redistributed.",
+      "authored_record": "comparanda/COMPARANDA_AND_METHOD.md",
+      "retained_files": [
+        "comparanda/sources/codebreakers_page_51.png",
+        "comparanda/sources/codebreakers_p37_image_0.png",
+        "comparanda/sources/codebreakers_p37_image_1.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": [
+        {
+          "path": "comparanda/sources/codebreakers_page_51.png",
+          "bytes": 653986,
+          "sha256": "3b6e1a80bb7c42c44e21bf3f9b75fb81dd1588f4665a2d725b12006e10f20ef8"
+        },
+        {
+          "path": "comparanda/sources/codebreakers_p37_image_0.png",
+          "bytes": 70247,
+          "sha256": "657f7d763e1a032c4a6d99fa1ba8601982a33676484aa73c0eeb8647a95d5e70"
+        },
+        {
+          "path": "comparanda/sources/codebreakers_p37_image_1.png",
+          "bytes": 65054,
+          "sha256": "0c4355349856b8563929e5a880841fc8cafe7761ff140c588aca5846bcdd750f"
+        }
+      ]
+    },
+    {
+      "id": "C047-S17",
+      "iteration": 47,
+      "authors": [
+        "Erik Hallager"
+      ],
+      "title": "1995 catalogue discussion of the roundel corpus and exclusion of HT Wc3021",
+      "year": 1995,
+      "source_url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/373/530/81115",
+      "locator": "Search-indexed primary text; HT Wc3021 classification",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full tool open was blocked. Indexed text used only as a limited classification lead; GORILA/catalogue evidence and exclusion remain explicit. No new quantity or sequence inferred from inaccessible text.",
+      "authored_record": "roundels/ROUNDEL_DOSSIER.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "bibliographic_status": "Descriptive access-record title; not a newly verified complete bibliographic transcription.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S18",
+      "iteration": 47,
+      "authors": [
+        "SigLA database editors"
+      ],
+      "title": "SigLA: HT118 sign-level and layout record",
+      "year": null,
+      "source_url": "https://sigla.phis.me/",
+      "locator": "HT118 record and associated images",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Record markup and image inspected as supplementary layout access. GORILA original edition controls preservation and reading. No new independent object or event supplied.",
+      "authored_record": "source/SOURCE_INSPECTION.md",
+      "retained_files": [
+        "source/HT118_sigla.html",
+        "source/HT118_sigla.png",
+        "source/HT118_facsimile.jpg",
+        "source/HT118_photo.jpg"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": [
+        {
+          "path": "source/HT118_sigla.html",
+          "bytes": 18100,
+          "sha256": "3d766d5d0ebba2d6985b6490ffd07ff01fd91736110ae0861b8ec543f7e0df56"
+        },
+        {
+          "path": "source/HT118_sigla.png",
+          "bytes": 414791,
+          "sha256": "dca28f5733f135f030df29fbd64bc3a0f87e99e41913b4cc8a412e186d8f7443"
+        },
+        {
+          "path": "source/HT118_facsimile.jpg",
+          "bytes": 29072,
+          "sha256": "00dfc6c7306de7df5e76f5376c703613976b51f9b49af59f15825b3e8c06ff07"
+        },
+        {
+          "path": "source/HT118_photo.jpg",
+          "bytes": 102364,
+          "sha256": "49f8dbbe2751f21de0908e783d88729cb50ab96c20414c39ad73ea10dfe36a0b"
+        }
+      ]
+    },
+    {
+      "id": "C047-S19",
+      "iteration": 47,
+      "authors": [
+        "Emmett L.Bennett",
+        "José L.Melena",
+        "Dimitri Nakassis",
+        "Jean-Pierre Olivier",
+        "Thomas G.Palaima"
+      ],
+      "title": "The Palace of Nestor IV: The Inscribed Documents",
+      "year": 2025,
+      "source_url": "https://www.lockwoodpressonline.com/index.php/ebooks/catalog/book/94",
+      "locator": "DOI10.5913/2025825",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Two primary-edition PDFs located; web size rejection and direct Cloudflare403 prevented inspection. No new verified reading derived from this access record.",
+      "authored_record": "comparanda/COMPARANDA_AND_METHOD.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    },
+    {
+      "id": "C047-S20",
+      "iteration": 47,
+      "authors": [
+        "Anna P.Judson"
+      ],
+      "title": "The Tablet-Makers of Pylos: An Experimental Investigation into the Production of Linear B Tablets",
+      "year": 2023,
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/51DD3CD1D244D71072115EE4DD0D2FC6/S0068245423000059a.pdf/the-tablet-makers-of-pylos-an-experimental-investigation-into-the-production-of-linear-b-tablets.pdf",
+      "locator": "Annual of the British School at Athens118, pp.147–170; p.148 n.7; DOI10.1017/S0068245423000059",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Relevant introduction and source discussion read; no omission interpretation derived from its verso photograph. Supplementary method reference.",
+      "authored_record": "comparanda/COMPARANDA_AND_METHOD.md",
+      "retained_files": [],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent.",
+      "retained_file_hashes": []
+    }
+  ]
+}

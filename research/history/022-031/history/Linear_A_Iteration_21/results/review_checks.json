@@ -1,0 +1,299 @@
+{
+  "iteration": 21,
+  "passed": true,
+  "checks": [
+    {
+      "check": "corpus hash equals recorded hash",
+      "passed": true
+    },
+    {
+      "check": "tablet record count",
+      "passed": true
+    },
+    {
+      "check": "numeric row count",
+      "passed": true
+    },
+    {
+      "check": "all repeated pairs reproduce",
+      "passed": true
+    },
+    {
+      "check": "lexical pairs reproduce",
+      "passed": true
+    },
+    {
+      "check": "lexical candidate arithmetic reproduces",
+      "passed": true
+    },
+    {
+      "check": "complete all-label candidates reproduce",
+      "passed": true
+    },
+    {
+      "check": "partial quantity candidates reproduce",
+      "passed": true
+    },
+    {
+      "check": "target candidates require complete editorial quantities",
+      "passed": true
+    },
+    {
+      "check": "all reported arithmetic identities use exact rationals",
+      "passed": true
+    },
+    {
+      "check": "all candidate triples retain reading order",
+      "passed": true
+    },
+    {
+      "check": "no source-clean lexical difference candidate",
+      "passed": true
+    },
+    {
+      "check": "unparsed fraction/damage tails are incomplete",
+      "passed": true
+    },
+    {
+      "check": "HT123+124a first KI-RO amount with .3 is incomplete",
+      "passed": true
+    },
+    {
+      "check": "HT123+124a star308 truncated coincidence stays outside complete candidates",
+      "passed": true
+    },
+    {
+      "check": "HT104 normalized quantities independently close",
+      "passed": true
+    },
+    {
+      "check": "HT103 normalized all-row sum is 27, not heading 40",
+      "passed": true
+    },
+    {
+      "check": "HT88 KI-RO-delimited unit list closes independently",
+      "passed": true
+    },
+    {
+      "check": "HT94b KI-RO-delimited unit list closes independently",
+      "passed": true
+    },
+    {
+      "check": "HT117a KI-RO-delimited unit list closes independently",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "lexical_repeated_pairs": 11,
+    "lexical_difference_candidates": 1,
+    "source_clean_lexical_candidates": 0,
+    "complete_all_label_candidates": 6,
+    "partial_quantity_coincidences": 1,
+    "tail_risk_rows": 17
+  },
+  "unparsed_fraction_or_damage_tails": [
+    {
+      "document": "ARKH3b",
+      "label": "VIN",
+      "parsed_amount": "1",
+      "tail": "𐝫",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝫",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "HT106",
+      "label": "SI",
+      "parsed_amount": "3",
+      "tail": "𐝫",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝫",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "HT113",
+      "label": "O",
+      "parsed_amount": "5/2",
+      "tail": "𐝫",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝫",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "HT120",
+      "label": "GRA+PA",
+      "parsed_amount": "62",
+      "tail": "𐝆𐝀",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝆𐝀"
+      ]
+    },
+    {
+      "document": "HT129",
+      "label": "GRA",
+      "parsed_amount": "33",
+      "tail": "𐝆𐝁",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝆𐝁"
+      ]
+    },
+    {
+      "document": "HT27a",
+      "label": "CYP",
+      "parsed_amount": "9",
+      "tail": "𐝕𐝁",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝕𐝁"
+      ]
+    },
+    {
+      "document": "HT93a",
+      "label": "KI-DI-NI",
+      "parsed_amount": "5",
+      "tail": "𐝆𐝅",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝆𐝅"
+      ]
+    },
+    {
+      "document": "HT97a",
+      "label": "A",
+      "parsed_amount": "5",
+      "tail": "𐝫",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝫",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "KH26",
+      "label": "NI",
+      "parsed_amount": "2",
+      "tail": "𐝃𐝋",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝃𐝋",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "KH5",
+      "label": "NI",
+      "parsed_amount": "2",
+      "tail": "𐝆𐝁",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝆𐝁"
+      ]
+    },
+    {
+      "document": "KH6",
+      "label": "CYP",
+      "parsed_amount": "2",
+      "tail": "𐝆𐝁",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝆𐝁"
+      ]
+    },
+    {
+      "document": "KH61",
+      "label": "GRA",
+      "parsed_amount": "1",
+      "tail": "𐝍",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝍"
+      ]
+    },
+    {
+      "document": "KH7a",
+      "label": "CYP+D",
+      "parsed_amount": "1",
+      "tail": "𐝕𐝉𐝫",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝕𐝉𐝫",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "KH92",
+      "label": "NA-KI",
+      "parsed_amount": "1",
+      "tail": "𐝫",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝫",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "PH1b",
+      "label": "NI",
+      "parsed_amount": "2",
+      "tail": "𐝄𐝇",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝄𐝇",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "PH9b",
+      "label": "*412-VS-VIN",
+      "parsed_amount": "1",
+      "tail": "𐝆𐝆",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝆𐝆",
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    },
+    {
+      "document": "ZA8",
+      "label": "MA-KA-I-SE",
+      "parsed_amount": "2",
+      "tail": "𐝃𐝆",
+      "complete_editorial_quantity": false,
+      "flags": [
+        "following_quantity_uncertainty:𐝃𐝆"
+      ]
+    }
+  ],
+  "expanded_initial_ordinal_label_pairs": [],
+  "expanded_initial_ordinal_difference_candidates": [
+    {
+      "document": "HT103",
+      "label": "DA-KU-SE-NE",
+      "A": "13/2",
+      "B": "1",
+      "first_index": 7,
+      "second_index": 17,
+      "pair_flags": [
+        "damage_or_editorial_brackets_in_raw_span"
+      ],
+      "complete_editorial_quantities": true,
+      "TERM": "KI-RA",
+      "C": "11/2",
+      "third_index": 20,
+      "later_row_distance": 1,
+      "adjacent_quantified_row": true,
+      "flags": [
+        "damage_or_editorial_brackets_in_raw_span"
+      ]
+    }
+  ],
+  "interpretive_limit": "Passing checks do not establish a common referent, units, action, participant roles, or a translation. Source-clean means no detected token flag, not an edition audit."
+}

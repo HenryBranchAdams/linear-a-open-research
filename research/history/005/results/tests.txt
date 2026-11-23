@@ -1,0 +1,25 @@
+test_all_records_have_sources (test_analysis.AnalysisTests.test_all_records_have_sources) ... ok
+test_bare_core_does_not_inflate_extensions (test_analysis.AnalysisTests.test_bare_core_does_not_inflate_extensions) ... ok
+test_boundary_doubt_separate_from_quantity (test_analysis.AnalysisTests.test_boundary_doubt_separate_from_quantity) ... ok
+test_core_extensions_need_both_sides (test_analysis.AnalysisTests.test_core_extensions_need_both_sides) ... ok
+test_damage_disqualifies_apparent_words (test_analysis.AnalysisTests.test_damage_disqualifies_apparent_words) ... ok
+test_doubtful_signs_not_erased (test_analysis.AnalysisTests.test_doubtful_signs_not_erased) ... ok
+test_fraction_equation_conditional (test_analysis.AnalysisTests.test_fraction_equation_conditional) ... ok
+test_index_ids (test_analysis.AnalysisTests.test_index_ids) ... ok
+test_known_na_insertion (test_analysis.AnalysisTests.test_known_na_insertion) ... ok
+test_kumina_three_complete_forms_not_four (test_analysis.AnalysisTests.test_kumina_three_complete_forms_not_four) ... ok
+test_label_uniqueness (test_analysis.AnalysisTests.test_label_uniqueness) ... ok
+test_logogram_and_placeholder_filter (test_analysis.AnalysisTests.test_logogram_and_placeholder_filter) ... ok
+test_mixed_edge_candidates (test_analysis.AnalysisTests.test_mixed_edge_candidates) ... ok
+test_na_replication_threshold (test_analysis.AnalysisTests.test_na_replication_threshold) ... ok
+test_predictions_not_attested_labels (test_analysis.AnalysisTests.test_predictions_not_attested_labels) ... ok
+test_quantity_channels_not_conflated (test_analysis.AnalysisTests.test_quantity_channels_not_conflated) ... ok
+test_repeated_sign_keeps_both_alignments (test_analysis.AnalysisTests.test_repeated_sign_keeps_both_alignments) ... ok
+test_screen_counts (test_analysis.AnalysisTests.test_screen_counts) ... ok
+test_swapping_is_not_insertion (test_analysis.AnalysisTests.test_swapping_is_not_insertion) ... ok
+test_ti_segmentation_same_stream (test_analysis.AnalysisTests.test_ti_segmentation_same_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.017s
+
+OK

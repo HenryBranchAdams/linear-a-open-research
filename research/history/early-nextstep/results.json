@@ -1,0 +1,135 @@
+{
+  "scope": {
+    "curated_account_occurrences": 19,
+    "strictly_preserved_occurrences": 18,
+    "unique_complete_preserved_groups": 14,
+    "fragments_examined": 2,
+    "excluded_occurrences": [
+      {
+        "id": "HT 9:b.4:TA-I-*123",
+        "reason": "Sequence contains non-preserved material."
+      }
+    ],
+    "not_a_corpus_frequency_estimate": true
+  },
+  "IO16_cross_register_completions": [
+    {
+      "candidate": [
+        "TA",
+        "I",
+        "*123"
+      ],
+      "alignments": [
+        {
+          "start": 2,
+          "end": 3,
+          "conjectural_prefix": [
+            "TA",
+            "I"
+          ],
+          "conjectural_suffix": [],
+          "surviving_signs": [
+            "*123"
+          ]
+        }
+      ],
+      "attested_elsewhere": [
+        {
+          "object": "HT 9",
+          "locus": "a.4–5",
+          "source": "HT9"
+        },
+        {
+          "object": "HT 39",
+          "locus": ".1",
+          "source": "HT39"
+        }
+      ]
+    }
+  ],
+  "IO16_boundary_sensitivity": [
+    {
+      "id": "IO16_LOGOGRAM",
+      "transcription_compatible": true,
+      "requires_lost_prefix": [],
+      "would_survive_observed_left_word_boundary": true,
+      "physical_feasibility_measured": false,
+      "priority_verified": false
+    },
+    {
+      "id": "IO16_TAI123_ENDING",
+      "transcription_compatible": true,
+      "requires_lost_prefix": [
+        "TA",
+        "I"
+      ],
+      "would_survive_observed_left_word_boundary": false,
+      "physical_feasibility_measured": false,
+      "priority_verified": false
+    }
+  ],
+  "AP2_exact_base_match": [
+    {
+      "start": 1,
+      "end": 5,
+      "base": [
+        "KU",
+        "PA3",
+        "NA",
+        "TU"
+      ],
+      "following_visible_signs": [
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TE",
+          "status": "P"
+        }
+      ],
+      "final_word_boundary_observed": false,
+      "established_suffix": false
+    }
+  ],
+  "Linear_B_parallel_label_differences": [
+    {
+      "position_1_based": 1,
+      "linear_a": "KU",
+      "linear_b": "KA"
+    },
+    {
+      "position_1_based": 4,
+      "linear_a": "TU",
+      "linear_b": "TO"
+    }
+  ],
+  "semantic_countermodels": {
+    "evidence_status": "Strong hypothetical grants used for an identifiability check, not verified facts about AP Za 2 or IO Za 16.",
+    "surviving_models_under_grants": [
+      "GIVE",
+      "RECEIVE",
+      "CONSECRATE",
+      "OWN"
+    ],
+    "additional_evidence_sensitivity": {
+      "X_independently_identified_as_source": [
+        "GIVE",
+        "CONSECRATE"
+      ],
+      "X_independently_identified_as_goal": [
+        "RECEIVE"
+      ],
+      "action_independently_identified_as_consecration": [
+        "CONSECRATE"
+      ]
+    },
+    "warning": "Counts describe four deliberately constructed candidates, not probabilities or an exhaustive inventory of meanings."
+  },
+  "verdict": {
+    "new_testable_restoration_counterhypothesis": true,
+    "restoration_established": false,
+    "new_English_sentence_deciphered": false,
+    "publication_priority_established": false
+  }
+}

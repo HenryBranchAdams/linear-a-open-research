@@ -1,0 +1,760 @@
+{
+  "claims": [
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-001",
+      "claim": "Several apparent numeral omissions are modern omissions, parsing failures or lost preservation qualifications; the corrected working pipeline does not impute unknown quantities as zero or one.",
+      "disposition": "source_and_pipeline_corrections_verified",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "HT49a",
+        "HT50a",
+        "KH11",
+        "HT86b",
+        "HTWc3024",
+        "GOWc3",
+        "HTWc3004",
+        "PH31"
+      ],
+      "evidence_path": "iterations/047/analysis/PIPELINE_AND_CONSTRAINT_REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S04",
+        "C047-S05",
+        "C047-S06",
+        "C047-S09",
+        "C047-S11",
+        "C047-S12",
+        "C047-S13"
+      ],
+      "basis_and_limits": "All 1,721 index records screened; the source-qualified ledger is selected, not an ancient omission denominator. Raw corpus unchanged. Quantities missing from modern HTML cells—KI 1, OLE+E J and *306 1—were already correct in the frozen corpus. HT 3024's written 6 and animal code corrected only in the overlay; GO 3's groups are not summed to 22.",
+      "strongest_rival": "Headings, inherited values, alternative construction, damage, erasure and incomplete entries explain many remaining unnumbered labels.",
+      "evidence_needed_to_reopen_or_advance": "Independently preserved expected positions with numbered and unnumbered same-construction controls; source judgment precedes numerical/status testing.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-002",
+      "claim": "In HT 89, under a closed aggregate formed by ordinary addition of a same-unit subset of 23, 22, 24, 13 and 5, every total ending in 7 includes at least one of MA-I-MI 24 and TA-RA 5, which lack separate classifiers. A total of exactly 87 includes both.",
+      "disposition": "bounded_exclusion_model_rejected",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "HT89 upper account"
+      ],
+      "evidence_path": "iterations/047/analysis/constraints/exact_constraint_results.json",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S11",
+        "C047-S13"
+      ],
+      "basis_and_limits": "All 32 subsets enumerated. Tens 8 is underdotted; final 7 is unqualified in the edition and supported by the facsimile. Units-only totals are 27, 37, 47 and 87. Common unit and scope, no external terms, each amount used at most once, and no arithmetic error are assumed. One object, no clean holdout. A mandatory classifier slot is unproved.",
+      "strongest_rival": "Inherited classification or heterogeneous named subclasses within one aggregate; neither is a status.",
+      "evidence_needed_to_reopen_or_advance": "Independent comparable aggregate with source-verified boundaries and context typing the classifier contrast.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false,
+      "achievement": "Conditional numerical/referential constraint; not an unqualified omission-ladder or status result"
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-003",
+      "claim": "HT 118 permits q = T − 15 only if a hypothesized fourth KI contribution lies in the same exhaustive secondary scope. The missing element is an entire group, and the damaged visible 15 is not a secure exact total.",
+      "disposition": "conditional_zero_not_observed_or_semantically_selected",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "HT118"
+      ],
+      "evidence_path": "iterations/047/source/SOURCE_INSPECTION.md",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S11",
+        "C047-S13",
+        "C047-S18"
+      ],
+      "basis_and_limits": "Three secondary quantities: 10, 4 and 1. Continuous physical writing supplies no empty numeral column; the unpaired RI-RU-MA 10 was already known. Primary sum 35/36 versus KU-RO 30 and earlier erasure preclude silently assuming exhaustive equal scopes. Whole-group absence is rechecked against the source, not newly discovered.",
+      "strongest_rival": "Fourth primary entry outside KI scope; unfinished or edited secondary information; positive residual under larger T.",
+      "evidence_needed_to_reopen_or_advance": "Secure complete secondary summary plus an independent parallel establishing fourth-entry applicability; then identify what KI measures and the accounting stage.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-004",
+      "claim": "For HT Wc 3001/3002, the published replacement and addition rules for a fraction over one of three stamps predict opposite quantity ordering: 2 + f < 3 versus 3 + f > 3 for 0 < f < 1.",
+      "disposition": "optional_notation_convention_with_unidentified_numerical_effect",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "HTWc3001",
+        "HTWc3002"
+      ],
+      "evidence_path": "iterations/047/roundels/roundel_model_results.json",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S04",
+        "C047-S05",
+        "C047-S14"
+      ],
+      "basis_and_limits": "Same face group PA-SE-JA, assigned hand 107, seal 31 and three stamps; J appears over stamp 1 on HT 3001 only. Partial damage to stamp 3 on HT 3001 does not erase J; HT 3002 is complete. A common counted unit and the fraction domain are model premises. No obligatory missing face-numeral or fraction slot is established.",
+      "strongest_rival": "Replacement, addition or qualification of another measure/component; none independently specifies full/partial obligation.",
+      "evidence_needed_to_reopen_or_advance": "Independently linked explicit total in the same event, resource and unit, deciding whether the marked stamp contributes f or 1 + f.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false,
+      "achievement": "Level 2 analogue for optional rim qualification; conditional level 3 alternatives; no status."
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-005",
+      "claim": "HT Wc 3024 establishes that a covered impression preceded its covering, with a surviving written 6 as a control against the current six-stamp count. It does not distinguish clerical correction from a changed economic quantity.",
+      "disposition": "material_sequence_without_identified_economic_operation",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "HTWc3024"
+      ],
+      "evidence_path": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S06"
+      ],
+      "basis_and_limits": "The published autopsy reconstruction gives seven stamps, followed by one being covered; face numeral 6 and the patch were inspected in the publication. No prior written 7 or physical ordering of 6 relative to the patch is established. The two declared histories have identical surviving signatures.",
+      "strongest_rival": "An erroneous seventh stamp was corrected while the real quantity remained 6; alternatively, the represented quantity changed from 7 to 6.",
+      "evidence_needed_to_reopen_or_advance": "Independent event/operation evidence or material writing sequence beyond stamp-before-cover; then a participant-role anchor.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-006",
+      "claim": "GO Wc 3 narrows the unrestricted association between face numerals and A-initial roundel designations: it has numerical groups with no syllabic designation. It is not an observed non-A word.",
+      "disposition": "published_cohort_expanded_and_claim_narrowed",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc5",
+        "GOWc3",
+        "ZAWc2",
+        "HTWc3016"
+      ],
+      "evidence_path": "iterations/047/analysis/roundel_initial/roundel_A_initial_results.json",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S04",
+        "C047-S05",
+        "C047-S06",
+        "C047-S08",
+        "C047-S09",
+        "C047-S10"
+      ],
+      "basis_and_limits": "The secure expanded face-numeral cohort contains four objects: three with A-initial names and GO 3 with no designation. The ZA 2 numeral branch adds one A-initial word; the HT 3016 numeral branch adds KA-KU-PA. Selected small cohort with chronology, preservation and function qualifications; no significance or semantic inference.",
+      "strongest_rival": "Feature of written designations or documentary class; ambiguous numeral/word reading; naming optional.",
+      "evidence_needed_to_reopen_or_advance": "Independent readings of HT 3016 and ZA 2, and a fully documented new named numerical roundel; a semantic bridge is required separately.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-007",
+      "claim": "The retrospective PY Ma 123 ablation reconstructs positive unwritten quantities only under named accounting and exhaustiveness premises; arithmetic alone leaves multiple semantic models.",
+      "disposition": "deciphered_comparator_exposes_identifiability_limits",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "PYMa123"
+      ],
+      "evidence_path": "iterations/047/comparanda/results/comparator_results.json",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C047-S03",
+        "C047-S16"
+      ],
+      "basis_and_limits": "Published values for five missing deliveries—23, 7, 10, 5 and 490—recomputed. Relaxing the assumption that absent outstanding amounts equal 0, while keeping the other bounded integer assumptions, gives 6,221,952 joint assignments. The analyst knew the translations; this was not a blind test. Greek labels select the established operation; the numbers alone do not.",
+      "strongest_rival": "Allocation/reservation or remaining-due accounting can reproduce numerical structure when translated headings are withheld.",
+      "evidence_needed_to_reopen_or_advance": "For Linear A, an independent contextual, physical or linked-account bridge with equivalent discriminating force; no assumption of an identical convention.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false
+    },
+    {
+      "iteration": 47,
+      "updated_date": "2026-11-13",
+      "id": "LA-047-008",
+      "claim": "The inspected omission constructions establish no independently supported administrative status or action-and-participant construction; optional notation and conditional content constraints are the strongest retained results.",
+      "disposition": "bounded_phase_conclusion_with_specific_remaining_discriminators",
+      "evidence_kind": "Source-qualified exploratory investigation with exact conditional analysis and fresh independent challenge",
+      "witnesses": [
+        "90 curated records across 36 objects; scope in ledger"
+      ],
+      "evidence_path": "iterations/047/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/047/REPORT.md",
+        "iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "LA-047-001",
+        "LA-047-002",
+        "LA-047-003",
+        "LA-047-004",
+        "LA-047-005",
+        "LA-047-006",
+        "LA-047-007"
+      ],
+      "basis_and_limits": "No single investigated construction passes omission levels 1–3 without a qualification about expectedness, reading, scope or unit. Optional rim qualification is a level 2 analogue, with conditional level 3 constraints. No level 4 status or level 5 operation with participant roles is established. This does not disprove all possible Linear A omission conventions.",
+      "strongest_rival": "Writing economy, inherited information, distinct constructions, incomplete writing, editorial loss and models with an unidentified quantity type remain construction-specific alternatives.",
+      "evidence_needed_to_reopen_or_advance": "Ranked continuation: a linked fraction aggregate, a second bounded classifier aggregate, an ordered reverse annotation with a referential anchor, secure KI scope, and a preserved livestock parallel.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "New project source verification, correction, constraint or rival test; published observations credited; no decipherment or publication priority claimed.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false,
+      "unused_validation": false
+    }
+  ],
+  "experiments": [
+    {
+      "id": "C047-DISCOVERY",
+      "iteration": 47,
+      "status": "completed_reviewed",
+      "kind": "exploratory source-qualified analysis or independent review",
+      "title": "Broad omission discovery and bounded transformation audit",
+      "input": [
+        "C047-S02",
+        "C047-S06",
+        "C047-S09",
+        "C047-S11",
+        "C047-S12",
+        "C047-S13"
+      ],
+      "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+      "outputs": [
+        "iterations/047/analysis/PIPELINE_AND_CONSTRAINT_REPORT.md",
+        "iterations/047/analysis/REPRODUCTION_CHECK.json",
+        "iterations/047/analysis/overlays/omission_pipeline_corrections.json",
+        "iterations/047/analysis/c046_dependency_check/reproduction_comparison.json"
+      ],
+      "finding": "All 1,721 records retained; numerical coverage rises from 394 to 395. Blanks are not imputed as 0 or 1. Specific source and linking fixes made; C046 scientific results unchanged.",
+      "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C047-TABLETS",
+      "iteration": 47,
+      "status": "completed_reviewed",
+      "kind": "exploratory source-qualified analysis or independent review",
+      "title": "Source-qualified numeral and whole-group opportunities",
+      "input": [
+        "C047-S11",
+        "C047-S12",
+        "C047-S13",
+        "C047-S18"
+      ],
+      "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+      "outputs": [
+        "iterations/047/source/SOURCE_INSPECTION.md",
+        "iterations/047/source/omission_source_ledger.json",
+        "iterations/047/source/source_constraint_results.json"
+      ],
+      "finding": "The 66 rows across 14 objects retain written controls and exclusions for damage, erasure and document function. Results include the HT 118 conditional residual, PH 31 segmentation alternatives and the ZA 15 separator route.",
+      "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C047-AGGREGATE",
+      "iteration": 47,
+      "status": "completed_reviewed",
+      "kind": "exploratory source-qualified analysis or independent review",
+      "title": "HT 89 total and units-only aggregate-membership test",
+      "input": [
+        "C047-S11",
+        "C047-S13"
+      ],
+      "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+      "outputs": [
+        "iterations/047/analysis/constraint_inputs.json",
+        "iterations/047/analysis/constraints/HT89_all32_subsets.json",
+        "iterations/047/analysis/constraints/exact_constraint_results.json"
+      ],
+      "finding": "An exact total of 87 requires all five entries; totals ending in 7 require at least one unclassified entry. No obligatory classifier slot or administrative status is proved.",
+      "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C047-ROUNDELS",
+      "iteration": 47,
+      "status": "completed_reviewed",
+      "kind": "exploratory source-qualified analysis or independent review",
+      "title": "Physical count, optional qualifier and correction-model campaign",
+      "input": [
+        "C047-S04",
+        "C047-S05",
+        "C047-S06",
+        "C047-S07",
+        "C047-S08",
+        "C047-S09",
+        "C047-S10",
+        "C047-S14",
+        "C047-S15",
+        "C047-S17"
+      ],
+      "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+      "outputs": [
+        "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+        "iterations/047/roundels/roundel_opportunities.json",
+        "iterations/047/roundels/roundel_model_results.json",
+        "iterations/047/analysis/roundel_initial/roundel_A_initial_results.json"
+      ],
+      "finding": "The 24 rows cover 22 objects. Replacement and addition reverse the inferred ordering. Material correction does not select an economic change; GO 3 narrows the A-initial claim.",
+      "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C047-COMPARATOR",
+      "iteration": 47,
+      "status": "completed_reviewed",
+      "kind": "exploratory source-qualified analysis or independent review",
+      "title": "Linear B omission mechanisms and retrospective semantic ablation",
+      "input": [
+        "C047-S01",
+        "C047-S03",
+        "C047-S16",
+        "C047-S19",
+        "C047-S20"
+      ],
+      "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+      "outputs": [
+        "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+        "iterations/047/comparanda/comparator_inputs.json",
+        "iterations/047/comparanda/results/comparator_results.json"
+      ],
+      "finding": "Published Ma 123 values reconstructed under explicit premises; 6,221,952 assignments remain when exhaustiveness of outstanding amounts is relaxed. Multiple semantic models survive without translations.",
+      "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C047-CHALLENGE",
+      "iteration": 47,
+      "status": "completed_reviewed",
+      "kind": "exploratory source-qualified analysis or independent review",
+      "title": "Fresh independent rival reconstruction and final adjudication",
+      "input": [
+        "C047-S03",
+        "C047-S05",
+        "C047-S06",
+        "C047-S08",
+        "C047-S09",
+        "C047-S10",
+        "C047-S11",
+        "C047-S14"
+      ],
+      "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+      "outputs": [
+        "iterations/047/comparanda/INDEPENDENT_CHALLENGE.md",
+        "iterations/047/comparanda/FINAL_REPORT_REVIEW.md",
+        "iterations/047/comparanda/results/independent_challenge_constraints.json",
+        "iterations/047/source/SOURCE_FINAL_REVIEW.md",
+        "iterations/047/ADJUDICATION.md"
+      ],
+      "finding": "The HT 89 at-least-one/both branches, HT 118 whole-group distinction, optional-rim expectedness qualification and GO 3 absent designation are preserved. The older one-stamp reading of PH 41 is corrected.",
+      "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "unused_validation": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "C047-S01",
+      "iteration": 47,
+      "title": "Linear A, in A History of Ancient Greek",
+      "source_url": "https://www.researchgate.net/publication/327728135_Linear_A_dans_A-F_CHRISTIDIS_ed_A_History_of_Ancient_Greek_From_the_Beginnings_to_Late_Antiquity_Cambridge_Cambridge_University_Press_2007_pp_229-234_364",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Author-uploaded chapter narrative and selected texts read in full web extraction; no separate bibliography inspection. Numerical inventory and absence of a recognized zero sign do not establish an omission convention.",
+      "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S02",
+      "iteration": 47,
+      "title": "The mathematical values of fraction signs in the Linear A script",
+      "source_url": "https://cris.unibo.it/retrieve/e1dcb336-9b0e-7715-e053-1705fe0a6cc9/Montecchi_JAS_125_2021.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full paper read. Attestation-count zeros distinguished from written values; mathematical/typological assumptions kept explicit. Prior C045 fraction conclusions preserved.",
+      "authored_record": "iterations/047/analysis/corazza_audit_note.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S03",
+      "iteration": 47,
+      "title": "Missing Numerals: A Neglected Phenomenon in the Linear B Documents",
+      "source_url": "https://www.academia.edu/85422677/Missing_Numerals_A_Neglected_Phenomenon_in_the_Linear_B_Documents",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full author-uploaded extracted text, appendix, notes and bibliography read. Separate PDF unavailable. Edition-mediated cases, not artifact autopsies. Retrospective ablation of Ma 123; earlier scholarly interpretation credited.",
+      "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/comparanda/sources/weilhartner_figure_2.jpg"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S04",
+      "iteration": 47,
+      "title": "Recueil des inscriptions en linéaire A, volume 2 (GORILA II)",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full scan obtained for navigation; listed photographs, facsimiles and editions inspected. Selected plates retained; no autopsy or claim to inspect all objects in the volume.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/roundels/GORILA_II-064.png",
+        "iterations/047/roundels/GORILA_II-132.png",
+        "iterations/047/roundels/GORILA_II-133.png",
+        "iterations/047/roundels/GORILA_II-134.png",
+        "iterations/047/roundels/GORILA_II-135.png",
+        "iterations/047/roundels/GORILA_II-136.png",
+        "iterations/047/roundels/GORILA_II-137.png",
+        "iterations/047/roundels/GORILA_II-138.png",
+        "iterations/047/roundels/GORILA_II-155.png",
+        "iterations/047/roundels/GORILA_II-158.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S05",
+      "iteration": 47,
+      "title": "The Roundels of Haghia Triada",
+      "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full author-uploaded text read. Published autopsy descriptions provide rim and preservation information; selected GORILA images independently inspected. Replacement/addition alternatives, matched groups, patches and disputed numeral readings tracked separately.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S06",
+      "iteration": 47,
+      "title": "La rondelle en linéaire A d'Haghia Triada Wc 3024 (HM 1110)",
+      "source_url": "https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "All seven page texts and images accessed through Persée after direct PDF failure. Selected face and patch illustrations inspected and retained. The seven-to-six stamp reconstruction is published; the relative order of written 6 and the patch remains unknown.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/roundels/sources/HTWc3024_pageurls.json",
+        "iterations/047/roundels/sources/HTWc3024_pages_manifest.json",
+        "iterations/047/roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_1.png",
+        "iterations/047/roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_3.png",
+        "iterations/047/roundels/sources/bch_0007-4217_1989_num_113_2_T1_0433_0000_4.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S07",
+      "iteration": 47,
+      "title": "The Myrtos–Pyrgos and Gournia Roundels Inscribed in Linear A: Suffixes, Prefixes, and a Journey to Syme",
+      "source_url": "https://kuscholarworks.ku.edu/bitstreams/6cf62483-41ba-4ce8-8f57-d2c682aab777/download",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Institutional full text read via cached web extraction; direct re-fetch intermittently returned HTTP 403. GO 1 and PYR 4 observations separated from speculative direction, morphology and journey. A working-note date of 1997 was corrected to 2015 during release bibliography checking.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S08",
+      "iteration": 47,
+      "title": "Names on Roundels? The ‘Special’ Case of Neopalatial Roundels with Incised Numerals on the Faces",
+      "source_url": "https://nepub.lib.uoa.gr/index.php/aura/article/view/2642/",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full chapter and figures read from publisher PDF and author upload. The publisher lists online release on 9 January 2026; the volume title-page date of 2025 is retained as a bibliographic variation. The face-numeral/A-initial claim is expanded with GO 3; the ZA 2 terminal reading and contradictory two/four stamp statements remain explicit.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/comparanda/sources/Anastasiadou_page_36.png",
+        "iterations/047/comparanda/sources/Anastasiadou_page_37.png",
+        "iterations/047/comparanda/sources/Anastasiadou_page_38.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S09",
+      "iteration": 47,
+      "title": "Excavations at Gournia, 2010–2012",
+      "source_url": "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Author-uploaded full PDF obtained. GO 3 photograph, drawing and description inspected. Separate face numerical groups retained; no scalar 22 or A-initial word supplied. A footnote's region description of HT 3019 does not override the original rim catalogue.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/roundels/GO3_primary-52.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S10",
+      "iteration": 47,
+      "title": "The Roundel in Linear A from Zakro Wc 2 (HM 84)",
+      "source_url": "https://www.academia.edu/2077118/The_Roundel_in_Linear_A_from_Zakro_Wc_2_HM_84_",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full author-uploaded text read, including the published autopsy-based numeral 2 reading. The challenger independently rechecked the PH 41 two-impression correction. Segmentation into words and commodity, and the ration model, remain hypotheses.",
+      "authored_record": "iterations/047/ADJUDICATION.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S11",
+      "iteration": 47,
+      "title": "Recueil des inscriptions en linéaire A. Volume 1: Tablettes éditées avant 1970",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. No artifact autopsy and no claim that all pages were inspected.",
+      "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/source/sources/GORILA-Vol1.pdf",
+        "iterations/047/source/GORILA1_bibliography_5.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S12",
+      "iteration": 47,
+      "title": "Recueil des inscriptions en linéaire A. Volume 3: Tablettes, nodules et rondelles édités en 1975 et 1976",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. KH Wc 2113 inspection covers its face, not a rim montage. No artifact autopsy and no claim that all pages were inspected.",
+      "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/source/sources/GORILA-Vol3.pdf",
+        "iterations/047/source/GORILA3_bibliography_6.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S13",
+      "iteration": 47,
+      "title": "Archived Linear A web editions: Hagia Triada and Other Texts",
+      "source_url": "https://web.archive.org/web/20240109172638/http://people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Frozen HTML screened in full for the specified table structure; selected entries and commentary read. Modern missing fields, alternative reconstructions and multiple representations remain separate from ancient opportunities. The PH 31 modifier suggestion is Younger's, following Fontán-Tejeiro's 2010 corrections.",
+      "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/source/younger_ht.html",
+        "iterations/047/source/younger_misc.html"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S14",
+      "iteration": 47,
+      "title": "When One Equals One: The Minoan Roundel",
+      "source_url": "https://www.academia.edu/115162799/Non_scribal_Communication_Media_in_the_Bronze_Age_Aegean_and_Surrounding_Areas",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Chapter read in downloaded full volume. Explicit alternative fractional rules and proposed incoming-production interpretation examined. These are published hypotheses, not independent proof of direction.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S15",
+      "iteration": 47,
+      "title": "Roundels among Sealings in Minoan Administration: A Comprehensive Analysis of Function",
+      "source_url": "https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%205%20%281990%29.%20Aegean%20Seals%2C%20Sealings%20and%20Administration/Hallager.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full text accessible through web extraction, including p. 127; direct download failed and no valid local full PDF was claimed. The rim addition sequence remains publication-mediated because the inspected GORILA plate shows only the face.",
+      "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S16",
+      "iteration": 47,
+      "title": "Reading Between the Lines: The Worlds of Linear B, in Codebreakers and Groundbreakers",
+      "source_url": "https://fitz-cms-images.s3.eu-west-2.amazonaws.com/codebreakers.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full PDF obtained for source inspection; the Ma 123 photograph was visually checked at publication resolution. Selected page/figure images retained; full publication linked rather than redistributed.",
+      "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/comparanda/sources/codebreakers_page_51.png",
+        "iterations/047/comparanda/sources/codebreakers_p37_image_0.png",
+        "iterations/047/comparanda/sources/codebreakers_p37_image_1.png"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S17",
+      "iteration": 47,
+      "title": "1995 catalogue discussion of the roundel corpus and exclusion of HT Wc 3021",
+      "source_url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/373/530/81115",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Full tool open was blocked. Indexed text used only as a limited classification lead; GORILA/catalogue evidence and exclusion remain explicit. No new quantity or sequence inferred from inaccessible text.",
+      "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S18",
+      "iteration": 47,
+      "title": "SigLA: HT 118 sign-level and layout record",
+      "source_url": "https://sigla.phis.me/",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Record markup and image inspected as supplementary layout access. GORILA original edition controls preservation and reading. No new independent object or event supplied.",
+      "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json",
+        "iterations/047/source/HT118_sigla.html",
+        "iterations/047/source/HT118_sigla.png",
+        "iterations/047/source/HT118_facsimile.jpg",
+        "iterations/047/source/HT118_photo.jpg"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S19",
+      "iteration": 47,
+      "title": "The Palace of Nestor IV: The Inscribed Documents",
+      "source_url": "https://www.lockwoodpressonline.com/index.php/ebooks/catalog/book/94",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Two primary-edition PDFs located; web size rejection and a direct Cloudflare HTTP 403 response prevented inspection. No new verified reading derived from this access record.",
+      "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    },
+    {
+      "id": "C047-S20",
+      "iteration": 47,
+      "title": "The Tablet-Makers of Pylos: An Experimental Investigation into the Production of Linear B Tablets",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/51DD3CD1D244D71072115EE4DD0D2FC6/S0068245423000059a.pdf/the-tablet-makers-of-pylos-an-experimental-investigation-into-the-production-of-linear-b-tablets.pdf",
+      "retrieval_date": "2026-11-13",
+      "access_and_scope": "Relevant introduction and source discussion read; no omission interpretation derived from its verso photograph. Supplementary method reference.",
+      "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+      "evidence_paths": [
+        "iterations/047/SOURCE_INDEX.json"
+      ],
+      "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+    }
+  ]
+}

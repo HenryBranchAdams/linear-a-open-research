@@ -1,61 +1,350 @@
 [
   {
+    "id": "c048",
+    "campaign": "C048",
+    "date": "2026-11-18",
+    "dateLabel": "Research documented 18 November 2026",
+    "title": "What counted when something was left unwritten?",
+    "dek": "The latest campaign strengthens one account-membership result and rules out several tempting explanations of missing entries. The distinction between a numerical constraint and a decoded status remains decisive.",
+    "takeaway": "Under a six-tens reading of HT 89’s total and a closed same-unit model with at most one unit of discrepancy, both entries lacking separate classifiers must count. No administrative status is thereby identified.",
+    "sections": [
+      {
+        "heading": "Both unclassified entries enter the HT 89 account",
+        "body": [
+          "HT 89 lists 23,22,24,13 and 5 before KU-RO. MA-I-MI 24 and TA-RA 5 lack separate graphic classifiers. That is an observation about how they are written, not evidence that a scribe was required to put a pictogram on each line.",
+          "The original edition’s normalized copy supports six upper tens strokes, while two lower strokes meet the fracture. The analysis therefore tests 67,77 and 87, preserving all seven unit strokes. These are the project’s sensitivity branches; the ancient editors did not publish three rival readings.",
+          "All 32 ways of including or omitting whole entries were tested. Under a shared unit, no hidden quantities or deductions and a single discrepancy of at most one unit, only all five fit. Excluding TA-RA first becomes possible with discrepancy 2; excluding MA-I-MI requires 4; excluding both requires 9. If the reading weakens to five tens, the result changes:58 lies within one of 57 and can exclude both."
+        ]
+      },
+      {
+        "heading": "A missing 50 cannot silently balance ZA 15",
+        "body": [
+          "ZA 4 contains E-*82 with 50 between labels that recur in the edited ZA 15 list. E-*82 itself does not appear there. That gives a specific hypothesis to test: could its unchanged 50 be the sole unwritten contribution to ZA 15’s two wine figures,78 and 17?",
+          "The answer is no under whole-entry addition in a common unit. Include the visible 57 and the hidden 50 already makes 107. Exclude 57 and all other entries total 38 plus at most one proper fraction; adding 50 remains below 89. Neither route reaches 95. Splitting an entry, adding offsets, changing scope or adding other unwritten quantities would be different models.",
+          "The source does not independently establish that 50 was ever owed in the second account. This exclusion therefore does not prove that the missing entry was paid, exempt or cancelled."
+        ]
+      },
+      {
+        "heading": "The chipped HT 118 total supplies a bound",
+        "body": [
+          "The KI groups actually written on HT 118 carry 10,4 and 1. RI-RU-MA lacks an entire following group. A modern aligned transcription can resemble a blank column, but the clay contains no reserved empty numeral box.",
+          "Inspection of the museum’s three-dimensional surface supports keeping the damaged summary open as 15[. A further unit could have been lost at the edge, but no sixth stroke is securely recovered. Under a standard uninterrupted whole-number reading, a complete tens group and only missing trailing units, the total is 15–19.",
+          "A hypothetical fourth KI contribution is consequently 0–4 only if all four primary entries belong to one exhaustive KI scope. The bound excludes carrying over RI-RU-MA’s primary 10 unchanged in that model. It does not choose between zero, a small positive number and KI not applying to the entry."
+        ]
+      },
+      {
+        "heading": "A recurring roster does not fix every missing slot",
+        "body": [
+          "A published circular ordering of labels was tested with the whole HT 85 object withheld. Even fixing the order of the other 18 labels in the authors’ favored arrangement, the surviving independent ME-ZA occurrence permits 12 placements. The expected exact slot is not uniquely predicted.",
+          "The same work repaired a consequential transcription: HT 10 a’s final U-*325-ZA entries are 4 and 10. The frozen index’s 4 and 14 conflates a final numeral with erased units. Conservation of 14 is compatible with subdivision or redistribution, but it does not identify a real-world transfer."
+        ]
+      },
+      {
+        "heading": "Where the next advance must come from",
+        "body": [
+          "These are retrospective source comparisons and model tests, not predictions on unseen objects. Better readings have strengthened a local conclusion and exposed how it breaks. They have not independently typed a second account or supplied a status contrast.",
+          "The highest-value next evidence is an independently linked account or explicit subtotal, with the unit and included entries established. That could separate a genuine administrative state from ordinary abbreviation, inherited categories, changed scope or a different list."
+        ]
+      }
+    ],
+    "question": "Which independently typed second account or explicit subtotal could determine whether the same unclassified registrations belong to a known administrative state?",
+    "discussionScope": "finding:ht89",
+    "findingPath": "/findings/ht89",
+    "sources": [
+      {
+        "path": "research/campaigns/iterations/048/REPORT.md",
+        "label": "Full C048 report: readings, controls and rival models"
+      },
+      {
+        "path": "research/campaigns/iterations/048/analysis/check.py",
+        "label": "Executable conditional arithmetic checks"
+      },
+      {
+        "path": "research/campaigns/iterations/048/analysis/results.json",
+        "label": "Recorded results and sensitivity thresholds"
+      },
+      {
+        "path": "research/campaigns/iterations/048/analysis/overlays.json",
+        "label": "Source-qualified reading overlays"
+      }
+    ]
+  },
+  {
+    "id": "c047",
+    "campaign": "C047",
+    "date": "2026-11-13",
+    "dateLabel": "Research documented 13 November 2026",
+    "title": "Before interpreting a blank, establish that something is missing",
+    "dek": "A sustained omission campaign begins with the original records, tests what the arithmetic can exclude, and discovers that several apparent blanks belong to modern representations.",
+    "takeaway": "No inspected construction independently establishes an administrative status encoded by omission. Optional notation and conditional content constraints survive; a clear paid, exempt or unavailable contrast does not.",
+    "sections": [
+      {
+        "heading": "The first question is expectedness",
+        "body": [
+          "A missing numeral is useful evidence only if there is an independent reason to expect it, enough preserved surface to show that it was not lost, and a comparable account structure. An empty modern table cell does not automatically satisfy those conditions.",
+          "Source checking changed the candidate set. Three apparent numeral omissions came from modern tables. HT 86 b was erased and apparently unfinished. PH(?)31’s following signs might qualify a commodity instead of beginning another entry. HT 118 lacked a whole secondary group, not a numeral after a preserved KI."
+        ]
+      },
+      {
+        "heading": "HT 89 rejects one exclusion rule",
+        "body": [
+          "Five registrations on HT 89 carry 23,22,24,13 and 5. Two lack separate classifiers. If the total is 87 and the account is a closed same-unit subset sum, all five must contribute. Even retaining only the clear final 7, exact arithmetic requires at least one of the two unclassified entries.",
+          "This rules out a particular exclusion rule under the stated model. It does not prove deliberate omission, identify a mandatory graphic slot or select a status. C048 subsequently strengthened the result for both entries while explicitly testing a one-unit discrepancy and stronger reading bounds."
+        ]
+      },
+      {
+        "heading": "A matched fraction changes amount in opposite directions",
+        "body": [
+          "HT Wc 3001 and 3002 share PA-SE-JA, assigned hand 107, seal type 31 and three impressions. Only 3001 carries a fraction over one stamp. The match is unusually controlled, but the interpretation still depends on the numerical convention.",
+          "If the fraction replaces one of three units, the marked object represents 2+f, less than 3. If it supplements the three, it represents 3+f, more than 3. Both rules were already proposed in scholarship. For every proper fraction they reverse the ordering, before an operation or participant role is identified."
+        ]
+      },
+      {
+        "heading": "The parser and the source both matter",
+        "body": [
+          "The frozen index omitted the written 6 on HT Wc 3024 and misidentified its animal sign. The initial parser also missed GO Wc 3’s packed numerical groups 2/(20). Original photographs, drawings and descriptions confirm numerical writing on GO Wc 3 without an A-initial lexical designation.",
+          "That narrows an unrestricted published association, but does not turn an absent lexical group into a non-A word. HT Wc 3024’s covered stamp also establishes a physical order: impression, then covering. The same trace cannot decide between clerical correction and a changed represented quantity."
+        ]
+      },
+      {
+        "heading": "The result is bounded, and usable",
+        "body": [
+          "The campaign leaves a reproducible candidate ledger, corrected pipeline and specific model failures. Its strongest positive result is a restricted practice of optional rim qualification, with conditional quantity constraints.",
+          "No one construction clears every reading, expected-slot, unit and scope problem needed to identify a status. Those qualifications cannot be borrowed from different objects and combined into a stronger claim."
+        ]
+      }
+    ],
+    "question": "What evidence independently establishes that an absent element was obligatory, and which observable contrast would separate status from abbreviation or damage?",
+    "discussionScope": "finding:omissions",
+    "findingPath": "/findings/omissions",
+    "sources": [
+      {
+        "path": "research/campaigns/iterations/047/REPORT.md",
+        "label": "Controlling C047 report"
+      },
+      {
+        "path": "research/campaigns/iterations/047/OMISSION_EVIDENCE_LEDGER.json",
+        "label": "Omission candidates, evidence and qualification ladder"
+      },
+      {
+        "path": "research/campaigns/iterations/047/analysis/PIPELINE_AND_CONSTRAINT_REPORT.md",
+        "label": "Pipeline repairs and conditional model tests"
+      },
+      {
+        "path": "research/campaigns/iterations/048/REPORT.md",
+        "label": "C048 follow-up and stronger HT89 sensitivity test"
+      }
+    ]
+  },
+  {
+    "id": "c046",
+    "campaign": "C046",
+    "date": "2026-11-11",
+    "dateLabel": "Research completed 11 November 2026",
+    "title": "Positive interpretations at the strength the evidence supports",
+    "dek": "Resource labels, a likely instrument picture and a possible place reference provide useful footholds. Each answers a different question, and none supplies a translated transaction.",
+    "takeaway": "SA-RA₂ can label resource-bearing accounts; A321 favors a hoop-sistrum prototype and phonetic group use; Phaistos is a specifically motivated but qualified working reference for PA-I-TO.",
+    "sections": [
+      {
+        "heading": "SA-RA₂ has a useful formal function",
+        "body": [
+          "On HT 90, SA-RA₂ occupies a slot before resource quantities beneath an outer designation, alongside another label with its own resources. The narrow positive statement is that SA-RA₂ can label a resource-bearing account entry or block.",
+          "Exact GRA/NI pairs of 10/10,20/10 and 20/2 do not form proportional baskets under common units and the proposed multiresource scope. HT 28 b’s NI 2 and VIN 4 also cannot enclose specified later amounts of 6 and 6 or 9 in a closed account. These model exclusions leave ordinary named accounts, variable provisioning and alternative scopes possible."
+        ]
+      },
+      {
+        "heading": "A sign’s picture is not its sound or word meaning",
+        "body": [
+          "A hoop sistrum is favored as the pictorial prototype for A321. All four accepted occurrences place the sign after syllabograms; two add separate resource signs. That distribution supports phonetic group use over an exclusively free-standing instrument-count sign.",
+          "The analysis does not derive a Minoan sound value from a modern instrument name, or choose among acrophony, rebus and onomatopoeia. The plant-root proposal for A646 and a toothed textile-implement comparison for A74 remain concrete candidates with unresolved semantic bridges."
+        ]
+      },
+      {
+        "heading": "PA-I-TO is a working reference with an unresolved class",
+        "body": [
+          "The published Linear B comparison makes Phaistos the specifically motivated lead interpretation for PA-I-TO, conditional on the accepted readings and some phonetic continuity between the scripts. The Linear A occurrences associate the designation with 6 and 3+D.",
+          "A final methodological challenge narrows the original track’s stronger shorthand. The Linear A designation is not independently established as geographic rather than an unrelated personal reference. Even an independently secure place would not identify an origin, destination, responsible institution or transaction direction."
+        ]
+      },
+      {
+        "heading": "What progress means here",
+        "body": [
+          "The campaign’s contribution is tighter comparison and explicit rival testing of published proposals. It is not a claim to new archaeological objects or previously unknown scholarly identifications.",
+          "A formal account function, a graded pictorial preference and a conditional reference are retained at those levels. The project still has no construction with independently supported action and relevant participant roles."
+        ]
+      }
+    ],
+    "question": "What independently identified referent or relation would turn one of these useful comparisons into a discriminator of administrative meaning?",
+    "discussionScope": "finding:sara2",
+    "findingPath": "/findings/sara2",
+    "sources": [
+      {
+        "path": "research/campaigns/iterations/046/REPORT.md",
+        "label": "Controlling C046 report and final qualifications"
+      },
+      {
+        "path": "research/campaigns/iterations/046/accounts/ACCOUNT_CATEGORY_REPORT.md",
+        "label": "SA-RA₂: complete account comparison"
+      },
+      {
+        "path": "research/campaigns/iterations/046/anchors/REPORT.md",
+        "label": "A321 and A74: picture and written function"
+      },
+      {
+        "path": "research/campaigns/iterations/046/semantics/PAITO_FINAL_CHALLENGE.md",
+        "label": "PA-I-TO: final challenge to reference-class inference"
+      },
+      {
+        "path": "research/campaigns/iterations/046/rootsign/ROOT_SIGN_REPORT.md",
+        "label": "A646: plant-root proposal and missing semantic bridges"
+      }
+    ]
+  },
+  {
+    "id": "c045",
+    "campaign": "C045",
+    "date": "2026-11-11",
+    "dateLabel": "Research completed 11 November 2026",
+    "title": "Stronger rivals make the surviving claims more precise",
+    "dek": "Four coordinated tracks test fractions, account scope, erasure patterns and physical objects. The result is a set of narrower constraints and better evidence, including a consequential ceramic rival.",
+    "takeaway": "A particular fraction assignment fails under stated conventions, erasure recoding weakens a published separation, Petras preserves a qualified marking sequence, and stronger ceramic evidence narrows HT 31’s material argument.",
+    "sections": [
+      {
+        "heading": "A fraction counterexample with explicit survivors",
+        "body": [
+          "HT 34.3 gives 2 H K in the inspected edition. If the two fractions share a unit and are written in decreasing order, H must exceed K. The preferred pair H = 1/16 and K = 1/10 therefore fails. Bourdeau’s prior observation is credited.",
+          "Holding eleven other proposed values fixed, exact enumeration of the printed expanded domain retains H = 1/7 andH=1/9 under the reconstructed restricted constraints. These are feasibility witnesses, not recovered ancient values or a replication of the original model’s ranking."
+        ]
+      },
+      {
+        "heading": "Erasures need one consistent coding rule",
+        "body": [
+          "An external preprint reported reworking on 5/6 discrepant faces and 0/8 exact controls. Applying its own broad numeral-bearing-line rule consistently yields 5/6 versus 2/8. The positive descriptive difference remains, but the clean separation does not.",
+          "A strict numerical-alteration rule produces different counts again. These are exposed, selected records, with some faces from the same objects; sensitivity calculations are not fresh confirmatory significance tests. Older writing beneath a list is not automatically an earlier state of the same account."
+        ]
+      },
+      {
+        "heading": "Account scope can fail without a translation",
+        "body": [
+          "On HT 19, later amounts total 48+2 J and exceed an initial 30 for any positive J. A uniform closed model that makes the initial figure enclose all subsequent common-unit quantities fails. Ordinary separate entries or another scope remain possible.",
+          "This is stronger than fitting an unconstrained story to a sum, but it still does not explainTE, identify the resource relationship or choose receipt over issue."
+        ]
+      },
+      {
+        "heading": "Petras adds a material sequence",
+        "body": [
+          "The original Petras publication places inscriptionb on PE Zb 7 certainly before firing and the isolatedA apparently afterward. The source also qualifies the frozen transcription’s proposed terminal numeral.",
+          "Different marking stages need not mean different actors. A post-firing mark could concern production, inspection or a batch. Group-level oil-storage suggestions do not give exact contents or individual capacity for this inventory."
+        ]
+      },
+      {
+        "heading": "HT 31 gains a more serious ceramic competitor",
+        "body": [
+          "An inspected drawing of Knossos MM IIA no.532 shows a rounded ceramic tripod bowl. It matches the broad basin-and-support construction, while its handle and support details differ from the target. Pefka catalogue 534 adds text-level component evidence, but its exact figure remains uninspected.",
+          "The bronze cauldron remains the closest inspected combined configuration. Individual features now have less force as material diagnostics, and a material-neutral conventional vessel category remains a serious rival. No exclusive bronze meaning, PU-KO translation or transaction follows."
+        ]
+      },
+      {
+        "heading": "Carry the corrections forward",
+        "body": [
+          "The frozen corpus and historical records are preserved. New readings live in explicit overlays; duplicate derivative rows do not become independent ancient witnesses.",
+          "The next studies should seek a discriminating source or object relationship. Repeating the same equations or accumulating more source copies would not resolve the unbound meaning."
+        ]
+      }
+    ],
+    "question": "Which source-controlled comparison would most directly distinguish a surviving interpretation from its strongest remaining rival?",
+    "discussionScope": "finding:fractions",
+    "findingPath": "/findings/fractions",
+    "sources": [
+      {
+        "path": "research/campaigns/iterations/045/REPORT.md",
+        "label": "Controlling C045 report"
+      },
+      {
+        "path": "research/campaigns/iterations/045/fractions/FRACTION_REPORT.md",
+        "label": "Fraction constraints and alternative assignments"
+      },
+      {
+        "path": "research/campaigns/iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+        "label": "Erasure coding and source control"
+      },
+      {
+        "path": "research/campaigns/iterations/045/anchors/RESEARCH_NOTES.md",
+        "label": "Petras inventory and marking evidence"
+      },
+      {
+        "path": "research/campaigns/iterations/045/vessel/VESSEL_COMPARISON.md",
+        "label": "HT31 and exact ceramic comparators"
+      }
+    ]
+  },
+  {
     "id": "c044",
     "campaign": "C044",
     "date": "2026-10-26",
     "dateLabel": "Research documented 26 October 2026",
-    "title": "What kind of vessel is drawn on HT31?",
-    "dek": "A close bronze parallel survived a challenge from a pottery-kiln fragment. The comparison gives the vessel picture a better-supported interpretation, while the tablet’s action remains open.",
-    "takeaway": "A bronze-cauldron class is favored locally. Whether the sign could also count vessels made from other materials remains unresolved.",
+    "title": "What kind of vessel is drawn on HT 31?",
+    "dek": "The first vessel picture on HT 31 more closely matches a bronze cauldron than a fragment from a local pottery kiln. That comparison helps identify the pictured type, while leaving the purpose of the list unresolved.",
+    "takeaway": "The inspected evidence favors a bronze-cauldron interpretation. Whether the sign could also refer to vessels made from other materials remains unresolved.",
     "sections": [
+      {
+        "heading": "Later update: a stronger ceramic comparison",
+        "body": [
+          "This note preserves the C044 comparison. C045 subsequently inspected an exactly identified rounded ceramic tripod bowl and narrowed the diagnostic force of individual features. Bronze remains the closest inspected combined configuration; exclusive bronze reference remains unconfirmed. Read the current HT 31 finding for the updated assessment."
+        ]
+      },
       {
         "heading": "A useful objection",
         "body": [
-          "The first vessel sign on tablet HT31 has a rounded basin, upright loop-like handles and three long supports. Earlier scholarship connected it with bronze cauldrons. The project had a concrete reason to challenge that connection: a ceramic tripod cooking-pot fragment had been documented at the local Haghia Triada kiln.",
-          "If three legs alone carried the argument, a ceramic tripod would be a serious objection. Campaign 044 returned to the source photographs, drawings and descriptions to ask which features actually matched. It recovered and tested an existing scholarly argument; it did not discover a new vessel or decipher a new sentence."
+          "The first vessel sign on tablet HT 31 has a rounded basin, upright loop-like handles and three long supports. Earlier scholarship connected it with bronze cauldrons. The project had a concrete reason to question that connection: a ceramic tripod cooking-pot fragment had been documented at the local Haghia Triada kiln.",
+          "If three legs alone supported the argument, a ceramic tripod would be a serious objection. Study C044 returned to source photographs, drawings and descriptions to compare the full set of features. It recovered and tested an existing scholarly argument; it did not discover a new vessel or decipher a sentence."
         ]
       },
       {
         "heading": "Compare the whole shape",
         "body": [
-          "An excavated bronze vessel from Malia, inventory 3068, supplies the closest inspected comparison: a rounded basin, upright handles and long straight supports. It comes from a different site and earlier context. It is a comparison object, not one of the vessels counted by HT31. Its three handles also differ from the sign’s two.",
-          "The exact ceramic rival, catalogue 5.3 / c.29a1, preserves a cylindrical wall and part of a horizontal handle. Its legs are not preserved in the accessible description. That fragment supports local ceramic production, but it cannot demonstrate the combination shown by the sign. Its original figures remain uninspected; missing parts cannot be filled in to help either interpretation."
+          "An excavated bronze vessel from Malia, inventory 3068, provides the closest inspected comparison: a rounded basin, upright handles and long straight supports. It comes from a different site and an earlier context. It is a comparison object, not one of the vessels counted by HT 31. Its three handles also differ from the sign’s two.",
+          "The ceramic alternative, catalogue 5.3 / c.29 a 1, preserves a cylindrical wall and part of a horizontal handle. Its legs are not preserved in the accessible description. The fragment supports local ceramic production, but does not show the combination depicted by the sign. Its original figures remain uninspected, and the missing parts cannot be reconstructed to favor either interpretation."
         ]
       },
       {
-        "heading": "Keep the next inference separate",
+        "heading": "What the comparison can establish",
         "body": [
-          "Independent project review accepted a graded bronze-cauldron preference. A conventional vessel sign could still retain a metal-derived shape while being used for a broader material category. No inspected example shows this exact sign counting independently identified ceramic vessels, so that alternative is a qualified rival, not an equally demonstrated result.",
-          "If the entry is restricted to bronze, a list consisting exclusively of ceramic kiln output becomes difficult to sustain. That consequence is conditional. A mixed-material inventory, order, receipt or issue remains possible. Neither the picture nor the kiln’s proximity identifies the action, a maker, a supplier or a recipient; PU-KO’s meaning is still unresolved."
+          "Independent project review accepted a qualified preference for a bronze-cauldron type. A conventional vessel sign could still retain a shape derived from metal vessels while referring to objects of several materials. No inspected example shows this exact sign used for independently identified ceramic vessels. The broader category remains a serious alternative, but does not have equally direct support.",
+          "If the entry refers only to bronze vessels, the whole list cannot consist exclusively of ceramic kiln output. That conclusion depends on the material restriction. A mixed-material inventory, order, receipt or issue remains possible. Neither the picture nor the nearby kiln identifies the transaction, a maker, a supplier or a recipient. The meaning of PU-KO is still unresolved."
         ]
       },
       {
         "heading": "What could change the result?",
         "body": [
-          "The most useful next source is Duhoux’s 2003 ceramic comparison, particularly the discussion cited as §4.1.2. The complete chapter and the target Puglisi figures remain uninspected. A documented ceramic vessel with the same combined features could weaken the material preference; exact use of the sign for ceramic objects would test its extension more directly.",
-          "The bounded comparison is complete. The evidence requests are prepared and unsent, and no new semantic experiment is active."
+          "The most useful next source is Duhoux’s 2003 ceramic comparison, particularly the discussion cited as §4.1.2. The complete chapter and the relevant Puglisi figures remain uninspected. A documented ceramic vessel with the same combined features could weaken the preference for bronze. Documented use of this exact sign for ceramic objects would test more directly whether its meaning extends across materials.",
+          "This comparison is complete. Requests for further evidence have been prepared but not sent, and no new experiment to test the sign’s meaning is active."
         ]
       }
     ],
-    "question": "What exact ceramic specimen or documented use of this sign would provide the strongest test of the bronze-cauldron preference?",
+    "question": "Which documented ceramic vessel, or use of this exact sign for ceramic objects, would best test the bronze-cauldron interpretation?",
     "discussionScope": "finding:ht31",
     "findingPath": "/findings/ht31",
     "sources": [
       {
+        "path": "research/campaigns/iterations/045/vessel/VESSEL_COMPARISON.md",
+        "label": "Later C045 ceramic comparison and narrowed material claim"
+      },
+      {
         "path": "research/campaigns/iterations/044/REPORT.md",
-        "label": "C044 report: comparison, source inspection and limits"
+        "label": "C044 report: comparison, sources inspected and limits"
       },
       {
         "path": "research/campaigns/iterations/044/review/FINAL_REVIEW.md",
-        "label": "Independent project review and strongest surviving rival"
+        "label": "Independent project review and the strongest remaining alternative"
       },
       {
         "path": "research/campaigns/iterations/044/CONTINUATION_EVIDENCE_REQUEST.md",
-        "label": "Exact source requests, prepared and unsent"
+        "label": "Specific requests for evidence, prepared but not sent"
       },
       {
         "path": "research/campaigns/context/CHANGELOG.md",
-        "label": "Documentation record through C044, 26 October 2026"
+        "label": "Research documentation through C044, 26 October 2026"
       }
     ]
   },
@@ -65,62 +354,62 @@
     "date": "2026-10-26",
     "dateLabel": "Research documented 26 October 2026",
     "title": "Five clay nodules, one readable inscription",
-    "dek": "A planned comparison between cord arrangements and written marks stopped at an evidence gap. Keeping that result in the record prevents one example from becoming an unsupported meaning.",
-    "takeaway": "The five-object packet produced one readable inscription and no readable counterpart in the other intended comparison group. The semantic test could not begin.",
+    "dek": "A planned comparison between cord arrangements and written marks stopped at a gap in the evidence. Recording that limit prevents a single example from carrying a claim about meaning.",
+    "takeaway": "The five selected objects yielded one readable inscription, with no readable example in the other comparison group. The proposed test of meaning could not begin.",
     "sections": [
       {
         "heading": "Let the cord evidence lead",
         "body": [
-          "Could a written mark track what a clay nodule did? Cord impressions inside these objects offer physical evidence that can be assessed separately from their writing. Campaign 043 selected a fixed group of five carriers, then joined their museum inventories to the available inscription records.",
-          "The intended contrast was narrow: labeling a string-length versus securing two cord ends at the nodule. A reviewer caught a tempting overreach before the exact writing results arrived. Securing two ends does not identify a container, shipment or transaction, and a label could have hung from something secured elsewhere."
+          "Could a written mark record what a clay nodule did? These small clay objects were attached to cords, whose internal impressions provide physical evidence separate from the writing. Study C043 selected a fixed group of five nodules, then matched their museum inventories to the available inscription records.",
+          "The intended contrast was specific: labeling a length of cord versus securing two cord ends at the nodule. Before the inscription results arrived, a reviewer identified an important limit. Holding two ends together does not identify a container, shipment or transaction. A label could also have hung from an object secured elsewhere."
         ]
       },
       {
-        "heading": "One exact join survived",
+        "heading": "Only one object had a readable text",
         "body": [
-          "HMs557 could be joined to the inscription HT Wa1018, conventionally read SI-KA. It belongs to the labeling group. The two selected carriers classified as securing cord ends have explicit no-signs fields in the inspected catalogue; one is fragmentary. A third carrier also has a no-signs field, while the Zakros member has no inscription field at all.",
-          "Those distinctions matter. A fragment’s surviving surface cannot establish that the original whole object was never inscribed. A missing catalogue field is unknown, not a negative. The exact inventory and site identifiers also matter: Zakros HMs1143 is not the Haghia Triada text HT Wa1143."
+          "The museum object HMs 557 could be matched to inscription HT Wa 1018, conventionally read SI-KA. It belongs to the labeling group. The two selected nodules classified as securing cord ends have explicit “no signs” entries in the inspected catalogue; one is fragmentary. A third nodule also has a “no signs” entry, while the Zakros object has no inscription field at all.",
+          "Those distinctions matter. An uninscribed surviving fragment cannot establish that the complete object never carried writing. A missing catalogue field leaves the answer unknown. The exact inventory and site identifiers also matter: Zakros HMs 1143 is not the Haghia Triada inscription HT Wa 1143."
         ]
       },
       {
-        "heading": "Why stopping is progress",
+        "heading": "What the missing comparison tells us",
         "body": [
-          "There was no readable member of the securing group to compare with SI-KA. Rechecking only Haghia Triada objects, only catalogued complete carriers, or treating all no-signs fields as unknown did not repair that gap. One readable row cannot show that different functions receive different marks.",
-          "The useful result is an exact, reproducible object-to-text table and an explanation of why this packet cannot answer the question. It neither supports nor refutes a function-code meaning for SI-KA. Person, institution, account or other category interpretations were not tested away.",
-          "The work inspected catalogue records and a modern SigLA drawing, alongside published cord evidence. It did not recover the original target CMS or GORILA page images or perform a fresh object examination. The objects had prior project exposure; this was not an unused validation set."
+          "There was no readable inscription in the securing group to compare with SI-KA. Restricting the analysis to Haghia Triada objects, or to objects catalogued as complete, did not fill that gap. Neither did treating all “no signs” entries as unknown. One readable example cannot show that different functions receive different marks.",
+          "The useful result is a reproducible table linking each object to its inscription record, with an explanation of why these five objects cannot answer the question. It neither supports nor refutes the idea that SI-KA records a nodule’s function. Interpretations referring to a person, institution, account or other category also remain untested.",
+          "The work inspected catalogue records and a modern SigLA drawing alongside published cord evidence. It did not recover the relevant original CMS or GORILA page images, or examine the objects directly. The project had encountered these objects before; they were not previously unseen evidence for validation."
         ]
       },
       {
-        "heading": "The missing comparison",
+        "heading": "The evidence still needed",
         "body": [
-          "A useful extension would connect a readable inscription, exact museum inventory, preserved surfaces and documented internal cord arrangement on one carrier. Selection should begin with the physical evidence, before choosing a desired sign. An exterior photograph with two holes or another copy of the same catalogue record cannot supply the missing interior relationship.",
-          "The finite packet is closed. Independent project review agreed with that decision, and the subsequent investigation moved to the different vessel comparison recorded in C044."
+          "The next useful example would connect a readable inscription, an exact museum inventory, preserved surfaces and a documented internal cord arrangement on one nodule. Selection should begin with the physical evidence, before choosing a desired sign. An exterior photograph with two holes, or another copy of the same catalogue record, cannot establish how the cord ran inside.",
+          "Work on this five-object group is complete. Independent project review agreed with that decision. The next study, C044, examined a different question about vessel shapes."
         ]
       }
     ],
-    "question": "Is there a catalogue or cast dossier that joins an exact readable inscription to a documented two-end cord arrangement?",
+    "question": "Is there a catalogue record or cast study that links a securely identified, readable inscription to an internal arrangement securing two cord ends?",
     "discussionScope": "finding:cord-function",
     "findingPath": "/findings/cord-function",
     "sources": [
       {
         "path": "research/campaigns/iterations/043/REPORT.md",
-        "label": "C043 report: five carriers and the missing comparison"
+        "label": "C043 report: five nodules and the missing comparison"
       },
       {
         "path": "research/campaigns/iterations/043/evidence/JOIN_FINAL.json",
-        "label": "Exact five-object join with source and preservation fields"
+        "label": "Five-object record: inventory, inscription and preservation"
       },
       {
         "path": "research/campaigns/iterations/043/review/FINAL_REVIEW.md",
-        "label": "Independent reconstruction and review"
+        "label": "Independent reconstruction and project review"
       },
       {
         "path": "research/campaigns/iterations/043/CONTINUATION.md",
-        "label": "The specific evidence needed to reopen this question"
+        "label": "The specific evidence needed to revisit this question"
       },
       {
         "path": "research/campaigns/context/CHANGELOG.md",
-        "label": "Documentation record through C044, 26 October 2026"
+        "label": "Research documentation through C044, 26 October 2026"
       }
     ]
   },
@@ -130,40 +419,40 @@
     "date": "2026-10-25",
     "dateLabel": "Report completed 25 October 2026 (UTC)",
     "title": "When the numbers outgrow the jars",
-    "dek": "Two inscribed vessels let us test a simple capacity claim. The comparison excludes one combination of assumptions while leaving several explanations of the numbers alive.",
-    "takeaway": "At the inspected published capacities, the two numerals cannot both describe their own jars’ full capacity in one shared volume unit.",
+    "dek": "Two inscribed vessels let us test a simple claim about capacity. The comparison rules out one combination of assumptions while leaving several explanations of the numbers possible.",
+    "takeaway": "At the published capacities examined, the two numerals cannot both describe their own jars’ full capacity in one shared volume unit.",
     "sections": [
       {
         "heading": "A question we can calculate",
         "body": [
-          "The vessel known as KN Zb27 / HM5194 has a published approximate capacity of 34 litres. The much larger ZA Zb3 has an estimate of 556 litres. Their preferred source numerals run the other way: 107 on the smaller vessel and 32 on the larger one.",
-          "Suppose both numbers state their individual jars’ full capacity in the same unit. Dividing capacity by numeral should then give the same unit size. Instead, it gives about 0.318 litres at Knossos and 17.375 litres at Zakros—a difference of roughly 55 times. The comparison needs no imported Linear B unit."
+          "The vessel known as KN Zb 27 / HM 5194 has a published approximate capacity of 34 litres. The much larger ZA Zb 3 has an estimate of 556 litres. Their preferred published numerals run the other way: 107 on the smaller vessel and 32 on the larger one.",
+          "Suppose both numbers state their individual jars’ full capacity in the same unit. Dividing capacity by numeral should then give the same unit size. Instead, it gives about 0.318 litres at Knossos and 17.375 litres at Zakros, a difference of roughly 55 times. The comparison does not need to assume a unit borrowed from Linear B."
         ]
       },
       {
         "heading": "Check the reading before the story",
         "body": [
-          "The project’s inherited corpus had 17 for the Knossos numeral; earlier publications also used 117. Source checking recovered Del Freo’s 2017 report of a 2012 physical examination favoring 107. The project retained the old data and added an explicit correction overlay. It did not claim to have examined the jar itself.",
-          "The calculation tested all nine combinations of the recorded Knossos and Zakros numeral alternatives. None fits the shared-unit, full-capacity model at the published capacities. The measurements remain approximate: the Zakros estimate has an author’s geometric allowance, and the inspected Knossos account lacks a target-specific method or error interval. These are not inputs for an invented statistical confidence claim."
+          "The project’s inherited dataset recorded 17 for the Knossos numeral; earlier publications also used 117. Source checking recovered Del Freo’s 2017 report of a physical examination in 2012 that favored 107. The project preserved the old data and recorded the correction separately. It did not examine the jar itself.",
+          "The calculation tested all nine combinations of the recorded Knossos and Zakros numeral alternatives. None fits the shared-unit, full-capacity model at the published capacities. The measurements remain approximate. The Zakros author allowed for uncertainty in the geometric estimate, while the inspected Knossos account gives no method or error interval specific to that jar. Those limits do not support a statistical confidence claim."
         ]
       },
       {
         "heading": "Several explanations still fit",
         "body": [
-          "The result excludes a conjunction of assumptions. Different local denominations could make each inscription fit its own carrier. Different partial filling levels could fit both vessels in a common smaller unit. The quantities could also cover several containers, repeated fillings or some category other than volume.",
-          "A wider scope is therefore possible, but the arithmetic does not select a shipment, offering or collective consignment. Nor does it identify who supplied, received or owned anything. Independent project review reconstructed the calculation and pressed those alternatives; the final result retained the physical constraint and rejected a unique administrative reading.",
-          "Earlier scholarship deserves the credit for the underlying size-and-number anomaly: Olivier discussed it in 1992. The project’s contribution was a controlled source history, a reproducible comparison and a clearer statement of what the comparison can establish."
+          "The result rules out a combination of assumptions, not every interpretation of the numbers. Different local units could make each inscription fit its own vessel. Unequal partial filling could fit both vessels in a common smaller unit. The quantities could also cover several containers, repeated fillings or something other than volume.",
+          "A quantity extending beyond one vessel is therefore possible, but the arithmetic does not identify a shipment, offering or collective consignment. Nor does it identify who supplied, received or owned anything. Independent project review reconstructed the calculation and challenged it with those alternatives. The final result retains the physical constraint without selecting one administrative interpretation.",
+          "Earlier scholarship deserves credit for the underlying size-and-number anomaly: Olivier discussed it in 1992. This project clarified the source history, made the comparison reproducible and specified what it can establish."
         ]
       },
       {
-        "heading": "The next evidence is about scope",
+        "heading": "What does the numeral count?",
         "body": [
-          "A securely linked account, unit equation or actual-use record could tell us what the numeral counts. Better measurements could refine the physical comparison, but dividing a capacity by its inscription cannot independently prove an ancient denomination.",
-          "The bounded calculation is complete. The full Notti 2025 measurement article, the Knossos capacity dossier and better original numeral documentation remain concrete source dependencies. Repeating the same arithmetic would not resolve the surviving interpretations."
+          "A securely linked account, an independent equation between units, or a record of actual use could help answer that question. Better measurements could refine the physical comparison. Dividing a vessel’s capacity by its inscription, however, cannot independently prove that the resulting unit existed.",
+          "This calculation is complete. The full Notti 2025 measurement article, the Knossos capacity records and better original documentation of the numeral remain useful missing sources. Repeating the same arithmetic would not distinguish the remaining interpretations."
         ]
       }
     ],
-    "question": "What independent unit equation or container-to-account link could distinguish a local denomination from a quantity spanning several vessels?",
+    "question": "What independent evidence for a unit, or link between a vessel and an account, could distinguish a local volume unit from a quantity covering several vessels?",
     "discussionScope": "finding:capacity",
     "findingPath": "/findings/capacity",
     "sources": [
@@ -173,15 +462,15 @@
       },
       {
         "path": "research/campaigns/iterations/042/ADJUDICATION.md",
-        "label": "Review decisions and the surviving alternatives"
+        "label": "Project-review decisions and the remaining alternatives"
       },
       {
         "path": "research/campaigns/iterations/042/REPRODUCE.md",
-        "label": "Reproduce the calculation and sensitivity checks"
+        "label": "Reproduce the calculation and checks of alternative assumptions"
       },
       {
         "path": "research/campaigns/iterations/042/CONTINUATION.md",
-        "label": "Exact evidence that could change the interpretation"
+        "label": "Specific evidence that could change the interpretation"
       }
     ]
   }

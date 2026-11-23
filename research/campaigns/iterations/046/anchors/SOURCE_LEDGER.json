@@ -1,0 +1,127 @@
+{
+  "campaign": "C046 archaeological anchors",
+  "date": "2026-11-11",
+  "source_independence_rule": "New publication date and newly acquired file do not create a new ancient object or independent observation.",
+  "sources": [
+    {
+      "id": "MONTECCHI2024",
+      "citation": "Barbara Montecchi, Design and Origins of Linear A Picture-Based Signs, in Writing from Invention to Decipherment (2024), 171–188, especially 186–188 and fig.9.12.",
+      "url": "https://academic.oup.com/book/58672/chapter/485388397",
+      "download_url": "https://cris.unibo.it/retrieve/ace556f3-9a7d-4db0-8d30-5b37fdd7ab1e/OUP_writing.pdf",
+      "authority": "Original scholarly iconographic hypothesis; sign drawings derive from GORILA, not newly discovered ancient inscriptions.",
+      "read_scope": "Printed 186–188 text; printed 187 fig.9.12 actual pixels; referenced images compared with original GORILA pages.",
+      "page_map": "Printed 186=PDF205 (one-based); printed 187=PDF206.",
+      "prior_exposure": "C039 considered AB118; its bounded scope excluded A321. This packet evaluates an already-published A321 hypothesis, with no claim of scholarly priority.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase046_root/sources/OUP_Writing_2024.pdf",
+      "bytes": 7649831,
+      "sha256": "98d8d017a827cc623c979b6141434d85aa4330760142a9cebe939eb1eb9e3140"
+    },
+    {
+      "id": "GORILA_I",
+      "citation": "Louis Godart and Jean-Pierre Olivier, Recueil des inscriptions en linéaire A, I (1976).",
+      "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "authority": "Original critical edition accessed through a public mirror.",
+      "read_scope": "Printed 12–13 HT6;168–169 HT102;326–327 TY3. Photos, facsimiles, normalized drawings, and relevant apparatus visually inspected.",
+      "page_map": "Zero-based PDF index = printed page +35.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase045_agents/corpus/sources/GORILA-Vol1.pdf",
+      "bytes": 43784992,
+      "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4"
+    },
+    {
+      "id": "GORILA_III",
+      "citation": "Louis Godart and Jean-Pierre Olivier, Recueil des inscriptions en linéaire A, III (1976).",
+      "url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+      "authority": "Original critical edition accessed through a public mirror; acquired by normal HTTP.",
+      "read_scope": "Printed 190–191 ZA18: photograph, facsimile, normalized drawing and apparatus visually inspected.",
+      "page_map": "Zero-based PDF index = printed page +24.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase046_agents/anchors/sources/GORILA-Vol3.pdf",
+      "bytes": 27125845,
+      "sha256": "b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae"
+    },
+    {
+      "id": "GORILA_V",
+      "citation": "Louis Godart and Jean-Pierre Olivier, Recueil des inscriptions en linéaire A, V (1985).",
+      "url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+      "authority": "Original critical edition addenda, corrigenda, and sign index, through public mirror.",
+      "read_scope": "Printed 28–29 IOZa7;298 A321 index;73–74 corrigenda checked, including HT102.4 correction of a different word. Actual pixels inspected.",
+      "page_map": "Zero-based PDF index = printed page +52.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase045_agents/corpus/sources/GORILA-Vol5.pdf",
+      "bytes": 43965666,
+      "sha256": "fbddb2d2edf7ac11f94c72b7b0031132b394b5e04d63b6cf00488ff36e1bcb90"
+    },
+    {
+      "id": "PHILLIPS2008",
+      "citation": "Jacqueline Phillips, Aegyptiaca on the Island of Crete in Their Chronological Context: A Critical Review, II: Catalogue (2008),35–36, no. 53.",
+      "url": "https://www.austriaca.at/0xc1aa5572%200x001bd0f0.pdf",
+      "authority": "Archaeological object catalogue and comparative assessment; catalogue explicitly says object not handled, so not a new autopsy.",
+      "read_scope": "No.53 HM Π 27695 and surrounding context/chronological caveat, printed 35–36, text and pixels.",
+      "page_map": "Supplied part begins printed 11; printed 35=PDF25.",
+      "critical_caution": "Archanes wooden slats are restored. Three perforated discs, frame and holes are ancient; restoration must not count as independent surviving wood. Egyptian-direction argument contested here.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase046_agents/anchors/sources/Phillips2008_Catalogue_Part1.pdf",
+      "bytes": 1597590,
+      "sha256": "b469346b447e679a88888812f43f6d04e606bda46d11d83361abf7988d7c1575"
+    },
+    {
+      "id": "FERRENCE_GIUMLIAMAIR2014",
+      "citation": "Susan Ferrence and Alessandra Giumlia-Mair, Bronze Age Metal Objects from East Crete, Greece, ISIJ International 54(5) (2014),1139–1146, especially 1145.",
+      "doi": "10.2355/isijinternational.54.1139",
+      "url": "https://www.jstage.jst.go.jp/article/isijinternational/54/5/54_1139/_pdf/-char/en",
+      "authority": "Published scientific material study, by one of the analysts; sistrum results explicitly repeat Giumlia-Mair 2011, not a second experiment.",
+      "read_scope": "Metadata, relevant methods/context and1145 sistrum discussion; printed 1145 actual pixels inspected.",
+      "page_map": "Printed 1145=PDF7.",
+      "critical_caution": "This paper says Mochlos sistrum but does not print HMN 14398 at the analysis paragraph. Cross-publication joining to the pictured find is reasonable at object/site level, not an analytical specimen-ID join proved by this paragraph alone.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase046_agents/anchors/sources/Ferrence_GiumliaMair2014.pdf",
+      "bytes": 560454,
+      "sha256": "93cc7ffca3457ee3fe474c4384efd51db7bae22bfc90b4e6af37179a2dcb9c5b"
+    },
+    {
+      "id": "MOCHLOS_PROJECT",
+      "citation": "Mochlos Archaeological Project, Rare Finds: The Bronze Sistrum.",
+      "url": "https://www.mochlosarchaeologicalproject.org/copy-of-mochlos-the-town-10",
+      "authority": "Excavation project account; corroborates instrument and local-manufacture interpretation, not a Linear A inscription.",
+      "access": "Web text acquired; image fetch failed; Fig. 9.12 supplies inspected object pixels."
+    },
+    {
+      "id": "WEINGARTEN2025",
+      "citation": "Judith Weingarten, Letting the Cretan-hieroglyphic cat out of the bag, in M.E. Alberti, G. Dionisio and A.M. Jasink (eds), Meaningful Practices (2025),311–326, especially319–324.",
+      "url": "https://books.fupress.com/catalogue/meaningful-practices/15898",
+      "download_url": "https://media.fupress.com/files/pdf/24/15898/46241",
+      "doi": "10.36253/979-12-215-0765-2",
+      "authority": "Original scholarly synthesis; figs13–14 reproduce or modify Melena 1987. Already-exposed seal169 evidence is not independent new ancient evidence.",
+      "read_scope": "Printed 319–324 text;323–324 figs 13–14 and wording actual pixels inspected.",
+      "page_map": "Printed 323=PDF336;324=PDF337.",
+      "critical_caution": "Melena 1987 not acquired; universal Bronze Age plucking assertion is not used as an established premise. Wicker/leather bag contents, washing/carding and movement to centre remain author hypotheses.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase046_root/sources/Meaningful_Practices_2025.pdf",
+      "bytes": 32461984,
+      "sha256": "1867a904933ca6ff0d323d949d5f7b5c1b784e36a5b1c68a3adf4a123c32975a"
+    },
+    {
+      "id": "NOSCH_ULANOWSKA2021",
+      "citation": "Marie-Louise Nosch and Agata Ulanowska, The materiality of the Cretan Hieroglyphic script: textile production-related referents to hieroglyphic signs on seals and sealings from Middle Bronze Age Crete, in The Social and Cultural Contexts of Historic Writing Practices (2021),73–100, especially87–88,97.",
+      "doi": "10.2307/j.ctv2npq9fw.10",
+      "url": "https://www.researchgate.net/publication/361351692_The_materiality_of_the_Cretan_Hieroglyphic_script_textile_production-related_referents_to_hieroglyphic_signs_on_seals_and_sealings_from_Middle_Bronze_Age_Crete",
+      "authority": "Author-uploaded original scholarly analysis; comparator of multifunctional comb imagery, not direct A74 reading authority.",
+      "read_scope": "Web full-text relevant 87–88,97; methodology caution 75–76 and Table 5.1 comb row. PDF download unavailable; figure 5.5 not independently visually inspected in this packet.",
+      "critical_caution": "Authors do not class their cited comb motifs as script signs; these are not direct CH045 attestations. Image-to-operation ambiguity explicitly retained."
+    },
+    {
+      "id": "DEL_FREO2024",
+      "citation": "Maurizio Del Freo, Rapport2016–2021 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B, KO-RO-NO-WE-SA, Ariadne Supplement 5 (2024),87–124.",
+      "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1843/1753/3478",
+      "authority": "Critical inscription report and bibliography, used for acquisition screening.",
+      "read_scope": "New-inscription inventory, especially94–95 Zominthos tablet and relevant KN/KH objects. No decisive positive claim based on this screening.",
+      "local_path": "/workspace/scratch/d054f73438ae/phase046_agents/anchors/sources/DelFreo2024.pdf",
+      "bytes": 869596,
+      "sha256": "404862427dd9faa01855ff6520b6c29da175a236a5dce2878ae7be2ca517deba"
+    },
+    {
+      "id": "MELENA1987_UNACQUIRED",
+      "citation": "José L. Melena, On the Linear B Ideogrammatic Syllabogram ZE, Minos 20–22 (1987),389–457/458.",
+      "authority": "Original source behind Weingarten 2025; located bibliographically, not acquired/read.",
+      "access": "Both search engines found references only; official Minos archive omits20–22. No contact or purchase attempted.",
+      "official_archive": "https://revistas.usal.es/dos/index.php/0544-3733/en/issue/archive"
+    }
+  ],
+  "rights": "Full PDFs and original-page renderings are private research references. Parent should preserve privately; do not publish source images without appropriate rights. Derived reports/JSON state original analytical conclusions with citations.",
+  "rendering_warning": "Preliminary navigation and mistaken-page renderings were discarded. Only explicitly cited target pages remain in figures/."
+}

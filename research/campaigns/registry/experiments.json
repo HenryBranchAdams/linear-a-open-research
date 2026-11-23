@@ -792,5 +792,577 @@
     "new_semantic_relationship_definition": "Established exclusive local material binding, action or role; none added.",
     "new_testable_linguistic_prediction": false,
     "archive": "iterations/044/Linear_A_Campaign_044.zip"
+  },
+  {
+    "id": "C045-FRACTIONS",
+    "iteration": 45,
+    "status": "completed_reviewed",
+    "kind": "source-controlled exploratory research",
+    "title": "HT34 order and restricted fraction feasibility",
+    "input": [
+      "C045-S01",
+      "C045-S02",
+      "C045-S03",
+      "C045-S04",
+      "C045-S05"
+    ],
+    "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+    "outputs": [
+      "iterations/045/fractions/FRACTION_REPORT.md",
+      "iterations/045/fractions/fraction_constraint_results.json",
+      "iterations/045/corpus/FRACTION_INDEPENDENT_REVIEW.md",
+      "iterations/045/vessel/CROSS_TRACK_REVIEW.md"
+    ],
+    "finding": "Conditional assignment failure, with two exact feasibility countermodels.",
+    "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false
+  },
+  {
+    "id": "C045-ACCOUNTS",
+    "iteration": 45,
+    "status": "completed_reviewed",
+    "kind": "source-controlled exploratory research",
+    "title": "Erasure coding, TE scope and uncertain circle extension",
+    "input": [
+      "C045-S01",
+      "C045-S02",
+      "C045-S06",
+      "C045-S15"
+    ],
+    "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+    "outputs": [
+      "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+      "iterations/045/corpus/erasure_sensitivity_results.json",
+      "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md",
+      "iterations/045/corpus/structure_audit_results.json"
+    ],
+    "finding": "Erasure separation fails broad rule; closed TE scope fails; circle exclusion depends on doubtful readings.",
+    "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false
+  },
+  {
+    "id": "C045-PETRAS",
+    "iteration": 45,
+    "status": "completed_reviewed",
+    "kind": "source-controlled exploratory research",
+    "title": "Petras readings, marking stages and exact volume joins",
+    "input": [
+      "C045-S07",
+      "C045-S08",
+      "C045-S14"
+    ],
+    "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+    "outputs": [
+      "iterations/045/anchors/RESEARCH_NOTES.md",
+      "iterations/045/anchors/EVIDENCE_OVERLAY.json",
+      "iterations/045/anchors/VOLUME_JOIN_AUDIT.json"
+    ],
+    "finding": "Qualified timing sequence and input repairs; no individual contents/use/role join.",
+    "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false
+  },
+  {
+    "id": "C045-VESSELS",
+    "iteration": 45,
+    "status": "completed_reviewed",
+    "kind": "source-controlled exploratory research",
+    "title": "Ceramic rivals and A410 witness crosswalk",
+    "input": [
+      "C045-S09",
+      "C045-S10",
+      "C045-S11",
+      "C045-S12",
+      "C045-S13"
+    ],
+    "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+    "outputs": [
+      "iterations/045/vessel/VESSEL_COMPARISON.md",
+      "iterations/045/vessel/A410_CROSSWALK_RESULT.json"
+    ],
+    "finding": "Ceramic partial match narrows diagnostics; duplicate placeholder corrected.",
+    "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+    "semantic_experiment_admitted": true,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false
+  },
+  {
+  "id": "C046-ACCOUNTS",
+  "iteration": 46,
+  "status": "completed_reviewed",
+  "kind": "retrospective source-led comparative research",
+  "title": "SA-RA2 account function, fixed-basket and enclosing-total models",
+  "input": [
+    "C046-S01",
+    "C046-S02",
+    "C046-S07",
+    "C046-S09",
+    "C046-S10"
+  ],
+  "method": "Original source controls, explicit rival predictions where constrained, declared computational checks and separate challenge; no blind test.",
+  "outputs": [
+    "iterations/046/accounts/ACCOUNT_CATEGORY_REPORT.md",
+    "iterations/046/accounts/account_source_overlay.json",
+    "iterations/046/accounts/results/account_category_results.json",
+    "iterations/046/accounts/results/sara_exact_contexts.json"
+  ],
+  "finding": "Positive account-slot function; fixed basket and specified total fail; category versus named account unseparated.",
+  "limitations": "Source-dependent premises and unresolved bridges remain explicit. Computational reproduction is not semantic validation.",
+  "semantic_experiment_admitted": false,
+  "new_semantic_relationship": false,
+  "new_testable_linguistic_prediction": false,
+  "unused_validation": false
+},
+  {
+  "id": "C046-REFERENCE",
+  "iteration": 46,
+  "status": "completed_reviewed",
+  "kind": "retrospective source-led comparative research",
+  "title": "PA-I-TO reference and designation–amount construction",
+  "input": [
+    "C046-S01",
+    "C046-S02",
+    "C046-S04",
+    "C046-S05",
+    "C046-S06",
+    "C046-S07",
+    "C046-S08",
+    "C046-S24"
+  ],
+  "method": "Original source controls, explicit rival predictions where constrained, declared computational checks and separate challenge; no blind test.",
+  "outputs": [
+    "iterations/046/semantics/SEMANTIC_ANCHOR_REPORT.md",
+    "iterations/046/semantics/PAITO_FINAL_CHALLENGE.md",
+    "iterations/046/semantics/CRITICAL_OVERLAY.json",
+    "iterations/046/semantics/SEMANTIC_ANCHOR_RESULTS.json",
+    "iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md"
+  ],
+  "finding": "Phaistos is a motivated working priority, not independently typed A geography; accepted amount pairs6 and3+D retained.",
+  "limitations": "Source-dependent premises and unresolved bridges remain explicit. Computational reproduction is not semantic validation.",
+  "semantic_experiment_admitted": false,
+  "new_semantic_relationship": false,
+  "new_testable_linguistic_prediction": false,
+  "unused_validation": false
+},
+  {
+  "id": "C046-ROOTSIGN",
+  "iteration": 46,
+  "status": "completed_reviewed",
+  "kind": "retrospective source-led comparative research",
+  "title": "A646 and B*157 plant-root hypothesis",
+  "input": [
+    "C046-S01",
+    "C046-S11",
+    "C046-S12",
+    "C046-S13",
+    "C046-S14",
+    "C046-S15"
+  ],
+  "method": "Original source controls, explicit rival predictions where constrained, declared computational checks and separate challenge; no blind test.",
+  "outputs": [
+    "iterations/046/rootsign/ROOT_MODEL_CHARTER.md",
+    "iterations/046/rootsign/ROOT_SIGN_REPORT.md",
+    "iterations/046/rootsign/A646_AUDIT_RESULTS.json",
+    "iterations/046/semantics/ROOT_SIGN_REVIEW.md"
+  ],
+  "finding": "Quantified A entry and plausible graphic/contextual link; root/acrophonic PI remain conditional; edition and site qualifications exposed.",
+  "limitations": "Source-dependent premises and unresolved bridges remain explicit. Computational reproduction is not semantic validation.",
+  "semantic_experiment_admitted": false,
+  "new_semantic_relationship": false,
+  "new_testable_linguistic_prediction": false,
+  "unused_validation": false
+},
+  {
+  "id": "C046-ARCHAEOLOGY",
+  "iteration": 46,
+  "status": "completed_reviewed",
+  "kind": "retrospective source-led comparative research",
+  "title": "A321 sistrum prototype and A74 textile-operation comparison",
+  "input": [
+    "C046-S01",
+    "C046-S02",
+    "C046-S03",
+    "C046-S16",
+    "C046-S17",
+    "C046-S18",
+    "C046-S19",
+    "C046-S20",
+    "C046-S21",
+    "C046-S22",
+    "C046-S23"
+  ],
+  "method": "Original source controls, explicit rival predictions where constrained, declared computational checks and separate challenge; no blind test.",
+  "outputs": [
+    "iterations/046/anchors/REPORT.md",
+    "iterations/046/anchors/READING_OVERLAYS.json",
+    "iterations/046/anchors/OBJECT_LEDGER.json",
+    "iterations/046/anchors/MODEL_COMPARISON.json",
+    "iterations/046/anchors/AUDIT_OUTPUT.json"
+  ],
+  "finding": "Graded A321 pictorial and functional inferences; no sound or lexeme; A74 toothed-tool candidate does not isolate operation.",
+  "limitations": "Source-dependent premises and unresolved bridges remain explicit. Computational reproduction is not semantic validation.",
+  "semantic_experiment_admitted": false,
+  "new_semantic_relationship": false,
+  "new_testable_linguistic_prediction": false,
+  "unused_validation": false
+},
+  {
+    "id": "C047-DISCOVERY",
+    "iteration": 47,
+    "status": "completed_reviewed",
+    "kind": "exploratory source-qualified analysis or independent review",
+    "title": "Broad omission discovery and bounded transformation audit",
+    "input": [
+      "C047-S02",
+      "C047-S06",
+      "C047-S09",
+      "C047-S11",
+      "C047-S12",
+      "C047-S13"
+    ],
+    "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+    "outputs": [
+      "iterations/047/analysis/PIPELINE_AND_CONSTRAINT_REPORT.md",
+      "iterations/047/analysis/REPRODUCTION_CHECK.json",
+      "iterations/047/analysis/overlays/omission_pipeline_corrections.json",
+      "iterations/047/analysis/c046_dependency_check/reproduction_comparison.json"
+    ],
+    "finding": "All 1,721 records retained; numerical coverage rises from 394 to 395. Blanks are not imputed as 0 or 1. Specific source and linking fixes made; C046 scientific results unchanged.",
+    "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C047-TABLETS",
+    "iteration": 47,
+    "status": "completed_reviewed",
+    "kind": "exploratory source-qualified analysis or independent review",
+    "title": "Source-qualified numeral and whole-group opportunities",
+    "input": [
+      "C047-S11",
+      "C047-S12",
+      "C047-S13",
+      "C047-S18"
+    ],
+    "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+    "outputs": [
+      "iterations/047/source/SOURCE_INSPECTION.md",
+      "iterations/047/source/omission_source_ledger.json",
+      "iterations/047/source/source_constraint_results.json"
+    ],
+    "finding": "The 66 rows across 14 objects retain written controls and exclusions for damage, erasure and document function. Results include the HT 118 conditional residual, PH 31 segmentation alternatives and the ZA 15 separator route.",
+    "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C047-AGGREGATE",
+    "iteration": 47,
+    "status": "completed_reviewed",
+    "kind": "exploratory source-qualified analysis or independent review",
+    "title": "HT 89 total and units-only aggregate-membership test",
+    "input": [
+      "C047-S11",
+      "C047-S13"
+    ],
+    "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+    "outputs": [
+      "iterations/047/analysis/constraint_inputs.json",
+      "iterations/047/analysis/constraints/HT89_all32_subsets.json",
+      "iterations/047/analysis/constraints/exact_constraint_results.json"
+    ],
+    "finding": "An exact total of 87 requires all five entries; totals ending in 7 require at least one unclassified entry. No obligatory classifier slot or administrative status is proved.",
+    "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C047-ROUNDELS",
+    "iteration": 47,
+    "status": "completed_reviewed",
+    "kind": "exploratory source-qualified analysis or independent review",
+    "title": "Physical count, optional qualifier and correction-model campaign",
+    "input": [
+      "C047-S04",
+      "C047-S05",
+      "C047-S06",
+      "C047-S07",
+      "C047-S08",
+      "C047-S09",
+      "C047-S10",
+      "C047-S14",
+      "C047-S15",
+      "C047-S17"
+    ],
+    "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+    "outputs": [
+      "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+      "iterations/047/roundels/roundel_opportunities.json",
+      "iterations/047/roundels/roundel_model_results.json",
+      "iterations/047/analysis/roundel_initial/roundel_A_initial_results.json"
+    ],
+    "finding": "The 24 rows cover 22 objects. Replacement and addition reverse the inferred ordering. Material correction does not select an economic change; GO 3 narrows the A-initial claim.",
+    "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C047-COMPARATOR",
+    "iteration": 47,
+    "status": "completed_reviewed",
+    "kind": "exploratory source-qualified analysis or independent review",
+    "title": "Linear B omission mechanisms and retrospective semantic ablation",
+    "input": [
+      "C047-S01",
+      "C047-S03",
+      "C047-S16",
+      "C047-S19",
+      "C047-S20"
+    ],
+    "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+    "outputs": [
+      "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+      "iterations/047/comparanda/comparator_inputs.json",
+      "iterations/047/comparanda/results/comparator_results.json"
+    ],
+    "finding": "Published Ma 123 values reconstructed under explicit premises; 6,221,952 assignments remain when exhaustiveness of outstanding amounts is relaxed. Multiple semantic models survive without translations.",
+    "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C047-CHALLENGE",
+    "iteration": 47,
+    "status": "completed_reviewed",
+    "kind": "exploratory source-qualified analysis or independent review",
+    "title": "Fresh independent rival reconstruction and final adjudication",
+    "input": [
+      "C047-S03",
+      "C047-S05",
+      "C047-S06",
+      "C047-S08",
+      "C047-S09",
+      "C047-S10",
+      "C047-S11",
+      "C047-S14"
+    ],
+    "method": "Frozen inputs; explicit rival assumptions; source inspection and exact arithmetic where warranted. No prospective blind validation or corpus-wide omission rate.",
+    "outputs": [
+      "iterations/047/comparanda/INDEPENDENT_CHALLENGE.md",
+      "iterations/047/comparanda/FINAL_REPORT_REVIEW.md",
+      "iterations/047/comparanda/results/independent_challenge_constraints.json",
+      "iterations/047/source/SOURCE_FINAL_REVIEW.md",
+      "iterations/047/ADJUDICATION.md"
+    ],
+    "finding": "The HT 89 at-least-one/both branches, HT 118 whole-group distinction, optional-rim expectedness qualification and GO 3 absent designation are preserved. The older one-stamp reading of PH 41 is corrected.",
+    "limitations": "Source judgments, preservation, expected-slot and scope assumptions remain explicit. Numerical or computational success does not identify ancient meaning.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "new_testable_linguistic_prediction": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-HT89",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "HT89",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S01",
+      "C048-S02",
+      "C048-S03"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/analysis/results.json"
+    ],
+    "finding": "MA-I-MI 24 and TA-RA 5 must both contribute under the six-tens reading, bounded addition, a common unit and a single discrepancy of at most one unit.",
+    "limitations": "The six-stroke floor rests on the facsimile and normalized copy. Allowing a lower reading, additional quantities or a different operation can change membership.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-ZAKROS",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "ZAKROS",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S04",
+      "C048-S05"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/analysis/results.json"
+    ],
+    "finding": "An unchanged unwritten E-*82 amount of 50 cannot enter an exact combined total of 95 with any subset of the nine visible ZA 15 amounts under the tested additive models.",
+    "limitations": "An altered amount, split rows or other lost quantities change the test. No independent evidence makes the 50 due in the second account.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-ZA15BINS",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "ZA15BINS",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S04",
+      "C048-S05"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/analysis/results.json"
+    ],
+    "finding": "Twelve exhaustive whole-row partitions give 78 and 17 on the integer branch, and only one preserves adjacency. That partition places KA-DI in the modified wine group.",
+    "limitations": "Allowing a genuine positive fraction, rounding or split rows changes the constraints. Group membership and account function remain distinct questions.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-MEZA",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "MEZA",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S01",
+      "C048-S06"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/analysis/results.json",
+      "iterations/048/analysis/overlays.json"
+    ],
+    "finding": "The other surviving occurrence of ME-ZA permits twelve positions in the published circular sequence when the remaining ranks are fixed.",
+    "limitations": "The available external ordering supplies only a partial prediction. The physical correction on HT 85b also involves other signs.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-ROUNDELS",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "ROUNDELS",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S01",
+      "C048-S07",
+      "C048-S08",
+      "C048-S09"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/notes/ROUND_TESTS.md",
+      "iterations/048/analysis/results.json"
+    ],
+    "finding": "The HT 93a entry of 20 cannot equal just the two compared roundels, even with additional whole units, under the two tested proper-fraction conventions. Stamp orientation cannot account for all modifier placements.",
+    "limitations": "No independently established same-event or metrological link; these are tests of restricted models.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-KI",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "KI",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S01",
+      "C048-S02",
+      "C048-S10"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/analysis/results.json"
+    ],
+    "finding": "The damaged HT 100 quantity allows distinct balances if KI counts, lies outside scope, or is deducted. The comparison does not identify the missing KI group on HT 118.",
+    "limitations": "Cases 4, 6 and 8 use the principal readings and an exhaustive upper block. A 3-D observation of the edge is not a completed numeral reading.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-LIVESTOCK",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "LIVESTOCK",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S04",
+      "C048-S11",
+      "C048-S12"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/notes/PH31_KH6.md",
+      "iterations/048/analysis/results.json"
+    ],
+    "finding": "The KH 6 comparison fails to distinguish punctuation from numerals at the two disputed strokes. The four stroke assignments can all be balanced by different lost contributions.",
+    "limitations": "This assumes the final 8 is a total and the restored unit is one. It does not establish an expected missing amount on PH(?) 31b.4.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-KI3D",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "KI3D",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S01",
+      "C048-S02",
+      "C048-S10"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/notes/ki/METHOD.md"
+    ],
+    "finding": "On the standard whole-unit, uninterrupted-numeral reading of HT 118, the chipped KI summary is bounded by 15–19. A fourth KI contribution, if defined under a common exhaustive scope, is 0–4.",
+    "limitations": "The lower bound and tens field depend on the inspected geometry; the range privileges no individual completion. Independent account scope, exact ending and a fourth slot remain unresolved.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
+  },
+  {
+    "id": "C048-ERASURE",
+    "iteration": 48,
+    "status": "completed_reviewed",
+    "title": "ERASURE",
+    "kind": "Source comparison and conditional analysis",
+    "input": [
+      "C048-S01",
+      "C048-S06"
+    ],
+    "outputs": [
+      "iterations/048/REPORT.md",
+      "iterations/048/analysis/overlays.json"
+    ],
+    "finding": "The source-qualified final values for the two U-*325-ZA entries on HT 10a are 4 and 10. The frozen index carries 4 and 14.",
+    "limitations": "The published earlier 14 and later 10 describe stages, not three simultaneous quantities. Match to a real-world transfer remains unavailable.",
+    "semantic_experiment_admitted": false,
+    "new_semantic_relationship": false,
+    "unused_validation": false
   }
 ]

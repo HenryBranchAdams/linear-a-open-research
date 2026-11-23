@@ -1,0 +1,130 @@
+[
+  {
+    "source_id": "GORILA_I",
+    "authors": [
+      "Louis Godart",
+      "Jean-Pierre Olivier"
+    ],
+    "title": "Recueil des inscriptions en linéaire A. Volume 1: Tablettes éditées avant 1970",
+    "edition": "Études crétoises XXI, 1; École française d’Athènes; Librairie orientaliste Paul Geuthner",
+    "year": 1976,
+    "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+    "local_file": "sources/GORILA-Vol1.pdf",
+    "relevant_printed_pages": [
+      "92–93",
+      "96–97",
+      "134–135",
+      "140–141",
+      "168–169",
+      "200–201",
+      "292–293",
+      "318–319"
+    ],
+    "objects_inspected": [
+      "HT49a",
+      "HT50",
+      "HT86a/b",
+      "HT89",
+      "HT102",
+      "HT118",
+      "PH6",
+      "PH(?)31a/b"
+    ],
+    "access": "Full PDF locally retained; frozen source bytes copied from recovered project source capture.",
+    "inspection_status": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. No artifact autopsy and no claim that all pages were inspected.",
+    "title_page_local_image": "GORILA1_bibliography_5.png",
+    "dependence": "Published photographs, drawings and transcriptions are representations of the same objects, not independent events.",
+    "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+    "bytes": 43784992,
+    "accessed_in_phase": "2026-11-12/13 UTC"
+  },
+  {
+    "source_id": "GORILA_III",
+    "authors": [
+      "Louis Godart",
+      "Jean-Pierre Olivier"
+    ],
+    "title": "Recueil des inscriptions en linéaire A. Volume 3: Tablettes, nodules et rondelles édités en 1975 et 1976",
+    "edition": "Études crétoises XXI, 3; École française d’Athènes; Librairie orientaliste Paul Geuthner",
+    "year": 1976,
+    "url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+    "local_file": "sources/GORILA-Vol3.pdf",
+    "relevant_printed_pages": [
+      "24–25",
+      "28–29",
+      "36–37",
+      "38–39",
+      "146",
+      "182–185"
+    ],
+    "objects_inspected": [
+      "KH5",
+      "KH7a",
+      "KH10",
+      "KH11",
+      "KH Wc2113 face",
+      "ZA15a/b"
+    ],
+    "access": "Full PDF locally retained; frozen source bytes copied from recovered Campaign 046 source capture.",
+    "inspection_status": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. KH Wc2113 inspection covers its face, not a rim montage. No artifact autopsy and no claim that all pages were inspected.",
+    "title_page_local_image": "GORILA3_bibliography_6.png",
+    "dependence": "Published photographs, drawings and transcriptions are representations of the same objects, not independent events.",
+    "sha256": "b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae",
+    "bytes": 27125845,
+    "accessed_in_phase": "2026-11-12/13 UTC"
+  },
+  {
+    "source_id": "YOUNGER_HT_20240109",
+    "authors": [
+      "John G. Younger"
+    ],
+    "title": "Linear A: Texts from Hagia Triada",
+    "edition": "Archived web edition; page update 4 July 2023; Wayback capture 9 January 2024",
+    "url": "https://web.archive.org/web/20240109172638/http://people.ku.edu/~jyounger/LinearA/HTtexts.html",
+    "local_file": "younger_ht.html",
+    "relevant_printed_pages": null,
+    "locators": [
+      "HT49",
+      "HT50",
+      "HT86",
+      "HT89",
+      "HT102",
+      "HT118",
+      "all nearest-table five-cell rows for editorial screen"
+    ],
+    "access": "Full archived HTML locally retained.",
+    "inspection_status": "Automated screen of 181 HTML tables and 1563 five-cell editorial rows; relevant candidate entries and commentary read. Does not constitute comprehensive original-source inspection.",
+    "dependence": "Secondary transcriptions, alternative reconstructions and repeated tables can describe the same ancient writing. Original editions override missing fields.",
+    "sha256": "934a10a25a1aa84db650bd20d41946f540e7c7888481416ac0266c0246d1bcba",
+    "bytes": 480855,
+    "accessed_in_phase": "2026-11-12/13 UTC"
+  },
+  {
+    "source_id": "YOUNGER_MISC_20240109",
+    "authors": [
+      "John G. Younger"
+    ],
+    "title": "Linear A: Other Texts",
+    "edition": "Archived web edition; page update 1 August 2023; Wayback capture 9 January 2024",
+    "url": "https://web.archive.org/web/20240109172456/http://people.ku.edu/~jyounger/LinearA/misctexts.html",
+    "local_file": "younger_misc.html",
+    "relevant_printed_pages": null,
+    "locators": [
+      "KH5",
+      "KH7",
+      "KH10",
+      "KH11",
+      "KH Wc2113",
+      "PH6",
+      "PH(?)31",
+      "ZA15",
+      "all nearest-table five-cell rows for editorial screen"
+    ],
+    "access": "Full archived HTML locally retained.",
+    "inspection_status": "Automated screen of 319 HTML tables and 1392 five-cell editorial rows; relevant candidate entries and commentary read. Does not constitute comprehensive original-source inspection.",
+    "dependence": "Secondary transcriptions, alternative reconstructions and repeated tables can describe the same ancient writing. PH(?)31 modifier proposal is Younger’s, following Fontán-Tejeiro’s 2010 corrections.",
+    "sha256": "6e81b4be7d7c23bc0b41f51f2d20c6a76eb26a1a608d25be66f6603e1e877cf5",
+    "bytes": 501356,
+    "accessed_in_phase": "2026-11-12/13 UTC"
+  }
+]

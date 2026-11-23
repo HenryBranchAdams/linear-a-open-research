@@ -1,0 +1,242 @@
+[
+  {
+    "access": "Inherited frozen acquisition 2026-09-07; 802 faces / 1401 chunks; fresh offline analysis, not full critical edition",
+    "id": "SIGLA_20260907",
+    "license": "CC BY-NC-SA 4.0",
+    "local": "corpus/sigla_sequences_2026-09-07.json",
+    "title": "Salgarella and Castellan, SigLA captured sequence inventory",
+    "url": "https://sigla.phis.me/"
+  },
+  {
+    "access": "Edition image visually inspected in iteration10; p134 photograph also checked by source researcher",
+    "id": "GORILA_I_135",
+    "title": "Godart and Olivier, GORILA I, HT86 p135",
+    "url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=171&max_image_size=1"
+  },
+  {
+    "access": "Edition image visually inspected in iteration10; p154 photograph also checked by source researcher",
+    "id": "GORILA_I_155",
+    "title": "Godart and Olivier, GORILA I, HT95 p155",
+    "url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=191&max_image_size=1"
+  },
+  {
+    "access": "All3 pages visually inspected; prior-art pointer and explicit rival, not authority for translation",
+    "id": "BEST_1984_85",
+    "title": "Best, Ku-ni-su: Emmer Wheat or Personal Name?, Talanta16–17, pp77–79",
+    "url": "https://www.talanta.nl/wp-content/uploads/2014/10/Best-77-79.pdf"
+  },
+  {
+    "access": "Author manuscript p11, possible Q pair",
+    "id": "STEELE_MEISSNER_2017",
+    "title": "Steele and Meißner, From Linear B to Linear A: The problem of backward projection of sound values",
+    "url": "https://www.repository.cam.ac.uk/bitstreams/635fb0e4-fed6-4dd0-a369-16067170b87f/download"
+  },
+  {
+    "access": "Research article text inspected; original plates not all reopened",
+    "id": "DAVIS_VALERIO_2020",
+    "title": "Davis and Valério, Names and designations of people in Linear A",
+    "url": "https://www.academia.edu/44643375/2020_Names_and_designations_of_people_in_Linear_A_A_contextual_study_of_tablets_HT_85_and_117"
+  },
+  {
+    "access": "Searchable article full text pp9–10; no new seal-image comparison",
+    "id": "WEINGARTEN_1987",
+    "title": "Weingarten, Seal-use at LM IB Ayia Triada, part I",
+    "url": "https://www.academia.edu/28061569/SEAL_USE_AT_LM_IB_AYIA_TRIADA_A_MINOAN_ELITE_IN_ACTION_Part_I_ADMINISTRATIVE_CONSIDERATIONS"
+  },
+  {
+    "access": "Primary publication context checked, inherited reading uncertainty retained",
+    "id": "DEL_FREO_2020",
+    "title": "Del Freo, Wool Working at Hagia Triada: HT24 and 45 Noduli",
+    "url": "https://iris.cnr.it/retrieve/435c5e13-7821-4b55-aec2-2c07865e1652/prod_421681-doc_175687.pdf"
+  },
+  {
+    "access": "Original recovered; SHA256 matches published checksum; source and results read, not all original analyses rerun",
+    "id": "ROUND9",
+    "local": "archive/linear_a_round9.zip",
+    "title": "Project iteration9 original bundle",
+    "url": null
+  },
+  {
+    "access": "Recovered unchanged; selected reports/ledgers inspected by history audit",
+    "id": "HANDOFF9",
+    "local": "archive/linear_a_codex_round9_handoff.zip",
+    "title": "Project round9 handoff incl. rounds3–8 and earlier rechecks",
+    "url": null
+  },
+  {
+    "access": "Primary photograph/drawing/normalized table visually checked by source researcher; TE-KI and TE-TU are separate entries",
+    "id": "GORILA_I_27",
+    "title": "Godart and Olivier, GORILA I, HT13 pp26–27",
+    "url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=63&max_image_size=1"
+  },
+  {
+    "access": "Inherited immutable subset, not independent edition",
+    "id": "I21_FROZEN",
+    "local": "data/discovery_snapshot.json",
+    "title": "Iteration21 frozen discovery corpus",
+    "url": "https://github.com/mwenge/lineara.xyz"
+  },
+  {
+    "access": "Normalized editions/apparatus for12 records; selected photos/facsimiles; see exact ledger",
+    "id": "I22_23_PRIMARY",
+    "local": "iterations/022/source_ledger.json",
+    "title": "GORILA KI-RO and HT30 source audit"
+  },
+  {
+    "access": "Primary research and selected GORILA edition pages; individual LB comparisons graded",
+    "id": "I24_25_ENTITY",
+    "local": "iterations/024/REPORT.md",
+    "title": "Entity and cohort source audit"
+  },
+  {
+    "access": "Selected GORILA scans inspected; source_reading_overrides.json records PH31 damage",
+    "id": "I26_27_TI",
+    "local": "sources/ti/",
+    "title": "TI primary-source and override audit"
+  },
+  {
+    "access": "Published photograph, facsimile and normalized edition visually inspected",
+    "id": "I28_HT89",
+    "local": "sources/HT89_GORILA_I_scan177.jpg",
+    "title": "GORILA I HT89 pp140–141",
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=177&site_id=1"
+  },
+  {
+    "access": "Per-source text/image access and failed fetches recorded",
+    "id": "I29_RITUAL",
+    "local": "iterations/029/SOURCES.md",
+    "title": "Ritual completeness and restoration sources"
+  },
+  {
+    "access": "Five primary pages downloaded/visually inspected; exact hashes retained",
+    "id": "I31_BASKETS",
+    "local": "iterations/031/sources/provenance.json",
+    "title": "GORILA HT114/121 plus corrigenda"
+  },
+  {
+    "id": "R32-S1",
+    "author": "Philippa M. Steele",
+    "year": 2024,
+    "title": "Exploring Writing Systems and Practices in the Bronze Age Aegean",
+    "url": "https://crewsproject.wordpress.com/wp-content/uploads/2023/10/steele-2023.pdf",
+    "pages": "62–63, figure 2.8, notes 91–95",
+    "pdf_page_indices": [
+      84,
+      85
+    ],
+    "access": "PDF text and rendered pages visually inspected through web, 2026-10-15; no local PDF bytes retained",
+    "bibliographic_note": "The file name says 2023; the title/copyright page states publication in 2024.",
+    "used_for": [
+      "SYZa2 source comparison and physical arrangement",
+      "KOZa1 printed transcription",
+      "published limits on lexical substitution"
+    ],
+    "independent_object_count": 0,
+    "independence_note": "An author-drawn figure and scholarly transcription, not a new ancient witness or an object autopsy.",
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  },
+  {
+    "id": "R32-S2",
+    "author": "Rose Thomas",
+    "year": 2020,
+    "title": "Some reflections on morphology in the language of the Linear A libation formula",
+    "url": "https://www.finnishsyntax.co.uk/wp-content/uploads/sites/3/2022/01/Reflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf",
+    "pages": "4, 7–8; especially notes 7 and 12",
+    "pdf_page_indices": [
+      3,
+      6,
+      7
+    ],
+    "access": "PDF text and rendered pages visually inspected through web, 2026-10-15; no local PDF bytes retained",
+    "used_for": [
+      "OLIV/RE alternative explicitly attributed",
+      "SYZa4 underdotted ZA",
+      "conditional status of proposed subject/object analysis"
+    ],
+    "independent_object_count": 0,
+    "independence_note": "Scholarly analysis of the same objects; her proposed VSO roles are hypotheses, not external role labels.",
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  },
+  {
+    "id": "R32-S3",
+    "author": "Jean-Pierre Olivier",
+    "year": 2013,
+    "title": "The development of Cypriot syllabaries, from Enkomi to Kafizin, in Syllabic Writing on Cyprus and its Context",
+    "url": "https://assets.cambridge.org/97811070/26711/excerpt/9781107026711_excerpt.pdf",
+    "pages": "8–9, figure 1.1",
+    "pdf_page_indices": [
+      7,
+      8
+    ],
+    "access": "Text and figure 1.1 visually re-inspected through web, 2026-10-15; same evidence used in iteration29",
+    "used_for": [
+      "SYZa4 explicitly complete",
+      "drawing and three-group sequence"
+    ],
+    "independent_object_count": 0,
+    "independence_note": "Reproduction after Muhly and Olivier 2008; no additional ancient attestation.",
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  },
+  {
+    "id": "R32-S4",
+    "author": "Louis Godart and Jean-Pierre Olivier",
+    "year": 1985,
+    "title": "GORILA V, SYZa2, pp.64–65",
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=117&site_id=1&max_image_size=1",
+    "access": "Catalogue page HTML retrieved by Firecrawl; actual page image was not retrievable through web or runtime. NOT visually audited.",
+    "image_url": "https://cefael.efa.gr/apps/library/services/images/?ce=m4t1698r8ihmh44932g3c1e6bhmqm2ul&f=EtCret_21-5_1985_117.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+    "used_for": [
+      "Unresolved original-edition acquisition task only"
+    ],
+    "independent_object_count": 0,
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  },
+  {
+    "id": "R32-S5",
+    "author": "Polymnia Muhly and Jean-Pierre Olivier",
+    "year": 2008,
+    "title": "Linear A inscriptions from the Syme Sanctuary, Crete, Archaiologike Ephemeris 147, pp.197–223",
+    "url": "https://www.archetai.gr/images/pdfs/efimeris/Publ_A.E._2008.pdf",
+    "pages": "SYZa2 pp.203–205 and SYZa4 pp.207–208 as cited in later scholarship",
+    "access": "NOT read. Web/runtime retrieval failed; Firecrawl reported journal file exceeds its 50 MiB limit.",
+    "used_for": [
+      "Open primary-apparatus access gate, not current proof"
+    ],
+    "independent_object_count": 0,
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  },
+  {
+    "id": "R32-S6",
+    "author": "Linear A project",
+    "year": 2026,
+    "title": "Frozen discovery index inherited from iteration21 and campaign22–31",
+    "local": "data/discovery_snapshot.json",
+    "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "access": "Exact retained bytes read locally; 1721 indexed records, not a new corpus edition.",
+    "upstream_url": "https://lineara.xyz/",
+    "independence_note": "Discovery index only; original digitization source and editions are not independent archaeological witnesses.",
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  },
+  {
+    "id": "R32-S7",
+    "author": "Linear A project",
+    "year": 2026,
+    "title": "Iteration29 PKZa27 restoration control",
+    "local": [
+      "history/iteration29_REPORT.md",
+      "history/iteration29_results.json"
+    ],
+    "access": "Inherited report and result re-read; original 2017 PKZa27 publication not freshly audited in32.",
+    "used_for": [
+      "Exclude reconstructed full U-NA-KA-NA-SI from unqualified replication counts"
+    ],
+    "checkpoint_archive": "iterations/032/Linear_A_Iteration_32.zip",
+    "path_scope": "Local paths relative to this checkpoint archive"
+  }
+]

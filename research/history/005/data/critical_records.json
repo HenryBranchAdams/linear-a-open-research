@@ -1,0 +1,534 @@
+[
+  {
+    "id": "wc9",
+    "document": "HTWc3009",
+    "line": "a",
+    "signs": [
+      "*333",
+      "DI",
+      "SU",
+      "KA"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "4",
+    "quantity_uncertain": false,
+    "source": "HTWc3009",
+    "quantity_kind": "seal_impressions",
+    "seal": "CMS II.6 142",
+    "scribe": "109?",
+    "reverse_catalogue": "*188"
+  },
+  {
+    "id": "wc10",
+    "document": "HTWc3010",
+    "line": "a",
+    "signs": [
+      "*333",
+      "DI",
+      "NA",
+      "SU",
+      "KA"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "4",
+    "quantity_uncertain": false,
+    "source": "HTWc3010",
+    "quantity_kind": "seal_impressions",
+    "seal": "CMS II.6 142",
+    "scribe": "109?",
+    "reverse_catalogue": null
+  },
+  {
+    "id": "pk20",
+    "document": "PKZa20",
+    "line": "preserved fragment",
+    "signs": [
+      "U",
+      "NA",
+      "KA"
+    ],
+    "left_open": true,
+    "right_open": true,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": null,
+    "quantity_uncertain": false,
+    "source": "PKZa20",
+    "display": "] U-NA-KA-["
+  },
+  {
+    "id": "tl1",
+    "document": "TLZa1",
+    "line": "b",
+    "signs": [
+      "U",
+      "NA",
+      "KA",
+      "NA"
+    ],
+    "left_open": false,
+    "right_open": true,
+    "uncertain_positions": [
+      3
+    ],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": null,
+    "quantity_uncertain": false,
+    "source": "TLZa1",
+    "display": "U-NA-KA-NA?-[SI",
+    "editorial_continuation": "SI; restored after the break, not an observed terminal sign"
+  },
+  {
+    "id": "ht26",
+    "document": "HT26",
+    "line": "a.2",
+    "signs": [
+      "TA",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "21",
+    "quantity_uncertain": false,
+    "source": "HT26",
+    "quantity_kind": "entry_quantity",
+    "scribe": "3"
+  },
+  {
+    "id": "ht97",
+    "document": "HT97",
+    "line": "a.5",
+    "signs": [
+      "TA",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "2",
+    "quantity_uncertain": false,
+    "source": "HT97",
+    "quantity_kind": "entry_quantity",
+    "scribe": "7"
+  },
+  {
+    "id": "ht7",
+    "document": "HT7",
+    "line": "a.4",
+    "signs": [
+      "TA",
+      "NA",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "HT7",
+    "quantity_kind": "entry_quantity",
+    "scribe": "11"
+  },
+  {
+    "id": "ht10",
+    "document": "HT10",
+    "line": "b.4",
+    "signs": [
+      "TA",
+      "NA",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "9+E",
+    "quantity_uncertain": false,
+    "source": "HT10",
+    "quantity_kind": "entry_quantity",
+    "note": "E retained symbolically; no conversion to litres or persons."
+  },
+  {
+    "id": "ht98",
+    "document": "HT98",
+    "line": "a.2",
+    "signs": [
+      "TA",
+      "NA",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "J+E",
+    "quantity_uncertain": false,
+    "source": "HT98",
+    "quantity_kind": "entry_quantity",
+    "note": "Fraction signs retained symbolically."
+  },
+  {
+    "id": "za10_tanate",
+    "document": "ZA10",
+    "line": "a.1",
+    "signs": [
+      "TA",
+      "NA",
+      "TE"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "2",
+    "quantity_uncertain": false,
+    "source": "ZA10",
+    "quantity_kind": "entry_quantity",
+    "scribe": "ZA 4",
+    "record_class": "label then quantity"
+  },
+  {
+    "id": "za10_akumina",
+    "document": "ZA10",
+    "line": "a.1–2",
+    "signs": [
+      "A",
+      "KU",
+      "MI",
+      "NA"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "ZA10",
+    "quantity_kind": "entry_quantity",
+    "scribe": "ZA 4",
+    "record_class": "label then quantity"
+  },
+  {
+    "id": "za10_atanate",
+    "document": "ZA10",
+    "line": "a.2",
+    "signs": [
+      "A",
+      "TA",
+      "NA",
+      "TE"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "ZA10",
+    "quantity_kind": "entry_quantity",
+    "scribe": "ZA 4",
+    "record_class": "label then quantity"
+  },
+  {
+    "id": "za10_amidau",
+    "document": "ZA10",
+    "line": "a.3",
+    "signs": [
+      "A",
+      "MI",
+      "DA",
+      "U"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "ZA10",
+    "quantity_kind": "entry_quantity",
+    "scribe": "ZA 4",
+    "record_class": "label then quantity"
+  },
+  {
+    "id": "za10_adukumina",
+    "document": "ZA10",
+    "line": "a.3–4",
+    "signs": [
+      "A",
+      "DU",
+      "KU",
+      "MI",
+      "NA"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "ZA10",
+    "quantity_kind": "entry_quantity",
+    "scribe": "ZA 4",
+    "record_class": "label then quantity"
+  },
+  {
+    "id": "za10_daipita",
+    "document": "ZA10",
+    "line": "a.4–5",
+    "signs": [
+      "DA",
+      "I",
+      "PI",
+      "TA"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "ZA10",
+    "quantity_kind": "entry_quantity",
+    "scribe": "ZA 4",
+    "record_class": "label then quantity"
+  },
+  {
+    "id": "ht103_open",
+    "document": "HT103",
+    "line": ".2",
+    "signs": [
+      "DA",
+      "KU",
+      "SE",
+      "NE"
+    ],
+    "left_open": false,
+    "right_open": true,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "6+J",
+    "quantity_uncertain": true,
+    "source": "HT103",
+    "display": "DA-KU-SE-NE[ ]6? J",
+    "scribe": "3"
+  },
+  {
+    "id": "ht103_dakuna",
+    "document": "HT103",
+    "line": ".4",
+    "signs": [
+      "DA",
+      "KU",
+      "NA"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "HT103",
+    "scribe": "3"
+  },
+  {
+    "id": "ht103_closed",
+    "document": "HT103",
+    "line": ".4–5",
+    "signs": [
+      "DA",
+      "KU",
+      "SE",
+      "NE"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "1",
+    "quantity_uncertain": false,
+    "source": "HT103",
+    "scribe": "3"
+  },
+  {
+    "id": "ht104a",
+    "document": "HT104",
+    "line": ".1–2",
+    "signs": [
+      "DA",
+      "KU",
+      "SE",
+      "NE",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [
+      1
+    ],
+    "restored_positions": [],
+    "segmentation_ambiguous": true,
+    "quantity": "45+J",
+    "quantity_uncertain": false,
+    "source": "HT104",
+    "scribe": "5",
+    "alternative": "DA-KU?-SE-NE | TI",
+    "note": "KU is underlined in the source; no independent rereading."
+  },
+  {
+    "id": "ht104b",
+    "document": "HT104",
+    "line": ".2–3",
+    "signs": [
+      "I",
+      "DU",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": true,
+    "quantity": "20+J",
+    "quantity_uncertain": true,
+    "source": "HT104",
+    "scribe": "5",
+    "alternative": "I-DU | TI",
+    "note": "The second J is underlined in the source."
+  },
+  {
+    "id": "ht104c",
+    "document": "HT104",
+    "line": ".3–4",
+    "signs": [
+      "PA",
+      "DA",
+      "SU",
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "restored_positions": [],
+    "segmentation_ambiguous": true,
+    "quantity": "29",
+    "quantity_uncertain": false,
+    "source": "HT104",
+    "scribe": "5",
+    "alternative": "PA?-DA?-SU? | TI?",
+    "note": "All four signs underlined in the source."
+  },
+  {
+    "id": "ht104_total",
+    "document": "HT104",
+    "line": ".5",
+    "signs": [
+      "KU",
+      "RO"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "95",
+    "quantity_uncertain": false,
+    "source": "HT104",
+    "scribe": "5"
+  },
+  {
+    "id": "ht119_ti",
+    "document": "HT119",
+    "line": ".3",
+    "signs": [
+      "TI"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "7",
+    "quantity_uncertain": false,
+    "source": "HT119",
+    "note": "Listed separately in the logogram column; this does not force that use on HT 104."
+  },
+  {
+    "id": "wc14",
+    "document": "HTWc3014",
+    "line": "a–b",
+    "signs": [
+      "KU",
+      "MI",
+      "NA",
+      "QE"
+    ],
+    "left_open": false,
+    "right_open": false,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": "3",
+    "quantity_uncertain": false,
+    "source": "HTWc3014",
+    "quantity_kind": "seal_impressions",
+    "seal": "CMS II.6 77 / AT84",
+    "following_sign": "CAP",
+    "preceding_divider_for_following_sign": true,
+    "note": "Word runs across faces a–b in the consulted transcription. CAP is the conventional goat logogram identification, not a pronunciation. Three impressions are not three securely measured goats without a transaction-unit assumption."
+  },
+  {
+    "id": "ht54",
+    "document": "HT54",
+    "line": "a.2",
+    "signs": [
+      "KU",
+      "MI",
+      "NA",
+      "QE"
+    ],
+    "left_open": true,
+    "right_open": true,
+    "uncertain_positions": [],
+    "restored_positions": [],
+    "segmentation_ambiguous": false,
+    "quantity": null,
+    "quantity_uncertain": false,
+    "source": "HT54",
+    "display": "]KU-MI-NA-QE[",
+    "note": "Occurrence corroborates the sequence only; both word boundaries are missing and quantity is not preserved in this line."
+  }
+]

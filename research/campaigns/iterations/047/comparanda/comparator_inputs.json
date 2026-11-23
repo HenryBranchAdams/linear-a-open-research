@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "analysis_type": "translation_ablation_and_constraint_test",
+  "blinding_status": "not_a_prospective_blind_test; analyst had read the published interpretations before constructing the ablation",
+  "primary_source_for_transcription": {
+    "author": "Jorg Weilhartner",
+    "year": 2022,
+    "title": "Missing Numerals: A Neglected Phenomenon in the Linear B Documents",
+    "pages": "249-250",
+    "url": "https://www.academia.edu/85422677/Missing_Numerals_A_Neglected_Phenomenon_in_the_Linear_B_Documents",
+    "earlier_interpretation_credit": "Ventris and Chadwick, Documents in Mycenaean Greek, 2nd ed., p.293; Killen 1984, pp.178-179 and 182 n.11; Hooker 1980, p.173 (references reported by Weilhartner; not all independently obtained)"
+  },
+  "object": "PY Ma 123",
+  "columns": ["*146", "RI M", "KE M", "*152", "O M", "ME"],
+  "observations": {
+    "line1_written_amounts": [24, 24, 7, 10, 5, 500],
+    "line2_written_amounts": [21, null, null, null, null, null],
+    "line2_amount_states": ["written", "numeral_unwritten_after_present_logogram", "numeral_unwritten_after_present_logogram", "numeral_unwritten_after_present_logogram", "numeral_unwritten_after_present_logogram", "numeral_unwritten_after_present_logogram"],
+    "line2_additional_marker": {"token":"o", "written_amount":2, "associated_column":"*146"},
+    "line3_written_amounts": [1,1,null,null,null,10],
+    "line3_entry_states": ["written", "written", "no_commodity_entry", "no_commodity_entry", "no_commodity_entry", "written"],
+    "line2_label": "a-pu-do-si",
+    "line3_labels": ["o-da-a2", "ka-ke-we", "o-u-di-do-si"]
+  },
+  "assumptions_for_standard_reconstruction": [
+    "The columns refer to the same resource units and accounting scope across the three lines.",
+    "The accounting relation is assessment = delivery + exempted amount + outstanding amount.",
+    "The line3 exemption list is exhaustive within scope; absent commodity entries therefore contribute zero exemptions. These are model zeros, not ancient written zeros.",
+    "The recorded outstanding amounts are exhaustive; only the first commodity retains a debt, 2. Missing debt entries are model zeros, not written values.",
+    "All amounts in this specimen are treated as nonnegative integers in the displayed units."
+  ],
+  "semantic_reveal": {
+    "line2_label":"delivery/payment",
+    "line2_additional_marker":"outstanding debt",
+    "line3_labels":"smiths do not give; exemption or postponement",
+    "caution":"Translation anchors the kind and direction of the relation; it does not independently prove that every absent debt entry is exhaustive."
+  }
+}

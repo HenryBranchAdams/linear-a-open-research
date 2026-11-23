@@ -1,0 +1,28 @@
+{
+  "layout_tested": "iterations/047/comparanda",
+  "working_directory": "outside_comparanda",
+  "runtime": "Python 3 standard library only",
+  "copied_inputs": [
+    "run_comparator_test.py",
+    "run_challenge_constraints.py",
+    "comparator_inputs.json"
+  ],
+  "external_source_files_required_for_calculation": false,
+  "runs": [
+    {
+      "script": "run_comparator_test.py",
+      "exit_code": 0,
+      "result": "comparator_results.json",
+      "matches_saved_result": true,
+      "result_sha256": "ec347ab160e42a615e23ae104fd9aa32be862a03283f4052d592e1befd2782c6"
+    },
+    {
+      "script": "run_challenge_constraints.py",
+      "exit_code": 0,
+      "result": "independent_challenge_constraints.json",
+      "matches_saved_result": true,
+      "result_sha256": "05a45af7defe46735c2ac177a6ab911cd764ae7b3df53f48267068a4740761c3"
+    }
+  ],
+  "conclusion": "Both scripts reproduce saved outputs after relocation; no absolute workspace paths needed."
+}

@@ -23,7 +23,8 @@ http.createServer(async (request, response) => {
       if (!sizes[name]) {response.writeHead(404); response.end(); return;}
       const [width, height, scale] = sizes[name];
       const allowed = ['/', '/research', '/methods', '/contribute', '/questions', '/questions/LA-M001', '/findings/ht34', '/findings/ht31', '/findings/capacity', '/findings/akrotiri', '/findings/cord-function', '/release', '/privacy', '/discussion', '/journal', '/journal/c044', '/journal/c043', '/journal/c042', '/contributions'];
-      const page = allowed.includes(previewUrl.searchParams.get('page')) ? previewUrl.searchParams.get('page') : '/';
+      const requested = previewUrl.searchParams.get('page') || '/';
+      const page = requested.startsWith('/') && !requested.startsWith('//') && !/[<>\"']/.test(requested) ? requested.replaceAll('&','&amp;') : '/';
       const noScript = previewUrl.searchParams.has('nojs');
       response.writeHead(200, {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store'});
       response.end(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${name} layout preview</title><style>body{margin:0;background:#ddd;font:16px/1.5 Arial}p{margin:12px;text-align:center}.frame{width:${width*scale}px;height:${height*scale}px;margin:0 auto}iframe{display:block;border:0;background:white;width:${width}px;height:${height}px;transform:scale(${scale});transform-origin:top left}</style></head><body><p>Local layout review · ${width} × ${height} CSS pixels${noScript?' · JavaScript disabled':''}</p><div class="frame"><iframe title="${name} research preview" src="${page}" ${noScript?'sandbox="allow-same-origin"':''}></iframe></div></body></html>`);

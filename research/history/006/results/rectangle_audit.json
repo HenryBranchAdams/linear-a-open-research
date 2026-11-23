@@ -1,0 +1,112 @@
+[
+  {
+    "core": "SA-RA",
+    "prefixes": [
+      "",
+      "A-SA"
+    ],
+    "suffixes": [
+      "",
+      "ME"
+    ],
+    "forms": [
+      "SA-RA",
+      "SA-RA-ME",
+      "A-SA-SA-RA",
+      "A-SA-SA-RA-ME"
+    ],
+    "unsupported_complete_form_cells_in_audited_sources": [
+      "A-SA-SA-RA",
+      "SA-RA-ME"
+    ],
+    "supported_by_this_audit": false
+  },
+  {
+    "core": "SA-RA",
+    "prefixes": [
+      "",
+      "JA-SA"
+    ],
+    "suffixes": [
+      "",
+      "ME"
+    ],
+    "forms": [
+      "SA-RA",
+      "SA-RA-ME",
+      "JA-SA-SA-RA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "unsupported_complete_form_cells_in_audited_sources": [
+      "JA-SA-SA-RA",
+      "SA-RA-ME"
+    ],
+    "supported_by_this_audit": false
+  },
+  {
+    "core": "SA-RA",
+    "prefixes": [
+      "A-SA",
+      "JA-SA"
+    ],
+    "suffixes": [
+      "",
+      "ME"
+    ],
+    "forms": [
+      "A-SA-SA-RA",
+      "A-SA-SA-RA-ME",
+      "JA-SA-SA-RA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "unsupported_complete_form_cells_in_audited_sources": [
+      "A-SA-SA-RA",
+      "JA-SA-SA-RA"
+    ],
+    "supported_by_this_audit": false
+  },
+  {
+    "core": "SA-SA",
+    "prefixes": [
+      "A",
+      "JA"
+    ],
+    "suffixes": [
+      "RA",
+      "RA-ME"
+    ],
+    "forms": [
+      "A-SA-SA-RA",
+      "A-SA-SA-RA-ME",
+      "JA-SA-SA-RA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "unsupported_complete_form_cells_in_audited_sources": [
+      "A-SA-SA-RA",
+      "JA-SA-SA-RA"
+    ],
+    "supported_by_this_audit": false
+  },
+  {
+    "core": "SA-SA-RA",
+    "prefixes": [
+      "A",
+      "JA"
+    ],
+    "suffixes": [
+      "",
+      "ME"
+    ],
+    "forms": [
+      "A-SA-SA-RA",
+      "A-SA-SA-RA-ME",
+      "JA-SA-SA-RA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "unsupported_complete_form_cells_in_audited_sources": [
+      "A-SA-SA-RA",
+      "JA-SA-SA-RA"
+    ],
+    "supported_by_this_audit": false
+  }
+]

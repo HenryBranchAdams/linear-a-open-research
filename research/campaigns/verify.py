@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Preservation, registry and navigation checks through C044.
+"""Preservation, registry and navigation checks through C048.
 
 Run after integration as `python3 verify.py --root PATH`. Earlier verifiers remain
 pinned inside their exact archives; they are not applied to this later root.
@@ -24,7 +24,26 @@ PREVIOUS_REL = "archive/D2026-10-25/Linear_A_Research_Current_through_042.zip"
 PREVIOUS_SHA = "98e19e34100098485bafbccfd975b86197e08ffef759c266f9d5c2fe449d5c02"
 PREVIOUS_PREFIX = "Linear_A_Research_Current/"
 INHERITED_COUNTS = {"claims": 87, "experiments": 37, "sources": 121}
-NEW_ITERATIONS = {43, 44}
+NEW_ITERATIONS = {43, 44, 45, 46, 47, 48}
+THROUGH044_PIN_REL = "registry/PRESERVATION_THROUGH_044.json"
+THROUGH044_PIN_SHA = "c157b4074e12782da1abd8f20f727ccfabee84867493f58e5ba349cf76b7d00d"
+THROUGH044_COUNTS = {"claims": 89, "experiments": 39, "sources": 129}
+THROUGH044_TREE_PREFIXES = (
+    "iterations/043/", "iterations/044/", "phases/2026-10-25/",
+    "reviews/2026-10-26/",
+)
+THROUGH045_PIN_REL = "registry/PRESERVATION_THROUGH_045.json"
+THROUGH045_PIN_SHA = "a1510bb2b20d52b271bd551e663e9f0c6fb61683015e1b47f66c56d3f23a2960"
+THROUGH045_COUNTS = {"claims": 96, "experiments": 43, "sources": 144}
+THROUGH045_TREE_PREFIXES = ("iterations/045/",)
+THROUGH046_PIN_REL = "registry/PRESERVATION_THROUGH_046.json"
+THROUGH046_PIN_SHA = "c0034b2c98d048b3419a52615e52aeb085814d691115581b942c3acad8cc533d"
+THROUGH046_COUNTS = {"claims": 102, "experiments": 47, "sources": 168}
+THROUGH046_TREE_PREFIXES = ("iterations/046/",)
+THROUGH047_PIN_REL = "registry/PRESERVATION_THROUGH_047.json"
+THROUGH047_PIN_SHA = "67d9f67be7b439683804094c2bb392be4b3c6af1988947c9320a36b754aaf812"
+THROUGH047_COUNTS = {"claims": 110, "experiments": 53, "sources": 188}
+THROUGH047_TREE_PREFIXES = ("iterations/047/",)
 CORPUS_REL = "corpus/discovery_snapshot.json"
 CORPUS_SHA = "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
 C041_REL = "iterations/041/Linear_A_Campaign_041.zip"
@@ -191,7 +210,7 @@ def main(argv=None):
     def configuration_check():
         config = load_json(inside(root, args.expectations))
         require(config.get("schema_version") == "1.0", "expectation schema must be1.0")
-        require(config.get("research_through") == 44, "this verifier is scoped to through044")
+        require(config.get("research_through") == 48, "this verifier is scoped to through048")
         require(not config.get("integration_pending"), "expectation configuration still lists integration_pending items")
         for field in ("documentation_revision", "expected_registry_counts", "control_documents", "required_paths"):
             require(field in config, f"expectation field missing: {field}")
@@ -235,14 +254,14 @@ def main(argv=None):
                 require(len(identifiers) == len(set(identifiers)), f"duplicate {name} identifiers")
                 new_ids = identifiers[old_count:]
                 pattern = config["new_id_patterns"][name]
-                require(all(re.fullmatch(pattern, value) for value in new_ids), f"appended {name} ID outside configured C043–C044 pattern")
+                require(all(re.fullmatch(pattern, value) for value in new_ids), f"appended {name} ID outside configured C043–C048 pattern")
                 pinned_new_ids = config.get("expected_added_ids", {}).get(name)
                 if pinned_new_ids is not None:
                     require(new_ids == pinned_new_ids, f"appended {name} ID sequence differs from expectations")
                 if name in {"claims", "experiments"}:
                     for row in current[old_count:]:
                         require(type(row.get("iteration")) is int and row["iteration"] in NEW_ITERATIONS,
-                                f"new {name} row must declare integer iteration43 or44: {row['id']}")
+                                f"new {name} row must declare integer iteration43 through 48: {row['id']}")
                 records[name], inherited_ids[name], appended_ids[name] = current, identifiers[:old_count], new_ids
             all_ids = [row["id"] for rows in records.values() for row in rows]
             require(len(all_ids) == len(set(all_ids)), "IDs collide across scientific registries")
@@ -283,6 +302,196 @@ def main(argv=None):
 
     guarded("inherited preservation and scientific prefixes", inherited_preservation_check)
 
+    def through044_preservation_check():
+        pin_path = path_exists(THROUGH044_PIN_REL, "pre-C045 preservation pin")
+        if digest(pin_path) != THROUGH044_PIN_SHA:
+            raise ValueError("through044 preservation pin differs from the hard-coded anchor")
+        pin = load_json(pin_path)
+        for name, expected_count in THROUGH044_COUNTS.items():
+            entry = pin["scientific_prefixes"][name]
+            require(entry["count"] == expected_count,
+                    f"unexpected through044 pinned {name} count")
+            original_hashes = entry["object_sha256"]
+            require(len(original_hashes) == expected_count,
+                    f"through044 {name} object-hash list has wrong length")
+            raw = inside(root, f"registry/{name}.json").read_bytes()
+            actual_hashes = [hashlib.sha256(item).hexdigest()
+                             for item in record_bytes(raw, name)[:expected_count]]
+            require(actual_hashes == original_hashes,
+                    f"through044 scientific object bytes changed: {name}")
+            inherited_raw = inside(root, f"iterations/045/inherited_state/registry/{name}.json").read_bytes()
+            inherited_hashes = [hashlib.sha256(item).hexdigest()
+                               for item in record_bytes(inherited_raw, name)]
+            require(inherited_hashes == original_hashes,
+                    f"pre-C045 registry capture differs from pinned {name} objects")
+        frozen = pin["frozen_files"]
+        for relative, expected_hash in frozen.items():
+            path = path_exists(relative, "through044 frozen evidence")
+            if path.is_file():
+                require(digest(path) == expected_hash,
+                        f"through044 frozen evidence bytes changed: {relative}")
+        actual_paths = {
+            p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()
+            and p.relative_to(root).as_posix().startswith(THROUGH044_TREE_PREFIXES)
+            and "__pycache__" not in p.parts and p.suffix not in {".pyc", ".pyo"}
+        }
+        require(actual_paths == set(frozen),
+                "files added to or removed from frozen C043/C044/phase/review trees")
+        checks["through044_preservation"] = {
+            "pin_path": THROUGH044_PIN_REL,
+            "pin_sha256": THROUGH044_PIN_SHA,
+            "scientific_prefix_counts_unchanged": THROUGH044_COUNTS,
+            "frozen_evidence_files_checked": len(frozen),
+        }
+
+    guarded("through044 preservation", through044_preservation_check)
+
+    def through045_preservation_check():
+        pin_path = path_exists(THROUGH045_PIN_REL, "pre-C046 preservation pin")
+        if digest(pin_path) != THROUGH045_PIN_SHA:
+            raise ValueError("through045 preservation pin differs from the hard-coded anchor")
+        pin = load_json(pin_path)
+        for name, expected_count in THROUGH045_COUNTS.items():
+            entry = pin["scientific_prefixes"][name]
+            require(entry["count"] == expected_count,
+                    f"unexpected through045 pinned {name} count")
+            original_hashes = entry["object_sha256"]
+            require(len(original_hashes) == expected_count,
+                    f"through045 {name} object-hash list has wrong length")
+            raw = inside(root, f"registry/{name}.json").read_bytes()
+            actual_hashes = [hashlib.sha256(item).hexdigest()
+                             for item in record_bytes(raw, name)[:expected_count]]
+            require(actual_hashes == original_hashes,
+                    f"through045 scientific object bytes changed: {name}")
+            inherited_raw = inside(root, f"iterations/046/inherited_state/registry/{name}.json").read_bytes()
+            inherited_hashes = [hashlib.sha256(item).hexdigest()
+                               for item in record_bytes(inherited_raw, name)]
+            require(inherited_hashes == original_hashes,
+                    f"pre-C046 registry capture differs from pinned {name} objects")
+        frozen = pin["frozen_files"]
+        for relative, expected_hash in frozen.items():
+            path = path_exists(relative, "through045 frozen evidence")
+            if path.is_file():
+                require(digest(path) == expected_hash,
+                        f"through045 frozen evidence bytes changed: {relative}")
+        actual_paths = {
+            p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()
+            and p.relative_to(root).as_posix().startswith(THROUGH045_TREE_PREFIXES)
+            and "__pycache__" not in p.parts and p.suffix not in {".pyc", ".pyo"}
+        }
+        require(actual_paths == set(frozen),
+                "files added to or removed from frozen C045 tree")
+        checks["through045_preservation"] = {
+            "pin_path": THROUGH045_PIN_REL,
+            "pin_sha256": THROUGH045_PIN_SHA,
+            "scientific_prefix_counts_unchanged": THROUGH045_COUNTS,
+            "frozen_evidence_files_checked": len(frozen),
+        }
+
+    guarded("through045 preservation", through045_preservation_check)
+
+    def through046_preservation_check():
+        pin_path = path_exists(THROUGH046_PIN_REL, "pre-C047 preservation pin")
+        if digest(pin_path) != THROUGH046_PIN_SHA:
+            raise ValueError("through046 preservation pin differs from the hard-coded anchor")
+        pin = load_json(pin_path)
+        for name, expected_count in THROUGH046_COUNTS.items():
+            entry = pin["scientific_prefixes"][name]
+            require(entry["count"] == expected_count,
+                    f"unexpected through046 pinned {name} count")
+            original_hashes = entry["object_sha256"]
+            require(len(original_hashes) == expected_count,
+                    f"through046 {name} object-hash list has wrong length")
+            raw = inside(root, f"registry/{name}.json").read_bytes()
+            actual_hashes = [hashlib.sha256(item).hexdigest()
+                             for item in record_bytes(raw, name)[:expected_count]]
+            require(actual_hashes == original_hashes,
+                    f"through046 scientific object bytes changed: {name}")
+            inherited_raw = inside(root, f"iterations/047/inherited_state/registry/{name}.json").read_bytes()
+            inherited_hashes = [hashlib.sha256(item).hexdigest()
+                               for item in record_bytes(inherited_raw, name)]
+            require(inherited_hashes == original_hashes,
+                    f"pre-C047 registry capture differs from pinned {name} objects")
+        captures = pin["inherited_registry_files"]
+        for relative, expected_hash in captures.items():
+            path = path_exists(relative, "pre-C047 raw registry capture")
+            if path.is_file():
+                require(digest(path) == expected_hash,
+                        f"pre-C047 raw registry capture bytes changed: {relative}")
+        frozen = pin["frozen_files"]
+        for relative, expected_hash in frozen.items():
+            path = path_exists(relative, "through046 frozen evidence")
+            if path.is_file():
+                require(digest(path) == expected_hash,
+                        f"through046 frozen evidence bytes changed: {relative}")
+        actual_paths = {
+            p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()
+            and p.relative_to(root).as_posix().startswith(THROUGH046_TREE_PREFIXES)
+            and "__pycache__" not in p.parts and p.suffix not in {".pyc", ".pyo"}
+        }
+        require(actual_paths == set(frozen),
+                "files added to or removed from frozen C046 tree")
+        checks["through046_preservation"] = {
+            "pin_path": THROUGH046_PIN_REL,
+            "pin_sha256": THROUGH046_PIN_SHA,
+            "scientific_prefix_counts_unchanged": THROUGH046_COUNTS,
+            "raw_registry_captures_checked": len(captures),
+            "frozen_evidence_files_checked": len(frozen),
+        }
+
+    guarded("through046 preservation", through046_preservation_check)
+
+    def through047_preservation_check():
+        pin_path = path_exists(THROUGH047_PIN_REL, "pre-C048 preservation pin")
+        if digest(pin_path) != THROUGH047_PIN_SHA:
+            raise ValueError("through047 preservation pin differs from the hard-coded anchor")
+        pin = load_json(pin_path)
+        for name, expected_count in THROUGH047_COUNTS.items():
+            entry = pin["scientific_prefixes"][name]
+            require(entry["count"] == expected_count,
+                    f"unexpected through047 pinned {name} count")
+            original_hashes = entry["object_sha256"]
+            require(len(original_hashes) == expected_count,
+                    f"through047 {name} object-hash list has wrong length")
+            raw = inside(root, f"registry/{name}.json").read_bytes()
+            actual_hashes = [hashlib.sha256(item).hexdigest()
+                             for item in record_bytes(raw, name)[:expected_count]]
+            require(actual_hashes == original_hashes,
+                    f"through047 scientific object bytes changed: {name}")
+            inherited_raw = inside(root, f"iterations/048/inherited_state/registry/{name}.json").read_bytes()
+            inherited_hashes = [hashlib.sha256(item).hexdigest()
+                               for item in record_bytes(inherited_raw, name)]
+            require(inherited_hashes == original_hashes,
+                    f"pre-C048 registry capture differs from pinned {name} objects")
+        captures = pin["inherited_registry_files"]
+        for relative, expected_hash in captures.items():
+            path = path_exists(relative, "pre-C048 raw registry capture")
+            if path.is_file():
+                require(digest(path) == expected_hash,
+                        f"pre-C048 raw registry capture bytes changed: {relative}")
+        frozen = pin["frozen_files"]
+        for relative, expected_hash in frozen.items():
+            path = path_exists(relative, "through047 frozen evidence")
+            if path.is_file():
+                require(digest(path) == expected_hash,
+                        f"through047 frozen evidence bytes changed: {relative}")
+        actual_paths = {
+            p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()
+            and p.relative_to(root).as_posix().startswith(THROUGH047_TREE_PREFIXES)
+            and "__pycache__" not in p.parts and p.suffix not in {".pyc", ".pyo"}
+        }
+        require(actual_paths == set(frozen),
+                "files added to or removed from frozen C047 tree")
+        checks["through047_preservation"] = {
+            "pin_path": THROUGH047_PIN_REL,
+            "pin_sha256": THROUGH047_PIN_SHA,
+            "scientific_prefix_counts_unchanged": THROUGH047_COUNTS,
+            "raw_registry_captures_checked": len(captures),
+            "frozen_evidence_files_checked": len(frozen),
+        }
+
+    guarded("through047 preservation", through047_preservation_check)
+
     def status_and_queue_check():
         status = load_json(inside(root,"registry/current_status.json"))
         queue = load_json(inside(root,"registry/research_queue.json"))
@@ -296,8 +505,8 @@ def main(argv=None):
         prior_authority = state["previous_status"]["scientific_authority"]
         authority = status.get("scientific_authority",[])
         require(authority[:len(prior_authority)] == prior_authority, "inherited scientific authority sequence changed")
-        require(authority[len(prior_authority):] == ["C043", "C044"],
-                "scientific authority additions must be exactly C043 then C044")
+        require(authority[len(prior_authority):] == ["C043", "C044", "C045", "C046", "C047", "C048"],
+                "scientific authority additions must be exactly C043, C044, C045, C046, C047, then C048")
         rows = queue["records"]
         require(isinstance(rows,list), "queue records must be an array")
         require(len(rows) == config["expected_queue_records"], "queue record count differs from pinned expectation")
@@ -319,8 +528,8 @@ def main(argv=None):
         require(all(type(v) is int for v in status["registry_counts"].values()), "status registry counts must be integers")
         claims_payload = load_json(inside(root,"registry/claims.json"))
         envelope_authority = claims_payload.get("authority","") if isinstance(claims_payload,dict) else ""
-        require(isinstance(envelope_authority,str) and re.search(r"through\s*0?44\b",envelope_authority,re.I),
-                "claims envelope does not identify authority through044")
+        require(isinstance(envelope_authority,str) and re.search(r"through\s*0?48\b",envelope_authority,re.I),
+                "claims envelope does not identify authority through048")
         for key,relative in status.get("canonical_paths",{}).items():
             path_exists(relative, f"status canonical path {key}")
         valid_refs = {
@@ -355,7 +564,7 @@ def main(argv=None):
         paths_checked, refs_checked = 0, 0
         for name in ("claims","experiments"):
             for row in records[name]:
-                if row.get("iteration") not in {38,39,40,41,42,43,44}:
+                if row.get("iteration") not in {38,39,40,41,42,43,44,45,46,47,48}:
                     continue
                 for field in (("dependencies",) if name == "claims" else ("input",)):
                     references = row.get(field,[])
@@ -363,9 +572,9 @@ def main(argv=None):
                     for ref in references:
                         # Older input arrays include descriptive strings and paths,
                         # not just registry IDs. Their original bytes are pinned
-                        # above; enforce the ID contract for C042–C044 inputs and
+                        # above; enforce the ID contract for C042–C048 inputs and
                         # for the older claim dependency arrays that use IDs.
-                        if name == "claims" or row.get("iteration") in {42,43,44}:
+                        if name == "claims" or row.get("iteration") in {42,43,44,45,46,47,48}:
                             require(ref in known,f"unresolved scientific dependency: {row['id']} -> {ref}")
                         refs_checked += 1
                 if name == "claims":
@@ -377,7 +586,7 @@ def main(argv=None):
                     path_exists(relative,f"evidence/output for {row['id']}")
                     paths_checked += 1
                 for field in ("campaign_archive","archive"):
-                    if field in row and row.get("iteration") in {42,43,44}:
+                    if field in row and row.get("iteration") in {42,43,44,45,46,47,48}:
                         path_exists(row[field],f"archive for {row['id']}")
         for row in records["sources"][INHERITED_COUNTS["sources"]:]:
             require(isinstance(row.get("title"),str) and bool(row["title"].strip()), f"new source has no title: {row['id']}")
@@ -394,7 +603,7 @@ def main(argv=None):
             paths_checked += 1
         checks["scientific_evidence_navigation"] = {
             "files_checked": paths_checked, "dependency_entries_reviewed": refs_checked,
-            "historical_scope": "Older free-form experiment inputs and original archive paths are preserved in their source snapshot. Their archives remain nested inside pinned C041; C042–C044 input IDs and archive paths are checked in this root."
+            "historical_scope": "Older free-form experiment inputs and original archive paths are preserved in their source snapshot. Their archives remain nested inside pinned C041; C042–C048 input IDs and archive paths are checked in this root."
         }
 
     guarded("scientific evidence/output links", evidence_check)

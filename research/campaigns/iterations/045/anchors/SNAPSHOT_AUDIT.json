@@ -1,0 +1,117 @@
+{
+  "source": "research/campaigns/corpus/discovery_snapshot.json",
+  "source_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "record_count": 1721,
+  "selected_records": {
+    "PEZb7": {
+      "support": "Clay vessel",
+      "transliteratedWords": [
+        "A",
+        "\n",
+        "JA-WA-PI",
+        "1"
+      ],
+      "words": [
+        "𐝫𐘇",
+        "\n",
+        "𐘱𐘮𐘢",
+        "𐄇"
+      ]
+    },
+    "PEZb8": {
+      "support": "Clay vessel",
+      "transliteratedWords": [
+        "A"
+      ],
+      "words": [
+        "𐘇"
+      ]
+    },
+    "PEZg6": {
+      "support": "Stone object",
+      "transliteratedWords": [
+        "I-NA",
+        "𐄁",
+        "TE",
+        "\n",
+        "—",
+        "\n",
+        "TA-NA-MA-JE",
+        "\n",
+        "—"
+      ],
+      "words": [
+        "𐘚𐘅𐝫",
+        "𐄁",
+        "𐝫𐘃",
+        "\n",
+        "—",
+        "\n",
+        "𐘳𐘅𐙁𐘧",
+        "\n",
+        "—"
+      ]
+    },
+    "PEWy5": {
+      "support": "Tablet",
+      "transliteratedWords": [
+        "OLE-*307",
+        "1",
+        "¹⁄₂"
+      ],
+      "words": [
+        "𐙖𐙛",
+        "𐄇",
+        "𐝆"
+      ]
+    },
+    "PEZg5": {
+      "support": "Stone object",
+      "transliteratedWords": [
+        "OLE",
+        "*307",
+        "1",
+        "¹⁄₂"
+      ],
+      "words": [
+        "𐙖",
+        "𐙛",
+        "𐄇",
+        "𐝆"
+      ]
+    },
+    "GOWc3": {
+      "support": "Roundel",
+      "transliteratedWords": [
+        "*809",
+        "𐄑,𐄈"
+      ],
+      "words": [
+        "𐝬",
+        "𐄑,𐄈"
+      ]
+    }
+  },
+  "mechanical_findings": {
+    "PE5_unicode_strings_identical_after_concatenation": true,
+    "PE5_shared_unicode_string": "𐙖𐙛𐄇𐝆",
+    "PE5_alias_established_by_this_computation": false,
+    "PEZg6_raw_support": "Stone object",
+    "PEZg6_first_line_tokens": [
+      "I-NA",
+      "𐄁",
+      "TE"
+    ],
+    "PEZb7_frozen_suffix": [
+      "JA-WA-PI",
+      "1"
+    ],
+    "GOWc3_numeric_token_requires_source_interpretation": "𐄑,𐄈"
+  },
+  "limits": [
+    "Identical serialized text is not an archaeological identity proof.",
+    "This code does not adjudicate sign shapes, editorial branches, ancient phonetics or meanings.",
+    "Physical observations and their qualifications come from the separately cited original edition.",
+    "The frozen input is not modified."
+  ]
+}

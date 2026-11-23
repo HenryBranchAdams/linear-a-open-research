@@ -1,0 +1,21 @@
+{
+  "added_after": "iteration031 source review during integration",
+  "record": "HT114b",
+  "frozen_tokens": [
+    "SA-VIN",
+    "9"
+  ],
+  "edition_segmentation": [
+    "SA",
+    "VIN",
+    "9"
+  ],
+  "quantity": "9",
+  "commodity": "VIN",
+  "primary_source": "GORILA I (1976), p187, scan223",
+  "source_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=223&site_id=1",
+  "source_image": "iterations/031/sources/HT114_GORILA_I_p187.jpg",
+  "verification": "Normalized text and apparatus visually checked again by account_scope agent; iteration031 also inspected photograph/facsimile. Edition displays SA separately from VIN.",
+  "preserved_branch": "Frozen exact SA-VIN token remains unchanged; source-aware VIN parsing is a distinct tested branch.",
+  "identity_limit": "SA on verso and KI-RI-TA2 on recto do not independently establish shared HT30 entity; SA-RA2 on recto is widespread."
+}

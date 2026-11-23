@@ -1,0 +1,42 @@
+[
+  {
+    "short_record": "za10_tanate",
+    "long_record": "za10_atanate",
+    "alignment": [
+      {
+        "inserted": "A",
+        "position": 0,
+        "kind": "prefix"
+      }
+    ],
+    "same_document": true,
+    "same_assigned_scribe": true,
+    "same_editorial_record_class": true,
+    "same_quantity": false,
+    "quantities": [
+      "2",
+      "1"
+    ],
+    "semantic_roles_identified": false
+  },
+  {
+    "short_record": "za10_akumina",
+    "long_record": "za10_adukumina",
+    "alignment": [
+      {
+        "inserted": "DU",
+        "position": 1,
+        "kind": "internal"
+      }
+    ],
+    "same_document": true,
+    "same_assigned_scribe": true,
+    "same_editorial_record_class": true,
+    "same_quantity": true,
+    "quantities": [
+      "1",
+      "1"
+    ],
+    "semantic_roles_identified": false
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "retrieval_date_utc": "2026-10-16",
+  "sources": [
+    {
+      "id": "S1",
+      "author": "Barbara Montecchi",
+      "year": 2019,
+      "title": "Contare a Haghia Triada",
+      "url": "https://www.academia.edu/40193811/Contare_a_Haghia_Triada_Le_tavolette_in_lineare_A_i_documenti_sigillati_e_il_sistema_economico_amministrativo_nel_TM_IB",
+      "printed_pages": "English abstract pp.417–418; contents pp.431–432",
+      "access_type": "Author-uploaded 16-page extract; original abstract text accessed in HTML/OCR",
+      "raw_files": [
+        "raw/Montecchi2019_academia.html"
+      ],
+      "claims_used": [
+        "Room 7/Room 9 certain,hypothetical and ambiguous source assignments",
+        "possible upstairs original deposit",
+        "full-context chapter/appendix source gate"
+      ],
+      "limitations": [
+        "Full monograph ChapterII and field-notebook appendix not acquired",
+        "Author certainty labels retained,not independently reconstructed from original diaries"
+      ],
+      "dependency": "Original scholarly contextual study,not independent excavation autopsy",
+      "web_ref": "turn17view0"
+    },
+    {
+      "id": "S2",
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "year": 1976,
+      "title": "GORILA I",
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=170&volume_number=21",
+      "printed_pages": "134–135,154–155",
+      "access_type": "Original edition publisher photograph/facsimile/normalized-text scans visually inspected",
+      "raw_files": [
+        "raw/GORILA_I_p134.jpg",
+        "raw/GORILA_I_p154.jpg",
+        "raw/GORILA_I_p154_note_crop.png",
+        "inherited/iterations/025/sources/GORILA_I_scan171.jpg",
+        "inherited/iterations/025/sources/GORILA_I_scan191.jpg"
+      ],
+      "claims_used": [
+        "Object dimensions/inventory",
+        "HT 95 lower hole and possible upper hole",
+        "Inherited two-block/compound/palimpsest/erasure qualifications re-viewed as QA"
+      ],
+      "limitations": [
+        "No object autopsy",
+        "Hole purpose unknown",
+        "Different compounds do not establish quality or conversion"
+      ],
+      "dependency": "Photograph and drawing are reproductions of two objects,not additional attestations"
+    },
+    {
+      "id": "S3",
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "year": 1985,
+      "title": "GORILA V general concordance",
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=5&serie_id=EtCret&site_id=1&sp=137&volume_number=21",
+      "printed_pages": "82–83,85–86",
+      "access_type": "Original publisher scans visually inspected",
+      "raw_files": [
+        "raw/GORILA_V_scan134_printed_p82.jpg",
+        "raw/GORILA_V_scan135_printed_p83.jpg",
+        "raw/GORILA_V_scan137_printed_p85.jpg",
+        "raw/GORILA_V_scan138_printed_p86.jpg"
+      ],
+      "claims_used": [
+        "L. Godart attribution authority",
+        "HT 86 Hand 6;HT 95 blank",
+        "31 source-certain Room 7 attribution cells",
+        "HT 120/123 Hand 6",
+        "HT154/154A distinct museum IDs"
+      ],
+      "limitations": [
+        "Assignment table,not reconstructed sign-by-sign palaeographic argument",
+        "Blank is unassigned,not a hand class",
+        "Later revisions require source-version audit"
+      ],
+      "page_locator_note": "Initial assumption scan=printed+48 was wrong in this section; actual scans135/137/138 print83/85/86. acquisition05 retains the correction."
+    },
+    {
+      "id": "S4",
+      "author": "Barbara Montecchi",
+      "imprint_year": 2010,
+      "published_online": "2011-04-28",
+      "title": "A Classification Proposal of Linear A Tablets from Haghia Triada in Classes and Series",
+      "journal": "Kadmos49,11–38",
+      "doi": "10.1515/kadmos.2010.002",
+      "url": "https://www.academia.edu/566827/A_Classification_Proposal_of_Linear_A_Tablets_from_Haghia_Triada_in_Classes_and_Series",
+      "printed_pages": "15,17,22(item4)",
+      "access_type": "Author-uploaded original full text via HTML/OCR",
+      "raw_files": [
+        "raw/Montecchi2010_classification.html"
+      ],
+      "claims_used": [
+        "Tentative different-hand judgement for HT 86/95",
+        "Source follows Godart attribution,rejects Militello1989 corrections",
+        "Pair classification partly based on contents/amounts so not independent event evidence"
+      ],
+      "limitations": [
+        "Author updated description says classification revised in2019",
+        "Earlier source says HT122Room7;2019extract places it Room9:certain—do not combine old and new room assignments silently"
+      ],
+      "web_ref": "turn26view0"
+    },
+    {
+      "id": "S5",
+      "authors": [
+        "Ester Salgarella",
+        "Simon Castellan"
+      ],
+      "title": "SigLA document records",
+      "url": "https://sigla.phis.me/",
+      "document_urls": [
+        "https://sigla.phis.me/document/HT%2086a/",
+        "https://sigla.phis.me/document/HT%2086b/",
+        "https://sigla.phis.me/document/HT%2095a/",
+        "https://sigla.phis.me/document/HT%2095b/"
+      ],
+      "printed_pages": null,
+      "access_type": "Live scholarly corpus metadata and tracings",
+      "raw_files": [
+        "raw/HT_86a_sigla.html",
+        "raw/HT_86b_sigla.html",
+        "raw/HT_95a_sigla.html",
+        "raw/HT_95b_sigla.html",
+        "raw/sigla_help.html",
+        "raw/sigla_about.html"
+      ],
+      "claims_used": [
+        "Tablet type,LMIB,dimensions",
+        "Live pages lack visible finer room/hand field"
+      ],
+      "limitations": [
+        "Corpus derives from same edition tradition",
+        "Not independent ancient attestations"
+      ],
+      "web_refs": [
+        "turn19view0",
+        "turn19view1",
+        "turn19view2"
+      ]
+    },
+    {
+      "id": "S6",
+      "author": "Pietro Maria Militello",
+      "year": 2011,
+      "title": "Ayia Triada tablets, findspots and scribes. A reappraisal",
+      "journal": "PasiphaeV,59–70",
+      "url": "https://www.iris.unict.it/handle/20.500.11769/31902",
+      "printed_pages": "Full article59–70 NOT accessed;public repository abstract only",
+      "access_type": "Institutional repository abstract",
+      "raw_files": [
+        "raw/Militello2011_repository.html"
+      ],
+      "claims_used": [
+        "Author reconstruction of two boxes/chests in one office",
+        "Granary movements in both directions are contextual hypotheses"
+      ],
+      "limitations": [
+        "Full PDF explicitly marked archive-managers only;no bypass attempted",
+        "Abstract does not establish directed HT 86/95 event"
+      ],
+      "web_ref": "turn24view0"
+    },
+    {
+      "id": "LOCATOR-1",
+      "title": "lineara.eu HT 86a",
+      "url": "https://lineara.eu/documents/HT-86a/",
+      "access_type": "Downstream corpus locator only",
+      "claims_used": [],
+      "limitations": [
+        "Hand 6 field redirected investigation to original GORILA;not used as original attribution evidence"
+      ]
+    },
+    {
+      "id": "LOCATOR-2",
+      "author": "John Younger",
+      "title": "Linear A Texts in Phonetic Transcription:HTtexts",
+      "url": "https://www.people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "access_type": "Retrieval failed502 via publicHTTP andHTTPS",
+      "claims_used": [],
+      "limitations": [
+        "No content inferred from failed access"
+      ]
+    },
+    {
+      "id": "LOCATOR-3",
+      "author": "Ilse Schoep",
+      "year": 2001,
+      "title": "The role of the Linear A tablets in Minoan administration",
+      "url": "https://www.persee.fr/doc/ktema_0221-5896_2001_num_26_1_2278",
+      "printed_pages": "55–62",
+      "access_type": "Public landing page/first page fetched",
+      "raw_files": [
+        "raw/Schoep2001_persee.html"
+      ],
+      "claims_used": [],
+      "limitations": [
+        "Not evidence for HT 86/95 hand or event;no claims derived"
+      ]
+    }
+  ],
+  "acquisition_logs": "raw/acquisition01.json through raw/acquisition06.json",
+  "raw_preservation": "Original bytes preserved;derived text/crop identified separately"
+}

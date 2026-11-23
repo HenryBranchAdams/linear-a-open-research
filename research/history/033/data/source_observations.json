@@ -1,0 +1,683 @@
+{
+  "iteration": 33,
+  "created_at": "2026-10-16T21:49:25.015793+00:00",
+  "agent": "recover_repository/source",
+  "scope": "Source observations and structured physical layout; no new decipherment or computational hypothesis ranking.",
+  "transliteration_status": "Conventional sign-to-sound labels inherited from checkpoint32; aligned to observed source glyphs. Sound values are not independently established in this audit.",
+  "units": {
+    "token_indices": "zero-based, counting only signs in the conventional complete KO serialization, excluding punctuation",
+    "pdf_indices": "zero-based, full 264-page journal issue"
+  },
+  "witnesses": {
+    "KOZa1": {
+      "object_id": "HM2627",
+      "support_as_edition_describes": "parallelepiped base",
+      "source": "R33-S3",
+      "physical_regions": [
+        {
+          "region": "a",
+          "type": "external_face",
+          "tokens": [
+            "A",
+            "TA",
+            "I",
+            "*301",
+            "WA",
+            "JA"
+          ],
+          "sign_ids": [
+            8,
+            59,
+            28,
+            301,
+            54,
+            57
+          ],
+          "global_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dividers_after_local_indices": [],
+          "source_pages": [
+            18,
+            20
+          ]
+        },
+        {
+          "region": "b",
+          "type": "external_face",
+          "tokens": [
+            "TU",
+            "RU",
+            "SA",
+            "DU",
+            "*314",
+            "RE",
+            "I",
+            "DA"
+          ],
+          "sign_ids": [
+            69,
+            26,
+            31,
+            51,
+            314,
+            27,
+            28,
+            1
+          ],
+          "global_token_indices": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "dividers_after_local_indices": [
+            2,
+            5
+          ],
+          "source_pages": [
+            18,
+            20
+          ],
+          "sign_warning": "RE is inherited conventional reading; retain published AB122 rival; DU-*314-RE was already source-qualified in iteration32."
+        },
+        {
+          "region": "c",
+          "type": "external_face",
+          "tokens": [
+            "A",
+            "U",
+            "NA",
+            "KA",
+            "NA",
+            "SI",
+            "I"
+          ],
+          "sign_ids": [
+            8,
+            10,
+            6,
+            77,
+            6,
+            41,
+            28
+          ],
+          "global_token_indices": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "dividers_after_local_indices": [
+            0,
+            5
+          ],
+          "source_pages": [
+            19,
+            20
+          ]
+        },
+        {
+          "region": "d",
+          "type": "external_face",
+          "tokens": [
+            "PI",
+            "NA",
+            "MA",
+            "SI",
+            "RU",
+            "TE"
+          ],
+          "sign_ids": [
+            39,
+            6,
+            80,
+            41,
+            26,
+            4
+          ],
+          "global_token_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "dividers_after_local_indices": [
+            2
+          ],
+          "source_pages": [
+            19,
+            20
+          ],
+          "terminal_observation": "Blank preserved area follows TE in photograph/facsimile; does not independently define a sentence."
+        }
+      ],
+      "conventional_word_spans": [
+        {
+          "form": "A-TA-I-*301-WA-JA",
+          "token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "form": "TU-RU-SA",
+          "token_indices": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "form": "DU-*314-RE",
+          "token_indices": [
+            9,
+            10,
+            11
+          ],
+          "qualification": "source disputed"
+        },
+        {
+          "form": "I-DA-A",
+          "token_indices": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "form": "U-NA-KA-NA-SI",
+          "token_indices": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "form": "I-PI-NA-MA",
+          "token_indices": [
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "form": "SI-RU-TE",
+          "token_indices": [
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "crossings": [
+        {
+          "form": "I-DA-A",
+          "boundary": [
+            "b",
+            "c"
+          ],
+          "left_tokens": [
+            "I",
+            "DA"
+          ],
+          "right_tokens": [
+            "A"
+          ],
+          "global_boundary_after_index": 13,
+          "linguistic_boundary_at_physical_edge": false,
+          "confidence": "source-checked layout under inherited conventional segmentation"
+        },
+        {
+          "form": "I-PI-NA-MA",
+          "boundary": [
+            "c",
+            "d"
+          ],
+          "left_tokens": [
+            "I"
+          ],
+          "right_tokens": [
+            "PI",
+            "NA",
+            "MA"
+          ],
+          "global_boundary_after_index": 20,
+          "linguistic_boundary_at_physical_edge": false,
+          "confidence": "source-checked layout under inherited conventional segmentation"
+        }
+      ],
+      "post_U_observed_sequence": [
+        "I",
+        "PI",
+        "NA",
+        "MA",
+        "DIVIDER",
+        "SI",
+        "RU",
+        "TE"
+      ],
+      "final_preserved_blank_after": "TE",
+      "sentence_end_independently_established": false
+    },
+    "SYZa2": {
+      "object_id": "HM3429",
+      "support_as_edition_describes": "square serpentine libation table",
+      "sources": [
+        "R33-S1",
+        "R33-S2"
+      ],
+      "physical_regions": [
+        {
+          "region": "a",
+          "type": "top_rim_region",
+          "location": "top",
+          "direction": "left-to-right horizontally; facing outward",
+          "inscription_length_cm": 15.9,
+          "conventional_groups": [
+            [
+              "A",
+              "TA",
+              "I",
+              "*301",
+              "WA",
+              "JA"
+            ],
+            "DIVIDER",
+            [
+              "JA",
+              "SU",
+              "MA",
+              "TU"
+            ],
+            [
+              "AB122?"
+            ],
+            "DIVIDER"
+          ],
+          "sign_ids": [
+            [
+              8,
+              59,
+              28,
+              301,
+              54,
+              57
+            ],
+            "DIVIDER",
+            [
+              57,
+              58,
+              80,
+              69
+            ],
+            [
+              122
+            ],
+            "DIVIDER"
+          ],
+          "source_qualified_ids": [
+            80,
+            122
+          ],
+          "numeral_count_in_critical_overlay": 0,
+          "source_pages": {
+            "R33-S1": [
+              203,
+              204,
+              205
+            ],
+            "R33-S2": [
+              64,
+              65
+            ]
+          }
+        },
+        {
+          "region": "b",
+          "type": "top_rim_region",
+          "location": "right",
+          "direction": "top-to-bottom vertically",
+          "inscription_length_cm": 9.2,
+          "sign_ids": [
+            10,
+            6,
+            77,
+            6,
+            41,
+            302
+          ],
+          "conventional_view": [
+            "U",
+            "NA",
+            "KA",
+            "NA",
+            "SI",
+            "A302?"
+          ],
+          "source_qualified_ids": [
+            302
+          ],
+          "divider_between_41_and_302": false,
+          "observed_attachment_pair": [
+            41,
+            302
+          ],
+          "divider_after_302": false,
+          "physical_region_endpoint_after_302": true,
+          "word_boundary_between_41_and_302_independently_observed": false,
+          "sentence_or_whole_inscription_endpoint_after_302_independently_established": false,
+          "source_pages": {
+            "R33-S1": [
+              203,
+              204,
+              205
+            ],
+            "R33-S2": [
+              64,
+              65
+            ]
+          }
+        },
+        {
+          "region": "c",
+          "type": "top_rim_region",
+          "location": "bottom",
+          "text": "vacat",
+          "observed_blank": true,
+          "source_pages": {
+            "R33-S1": [
+              204
+            ],
+            "R33-S2": [
+              64,
+              65
+            ]
+          }
+        },
+        {
+          "region": "d",
+          "type": "top_rim_region",
+          "location": "left",
+          "direction": "facing outward; edition turns drawing90deg clockwise for linearization",
+          "inscription_length_cm": 1.8,
+          "conventional_view": [
+            "A",
+            "JA"
+          ],
+          "sign_ids": [
+            8,
+            57
+          ],
+          "same_clause_as_b": null,
+          "different_clause_from_b": null,
+          "source_pages": {
+            "R33-S1": [
+              204,
+              205
+            ],
+            "R33-S2": [
+              64,
+              65
+            ]
+          }
+        }
+      ],
+      "region_label_order": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "region_label_order_is_syntax": false,
+      "known_other_inscribed_region_after_b_in_edition_layout": "d",
+      "physical_regions_are_separate_vertical_faces": false,
+      "publication_numbering_crosscheck": {
+        "printed_pages": [
+          204,
+          217,
+          222
+        ],
+        "sequence_on_all_three_pages": [
+          10,
+          6,
+          77,
+          6,
+          41
+        ],
+        "source": "R33-S1",
+        "discrepancy_observed": false,
+        "status": "Confirmed by independent review and enlarged local page crops."
+      }
+    },
+    "SYZa4": {
+      "object_id": "HM5586",
+      "source": "R33-S1",
+      "printed_pages": [
+        207,
+        208
+      ],
+      "zero_based_pdf_indices": [
+        216,
+        217
+      ],
+      "conventional_text": "A-TA-I-*301-WA-JA DIVIDER JA-I-NWA-ZA? DIVIDER PA3-NI-WI",
+      "sign_ids": [
+        [
+          8,
+          59,
+          28,
+          301,
+          54,
+          57
+        ],
+        "DIVIDER",
+        [
+          57,
+          28,
+          48,
+          17
+        ],
+        "DIVIDER",
+        [
+          56,
+          30,
+          40
+        ]
+      ],
+      "qualifier_at_second_group_final_sign": {
+        "preferred_sign": 17,
+        "alternative_sign": 2,
+        "editorial_relative_support": "AB02 is described as more difficult; alternatives are not assigned equal probability."
+      },
+      "first_divider_shape": "circular",
+      "second_divider_shape": "vertical",
+      "sign_count_excluding_dividers": 13,
+      "claimed_new_independent_replication": false
+    }
+  },
+  "observations": [
+    {
+      "id": "R33-O001",
+      "claim": "Index1 on SYZa2a lacks numerical warrant in original editions; mark is presented as divider.",
+      "type": "source_arbitration",
+      "sources": [
+        "R33-S1",
+        "R33-S2"
+      ],
+      "pages": {
+        "R33-S1": [
+          201,
+          203,
+          204,
+          221
+        ],
+        "R33-S2": [
+          64,
+          65
+        ]
+      },
+      "changes_relative_to32": "Original/revised edition now checked rather than only later scholarly comparison.",
+      "does_not_establish": "Cause or time of discovery-index conversion error.",
+      "strongest_direct_evidence": "Muhly–Olivier p221 sign table places both circular SYZa2a marks in the generic punctuation row."
+    },
+    {
+      "id": "R33-O002",
+      "claim": "SYZa2b SI-A302 physical overlap is real in facsimile and explicitly documented; linearized2008 drawing suppresses overlap.",
+      "type": "critical_apparatus",
+      "sources": [
+        "R33-S1",
+        "R33-S2"
+      ],
+      "pages": {
+        "R33-S1": [
+          205
+        ],
+        "R33-S2": [
+          64,
+          65
+        ]
+      },
+      "note": "Muhly-Olivier2008 footnote19 explicitly identifies the omitted overlap.",
+      "does_not_establish": "Ligature status, grammatical attachment, lexical unit or action."
+    },
+    {
+      "id": "R33-O003",
+      "claim": "KOZa1 I-DA-A and I-PI-NA-MA cross physical face boundaries.",
+      "type": "physical_layout_with_inherited_transliteration",
+      "sources": [
+        "R33-S3"
+      ],
+      "pages": {
+        "R33-S3": [
+          18,
+          19,
+          20
+        ]
+      },
+      "changes_relative_to32": "Original physical layout newly audited.",
+      "implication": "A universal physical-region-to-linguistic-END substitution fails on the conventional KO segmentation."
+    },
+    {
+      "id": "R33-O004",
+      "claim": "SYZa2b is a writing-region endpoint but is not independently certified as a sentence or inscription endpoint.",
+      "type": "inference_limit",
+      "sources": [
+        "R33-S1",
+        "R33-S2"
+      ],
+      "pages": {
+        "R33-S1": [
+          203,
+          204,
+          205
+        ],
+        "R33-S2": [
+          64,
+          65
+        ]
+      },
+      "positive_observation": "Regionc blank; d A-JA survives.",
+      "unknown": "Syntactic linkage between b and d."
+    },
+    {
+      "id": "R33-O005",
+      "claim": "SYZa4 final sign of second group has explicit AB17/AB02 alternatives with unequal editorial support.",
+      "type": "critical_apparatus",
+      "sources": [
+        "R33-S1"
+      ],
+      "pages": {
+        "R33-S1": [
+          208
+        ]
+      },
+      "changes_relative_to32": "Specifies alternative behind earlier underdot; no new ancient witness."
+    },
+    {
+      "id": "R33-O006",
+      "claim": "KOZa1 AB27/AB122 and possible rebus function are published rivals in Montecchi abstract.",
+      "type": "abstract_only_published_hypothesis",
+      "sources": [
+        "R33-S4"
+      ],
+      "full_paper_inspected": false,
+      "does_not_establish": "A source correction to AB122, olive semantics, or correctness of rebus account."
+    },
+    {
+      "id": "R33-O007",
+      "claim": "SYZa2 revised edition qualifies80,122,302;80 preferred over39; final sign of b could be unspecified syllabogram.",
+      "type": "critical_apparatus",
+      "sources": [
+        "R33-S1"
+      ],
+      "pages": {
+        "R33-S1": [
+          204,
+          205
+        ]
+      },
+      "does_not_establish": "Those alternatives have equal plausibility or logograms independently identify object contents."
+    }
+  ],
+  "open_semantic_gate": {
+    "action_established": false,
+    "participant_roles_established": false,
+    "reason": "None of these original layouts anchors an agent, donor, owner, recipient or institutional role independently of the proposed reading."
+  },
+  "independence": {
+    "new_ancient_objects": 0,
+    "new_object_autopsies": 0,
+    "original_source_access_improved": true,
+    "GORILA_and_2008_SYZa2_drawings_are_independent_attestations": false
+  },
+  "qa_corrections": [
+    {
+      "id": "R33-QA001",
+      "corrected_at": "2026-10-16T22:00:20.776210+00:00",
+      "raised_by": "independent_review",
+      "error_type": "investigator_visual_inspection_error",
+      "withdrawn_claim": "Muhly–Olivier pp217 and222 print10-67-77-06-41 while p204 prints10-06-77-06-41.",
+      "corrected_observation": "All three printed pages read10-06-77-06-41; there is no observed numerical discrepancy.",
+      "recheck": "High-magnification crops from retained original PDF; no new acquisition.",
+      "evidence": [
+        {
+          "printed_page": 217,
+          "zero_based_pdf_index": 226,
+          "local": "rendered/Muhly_Olivier_2008_p217_U_line_QA.png",
+          "sha256": "6a19ef5526f902ca9ee6950adf99832dbb421b320ce31da239a130a7b45cb12d"
+        },
+        {
+          "printed_page": 222,
+          "zero_based_pdf_index": 231,
+          "local": "rendered/Muhly_Olivier_2008_p222_U_line_QA.png",
+          "sha256": "3febcf87f97b081379a041e28021972c502da307ce72787ea92f055ef47b7870"
+        }
+      ],
+      "source_variant": false,
+      "research_result": false,
+      "impact": "Withdraw initial internal-discrepancy claim. Main numeral-divider and physical-layout findings unaffected."
+    }
+  ]
+}

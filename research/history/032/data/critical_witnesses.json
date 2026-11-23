@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "edition_status": "Source-informed comparison, NOT a new critical edition. Per-source uncertainty is retained; no object autopsy.",
+  "symbols": {
+    "A": "A-TA-I-*301-WA-JA",
+    "U": "U-NA-KA-NA-SI",
+    "I": "I-PI-NA-MA",
+    "S": "SI-RU-TE",
+    "OLE": "Conventional content-sign interpretation, not a phonetic reading"
+  },
+  "witnesses": [
+    {
+      "id": "SYZa2",
+      "support": "Stone vessel",
+      "source_ids": [
+        "R32-S1",
+        "R32-S2"
+      ],
+      "source_linearization": [
+        "A-TA-I-*301-WA-JA",
+        "JA-SU-MA-TU",
+        "OLIV",
+        "U-NA-KA-NA-SI",
+        "OLE",
+        "A-JA"
+      ],
+      "regions": [
+        {
+          "id": "upper",
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-SU-MA-TU",
+            "OLIV"
+          ],
+          "orientation": "left to right in the inspected drawing"
+        },
+        {
+          "id": "right",
+          "tokens": [
+            "U-NA-KA-NA-SI",
+            "OLE"
+          ],
+          "orientation": "top to bottom; OLE tilted and partly touching preceding sign"
+        },
+        {
+          "id": "lower_left",
+          "tokens": [
+            "A-JA"
+          ],
+          "orientation": "separate lower-left inscription segment"
+        }
+      ],
+      "completeness": "The inspected drawing depicts the vessel perimeter and a blank lower span; not a new assessment of stone damage or all original surfaces.",
+      "sign_qualifications": [
+        {
+          "sequence": "JA-SU-MA-TU-OLIV",
+          "component": "last sign",
+          "branches": [
+            "JA-SU-MA-TU + OLIV",
+            "JA-SU-MA-TU-RE"
+          ],
+          "source": "R32-S2 p.4 n.7 records RE; R32-S1 p.62 n.91 argues against it. No equal-probability assumption."
+        },
+        {
+          "sequence": "U-NA-KA-NA-SI-OLE",
+          "component": "last sign",
+          "branches": [
+            "OLE content logogram",
+            "uninterpreted sign *302"
+          ],
+          "source": "R32-S1 p.62 defends logography but n.92 notes a contrary syllabographic proposal; that proposal was not independently read."
+        }
+      ],
+      "quantity_status": "The inspected R32-S1 source says the content signs do not occur next to numerals. Exclude raw index token 1 in the source-informed view, without claiming to have settled the original plate.",
+      "name_role_status": "No independently identified historical participant or transaction direction in accessed evidence."
+    },
+    {
+      "id": "SYZa4",
+      "support": "Stone vessel",
+      "source_ids": [
+        "R32-S2",
+        "R32-S3"
+      ],
+      "source_linearization": [
+        "A-TA-I-*301-WA-JA",
+        "JA-I-NWA-ZA",
+        "PA₃-NI-WI"
+      ],
+      "regions": [
+        {
+          "id": "sequence",
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-I-NWA-ZA",
+            "PA₃-NI-WI"
+          ],
+          "orientation": "sequence drawing; not a complete physical surface map"
+        }
+      ],
+      "completeness": "Explicitly described as complete in R32-S3 p.8; inherited iteration29 control.",
+      "sign_qualifications": [
+        {
+          "sequence": "JA-I-NWA-ZA",
+          "component": "ZA",
+          "status": "underdotted in R32-S2 pp.4,8; raw index does not mark this"
+        }
+      ],
+      "name_role_status": "Hapax strings are not externally identified donor/recipient labels."
+    },
+    {
+      "id": "KOZa1",
+      "support": "Stone vessel / stone base in R32-S1",
+      "source_ids": [
+        "R32-S1",
+        "R32-S2"
+      ],
+      "source_linearization": [
+        "A-TA-I-*301-WA-JA",
+        "TU-RU-SA",
+        "DU-*314-RE",
+        "I-DA-A",
+        "U-NA-KA-NA-SI",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "regions": [
+        {
+          "id": "printed_sequence",
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "I-DA-A",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "orientation": "scholarly linearization; original physical layout not independently audited"
+        }
+      ],
+      "completeness": "No independent full-edge certification supplied in this iteration; tail transcribed without brackets in R32-S1 p.63.",
+      "sign_qualifications": [
+        {
+          "sequence": "DU-*314-RE",
+          "component": "group",
+          "status": "Printed with underdots in R32-S1 p.63; group flagged rather than reconstructing every underdot from a small figure."
+        }
+      ],
+      "name_role_status": "TU-RU-SA as dedicant and DU-*314-RE as title are conditional proposals in R32-S2, not adopted role facts."
+    }
+  ]
+}

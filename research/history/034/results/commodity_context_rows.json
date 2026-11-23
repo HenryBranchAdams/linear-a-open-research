@@ -1,0 +1,2091 @@
+[
+  {
+    "id": "HT100:21",
+    "record": "HT100",
+    "object": "HT100",
+    "label": "SA-RA₂",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 21,
+    "commodity_index": 22,
+    "quantity_index": 23,
+    "quantity_end_exclusive": 25,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "CYP",
+      "5",
+      "¹⁄₄"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙗",
+      "𐄋",
+      "𐝃"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙗",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "5",
+      "¹⁄₄"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT101:0",
+    "record": "HT101",
+    "object": "HT101",
+    "label": "ZU-*22F-DI",
+    "commodity": "GRA+QE",
+    "commodity_base": "GRA",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "ZU-*22F-DI",
+      "GRA+QE",
+      "40"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙀𐘓𐘆",
+      "𐛱",
+      "𐄓"
+    ],
+    "raw_label": "𐙀𐘓𐘆",
+    "raw_commodity": "𐛱",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "40"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT101:13",
+    "record": "HT101",
+    "object": "HT101",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 13,
+    "commodity_index": 14,
+    "quantity_index": 15,
+    "quantity_end_exclusive": 16,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "41"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄓𐄇"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "41"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT101:23",
+    "record": "HT101",
+    "object": "HT101",
+    "label": "KU-PA₃",
+    "commodity": "OLE+U",
+    "commodity_base": "OLE",
+    "label_index": 23,
+    "commodity_index": 24,
+    "quantity_index": 25,
+    "quantity_end_exclusive": 26,
+    "tier": "literal",
+    "original_index_span": [
+      "KU-PA₃",
+      "OLE+U",
+      "2"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙂𐘰𐝫",
+      "𐝫𐜋",
+      "𐄈"
+    ],
+    "raw_label": "𐙂𐘰𐝫",
+    "raw_commodity": "𐝫𐜋",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "2"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT102:2",
+    "record": "HT102",
+    "object": "HT102",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 2,
+    "commodity_index": 3,
+    "quantity_index": 4,
+    "quantity_end_exclusive": 5,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "976"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄡𐄖𐄌"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "976"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT102:6",
+    "record": "HT102",
+    "object": "HT102",
+    "label": "PA₃-NI",
+    "commodity": "GRA+PA",
+    "commodity_base": "GRA",
+    "label_index": 6,
+    "commodity_index": 7,
+    "quantity_index": 8,
+    "quantity_end_exclusive": 9,
+    "tier": "literal",
+    "original_index_span": [
+      "PA₃-NI",
+      "GRA+PA",
+      "33"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘰𐘝",
+      "𐛭",
+      "𐄒𐄉𐝫"
+    ],
+    "raw_label": "𐘰𐘝",
+    "raw_commodity": "𐛭",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "33"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT106:0",
+    "record": "HT106",
+    "object": "HT106",
+    "label": "MI-NU-TE",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "MI-NU-TE",
+      "CYP",
+      "6"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘻𐘯𐘃",
+      "𐙗",
+      "𐄌𐝫"
+    ],
+    "raw_label": "𐘻𐘯𐘃",
+    "raw_commodity": "𐙗",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "6"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT108:0",
+    "record": "HT108",
+    "object": "HT108",
+    "label": "KI-RE-TA-NA",
+    "commodity": "VIR+[?]",
+    "commodity_base": "VIR",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "KI-RE-TA-NA",
+      "VIR+[?]",
+      "1"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘸𐘙𐘳𐘅",
+      "𐙇",
+      "𐄇"
+    ],
+    "raw_label": "𐘸𐘙𐘳𐘅",
+    "raw_commodity": "𐙇",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "1"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT110a:0",
+    "record": "HT110a",
+    "object": "HT110",
+    "label": "SI-DU-*34-KU-MI",
+    "commodity": "CYP+E",
+    "commodity_base": "CYP",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "SI-DU-*34-KU-MI",
+      "CYP+E",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘤𐘬𐘟𐙂𐘻",
+      "𐜚",
+      "𐄑"
+    ],
+    "raw_label": "𐘤𐘬𐘟𐙂𐘻",
+    "raw_commodity": "𐜚",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT114a:2",
+    "record": "HT114a",
+    "object": "HT114",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 2,
+    "commodity_index": 3,
+    "quantity_index": 4,
+    "quantity_end_exclusive": 5,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "10"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄐"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "10"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT116a:5",
+    "record": "HT116a",
+    "object": "HT116",
+    "label": "KU-PA-JA",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 5,
+    "commodity_index": 6,
+    "quantity_index": 7,
+    "quantity_end_exclusive": 8,
+    "tier": "literal",
+    "original_index_span": [
+      "KU-PA-JA",
+      "GRA",
+      "16"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙂𐘂𐘱",
+      "𐙉",
+      "𐄐𐄌"
+    ],
+    "raw_label": "𐙂𐘂𐘱",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "16"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT116a:30",
+    "record": "HT116a",
+    "object": "HT116",
+    "label": "PI-*34-TE",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 30,
+    "commodity_index": 31,
+    "quantity_index": 32,
+    "quantity_end_exclusive": 33,
+    "tier": "literal",
+    "original_index_span": [
+      "PI-*34-TE",
+      "GRA",
+      "5"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘢𐘟𐘃",
+      "𐙉",
+      "𐄋"
+    ],
+    "raw_label": "𐘢𐘟𐘃",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "5"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT116a:43",
+    "record": "HT116a",
+    "object": "HT116",
+    "label": "SI-KI-NE",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 43,
+    "commodity_index": 44,
+    "quantity_index": 45,
+    "quantity_end_exclusive": 46,
+    "tier": "literal",
+    "original_index_span": [
+      "SI-KI-NE",
+      "GRA",
+      "12"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘤𐘸𐘗",
+      "𐙉",
+      "𐄐𐄈"
+    ],
+    "raw_label": "𐘤𐘸𐘗",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "12"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT116a:50",
+    "record": "HT116a",
+    "object": "HT116",
+    "label": "QA-NU-MA",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 50,
+    "commodity_index": 51,
+    "quantity_index": 52,
+    "quantity_end_exclusive": 53,
+    "tier": "literal",
+    "original_index_span": [
+      "QA-NU-MA",
+      "GRA",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘌𐘯𐙁",
+      "𐙉",
+      "𐄑"
+    ],
+    "raw_label": "𐘌𐘯𐙁",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT116b:0",
+    "record": "HT116b",
+    "object": "HT116",
+    "label": "KU-RO",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "KU-RO",
+      "GRA",
+      "100"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙂𐘁",
+      "𐙉",
+      "𐄙𐝫"
+    ],
+    "raw_label": "𐙂𐘁",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "100"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": true,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT120:3",
+    "record": "HT120",
+    "object": "HT120",
+    "label": "DA-ME",
+    "commodity": "GRA+K+L",
+    "commodity_base": "GRA",
+    "label_index": 3,
+    "commodity_index": 4,
+    "quantity_index": 5,
+    "quantity_end_exclusive": 6,
+    "tier": "literal",
+    "original_index_span": [
+      "DA-ME",
+      "GRA+K+L",
+      "74"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘀𐘋",
+      "𐛷",
+      "𐄖𐄊"
+    ],
+    "raw_label": "𐘀𐘋",
+    "raw_commodity": "𐛷",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "74"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "edition_image_checked",
+    "source_observation_id": "LA34-READ-002"
+  },
+  {
+    "id": "HT120:16",
+    "record": "HT120",
+    "object": "HT120",
+    "label": "KI-RE-TA-NA",
+    "commodity": "GRA+B",
+    "commodity_base": "GRA",
+    "label_index": 16,
+    "commodity_index": 17,
+    "quantity_index": 18,
+    "quantity_end_exclusive": 19,
+    "tier": "literal",
+    "original_index_span": [
+      "KI-RE-TA-NA",
+      "GRA+B",
+      "60"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘸𐘙𐘳𐘅",
+      "𐛳",
+      "𐄕"
+    ],
+    "raw_label": "𐘸𐘙𐘳𐘅",
+    "raw_commodity": "𐛳",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "60"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT121:0",
+    "record": "HT121",
+    "object": "HT121",
+    "label": "KI-RI-TA₂",
+    "commodity": "OLE+QE+DI",
+    "commodity_base": "OLE",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "KI-RI-TA₂",
+      "OLE+QE+DI",
+      "10"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘸𐘭𐘷",
+      "𐜘",
+      "𐄐"
+    ],
+    "raw_label": "𐘸𐘭𐘷",
+    "raw_commodity": "𐜘",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "10"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT121:4",
+    "record": "HT121",
+    "object": "HT121",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 4,
+    "commodity_index": 5,
+    "quantity_index": 6,
+    "quantity_end_exclusive": 7,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "5"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄋"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "5"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT123+124a:13",
+    "record": "HT123+124a",
+    "object": "HT123+124",
+    "label": "PU-VIN",
+    "commodity": "OLIV",
+    "commodity_base": "OLIV",
+    "label_index": 13,
+    "commodity_index": 14,
+    "quantity_index": 15,
+    "quantity_end_exclusive": 17,
+    "tier": "literal",
+    "original_index_span": [
+      "PU-VIN",
+      "OLIV",
+      "31",
+      "¹⁄₂"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘫𐙍",
+      "𐙋",
+      "𐄒𐄇",
+      "𐝆"
+    ],
+    "raw_label": "𐘫𐙍",
+    "raw_commodity": "𐙋",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "31",
+      "¹⁄₂"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT123+124a:25",
+    "record": "HT123+124a",
+    "object": "HT123+124",
+    "label": "SA-RU",
+    "commodity": "OLIV",
+    "commodity_base": "OLIV",
+    "label_index": 25,
+    "commodity_index": 26,
+    "quantity_index": 27,
+    "quantity_end_exclusive": 28,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RU",
+      "OLIV",
+      "16"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘘",
+      "𐙋",
+      "𐄐𐄌"
+    ],
+    "raw_label": "𐘞𐘘",
+    "raw_commodity": "𐙋",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "16"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT123+124a:36",
+    "record": "HT123+124a",
+    "object": "HT123+124",
+    "label": "DA-TU",
+    "commodity": "OLIV",
+    "commodity_base": "OLIV",
+    "label_index": 36,
+    "commodity_index": 37,
+    "quantity_index": 38,
+    "quantity_end_exclusive": 39,
+    "tier": "literal",
+    "original_index_span": [
+      "DA-TU",
+      "OLIV",
+      "15"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘀𐘹",
+      "𐙋",
+      "𐄐𐄋"
+    ],
+    "raw_label": "𐘀𐘹",
+    "raw_commodity": "𐙋",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "15"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT123+124a:47",
+    "record": "HT123+124a",
+    "object": "HT123+124",
+    "label": "KU-RO",
+    "commodity": "OLIV",
+    "commodity_base": "OLIV",
+    "label_index": 47,
+    "commodity_index": 48,
+    "quantity_index": 49,
+    "quantity_end_exclusive": 51,
+    "tier": "literal",
+    "original_index_span": [
+      "KU-RO",
+      "OLIV",
+      "93",
+      "¹⁄₂"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙂𐘁",
+      "𐙋",
+      "𐄘𐄉",
+      "𐝆"
+    ],
+    "raw_label": "𐙂𐘁",
+    "raw_commodity": "𐙋",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "93",
+      "¹⁄₂"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": true,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT125a:14",
+    "record": "HT125a",
+    "object": "HT125",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 14,
+    "commodity_index": 15,
+    "quantity_index": 16,
+    "quantity_end_exclusive": 17,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "2"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐝫𐘞𐘽",
+      "𐙉",
+      "𐄈"
+    ],
+    "raw_label": "𐝫𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "2"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT125b:6",
+    "record": "HT125b",
+    "object": "HT125",
+    "label": "RE-TA₂",
+    "commodity": "GRA+PA",
+    "commodity_base": "GRA",
+    "label_index": 6,
+    "commodity_index": 7,
+    "quantity_index": 8,
+    "quantity_end_exclusive": 9,
+    "tier": "literal",
+    "original_index_span": [
+      "RE-TA₂",
+      "GRA+PA",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐝫𐘙𐘷",
+      "𐛭",
+      "𐄑"
+    ],
+    "raw_label": "𐝫𐘙𐘷",
+    "raw_commodity": "𐛭",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT128a:5",
+    "record": "HT128a",
+    "object": "HT128",
+    "label": "TU-RU-NU-SE-ME",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 5,
+    "commodity_index": 6,
+    "quantity_index": 7,
+    "quantity_end_exclusive": 8,
+    "tier": "literal",
+    "original_index_span": [
+      "TU-RU-NU-SE-ME",
+      "GRA",
+      "10"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘹𐘘𐘯𐘈𐘋",
+      "𐙉𐝫",
+      "𐄐"
+    ],
+    "raw_label": "𐘹𐘘𐘯𐘈𐘋",
+    "raw_commodity": "𐙉𐝫",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "10"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT128a:9",
+    "record": "HT128a",
+    "object": "HT128",
+    "label": "WA-TU-MA-RE",
+    "commodity": "GRA+KU",
+    "commodity_base": "GRA",
+    "label_index": 9,
+    "commodity_index": 10,
+    "quantity_index": 11,
+    "quantity_end_exclusive": 12,
+    "tier": "literal",
+    "original_index_span": [
+      "WA-TU-MA-RE",
+      "GRA+KU",
+      "12"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘮𐘹𐙁𐘙",
+      "𐛲",
+      "𐄐𐄈𐝫"
+    ],
+    "raw_label": "𐘮𐘹𐙁𐘙",
+    "raw_commodity": "𐛲",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "12"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT128a:13",
+    "record": "HT128a",
+    "object": "HT128",
+    "label": "MI-TA",
+    "commodity": "GRA+PA",
+    "commodity_base": "GRA",
+    "label_index": 13,
+    "commodity_index": 14,
+    "quantity_index": 15,
+    "quantity_end_exclusive": 16,
+    "tier": "literal",
+    "original_index_span": [
+      "MI-TA",
+      "GRA+PA",
+      "¹⁄₂"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐝫𐘻𐘳",
+      "𐛭",
+      "𐝆𐝫"
+    ],
+    "raw_label": "𐝫𐘻𐘳",
+    "raw_commodity": "𐛭",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "¹⁄₂"
+    ],
+    "quantity_cue_kind": "printed_fraction_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT129:0",
+    "record": "HT129",
+    "object": "HT129",
+    "label": "KI-RE-TA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 4,
+    "tier": "literal",
+    "original_index_span": [
+      "KI-RE-TA₂",
+      "GRA",
+      "33",
+      "𐝆𐝁"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘸𐘙𐘷",
+      "𐙉",
+      "𐄒𐄉",
+      "𐝆𐝁"
+    ],
+    "raw_label": "𐘸𐘙𐘷",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "33",
+      "𐝆𐝁"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT129:11",
+    "record": "HT129",
+    "object": "HT129",
+    "label": "TU-*21F-RI-NA",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 11,
+    "commodity_index": 12,
+    "quantity_index": 13,
+    "quantity_end_exclusive": 15,
+    "tier": "literal",
+    "original_index_span": [
+      "TU-*21F-RI-NA",
+      "GRA",
+      "40",
+      "¹⁄₂"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘹𐘐𐘭𐘅",
+      "𐙉",
+      "𐄓",
+      "𐝆"
+    ],
+    "raw_label": "𐘹𐘐𐘭𐘅",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "40",
+      "¹⁄₂"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT131a:9",
+    "record": "HT131a",
+    "object": "HT131",
+    "label": "I-QA-*118",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 9,
+    "commodity_index": 10,
+    "quantity_index": 11,
+    "quantity_end_exclusive": 12,
+    "tier": "literal",
+    "original_index_span": [
+      "I-QA-*118",
+      "GRA",
+      "58"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘚𐘌𐙈",
+      "𐙉",
+      "𐄔𐄎𐝫"
+    ],
+    "raw_label": "𐘚𐘌𐙈",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "58"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT139:0",
+    "record": "HT139",
+    "object": "HT139",
+    "label": "PU-MA-KU",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 0,
+    "commodity_index": 2,
+    "quantity_index": 3,
+    "quantity_end_exclusive": 4,
+    "tier": "newline_only",
+    "original_index_span": [
+      "PU-MA-KU",
+      "\n",
+      "GRA",
+      "1"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐝫𐘫𐙁𐙂𐝫",
+      "\n",
+      "𐝫𐙉𐝫",
+      "𐄇"
+    ],
+    "raw_label": "𐝫𐘫𐙁𐙂𐝫",
+    "raw_commodity": "𐝫𐙉𐝫",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "1"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT14:19",
+    "record": "HT14",
+    "object": "HT14",
+    "label": "A-PU₂-NA-DU",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 19,
+    "commodity_index": 20,
+    "quantity_index": 21,
+    "quantity_end_exclusive": 22,
+    "tier": "literal",
+    "original_index_span": [
+      "A-PU₂-NA-DU",
+      "GRA",
+      "45"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘇𐘜𐘅𐘬",
+      "𐙉",
+      "𐄓𐄋"
+    ],
+    "raw_label": "𐘇𐘜𐘅𐘬",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "45"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT18:0",
+    "record": "HT18",
+    "object": "HT18",
+    "label": "PA-SE",
+    "commodity": "GRA+QE",
+    "commodity_base": "GRA",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "PA-SE",
+      "GRA+QE",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘂𐘈",
+      "𐛱",
+      "𐄑"
+    ],
+    "raw_label": "𐘂𐘈",
+    "raw_commodity": "𐛱",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT18:10",
+    "record": "HT18",
+    "object": "HT18",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 10,
+    "commodity_index": 11,
+    "quantity_index": 12,
+    "quantity_end_exclusive": 13,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "10"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄐"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "10"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT2:11",
+    "record": "HT2",
+    "object": "HT2",
+    "label": "KI-RE-TA-NA",
+    "commodity": "OLE+U",
+    "commodity_base": "OLE",
+    "label_index": 11,
+    "commodity_index": 12,
+    "quantity_index": 13,
+    "quantity_end_exclusive": 14,
+    "tier": "literal",
+    "original_index_span": [
+      "KI-RE-TA-NA",
+      "OLE+U",
+      "54"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐝫𐘸𐘙𐘳𐘅",
+      "𐜋",
+      "𐄔𐄊𐝫"
+    ],
+    "raw_label": "𐝫𐘸𐘙𐘳𐘅",
+    "raw_commodity": "𐜋",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "54"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT23b:0",
+    "record": "HT23b",
+    "object": "HT23",
+    "label": "NI-RA",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "NI-RA",
+      "CYP",
+      "¹⁄₃"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘝𐘴",
+      "𐙗",
+      "𐝁"
+    ],
+    "raw_label": "𐘝𐘴",
+    "raw_commodity": "𐙗",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "¹⁄₃"
+    ],
+    "quantity_cue_kind": "printed_fraction_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT25b:9",
+    "record": "HT25b",
+    "object": "HT25",
+    "label": "I-TI",
+    "commodity": "VIR+[?]",
+    "commodity_base": "VIR",
+    "label_index": 9,
+    "commodity_index": 10,
+    "quantity_index": 11,
+    "quantity_end_exclusive": 12,
+    "tier": "literal",
+    "original_index_span": [
+      "I-TI",
+      "VIR+[?]",
+      "28"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘚𐘠",
+      "𐙇",
+      "𐄑𐄎"
+    ],
+    "raw_label": "𐘚𐘠",
+    "raw_commodity": "𐙇",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "28"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT28a:20",
+    "record": "HT28a",
+    "object": "HT28",
+    "label": "SA-RA₂",
+    "commodity": "OLE+DI",
+    "commodity_base": "OLE",
+    "label_index": 20,
+    "commodity_index": 21,
+    "quantity_index": 22,
+    "quantity_end_exclusive": 23,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "OLE+DI",
+      "1"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐜉",
+      "𐄇"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐜉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "1"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT28a:33",
+    "record": "HT28a",
+    "object": "HT28",
+    "label": "A-RU-DA-RA",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 33,
+    "commodity_index": 34,
+    "quantity_index": 35,
+    "quantity_end_exclusive": 36,
+    "tier": "literal",
+    "original_index_span": [
+      "A-RU-DA-RA",
+      "GRA",
+      "5"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘇𐘘𐘀𐘴",
+      "𐙉",
+      "𐄋"
+    ],
+    "raw_label": "𐘇𐘘𐘀𐘴",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "5"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT28a:43",
+    "record": "HT28a",
+    "object": "HT28",
+    "label": "I-TA-JA",
+    "commodity": "OLE+DI",
+    "commodity_base": "OLE",
+    "label_index": 43,
+    "commodity_index": 44,
+    "quantity_index": 45,
+    "quantity_end_exclusive": 46,
+    "tier": "literal",
+    "original_index_span": [
+      "I-TA-JA",
+      "OLE+DI",
+      "10"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘚𐘳𐘱",
+      "𐜉",
+      "𐄐"
+    ],
+    "raw_label": "𐘚𐘳𐘱",
+    "raw_commodity": "𐜉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "10"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT28b:5",
+    "record": "HT28b",
+    "object": "HT28",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 5,
+    "commodity_index": 6,
+    "quantity_index": 7,
+    "quantity_end_exclusive": 8,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄑"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT28b:22",
+    "record": "HT28b",
+    "object": "HT28",
+    "label": "JA-*21F",
+    "commodity": "VIN",
+    "commodity_base": "VIN",
+    "label_index": 22,
+    "commodity_index": 23,
+    "quantity_index": 24,
+    "quantity_end_exclusive": 25,
+    "tier": "literal",
+    "original_index_span": [
+      "JA-*21F",
+      "VIN",
+      "6"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘱𐘐",
+      "𐙍",
+      "𐄌"
+    ],
+    "raw_label": "𐘱𐘐",
+    "raw_commodity": "𐙍",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "6"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT28b:26",
+    "record": "HT28b",
+    "object": "HT28",
+    "label": "WI-DI-NA",
+    "commodity": "OLE+DI",
+    "commodity_base": "OLE",
+    "label_index": 26,
+    "commodity_index": 27,
+    "quantity_index": 28,
+    "quantity_end_exclusive": 29,
+    "tier": "literal",
+    "original_index_span": [
+      "WI-DI-NA",
+      "OLE+DI",
+      "3"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘣𐘆𐘅",
+      "𐜉",
+      "𐄉"
+    ],
+    "raw_label": "𐘣𐘆𐘅",
+    "raw_commodity": "𐜉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "3"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT30:3",
+    "record": "HT30",
+    "object": "HT30",
+    "label": "SA-RA₂",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 3,
+    "commodity_index": 4,
+    "quantity_index": 6,
+    "quantity_end_exclusive": 8,
+    "tier": "newline_only",
+    "original_index_span": [
+      "SA-RA₂",
+      "CYP",
+      "\n",
+      "14",
+      "¹⁄₂"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙗𐝫",
+      "\n",
+      "𐝫𐄐𐄊",
+      "𐝆"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙗𐝫",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "14",
+      "¹⁄₂"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT35:5",
+    "record": "HT35",
+    "object": "HT35",
+    "label": "I-KU-TA",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 5,
+    "commodity_index": 6,
+    "quantity_index": 7,
+    "quantity_end_exclusive": 8,
+    "tier": "literal",
+    "original_index_span": [
+      "I-KU-TA",
+      "CYP",
+      "1"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘚𐙂𐘳",
+      "𐙗",
+      "𐄇"
+    ],
+    "raw_label": "𐘚𐙂𐘳",
+    "raw_commodity": "𐙗",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "1"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT42+59:12",
+    "record": "HT42+59",
+    "object": "HT42+59",
+    "label": "SA-RO",
+    "commodity": "OLE+KI",
+    "commodity_base": "OLE",
+    "label_index": 12,
+    "commodity_index": 13,
+    "quantity_index": 14,
+    "quantity_end_exclusive": 15,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RO",
+      "OLE+KI",
+      "8"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘁",
+      "𐜓",
+      "𐄎"
+    ],
+    "raw_label": "𐘞𐘁",
+    "raw_commodity": "𐜓",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "8"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT42+59:31",
+    "record": "HT42+59",
+    "object": "HT42+59",
+    "label": "RE-TU",
+    "commodity": "OLE+KI",
+    "commodity_base": "OLE",
+    "label_index": 31,
+    "commodity_index": 32,
+    "quantity_index": 33,
+    "quantity_end_exclusive": 34,
+    "tier": "literal",
+    "original_index_span": [
+      "RE-TU",
+      "OLE+KI",
+      "³⁄₄"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐝫𐘙𐘹",
+      "𐜓",
+      "𐝫𐝕"
+    ],
+    "raw_label": "𐝫𐘙𐘹",
+    "raw_commodity": "𐜓",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "³⁄₄"
+    ],
+    "quantity_cue_kind": "printed_fraction_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT86a:3",
+    "record": "HT86a",
+    "object": "HT86",
+    "label": "KU-NI-SU",
+    "commodity": "GRA+K+L",
+    "commodity_base": "GRA",
+    "label_index": 3,
+    "commodity_index": 4,
+    "quantity_index": 5,
+    "quantity_end_exclusive": 6,
+    "tier": "literal",
+    "original_index_span": [
+      "KU-NI-SU",
+      "GRA+K+L",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙂𐘝𐘲",
+      "𐛷",
+      "𐄑"
+    ],
+    "raw_label": "𐙂𐘝𐘲",
+    "raw_commodity": "𐛷",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT86a:21",
+    "record": "HT86a",
+    "object": "HT86",
+    "label": "DA-ME",
+    "commodity": "GRA+B",
+    "commodity_base": "GRA",
+    "label_index": 21,
+    "commodity_index": 22,
+    "quantity_index": 23,
+    "quantity_end_exclusive": 24,
+    "tier": "literal",
+    "original_index_span": [
+      "DA-ME",
+      "GRA+B",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘀𐘋",
+      "𐛳",
+      "𐄑"
+    ],
+    "raw_label": "𐘀𐘋",
+    "raw_commodity": "𐛳",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "edition_image_checked",
+    "source_observation_id": "LA34-READ-001"
+  },
+  {
+    "id": "HT86b:3",
+    "record": "HT86b",
+    "object": "HT86",
+    "label": "KU-NI-SU",
+    "commodity": "GRA+K+L",
+    "commodity_base": "GRA",
+    "label_index": 3,
+    "commodity_index": 4,
+    "quantity_index": 5,
+    "quantity_end_exclusive": 6,
+    "tier": "literal",
+    "original_index_span": [
+      "KU-NI-SU",
+      "GRA+K+L",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐙂𐘝𐘲",
+      "𐛷",
+      "𐄑"
+    ],
+    "raw_label": "𐙂𐘝𐘲",
+    "raw_commodity": "𐛷",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT88:0",
+    "record": "HT88",
+    "object": "HT88",
+    "label": "A-DU",
+    "commodity": "VIR+KA",
+    "commodity_base": "VIR",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "A-DU",
+      "VIR+KA",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘇𐘬",
+      "𐛧",
+      "𐄑"
+    ],
+    "raw_label": "𐘇𐘬",
+    "raw_commodity": "𐛧",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT8a:0",
+    "record": "HT8a",
+    "object": "HT8",
+    "label": "JE-DI",
+    "commodity": "OLE+KI",
+    "commodity_base": "OLE",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "JE-DI",
+      "OLE+KI",
+      "10"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘧𐘆",
+      "𐜓",
+      "𐄐"
+    ],
+    "raw_label": "𐘧𐘆",
+    "raw_commodity": "𐜓",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "10"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT90:2",
+    "record": "HT90",
+    "object": "HT90",
+    "label": "SA-RA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 2,
+    "commodity_index": 3,
+    "quantity_index": 4,
+    "quantity_end_exclusive": 5,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "GRA",
+      "20"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙉",
+      "𐄑"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "20"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT90:12",
+    "record": "HT90",
+    "object": "HT90",
+    "label": "SI-RU-MA-RI-TA₂",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 12,
+    "commodity_index": 13,
+    "quantity_index": 14,
+    "quantity_end_exclusive": 15,
+    "tier": "literal",
+    "original_index_span": [
+      "SI-RU-MA-RI-TA₂",
+      "GRA",
+      "1"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘤𐘘𐙁𐘭𐘷",
+      "𐙉",
+      "𐄇"
+    ],
+    "raw_label": "𐘤𐘘𐙁𐘭𐘷",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "1"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT94a:0",
+    "record": "HT94a",
+    "object": "HT94",
+    "label": "KA-PA",
+    "commodity": "VIR+[?]",
+    "commodity_base": "VIR",
+    "label_index": 0,
+    "commodity_index": 1,
+    "quantity_index": 2,
+    "quantity_end_exclusive": 3,
+    "tier": "literal",
+    "original_index_span": [
+      "KA-PA",
+      "VIR+[?]",
+      "62"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘾𐘂",
+      "𐙇",
+      "𐄕𐄈"
+    ],
+    "raw_label": "𐘾𐘂",
+    "raw_commodity": "𐙇",
+    "label_or_commodity_index_flag": true,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "62"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT94a:19",
+    "record": "HT94a",
+    "object": "HT94",
+    "label": "SA-RA₂",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 19,
+    "commodity_index": 20,
+    "quantity_index": 21,
+    "quantity_end_exclusive": 22,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "CYP",
+      "5"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙗",
+      "𐄋"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙗",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "5"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT96a:7",
+    "record": "HT96a",
+    "object": "HT96",
+    "label": "SI-MI-TA",
+    "commodity": "GRA",
+    "commodity_base": "GRA",
+    "label_index": 7,
+    "commodity_index": 8,
+    "quantity_index": 9,
+    "quantity_end_exclusive": 10,
+    "tier": "literal",
+    "original_index_span": [
+      "SI-MI-TA",
+      "GRA",
+      "5"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘤𐘻𐘳",
+      "𐙉",
+      "𐄋"
+    ],
+    "raw_label": "𐘤𐘻𐘳",
+    "raw_commodity": "𐙉",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": false,
+    "amount_tokens_uninterpreted": [
+      "5"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  },
+  {
+    "id": "HT99a:3",
+    "record": "HT99a",
+    "object": "HT99",
+    "label": "SA-RA₂",
+    "commodity": "CYP",
+    "commodity_base": "CYP",
+    "label_index": 3,
+    "commodity_index": 4,
+    "quantity_index": 5,
+    "quantity_end_exclusive": 6,
+    "tier": "literal",
+    "original_index_span": [
+      "SA-RA₂",
+      "CYP",
+      "4"
+    ],
+    "raw_alignment_known": true,
+    "raw_span": [
+      "𐘞𐘽",
+      "𐙗",
+      "𐄊𐝫"
+    ],
+    "raw_label": "𐘞𐘽",
+    "raw_commodity": "𐙗",
+    "label_or_commodity_index_flag": false,
+    "whole_span_index_flag": true,
+    "amount_tokens_uninterpreted": [
+      "4"
+    ],
+    "quantity_cue_kind": "printed_number_value_not_interpreted",
+    "unrecognized_amount_tail": [],
+    "operator_control": false,
+    "source_grade": "index_only_unless_separately_verified"
+  }
+]

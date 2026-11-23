@@ -1,0 +1,42 @@
+{
+  "accepted_objects": 4,
+  "optional_objects": 1,
+  "accepted_with_preceding_syllabograms": 4,
+  "accepted_with_observed_right_word_end": 3,
+  "accepted_with_right_break_instead_of_word_end": [
+    "IOZa7"
+  ],
+  "accepted_with_following_separate_commodity_logogram": [
+    "TY3a",
+    "ZA18a"
+  ],
+  "phonetic_value_recovered": null,
+  "lexeme_translation_recovered": null,
+  "model_results": [
+    {
+      "model": "Sistrum supplied the image behind A321",
+      "grade": "favored pictorial hypothesis",
+      "basis": "Composite handle/frame/bar/disc-like structure and Cretan material comparators.",
+      "rival": "Another handled open-frame implement, conventional schematic motif, or unknown pictorial prototype; no exhaustive candidate universe scored."
+    },
+    {
+      "model": "A321 functions as a phonogram in the reviewed words",
+      "grade": "favored functional inference",
+      "basis": "All four accepted occurrences follow other syllabograms; two precede distinct commodity logograms; one is in a non-accounting formula on a stone table.",
+      "rival": "A non-phonetic class marker attached to written groups or mixed phonetic/logographic use remains possible."
+    },
+    {
+      "model": "A321 is exclusively a free-standing count-logogram for instruments",
+      "grade": "disfavored by reviewed occurrence structure",
+      "basis": "No accepted free-standing instrument-count entry in this packet; commodity counting is separately marked in TY/ZA.",
+      "rival": "Broader mixed-use or specialized instrument-related language is not excluded."
+    },
+    {
+      "model": "A74 marks a wool-plucking operation or delivery of plucked wool",
+      "grade": "unresolved stronger interpretation",
+      "basis": "Published toothed-tool comparison plus inherited textile-domain association make this a substantive candidate.",
+      "rival": "Other textile operations, raw-material classes, a tool label, or administrative category explain the same observations without exact plucking or delivery."
+    }
+  ],
+  "statistics_note": "Descriptive counts only. No p-value, independence multiplier, or numerical confidence assigned to selected hypotheses."
+}

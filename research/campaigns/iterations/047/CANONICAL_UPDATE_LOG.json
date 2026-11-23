@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-13",
+  "previous_campaign": 46,
+  "current_campaign": 47,
+  "previous_registry_counts": {
+    "claims": 102,
+    "experiments": 47,
+    "sources": 168
+  },
+  "added": {
+    "claims": 8,
+    "experiments": 6,
+    "sources": 20
+  },
+  "current_registry_counts": {
+    "claims": 110,
+    "experiments": 53,
+    "sources": 188
+  },
+  "frozen_source_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "preservation_pin_sha256": "c0034b2c98d048b3419a52615e52aeb085814d691115581b942c3acad8cc533d",
+  "no_inherited_scientific_object_edits": true,
+  "canonical_prose_changes": "Current state/navigation and explicit guardrails updated; older control versions preserved under inherited_state/controls.",
+  "publication_or_correspondence": false
+}

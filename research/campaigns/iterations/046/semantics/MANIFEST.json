@@ -1,0 +1,231 @@
+{
+  "date": "2026-11-11",
+  "scope": "C046 semantic-anchor track, exposed A646 review and final PA-I-TO methodological challenge; checksums preserve bytes, not scientific validity",
+  "files": [
+    {
+      "path": "ANALYSIS_PLAN_AND_EXPOSURE.md",
+      "bytes": 6179,
+      "sha256": "bd1182adb581a9ad434360810eea31be0fd7d22c97ab6acc06fcc731c094a566"
+    },
+    {
+      "path": "CRITICAL_OVERLAY.json",
+      "bytes": 5053,
+      "sha256": "7edfbf1046a2772daed1c153be50dd8f532ce30f296c5c99771d2e31999eda22"
+    },
+    {
+      "path": "HISTORICAL_READ_CHAIN.json",
+      "bytes": 10942,
+      "sha256": "24a138a008437174dd23d4d8d5f0b929b3ceac2e44041372295fb705d888bf7b"
+    },
+    {
+      "path": "PAITO_FINAL_CHALLENGE.md",
+      "bytes": 9793,
+      "sha256": "30d24afbfe3524008894a2f4fc4eab955400314f8e5954c8258ed02aca8153d0"
+    },
+    {
+      "path": "ROOT_SIGN_REVIEW.md",
+      "bytes": 8737,
+      "sha256": "769bfa81db82e6db06694287fcbb19b8b4f91b73856e85fc8b1d59cc5a551658"
+    },
+    {
+      "path": "ROOT_SIGN_REVIEW_INPUTS.json",
+      "bytes": 4670,
+      "sha256": "7b800b4b22c7e09c83c1f1b8b4d97dca3ab0093c1c324c10e196024225a40b55"
+    },
+    {
+      "path": "SEMANTIC_ANCHOR_REPORT.md",
+      "bytes": 15374,
+      "sha256": "68858ad26227996dfdfb4385a21f54769964378f559e96f6ebe57a5b2aa8b200"
+    },
+    {
+      "path": "SEMANTIC_ANCHOR_RESULTS.json",
+      "bytes": 5982,
+      "sha256": "489892412226344a2a0d56e34706e17c9abcf1fe75dcc6dddfe58e9ee6c84128"
+    },
+    {
+      "path": "SOURCE_LEDGER.json",
+      "bytes": 11227,
+      "sha256": "bb7b59a258e6626f518b4d8ee66f1466e5d818eb79b4b82b73e27a3329f2b3c3"
+    },
+    {
+      "path": "data/discovery_snapshot.json",
+      "bytes": 427041,
+      "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+    },
+    {
+      "path": "data/navarre_corpus_e4cb48b.json",
+      "bytes": 1554764,
+      "sha256": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8"
+    },
+    {
+      "path": "prior024/REPORT.md",
+      "bytes": 7408,
+      "sha256": "a6a573c8cf933ce5866363805a4c98a4aafaed2f0376a952d7a4d36e2b2f9bf9"
+    },
+    {
+      "path": "prior024/sources/retrieval.json",
+      "bytes": 2390,
+      "sha256": "63f2f152f3448683270aa7c3946ae82983003d2b642ebd0fb1bce98d5f2c13c7"
+    },
+    {
+      "path": "review_sources/Spices2025_p39.png",
+      "bytes": 113059,
+      "sha256": "e4a409535af0982b7be19ef63a2b59928dceae8e9ff797769772d81dd2341485"
+    },
+    {
+      "path": "semantic_anchor_audit.py",
+      "bytes": 6083,
+      "sha256": "46d1a785fc07e4b513a09450f033fec026c36138310045d703805a687426e1f9"
+    },
+    {
+      "path": "sources/ACQUISITION_INITIAL.json",
+      "bytes": 1441,
+      "sha256": "33ade7e2e91efda580b245a897933d3914616d4dfcdd5b0adf51282d831c9654"
+    },
+    {
+      "path": "sources/Cline2011_pdf2.png",
+      "bytes": 357153,
+      "sha256": "328332240238c9da937d4b148a6dcfc10c31421180f9ad42acc65b607161df1d"
+    },
+    {
+      "path": "sources/Cline2011_pdf3.png",
+      "bytes": 1828778,
+      "sha256": "223273bf608f0649e688595e5b0e5a108fafdbcefb62dc839fdd8b3f3e7ae0b8"
+    },
+    {
+      "path": "sources/Cline2011_pdf4.png",
+      "bytes": 1302757,
+      "sha256": "cc924405c280719c18cbf7e920046a8589579debc8a274335f8c4c1fc09f371a"
+    },
+    {
+      "path": "sources/Cline_Stannish_2011.pdf",
+      "bytes": 3754848,
+      "sha256": "db38cb1fb55c72f5443bc402b83b583a72fbb76b1d5e4373a3fe815dca99f79d"
+    },
+    {
+      "path": "sources/Cline_Stannish_2011.txt",
+      "bytes": 49065,
+      "sha256": "d63472f534f59e3e2e51673d4612f302aa8bc94df74673c4995a2c9693196911"
+    },
+    {
+      "path": "sources/GORILA_I_printed157.png",
+      "bytes": 193196,
+      "sha256": "5d6c0fee5e18fb88094a46f9eb49e4bbe5e5d1bce168b2418110ae22e5af5868"
+    },
+    {
+      "path": "sources/GORILA_I_printed158.png",
+      "bytes": 392965,
+      "sha256": "172d0c9cc5f6d4adc5300a9b97776db693a55bd49556cc1eb3fe70dd95738c5c"
+    },
+    {
+      "path": "sources/GORILA_I_printed158_detail.png",
+      "bytes": 1193829,
+      "sha256": "03e1db0dac37ec87497a8c3d90ed9b8c7fdc00c4deca85b2a09dbb8b9209fea1"
+    },
+    {
+      "path": "sources/GORILA_I_printed159.png",
+      "bytes": 120173,
+      "sha256": "bca3f57269b94b4115211f25a21cce1bd8c14dd4098370ff09fff80b66daab7b"
+    },
+    {
+      "path": "sources/GORILA_I_printed159_detail.png",
+      "bytes": 328103,
+      "sha256": "6f8c9a9f4b4609a961f3e2fb56b9afd09393cf26ce3355e16d74aeb9f6bcf68d"
+    },
+    {
+      "path": "sources/GORILA_I_printed160.png",
+      "bytes": 347404,
+      "sha256": "7c7863af79a494bf1737c826fe03af44c2599fa0a0f5ddafe2919dfae39e6bbf"
+    },
+    {
+      "path": "sources/GORILA_I_printed161.png",
+      "bytes": 123687,
+      "sha256": "7ca4c6a0235e92d4e08c198fbf3f9d717c7450faaab645ee1719ec3e90e01483"
+    },
+    {
+      "path": "sources/GORILA_I_printed204.png",
+      "bytes": 379974,
+      "sha256": "aabd3ee597648f2c9ec32b96dd3a92c14ec66283b8a7637d540569770870cad3"
+    },
+    {
+      "path": "sources/GORILA_I_printed204_detail.png",
+      "bytes": 1170765,
+      "sha256": "fd38fa0ef6fdafbf8ada18fe2f3d80379b25a622ae9debbc26e56cbf7e5738ab"
+    },
+    {
+      "path": "sources/GORILA_I_printed205.png",
+      "bytes": 133915,
+      "sha256": "5e99bc7e0dfabc142370c5c966cc8cd8c0f6c3466006f825797eb91d9117e9ae"
+    },
+    {
+      "path": "sources/GORILA_I_printed205_detail.png",
+      "bytes": 367656,
+      "sha256": "263059d174f916787e3412d80f58445bb9cdbd070da8acf4c9ea8c5939ac0de0"
+    },
+    {
+      "path": "sources/Greco_Flouda_2018_FAILED.html",
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+    },
+    {
+      "path": "sources/Jimenez_Delgado_2025.pdf",
+      "bytes": 627227,
+      "sha256": "32469948eccfbb03137784fd6b8ab960be36f9871854b2f12a9f47089661ce14"
+    },
+    {
+      "path": "sources/Jimenez_Delgado_2025.txt",
+      "bytes": 34904,
+      "sha256": "40126fefe18e44d26cb49171fd96043d3917d87cc580a26fa504d7c9e8f2526d"
+    },
+    {
+      "path": "sources/Jimenez_Delgado_2025_p442.png",
+      "bytes": 173277,
+      "sha256": "64725749cad4d38d77c8a0d52aa295010713c7b3f2804fa68888cde90849cb73"
+    },
+    {
+      "path": "sources/Uchitel2016_p18.png",
+      "bytes": 214762,
+      "sha256": "c6106641c8fa57b71f4c447b547b20530fd3c0149d07a0f0d63279d7304146f1"
+    },
+    {
+      "path": "sources/Uchitel2016_p19.png",
+      "bytes": 156747,
+      "sha256": "4861fd0c3c6c057e0e1a7617845ff9b4b5bbbf1f24db576caca8596abbef6328"
+    },
+    {
+      "path": "sources/Uchitel_2016.pdf",
+      "bytes": 123825,
+      "sha256": "dc74f2ffad68e30a792fa3a40c222946b5338dd811db2382483f4f543d60c4d0"
+    },
+    {
+      "path": "sources/Uchitel_2016.txt",
+      "bytes": 23053,
+      "sha256": "7b0977eb92776c0dacfa44eb74385bdd87ea4f8d032971c100bfd068db8289a0"
+    },
+    {
+      "path": "sources/Uchitel_HT94.pdf",
+      "bytes": 499949,
+      "sha256": "ef49115541dc27918581691afdbe68a4b85c0a72d367d9ae5849cec490959a04"
+    },
+    {
+      "path": "sources/Uchitel_HT94.txt",
+      "bytes": 18961,
+      "sha256": "f3c3965b2201bad1fbc6b55eb0c04ef03b306dd7488cacb628f1aaab2a895273"
+    },
+    {
+      "path": "sources/gorila5_p73.png",
+      "bytes": 376548,
+      "sha256": "611144d899ae5c14f9027ed646b95fea6e45624f75c390a0a81e78d1efa9d923"
+    },
+    {
+      "path": "sources/gorila5_p74.png",
+      "bytes": 380880,
+      "sha256": "b372100e9f92b7507db0f5132ccb90cee8c7d797712cc2f754cab495814299ee"
+    },
+    {
+      "path": "sources/gorila_p169.png",
+      "bytes": 185479,
+      "sha256": "300ade11e48e7246c84a4914563c5f53cce0271a8efc627b23687093ff3bd182"
+    }
+  ]
+}

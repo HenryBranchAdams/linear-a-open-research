@@ -1,0 +1,7 @@
+{
+  "checks_passed": 7,
+  "scope": "coverage invariants, subset enumeration, arithmetic and bounded search; not verification of semantic claims",
+  "code": "code/account_scope.py",
+  "later_source_integration_checks_passed": 4,
+  "later_source_checks": "HT114b edition branch recovers isolatedVIN9; noCYP22.5, joint vector, or both-face CYP22.5 match"
+}

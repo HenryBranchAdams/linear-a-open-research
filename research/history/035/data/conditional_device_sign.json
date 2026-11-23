@@ -1,0 +1,20 @@
+{
+  "schema": "authored_conditional_counterexample_v1",
+  "experiment": "R35-LINKED-SEALINGS",
+  "model": "Each seal device is associated with exactly one incised sign class across all its attributed carriers.",
+  "device_group": "CMSII.6.68",
+  "rows": [
+    {"object": "HTWa1117", "modern_inventory": "HMs1660", "class": "AB02", "membership": "retained_clear_pair", "sources": ["P35-S10", "SR-S08", "SR-S11"]},
+    {"object": "HTWa1118", "modern_inventory": "HMs1668", "class": "AB02", "membership": "retained_clear_pair", "sources": ["P35-S10", "SR-S08", "SR-S11"]},
+    {"object": "HTWa1031", "modern_inventory": "HMs1715", "class": "AB01", "membership": "qualified_third_impression", "sources": ["SR-S08", "SR-S10", "SR-S11", "SR-S12"]}
+  ],
+  "full_retained_packet": {"classes": ["AB01", "AB02"], "model_compatible": false, "qualification": "Conditional on the modern inventory crosswalk and third-device attribution."},
+  "exclude_qualified_third_impression": {"excluded": "HTWa1031", "classes": ["AB02"], "model_compatible": true, "qualification": "Compatibility of this pair is not confirmation of a universal rule."},
+  "critical_source_qualification": "Original corpus pages establish distinct sign classes. Arachne supplies modern1715 mapping. Montecchi calls1715 a fragment with a poorly preserved impression. Original fullCMSII.6 attribution argument not independently re-established.",
+  "action_meaning": null,
+  "participant_role": null,
+  "number_of_people": null,
+  "event_direction": null,
+  "held_out_prediction": false,
+  "source_independence": "GORILAII/V are one editorial tradition. Later catalogue/discussion records do not create additional ancient objects."
+}

@@ -1,0 +1,187 @@
+{
+  "corpus_sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+  "graphic_candidate_occurrences": 47,
+  "immediately_numerically_followed": 34,
+  "unnumbered_tablet_candidates": [
+    {
+      "record": "HT23b",
+      "token_index": 9,
+      "token": "MU",
+      "raw": "𐝫𐘕𐝫",
+      "next": "QA2+[?]+PU",
+      "next_numeric": false,
+      "next_raw": "𐚻𐝫",
+      "prefix": [
+        "\n",
+        "MI+JA+RU",
+        "\n"
+      ],
+      "suffix": [
+        "\n",
+        "QA2+[?]+PU",
+        "\n",
+        "QA2+[?]+RE",
+        "1"
+      ],
+      "raw_local_damage": true,
+      "source_qualification": {},
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/HT23b/words/9"
+    },
+    {
+      "record": "HT112a",
+      "token_index": 0,
+      "token": "*21F",
+      "raw": "𐘐𐝫",
+      "next": "TU-PA",
+      "next_numeric": false,
+      "next_raw": "𐝫𐘹𐘂𐝫",
+      "prefix": [],
+      "suffix": [
+        "\n",
+        "TU-PA",
+        "\n",
+        "𐝫",
+        "\n"
+      ],
+      "raw_local_damage": true,
+      "source_qualification": {},
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/HT112a/words/0"
+    },
+    {
+      "record": "HT118",
+      "token_index": 0,
+      "token": "AU",
+      "raw": "𐙄",
+      "next": "*516",
+      "next_numeric": false,
+      "next_raw": "𐛀",
+      "prefix": [],
+      "suffix": [
+        "𐄁",
+        "*516",
+        "𐄁",
+        "\n",
+        "MA-DI"
+      ],
+      "raw_local_damage": false,
+      "source_qualification": {},
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/HT118/words/0"
+    },
+    {
+      "record": "HT126b",
+      "token_index": 9,
+      "token": "*21F",
+      "raw": "𐘐𐝫",
+      "next": "TWE",
+      "next_numeric": false,
+      "next_raw": "𐝫𐙆𐝫",
+      "prefix": [
+        "4",
+        "\n",
+        "𐄁"
+      ],
+      "suffix": [
+        "\n",
+        "𐝫",
+        "\n",
+        "TWE",
+        "\n"
+      ],
+      "raw_local_damage": true,
+      "source_qualification": {},
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/HT126b/words/9"
+    },
+    {
+      "record": "PH(?)31a",
+      "token_index": 12,
+      "token": "*22F",
+      "raw": "𐘓𐝫",
+      "next": "NE",
+      "next_numeric": false,
+      "next_raw": "𐝫𐘗",
+      "prefix": [
+        "*21M",
+        "1",
+        "\n"
+      ],
+      "suffix": [
+        "\n",
+        "𐄁",
+        "NE",
+        "1",
+        "\n"
+      ],
+      "raw_local_damage": true,
+      "source_qualification": {},
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/PH(?)31a/words/12"
+    },
+    {
+      "record": "PH(?)31b",
+      "token_index": 26,
+      "token": "*21M",
+      "raw": "𐘑",
+      "next": "AU-SI-RE",
+      "next_numeric": false,
+      "next_raw": "𐙄𐘤𐘙",
+      "prefix": [
+        "1",
+        "\n",
+        "RI-RU-MA-TI"
+      ],
+      "suffix": [
+        "\n",
+        "AU-SI-RE",
+        "\n",
+        "A-MI-DA-O",
+        "*22M"
+      ],
+      "raw_local_damage": false,
+      "source_qualification": {
+        "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+        "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+        "index_reading_not_diplomatic": true,
+        "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+        "numeral_between_sheep_and_next_group": "not written in source edition",
+        "separate_commodity_slot_expected": "conditional on segmentation",
+        "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+        "quantity_observed": null,
+        "quantity_inferred": null
+      },
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/26"
+    },
+    {
+      "record": "ZA22",
+      "token_index": 2,
+      "token": "*22F",
+      "raw": "𐝫𐘓𐝫",
+      "next": "*22M",
+      "next_numeric": false,
+      "next_raw": "𐘔",
+      "prefix": [
+        "𐝫",
+        "\n"
+      ],
+      "suffix": [
+        "\n",
+        "*22M",
+        "1",
+        "\n",
+        "1"
+      ],
+      "raw_local_damage": true,
+      "source_qualification": {},
+      "support": "Tablet",
+      "source_locator": "corpus/discovery_snapshot.json#/ZA22/words/2"
+    }
+  ],
+  "definition": "Bare or explicit-plus-compound AB21–23 or AB85 tokens. AB23 and AB85 can have non-livestock functions; eligibility remains source-conditional.",
+  "strongest_candidate": "PH(?)31b bare OVISm before a damaged next group; source reading SUS+SI[ or alternative modifying sheep differs from unqualified index AU-SI-RE.",
+  "claim": "No clean independent shared-numeral multi-animal control was recovered by this restricted screen.",
+  "limit": "A bounded search absence, not proof that such conventions did not exist. Mixed lexical logograms and source aliases can escape this filter; no ancient prevalence estimated."
+}

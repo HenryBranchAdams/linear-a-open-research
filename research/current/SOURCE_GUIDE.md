@@ -1,30 +1,40 @@
-# Sources and review through C044
+# Sources, evidence and reproduction
 
-Research documentation D2026-10-26. Public synchronization 27 October 2026, America/Chicago. This guide links the completed research record; publication does not claim a new source inspection.
+**Research through C048, documented 18 November 2026. Public synchronization: 22 November 2026.** Publication does not claim a new inspection of ancient objects or source publications.
 
-## Current authority and reviews
+## Controlling reports
 
-- [Full current account](../campaigns/context/CURRENT_STATE.md) and [current public synthesis](CURRENT_RESEARCH_BASELINE.md).
-- [Review through044](../campaigns/reviews/2026-10-26/REVIEW_THROUGH_044.md), [phase report](../campaigns/phases/2026-10-25/PHASE_REPORT.md), [independent stopping review](../campaigns/phases/2026-10-25/review/PHASE_STOP_REVIEW.md).
-- [Frozen B2026-10-18](../campaigns/baseline/Linear_A_Research_Baseline_2026-10-18.md) and [claim dispositions](../campaigns/baseline/CLAIM_DISPOSITIONS.json).
-- [C044 source-access ledger](../campaigns/iterations/044/evidence/SOURCE_ACCESS_LEDGER.json), [source packet](../campaigns/iterations/044/evidence/SOURCE_PACKET.md), [material-rival ledger](../campaigns/iterations/044/evidence/MATERIAL_RIVAL_ACCESS_LEDGER.json), [review](../campaigns/iterations/044/review/FINAL_REVIEW.md) and [adjudication](../campaigns/iterations/044/ADJUDICATION.md).
-- [C043 source/object packet](../campaigns/iterations/043/evidence/SOURCE_REPORT.md), [exact join](../campaigns/iterations/043/evidence/JOIN_FINAL.json) and [review](../campaigns/iterations/043/review/FINAL_REVIEW.md).
-- [C042 source records](../campaigns/iterations/042/evidence/SOURCE_RECORDS.json), [critical overlay](../campaigns/iterations/042/evidence/READING_AND_OBJECT_OVERLAY.json) and [report](../campaigns/iterations/042/REPORT.md).
-- [C041 source records](../campaigns/iterations/041/evidence/SOURCE_RECORDS.json), [catalogue overlay](../campaigns/iterations/041/evidence/CATALOGUE_OVERLAY.json) and [join decision](../campaigns/iterations/041/analysis/JOIN_DECISION.md).
-- Earlier reports: [C038](../campaigns/iterations/038/REPORT.md), [C039](../campaigns/iterations/039/REPORT.md), [C040](../campaigns/iterations/040/REPORT.md). The [earlier public source guide](../publication-history/2026-10-20/SOURCE_GUIDE.md) remains historical.
+| Record | Argument | Evidence or review |
+|---|---|---|
+| C048: omission follow-up | [Report](../campaigns/iterations/048/REPORT.md) | [Reproduction/review notes](../campaigns/iterations/048/README.md), [calculations](../campaigns/iterations/048/analysis/check.py), [results](../campaigns/iterations/048/analysis/results.json), [overlays](../campaigns/iterations/048/analysis/overlays.json) |
+| C047: omission investigation | [Report](../campaigns/iterations/047/REPORT.md) | [Ledger](../campaigns/iterations/047/OMISSION_EVIDENCE_LEDGER.json), [source index](../campaigns/iterations/047/SOURCE_INDEX.json), [challenge](../campaigns/iterations/047/comparanda/INDEPENDENT_CHALLENGE.md), [adjudication](../campaigns/iterations/047/ADJUDICATION.md) |
+| C046: accounts, references and signs | [Report](../campaigns/iterations/046/REPORT.md) | [Source index](../campaigns/iterations/046/SOURCE_INDEX.json), [adjudication](../campaigns/iterations/046/ADJUDICATION.md), [four-track reproducer](../campaigns/iterations/046/reproduce_all.py) |
+| C045: fractions, erasures and objects | [Report](../campaigns/iterations/045/REPORT.md) | [Source index](../campaigns/iterations/045/SOURCE_INDEX.json), [adjudication](../campaigns/iterations/045/ADJUDICATION.md), [reproduction](../campaigns/iterations/045/REPRODUCE.md) |
+| C044: vessel-sign prototype | [Report](../campaigns/iterations/044/REPORT.md) | [Source packet](../campaigns/iterations/044/evidence/SOURCE_PACKET.md), [review](../campaigns/iterations/044/review/FINAL_REVIEW.md) |
+| C043: cord-function comparison | [Report](../campaigns/iterations/043/REPORT.md) | [Exact join](../campaigns/iterations/043/evidence/JOIN_FINAL.json), [review](../campaigns/iterations/043/review/FINAL_REVIEW.md) |
+| C042: quantity, capacity and scope | [Report](../campaigns/iterations/042/REPORT.md) | [Overlay](../campaigns/iterations/042/evidence/READING_AND_OBJECT_OVERLAY.json), [sources](../campaigns/iterations/042/evidence/SOURCE_RECORDS.json) |
+| C041: Akrotiri analytical join | [Report](../campaigns/iterations/041/REPORT.md) | [Catalogue overlay](../campaigns/iterations/041/evidence/CATALOGUE_OVERLAY.json), [join decision](../campaigns/iterations/041/analysis/JOIN_DECISION.md) |
 
-## Source distinctions that control the conclusions
+The [complete current account](../campaigns/context/CURRENT_STATE.md), [claim register](../campaigns/registry/claims.json), [source/access register](../campaigns/registry/sources.json), [historical dispositions](../campaigns/baseline/CLAIM_DISPOSITIONS.json) and [correction record](../campaigns/context/DO_NOT_REUSE.md) distinguish retained conclusions from superseded claims.
 
-C044 inspected original sign/bronze-comparator pixels and a dependent Duhoux/Militello publication chain. The Puglisi 2011 exact catalogue was available as extracted author text; original target figures were not inspected. Duhoux 2003's complete ceramic discussion remains unavailable. Dependent publications, catalogue text, captions and actual image pixels are different evidence. C044 supports a graded local category preference, with the material-neutral extension still open.
+## Source distinctions
 
-C043's exact five-carrier join supplies one readable labeling-class inscription and no readable securing-class counterpart. Original target CMS/GORILA pages remain unavailable in the recorded bounded routes. Missing catalogue data do not establish absence of signs.
+GORILA photographs, facsimiles, normalized copies and apparatus are related views of the same artifact. Modern transcriptions are discovery aids; copies are not independent ancient witnesses. C047 found modern blank cells, parsing failures and lost preservation qualifications that could be mistaken for ancient omissions. Its working overlay corrects analytical input while retaining the frozen index.
 
-C042 separates the inherited 17, historical 117 and autopsy-reported107 numeral histories. The approximate34 L KN capacity lacks an inspected method/error; ZA556 L±11% is a geometric estimate and author allowance. Only Notti 2025p.195 was inspected. A new geometric input alone does not fix ancient denomination, fill or accounting scope.
+C048's HT 89 result depends on the six-tens lower bound, seven units and stated accounting model. The comparison is retrospective. HT 118's museum scan was examined digitally under opposing lighting, without physical autopsy. Its edge supports an open 15[ reading, without choosing a complete total.
 
-C041 acquired and inspected the relevant original 2019 catalogue/plate and analytical-concordance records. The exact target-to-specimen/use join remains unrecovered. The 2021 Akrotiri residue chapter was not acquired; zero article pages were inspected. The complete Flouda 2024 Phaistos argument also remains uninspected. Access failure does not refute either argument.
+C046's PA-I-TO comparison uses qualified Linear A readings and external geographic evidence. The latter identifies its own referents; it does not independently classify the Linear A occurrence. The final challenge controls the shortened public wording. A321's pictured-object preference and proposed written function are separate inferences.
 
-## Reproduction and publication scope
+C045 reconstructs restricted fraction constraints, not the complete original optimization. Petras group-level storage observations do not establish one marked vessel's contents or capacity. C041 has exact catalogue identities but no recovered target-to-analytical-specimen link in the inspected packet. Failed access is preserved as failed access, not contrary evidence.
 
-[PUBLISHED_FILES.json](../campaigns/PUBLISHED_FILES.json) pins the original bytes of each published campaign record and lists excluded nested archives/private metadata. Run `python3 scripts/verify-public-research.py` from the site checkout for public-file integrity and the C042–C044 reproducible outputs. The full snapshot's original verifier has a broader preservation scope and needs its omitted archives; a public checkout does not claim that full verification.
+## Original publications and access
 
-Complete scholarly publications, plates and web caches remain excluded. Project reports preserve attributed observations, locators and digests. SigLA-derived data retain CC BY-NC-SA4.0; project software/prose and third-party metadata retain their respective rights. See [LICENSES](../../LICENSES.md).
+Reports and source indexes supply URLs, bibliographic details, page locators, access limits and image provenance. Complete scholarly PDFs, plates, museum meshes and full web caches are not redistributed. Some historical relative links point to excluded captures; use the accompanying source URL or source ledger for access.
+
+Third-party corpus data retain their licenses. The retained Navarre data include [their original license](../campaigns/iterations/045/vessel/navarre-corpus/LICENSE). SigLA-derived fields and outputs keep CC BY-NC-SA 4.0 and attribution. Project-authored prose and code have separate licenses. See [LICENSES.md](../../LICENSES.md).
+
+## Reproduce the public calculations
+
+Run `python3 scripts/verify-public-research.py` from the site checkout. It verifies file membership and hashes and reruns selected C042–C048 computations. C047's public analysis includes its 21 internal gates, roundel rival models and comparator calculations. Its historical full recipe additionally requires excluded source HTML and figures; the public check does not claim that source-capture step.
+
+[PUBLISHED_FILES.json](../campaigns/PUBLISHED_FILES.json) lists public files, exclusions and one C048 recovery-link substitution. [PUBLIC_RELEASE.md](../campaigns/PUBLIC_RELEASE.md) explains the complete package versus the public projection. Integrity checks, deterministic outputs and reviewer agreement do not independently validate a reading, unit assumption or ancient meaning.

@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "claims_counts",
+      "passed": true,
+      "detail": {
+        "inherited": 67,
+        "current": 73,
+        "added": 6
+      }
+    },
+    {
+      "name": "claims_inherited_prefix_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "claims_record_ids_present_and_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "experiments_counts",
+      "passed": true,
+      "detail": {
+        "inherited": 18,
+        "current": 22,
+        "added": 4
+      }
+    },
+    {
+      "name": "experiments_inherited_prefix_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "experiments_record_ids_present_and_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sources_counts",
+      "passed": true,
+      "detail": {
+        "inherited": 35,
+        "current": 55,
+        "added": 20
+      }
+    },
+    {
+      "name": "sources_inherited_prefix_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sources_record_ids_present_and_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_continuity_counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage_slots_KNZg57a",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage_slots_KNZg57b",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage_slots_KNZg58",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage_no_negative_absence_or_new_discovery",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "report_sha256": "f44984bb9bc30bb245079f82f11d8693d199393f11a955ef25d1e2b8f9aed0e7",
+  "scope": "Registry continuity and independently recomputed coverage counts. Scientific wording was read and reviewed separately; these checks do not assess source truth.",
+  "release_extraction_verification": "Performed separately by the root release validator; not asserted by these registry and report checks."
+}

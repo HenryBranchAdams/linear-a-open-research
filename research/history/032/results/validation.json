@@ -1,0 +1,210 @@
+{
+  "iteration": 32,
+  "status": "passed",
+  "check_count": 40,
+  "checks": [
+    {
+      "name": "frozen_corpus_sha256",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "corpus_record_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "transliterated_arrays_parallel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_SYZa2_1_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "overlays_match_exact_raw_indices",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_exact_U_agrees_with_direct_array_membership",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_exact_U_four_records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SYZa2_exact_U_added_only_by_named_split",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PKZa27_restoration_not_eligible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TLZa1_not_completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PKZa8_not_split_across_uncertainty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "qualified_U_exact_records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "qualified_U_I_S_only_KO",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SYZa4_source_flag_kept",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "KO_uncertain_group_flag_does_not_erase_clear_local_tail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "AJA_spatial_branch_changes_right_flank",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_real_two_flank_certificates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "positive_synthetic_two_flank_control",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "damaged_flank_rejects_synthetic_certificate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "shared_unknown_ends_not_matching_flanks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_synthetic_records_in_research_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_path_counts_match_closed_form",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "independent_DP_matches_exhaustive_optima_and_counts",
+      "passed": true,
+      "detail": "6075 sequence/cost cases; same agent, independently implemented algorithm."
+    },
+    {
+      "name": "serialized_has_13_paths_one_optimum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "serialized_optimum_also_equates_S_to_AJA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "local_has_5_paths_two_optima",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "local_ole_partner_set_is_I_or_S",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "27_cost_cases_never_uniquely_select_I",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "eight_unique_source_branches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "strict_substitution_prediction_fails_only_as_stipulated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_informed_integer_quarantine_is_explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_59_prior_claim_records_unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "three_new_claim_ids_unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "15_prior_experiments_unchanged_plus_R32",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prior_source_records_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "new_claim_evidence_paths_exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "failed_original_access_not_mislabeled_read",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prior_archive_present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "analysis_results_exactly_reproduced",
+      "passed": true,
+      "detail": "Fresh rerun performed."
+    },
+    {
+      "name": "raw_corpus_unchanged_after_all_tests",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "independent_DP_cases": 6075,
+  "scope": "Implementation, source-overlay handling, explicit model calculations and append-only provenance; not source-reading or decipherment certification.",
+  "review_independence": "One research agent; the DP cross-check uses an independently implemented algorithm, not a second human/agent review."
+}

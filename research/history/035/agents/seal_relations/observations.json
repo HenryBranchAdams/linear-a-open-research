@@ -1,0 +1,371 @@
+{
+  "schema": "iteration35.seal_relations.observations.v1",
+  "date": "2026-10-17",
+  "prospective_plan": "plan.md",
+  "observations": [
+    {
+      "id": "SR-O01",
+      "status": "inherited constraint retained",
+      "claim": "PHWa52 is linked through the published seal design to two small-box sealings.",
+      "sources": [
+        "SR-S01"
+      ],
+      "object_ids": [
+        "PHWa52",
+        "HM689"
+      ],
+      "discriminator_result": "Supports a shared-device, cross-media relation only.",
+      "remaining_uncertainty": "Individual box-sealing identifiers and common event not established.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "exact_box_ids": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "SR-O02",
+      "status": "new primary enumeration",
+      "claim": "The publisher-uploaded text extraction of Levi type189 / Inv.689 enumerates four sealings and distinguishes one pierced, countermarked example.",
+      "sources": [
+        "SR-S02"
+      ],
+      "object_ids": [
+        "Inv.689"
+      ],
+      "discriminator_result": "Excludes treating Hallager’s nodule-plus-two-box statement as a demonstrated complete three-object census.",
+      "remaining_uncertainty": "No evidence acquired to identify the additional member, a reclassification or change in count. Original page and plate images not inspected.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "levi_count": 4,
+      "hallager_box_count": 2,
+      "enumerations_reconciled": false
+    },
+    {
+      "id": "SR-O03",
+      "status": "new source gate; IDs unresolved",
+      "claim": "Arachne links CMSII.5.300 to carrier HMs689 without inventory suffixes.",
+      "sources": [
+        "SR-S04"
+      ],
+      "object_ids": [
+        "HMs689"
+      ],
+      "discriminator_result": "Secures catalogue/inventory group crosswalk; does not isolate the two boxes.",
+      "remaining_uncertainty": "Unsuffixed inventory and generic carrier category cannot supply individual box IDs.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "exact_box_ids": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "SR-O04",
+      "status": "source component conflict",
+      "claim": "Arachne HMs689 carrier fields label a cord-end sealing and contain Schriftzeichennein.",
+      "sources": [
+        "SR-S04",
+        "SR-S01"
+      ],
+      "object_ids": [
+        "HMs689",
+        "PHWa52"
+      ],
+      "discriminator_result": "The structured field cannot displace the directly published incised sign on PHWa52.",
+      "remaining_uncertainty": "Unclear whether the database record compresses a group or lacks the later inscription update.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null
+    },
+    {
+      "id": "SR-O05",
+      "status": "visual source gate completed",
+      "claim": "Inspected CMS300 andCMS205 photo series show seal faces or motif drawings; they do not reveal identifiable box reverses or inventory suffixes.",
+      "sources": [
+        "SR-S04",
+        "SR-S05"
+      ],
+      "object_ids": [
+        "HMs689",
+        "HMs789"
+      ],
+      "discriminator_result": "No newly observed reverse support excludes a closure/use rival.",
+      "remaining_uncertainty": "Image count is not an ancient object count.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null
+    },
+    {
+      "id": "SR-O06",
+      "status": "new primary enumeration",
+      "claim": "The publisher-uploaded text extraction of Levi type167 / Inv.C.789 enumerates thirteen sealings; Arachne connects inventory789 to CMSII.5.205.",
+      "sources": [
+        "SR-S02",
+        "SR-S05"
+      ],
+      "object_ids": [
+        "Inv.C.789",
+        "HMs789"
+      ],
+      "discriminator_result": "Provides a group-level crosswalk through inventory and motif.",
+      "remaining_uncertainty": "Does not identify which member is HMΣ-Τ789θ or the direct closures mentioned by Flouda. Original page and plate images not inspected.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "levi_count": 13,
+      "specific_theta_isolated": false
+    },
+    {
+      "id": "SR-O07",
+      "status": "bounded acquisition gate unresolved",
+      "claim": "Full Flouda2024 pp117–131 was not acquired; only the author abstract and publication/access records were inspected.",
+      "sources": [
+        "SR-S06"
+      ],
+      "object_ids": [
+        "HMΣ-Τ789θ"
+      ],
+      "discriminator_result": "No independent test of the proposed palatial-administrator argument is possible from the inspected components.",
+      "remaining_uncertainty": "Role inference, exact direct-sealing packet, event sequence, and combination-nodule ID remain unaudited.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "full_article_inspected": false,
+      "combination_nodule_id": null
+    },
+    {
+      "id": "SR-O08",
+      "status": "new exact inventory crosswalk",
+      "claim": "Arachne explicitly maps HMs1660 toHTWa1117 andHMs1668 toHTWa1118 underCMSII.6.068.",
+      "sources": [
+        "SR-S08"
+      ],
+      "object_ids": [
+        "HMs1660",
+        "HMs1668",
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "discriminator_result": "Removes inventory/inscription identity ambiguity for these catalogue links.",
+      "remaining_uncertainty": "Same seal does not fix the user or transfer direction.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "mapping": {
+        "HMs1660": "HTWa1117",
+        "HMs1668": "HTWa1118"
+      }
+    },
+    {
+      "id": "SR-O09",
+      "status": "new exact third-carrier crosswalk",
+      "claim": "Arachne explicitly maps HMs1715 toHTWa1031 underCMSII.6.068 and describes the carrier as a complete pyramid.",
+      "sources": [
+        "SR-S08",
+        "SR-S12"
+      ],
+      "object_ids": [
+        "HMs1715",
+        "HTWa1031"
+      ],
+      "discriminator_result": "Identifies a third catalogue-linked inscribed carrier.",
+      "remaining_uncertainty": "Montecchi2019p296 explicitly calls HMST1715 a fragment and separately says its impression is poorly preserved. This is not automatically reconciled by separating whole carrier and impression; Arachne complete-carrier metadata remains unresolved. Third-object device attribution is conditionally retained.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "mapping": {
+        "HMs1715": "HTWa1031"
+      }
+    },
+    {
+      "id": "SR-O10",
+      "status": "source attribution caution",
+      "claim": "The same two-object comparison arrangement appears in CMSII.6.068- andCMSII.7.045-associated image series.",
+      "sources": [
+        "SR-S08",
+        "SR-S09"
+      ],
+      "object_ids": [],
+      "discriminator_result": "Excludes assuming every image linked to a carrier record depicts that carrier alone.",
+      "remaining_uncertainty": "Original figure captions needed for per-image attribution; carrier_record_context_ids describe the web records, not objects established to be depicted. No new sign reading made from this montage.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "image_pairs": [
+        [
+          2525928,
+          2526708
+        ]
+      ],
+      "carrier_record_context_ids": [
+        "HMs1715",
+        "HMs94"
+      ],
+      "depicted_object_ids": null
+    },
+    {
+      "id": "SR-O11",
+      "status": "derivative provenance constraint",
+      "claim": "Arachne HMs94 lists HouseA, RoomVII, KatoZakros without an uncertainty marker.",
+      "sources": [
+        "SR-S09"
+      ],
+      "object_ids": [
+        "HMs94"
+      ],
+      "discriminator_result": "Database metadata cannot decide between archaeological transfer and a museum provenance error.",
+      "remaining_uncertainty": "Root’s original-CMS source branch reports explicit alternative provenance; this branch must not overrule it.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "catalogue_origin": {
+        "site": "KatoZakros",
+        "building": "HouseA",
+        "room": "VII"
+      },
+      "independent_origin_decided": false
+    },
+    {
+      "id": "SR-O12",
+      "status": "mission gate not passed",
+      "claim": "No inspected new source independently links a written designation to an actor-specific or directed transaction relation.",
+      "sources": [
+        "SR-S01",
+        "SR-S02",
+        "SR-S04",
+        "SR-S05",
+        "SR-S06",
+        "SR-S08",
+        "SR-S09"
+      ],
+      "object_ids": [
+        "PHWa52",
+        "HMΣ-Τ789θ",
+        "HTWa1117",
+        "HTWa1118",
+        "HTWa1031",
+        "HMs94"
+      ],
+      "discriminator_result": "Shared-device and inventory relations do not discriminate unique-user/delegated-user or source/destination reversal models.",
+      "remaining_uncertainty": "This is a bounded result for the inspected packets, not a universal claim about all Minoan documents.",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null,
+      "mission_advanced": false
+    },
+    {
+      "id": "SR-O13",
+      "status": "original epigraphic classification verified",
+      "claim": "GORILAVp141 explicitly assigns isolatedsign01 toHTWa1031; p144 assigns isolatedsign02 toHTWa1032→1121, includingHTWa1117/1118. OriginalGORILAIIpp10/15 plates agree with the distinct sign classes.",
+      "sources": [
+        "SR-S10",
+        "SR-S11"
+      ],
+      "object_ids": [
+        "HTWa1031",
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "discriminator_result": "The frozen-label concern is removed for the corpus sign-class contrast; this is an original-source01-versus02 distinction.",
+      "remaining_uncertainty": "Numerical sign identity does not establish ancient sound/meaning. TwoGORILA volumes share an editorial lineage; no claim of an independent new physical reading.",
+      "sign_classes": {
+        "HTWa1031": "AB01",
+        "HTWa1117": "AB02",
+        "HTWa1118": "AB02"
+      },
+      "conventional_labels": {
+        "AB01": "DA",
+        "AB02": "RO"
+      },
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null
+    },
+    {
+      "id": "SR-O14",
+      "status": "device membership condition retained",
+      "claim": "Arachne mapsHTWa1031 toHMs1715/CMSII.6.68, but Montecchi2019 explicitly callsHMST1715 a fragment whose impression is poorly preserved.",
+      "sources": [
+        "SR-S08",
+        "SR-S12"
+      ],
+      "object_ids": [
+        "HTWa1031",
+        "HMs1715"
+      ],
+      "discriminator_result": "Defines the weak link on which the mapping test depends; does not promote third-object assignment to certainty.",
+      "remaining_uncertainty": "OriginalGORILA plate uses olderHMlabel; moderninventory bridge comes fromArachne. Arachne complete-carrier metadata conflicts with explicitfragment wording and is not resolved.",
+      "seal_device_assignment": "retained conditionally",
+      "modern_inventory_bridge_source": "Arachne carrier1163667",
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null
+    },
+    {
+      "id": "SR-O15",
+      "status": "conditional counterexample to fixed device-to-sign model",
+      "claim": "If the retainedHMs1715/HTWa1031 membership inCMSII.6.68 is correct, the device group contains incisedclassesAB01 andAB02; one fixed sign per seal device cannot describe that packet.",
+      "sources": [
+        "SR-S08",
+        "SR-S10",
+        "SR-S11",
+        "SR-S12"
+      ],
+      "object_ids": [
+        "HTWa1031",
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "discriminator_result": "Conditional rejection of a deterministic device→single-incised-sign mapping for this packet. No unconditional archaeological falsification while the weak third impression/inventory bridge remains unresolved.",
+      "remaining_uncertainty": "If the third object is excluded from the device group, this counterexample disappears; the clear pair remains02/02. No effect on number or identity of seal-users, semantic roles, commodity or eventdirection.",
+      "model_test": {
+        "model": "Each seal device has exactly one incised sign class across its linked carriers",
+        "retained_packet_codes": [
+          "AB01",
+          "AB02"
+        ],
+        "exclude_uncertain_third_codes": [
+          "AB02"
+        ],
+        "result": "conditional counterexample",
+        "conditioning_assumptions": [
+          "Arachne HTWa1031↔HMs1715 inventory bridge is correct",
+          "HMs1715 impression belongs toCMSII.6.68"
+        ]
+      },
+      "mission_advanced": false,
+      "independent_actor_identity": null,
+      "independent_participant_roles": null,
+      "event_direction": null,
+      "linguistic_action": null
+    }
+  ],
+  "bounded_outcome": {
+    "box_ids_resolved": false,
+    "flouda_full_argument_inspected": false,
+    "new_exact_catalogue_inventory_links": true,
+    "independent_actor_roles_established": false,
+    "event_direction_established": false,
+    "mission_complete": false,
+    "original_sign_contrast_verified": true,
+    "fixed_device_single_sign_counterexample": "conditional on third-carrier inventory/device assignment"
+  }
+}

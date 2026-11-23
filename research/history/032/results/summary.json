@@ -1,0 +1,48 @@
+{
+  "iteration": 32,
+  "input_records": 1721,
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "raw_exact_U_count": 4,
+  "source_split_U_count": 5,
+  "source_split_marker_filtered_U_records": [
+    "KOZa1",
+    "SYZa2"
+  ],
+  "raw_exact_I_S_count": 5,
+  "qualified_I_S_records": [
+    "KOZa1"
+  ],
+  "qualified_U_I_S_records": [
+    "KOZa1"
+  ],
+  "stone_vessel_content_alias_records": [
+    "SYZa2"
+  ],
+  "SYZa2_raw_integer_count": 1,
+  "SYZa2_source_informed_integer_count": 0,
+  "two_flank_serialized_count": 0,
+  "two_flank_local_count": 0,
+  "alignment_serialized": {
+    "all_alignment_count": 13,
+    "minimum_cost": 2,
+    "optimal_alignment_count": 1,
+    "ole_partner_set": [
+      "I-PI-NA-MA"
+    ]
+  },
+  "alignment_local": {
+    "all_alignment_count": 5,
+    "minimum_cost": 2,
+    "optimal_alignment_count": 2,
+    "ole_partner_set": [
+      "I-PI-NA-MA",
+      "SI-RU-TE"
+    ]
+  },
+  "cost_grid_cases": 27,
+  "cost_grid_unique_I_mappings": 0,
+  "source_sensitivity_branches": 8,
+  "strict_substitution_prediction_matches": 0,
+  "mission": "No independently supported action-and-participant-role construction established.",
+  "novelty": "New-to-project source mismatch/uncertainty overlays and explicit minimal-context/alignment tests. Core oil comparison and complete SYZa4 control are prior scholarship/work."
+}

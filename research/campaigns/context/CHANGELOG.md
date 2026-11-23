@@ -1,3 +1,13 @@
+# Research checkpoint changes
+
+## 18 November 2026, Campaign 048
+
+The current registers append source, analysis, and claim records. The historical verifier and register objects through Campaign 047 have a preservation record. Current-source analyses reproduce through the checkpoint verifier.
+
+[Campaign 048 report](../iterations/048/REPORT.md)
+
+## Historical record through Campaign 047
+
 # Research changes
 
 ## 2026-09-09 · iteration010
@@ -118,3 +128,24 @@ Added the completed24–25October phase, C042 source/reading overlay, source-qua
 Added C043 exact nodule joins/admission failure and C044's independently challenged, graded bronze-cauldron category preference. Retained the unconfirmed material-extension bridge and conditional exclusive-kiln inference; no action, role or PU-KO gloss. Added the phase charter, comparison, source ledgers, exposure, reviews, decision log and unsent exact evidence request.
 
 Updated current state, next decision, status/queue, map, protocol clarification, guardrails and history. Appended two claims, two investigation records and eight source/access entries; preserved inherited87/37/121 record objects and all prior immutable data. Added exact through042 snapshot, C043/C044 campaign archives and a deliberately extended verifier with explicit044 expectations. NoC045 created, active semantic experiment, external message, recurring search, purchase or public deployment.
+
+
+## D2026-11-11 — integrate completed C045
+
+Updated current entry/state/next/queue and documentation map through045. Preserved the frozen1,721-record corpus and all89/39/129 pre-C045 scientific object bytes; pinned66 recent evidence files while retaining existing exact archive anchors. Added scoped overlays, computation sources/results, independent reviews and reproduction receipt. The verifier and manifest extend preservation checks through045. No external correspondence or public deployment. Counts96/43/144 are record continuity, not decipherment measures.
+
+
+## 2026-11-11 · C046 research and checkpoint integration
+
+Completed four coordinated retrospective tracks after “Send it! Be bold!”: SA-RA₂ account models, PA-I-TO reference, A646 root proposal, and A321/A74 archaeological/function comparison. Exact integer basket and enclosing-total models fail under stated scope/units; SA-RA₂ retains a positive resource-account function with category/name rivals unseparated. A321 gains graded sistrum-prototype support and favored phonetic group use. PA-I-TO is retained as a specifically motivated Phaistos working interpretation with A entity class unresolved, following a final methodological challenge and bounded homophone check. A646 and A74 remain concrete candidates without recovered word or operation.
+
+Original editions, actual object/monument figures, three B tablet photographs and new complete scholarly sources were inspected at recorded scopes. Un267 sign certainty, HT11b apparatus wording, HT6a entry line-break and HT102/IOZa7 metadata corrections are explicit. Four portable audits reproduced five outputs exactly; no blind linguistic validation or mission completion claimed.
+
+Appended6 claims,4 completed comparisons and24 source/access records: totals102/47/168, frozen corpus1721. Preserved all96/43/144 inherited scientific object bytes and the126-file C045 tree, plus prior protected evidence. No external correspondence, purchase, public commit or deployment. [Report](../iterations/046/REPORT.md); [adjudication](../iterations/046/ADJUDICATION.md).
+
+
+## D2026-11-13 — research through 047
+
+Added the omission ledger with 90 records across 36 objects, source images and locators, exact models, portable analysis and independent challenge. Updated current controls and the ranked conditional queue. Appended 8/6/20 scientific/access records without changing inherited object bytes. Extended the verifier with a hardcoded through046 preservation pin and read-only C047 reproduction.
+
+Code fixes and source overlays are documented; frozen inputs and historical outputs remain unchanged. Final review corrected inspection provenance, the attribution of Younger's PH(?) 31 modifier proposal, the PH Wc 41 stamp-count source conflict, and the date of Younger's Myrtos–Pyrgos/Gournia chapter (2015). The next substantive number is 048.

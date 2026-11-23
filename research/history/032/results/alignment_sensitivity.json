@@ -1,0 +1,1392 @@
+{
+  "warning": "Unit costs and monotonicity are diagnostic assumptions, not a linguistic probability model. Alignments do not prove synonymy.",
+  "serialized": {
+    "a": [
+      "I-PI-NA-MA",
+      "SI-RU-TE"
+    ],
+    "b": [
+      "OLE",
+      "A-JA"
+    ],
+    "costs": {
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "all_alignment_count": 13,
+    "minimum_cost": 2,
+    "optimal_alignment_count": 1,
+    "ole_partner_set": [
+      "I-PI-NA-MA"
+    ],
+    "optimal_alignments": [
+      [
+        [
+          "I-PI-NA-MA",
+          "OLE"
+        ],
+        [
+          "SI-RU-TE",
+          "A-JA"
+        ]
+      ]
+    ]
+  },
+  "spatial_local": {
+    "a": [
+      "I-PI-NA-MA",
+      "SI-RU-TE"
+    ],
+    "b": [
+      "OLE"
+    ],
+    "costs": {
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "all_alignment_count": 5,
+    "minimum_cost": 2,
+    "optimal_alignment_count": 2,
+    "ole_partner_set": [
+      "I-PI-NA-MA",
+      "SI-RU-TE"
+    ],
+    "optimal_alignments": [
+      [
+        [
+          "I-PI-NA-MA",
+          "OLE"
+        ],
+        [
+          "SI-RU-TE",
+          null
+        ]
+      ],
+      [
+        [
+          "I-PI-NA-MA",
+          null
+        ],
+        [
+          "SI-RU-TE",
+          "OLE"
+        ]
+      ]
+    ]
+  },
+  "positive_cost_grid_local": [
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 1,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 2,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 1,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 2,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 1,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 2,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 2,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 2,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 2,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 3,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 3,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 1,
+        "deletion": 3,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 1,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 5,
+      "ole_partner_set": [
+        "<gap>",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 1,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 1,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 2,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 2,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 2,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 3,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 5,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 3,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 5,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 2,
+        "deletion": 3,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 5,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 1,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 3,
+      "optimal_alignment_count": 3,
+      "ole_partner_set": [
+        "<gap>"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 1,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 5,
+      "ole_partner_set": [
+        "<gap>",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 1,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 4,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 2,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 5,
+      "optimal_alignment_count": 5,
+      "ole_partner_set": [
+        "<gap>",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            null,
+            "OLE"
+          ],
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 2,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 5,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 2,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 5,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 3,
+        "insertion": 1
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 6,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 3,
+        "insertion": 2
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 6,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    },
+    {
+      "a": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "b": [
+        "OLE"
+      ],
+      "costs": {
+        "substitution": 3,
+        "deletion": 3,
+        "insertion": 3
+      },
+      "all_alignment_count": 5,
+      "minimum_cost": 6,
+      "optimal_alignment_count": 2,
+      "ole_partner_set": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "optimal_alignments": [
+        [
+          [
+            "I-PI-NA-MA",
+            "OLE"
+          ],
+          [
+            "SI-RU-TE",
+            null
+          ]
+        ],
+        [
+          [
+            "I-PI-NA-MA",
+            null
+          ],
+          [
+            "SI-RU-TE",
+            "OLE"
+          ]
+        ]
+      ]
+    }
+  ]
+}

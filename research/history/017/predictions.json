@@ -1,0 +1,50 @@
+{
+  "declared_on": "2026-10-06",
+  "declaration_stage": "AFTER this exploratory analysis; applies only to future evaluation, not a preregistration of this run",
+  "exposed_objects": [
+    "HT118",
+    "HT34",
+    "HT26",
+    "HT82",
+    "HT103"
+  ],
+  "selection_protocol": [
+    "Find eligible accounts by preserved layout, recurrent KI marking, aggregate form and commodity compatibility before testing numbers.",
+    "Record all eligible objects and alternative edition readings; do not silently discard mismatches.",
+    "Count objects, not faces, mirrors, or editions, as independent ancient witnesses.",
+    "A newly retrieved transcription of an exposed object is source checking, not a new held-out ancient witness.",
+    "Require secure totals, or enumerate each critical reading without selecting the one that balances."
+  ],
+  "tests": [
+    {
+      "id": "LA17-P01",
+      "target": "Complete comparable repeated-KI account with a KU-RO/KI summary, no independent flow row, and independently justified common scope",
+      "two_stage_aggregate_model": "T = A+K; F=K",
+      "parallel_main_column_model": "T = A; F=K",
+      "discriminator": "The KI sum must be nonzero. A new complete template can then distinguish inclusive aggregate from parallel-column scope without translating KI.",
+      "caveat": "Transfer of a pattern from HT118 is itself a generalization hypothesis; differences in genre/header may invalidate the comparison."
+    },
+    {
+      "id": "LA17-P02",
+      "target": "Comparable accounts containing an independently justified unpaired flow row",
+      "two_stage_outflow_model": "T = A+K-R, F=K when the outflow contains no KI-category amount",
+      "flat_combined_inventory_model": "T = A+K+R",
+      "discriminator": "Direction and scope of the unpaired row must have support beyond choosing the sign that makes the account balance."
+    },
+    {
+      "id": "LA17-P03",
+      "target": "High-quality original HT118 image or 3D surface inspection",
+      "questions": [
+        "Does the edited30 admit an overlooked unit group?",
+        "Is the final KI quantity complete at15?",
+        "Is any correction or scope-marking layout feature visible?"
+      ],
+      "rule": "Retain unreadable states. No generative sharpening or number restoration chosen to fit an account."
+    },
+    {
+      "id": "LA17-P04",
+      "target": "Independent transactional linkage or role-typed context for an eligible entry",
+      "discriminator": "Distinguish who supplies, receives, retains, or owes the quantity. Arithmetic, name resemblance, findspot, or shared seal alone is insufficient."
+    }
+  ]
+}

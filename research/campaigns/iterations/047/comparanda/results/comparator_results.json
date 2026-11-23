@@ -1,0 +1,276 @@
+{
+  "object": "PY Ma 123",
+  "blinding_status": "not_a_prospective_blind_test; analyst had read the published interpretations before constructing the ablation",
+  "observed_nulls_preserved": {
+    "line1_written_amounts": [
+      24,
+      24,
+      7,
+      10,
+      5,
+      500
+    ],
+    "line2_written_amounts": [
+      21,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "line2_amount_states": [
+      "written",
+      "numeral_unwritten_after_present_logogram",
+      "numeral_unwritten_after_present_logogram",
+      "numeral_unwritten_after_present_logogram",
+      "numeral_unwritten_after_present_logogram",
+      "numeral_unwritten_after_present_logogram"
+    ],
+    "line2_additional_marker": {
+      "token": "o",
+      "written_amount": 2,
+      "associated_column": "*146"
+    },
+    "line3_written_amounts": [
+      1,
+      1,
+      null,
+      null,
+      null,
+      10
+    ],
+    "line3_entry_states": [
+      "written",
+      "written",
+      "no_commodity_entry",
+      "no_commodity_entry",
+      "no_commodity_entry",
+      "written"
+    ],
+    "line2_label": "a-pu-do-si",
+    "line3_labels": [
+      "o-da-a2",
+      "ka-ke-we",
+      "o-u-di-do-si"
+    ]
+  },
+  "standard_reconstruction": {
+    "net_assessment": [
+      23,
+      23,
+      7,
+      10,
+      5,
+      490
+    ],
+    "line2_amounts": [
+      21,
+      23,
+      7,
+      10,
+      5,
+      490
+    ],
+    "unwritten_slot_amounts": [
+      23,
+      7,
+      10,
+      5,
+      490
+    ],
+    "outstanding": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "assumptions": [
+      "The columns refer to the same resource units and accounting scope across the three lines.",
+      "The accounting relation is assessment = delivery + exempted amount + outstanding amount.",
+      "The line3 exemption list is exhaustive within scope; absent commodity entries therefore contribute zero exemptions. These are model zeros, not ancient written zeros.",
+      "The recorded outstanding amounts are exhaustive; only the first commodity retains a debt, 2. Missing debt entries are model zeros, not written values.",
+      "All amounts in this specimen are treated as nonnegative integers in the displayed units."
+    ]
+  },
+  "universal_value_tests": {
+    "unwritten_is_zero": {
+      "line2_candidate_amounts": [
+        21,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "implied_outstanding_amounts": [
+        2,
+        23,
+        7,
+        10,
+        5,
+        490
+      ],
+      "nonnegative_accounting_feasible": true,
+      "fits_if_outstanding_entries_exhaustive": false
+    },
+    "unwritten_is_one": {
+      "line2_candidate_amounts": [
+        21,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "implied_outstanding_amounts": [
+        2,
+        22,
+        6,
+        9,
+        4,
+        489
+      ],
+      "nonnegative_accounting_feasible": true,
+      "fits_if_outstanding_entries_exhaustive": false
+    },
+    "recover_net_assessment": {
+      "line2_candidate_amounts": [
+        21,
+        23,
+        7,
+        10,
+        5,
+        490
+      ],
+      "implied_outstanding_amounts": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonnegative_accounting_feasible": true,
+      "fits_if_outstanding_entries_exhaustive": true
+    }
+  },
+  "without_exhaustive_outstanding_assumption": {
+    "ranges": [
+      {
+        "commodity": "RI M",
+        "line2_min": 0,
+        "line2_max": 23,
+        "integer_assignments": 24
+      },
+      {
+        "commodity": "KE M",
+        "line2_min": 0,
+        "line2_max": 7,
+        "integer_assignments": 8
+      },
+      {
+        "commodity": "*152",
+        "line2_min": 0,
+        "line2_max": 10,
+        "integer_assignments": 11
+      },
+      {
+        "commodity": "O M",
+        "line2_min": 0,
+        "line2_max": 5,
+        "integer_assignments": 6
+      },
+      {
+        "commodity": "ME",
+        "line2_min": 0,
+        "line2_max": 490,
+        "integer_assignments": 491
+      }
+    ],
+    "joint_integer_assignments": 6221952,
+    "all_zero_model_feasible": true,
+    "all_one_model_feasible": true,
+    "noninteger_units_note": "If quantities may vary continuously, the solution space is infinite; this integer count is specimen-specific."
+  },
+  "with_semantic_labels_masked": [
+    {
+      "name": "delivery_after_exemption",
+      "line1": "gross assessment",
+      "line2": "delivered",
+      "line3": "exempted",
+      "marker_o": "still owed",
+      "line2_values": [
+        21,
+        23,
+        7,
+        10,
+        5,
+        490
+      ],
+      "counterpart_values": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fits_written_numerals": true,
+      "survives_revealed_labels": true
+    },
+    {
+      "name": "allocation_after_reservation",
+      "line1": "available stock",
+      "line2": "allocated",
+      "line3": "reserved",
+      "marker_o": "unallocated",
+      "line2_values": [
+        21,
+        23,
+        7,
+        10,
+        5,
+        490
+      ],
+      "counterpart_values": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fits_written_numerals": true,
+      "survives_revealed_labels": false
+    },
+    {
+      "name": "remaining_due_after_payment",
+      "line1": "gross assessment",
+      "line2": "still owed",
+      "line3": "exempted",
+      "marker_o": "already delivered",
+      "line2_values": [
+        21,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counterpart_values": [
+        2,
+        23,
+        7,
+        10,
+        5,
+        490
+      ],
+      "fits_written_numerals": true,
+      "survives_revealed_labels": false
+    }
+  ],
+  "reveal_result": "Published lexical readings reject the allocation and remaining-due labelings; arithmetic alone does not.",
+  "meaning_limit": "The positive values in unwritten delivery slots are compatible with zero remaining. They are not zero deliveries, and omission alone does not establish exemption or fulfillment."
+}

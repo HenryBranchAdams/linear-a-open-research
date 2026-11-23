@@ -1,3 +1,11 @@
+# Research history through Campaign 048
+
+On 18 November 2026, Campaign 048 tightened the constraint on membership in the HT 89 total and tested comparators across registers, rosters, and sealings.
+
+[Campaign 048 report](../iterations/048/REPORT.md)
+
+## Historical record through Campaign 047
+
 # Research history recovered through iteration 9
 
 Compiled 9 September 2026 from the retained bundles. **No recovered round establishes a Linear A action and its participants’ roles independently.** This file records the path already explored so later iterations can add evidence instead of rediscovering prior comparisons.
@@ -196,3 +204,24 @@ The strongest remaining opportunities have exact source or relationship dependen
 Appended LA-043-001 and LA-044-001, two investigation records and eight source/access records. Preserved inherited87/37/121 objects and frozen corpus, all earlier campaign evidence and exact archives. Current authority B2026-10-18+C038–C044; documentation D2026-10-26. The exact through042 snapshot preserves its original verifier; current expectations extend deliberately to044.
 
 [Continuation report](../phases/2026-10-25/PHASE_REPORT.md); [C043](../iterations/043/REPORT.md); [C044](../iterations/044/REPORT.md); [review through044](../reviews/2026-10-26/REVIEW_THROUGH_044.md).
+
+
+## 11 November 2026 — C045 sustained four-track investigation
+
+Completed fractions, account/erasure analysis, Petras primary archaeology and vessel/corpus comparison. The retained results are conditional fraction incompatibility with explicit countermodels; consistent erasure-coding sensitivity; a restricted account-scope exclusion; a qualified pre/post-firing sequence; source overlays; and narrower vessel-material support. No new action-and-role construction was established. Seven claims, four investigation records and fifteen source records appended. See [report](../iterations/045/REPORT.md) and [adjudication](../iterations/045/ADJUDICATION.md).
+
+
+## 11 November2026 — C046 positive reference and function hypotheses
+
+Completed four coordinated retrospective tracks after “Send it! Be bold!”: SA-RA₂ account models, PA-I-TO reference, A646 root proposal, and A321/A74 archaeological/function comparison. Exact integer basket and enclosing-total models fail under stated scope/units; SA-RA₂ retains a positive resource-account function with category/name rivals unseparated. A321 gains graded sistrum-prototype support and favored phonetic group use. PA-I-TO is retained as a specifically motivated Phaistos working interpretation with A entity class unresolved, following a final methodological challenge and bounded homophone check. A646 and A74 remain concrete candidates without recovered word or operation.
+
+Original editions, actual object/monument figures, three B tablet photographs and new complete scholarly sources were inspected at recorded scopes. Un267 sign certainty, HT11b apparatus wording, HT6a entry line-break and HT102/IOZa7 metadata corrections are explicit. Four portable audits reproduced five outputs exactly; no blind linguistic validation or mission completion claimed.
+
+Appended6 claims,4 completed comparisons and24 source/access records: totals102/47/168, frozen corpus1721. Preserved all96/43/144 inherited scientific object bytes and the126-file C045 tree, plus prior protected evidence. No external correspondence, purchase, public commit or deployment. [Report](../iterations/046/REPORT.md); [adjudication](../iterations/046/ADJUDICATION.md).
+
+
+## 13 November 2026 — Campaign 047 omission investigation
+
+Recovered Campaign 046 as the latest checkpoint, passed baseline verification, and completed successive discovery, original-source, totals/classifier, carrier/correction and Linear B comparator routes with a fresh independent challenge. No omission-based administrative status was admitted. The new HT 89 exclusion constraint, opposite-order fraction models, source/parser corrections and specific evidential barriers are retained. Campaign 046's scientific numerical results remain unchanged.
+
+Added eight claim records, six experiment/review records and twenty source-access records, giving totals of 110, 53 and 188. See the [report](../iterations/047/REPORT.md) and [adjudication](../iterations/047/ADJUDICATION.md). Exact prior scientific objects, the frozen corpus and all 213 files in the C046 evidence tree are preserved. No publication, deployment or correspondence took place. Campaign 048 is not opened.

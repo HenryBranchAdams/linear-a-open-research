@@ -1,0 +1,27 @@
+{
+  "HT89": {
+    "source": "GORILA I pp. 140–141, physical entries 1–3 and total 4; source_evidence agent primary inspection; labels in frozen snapshot",
+    "units_only_source_check":"Enlarged published edition dots only the 8; final 7 is unqualified. Facsimile shows four upper and three lower unit strokes, with fracture just below the lower units; lower tens stroke is damaged. Crops: HT89_total_edition_crop.png and HT89_total_facsimile_crop.png in the source dossier.",
+    "source_conditions": [
+      "Accepted reading KU-RO87; GORILA underdots8 (tens component), while units7 is unqualified; source-team dossier retains numeral damage",
+      "The five quantities form the closed upper list before this total",
+      "The quantity slots have common counting scope for this aggregate",
+      "No unobserved entry or convenient restoration is added to make a rival balance"
+    ],
+    "entries": [
+      {"id":"HT89-q23","label":"*305","observed_quantity":"23","classifier_observation":"written","source_kind":"graphic counted-item category"},
+      {"id":"HT89-q22","label":"JU+*317+QE","observed_quantity":"22","classifier_observation":"written","source_kind":"graphic counted-item category"},
+      {"id":"HT89-q24","label":"MA-I-MI","observed_quantity":"24","classifier_observation":"not_written","source_kind":"designation plus quantity"},
+      {"id":"HT89-q13","label":"VIR+*313a","observed_quantity":"13","classifier_observation":"written","source_kind":"graphic counted-item category"},
+      {"id":"HT89-q5","label":"TA-RA","observed_quantity":"5","classifier_observation":"not_written","source_kind":"designation plus quantity"}
+    ],
+    "total_accepted_reading":"87"
+  },
+  "HT118": {
+    "source":"GORILA I pp200–201; source_evidence primary inspection and frozen snapshot",
+    "secondary_observed_values":["10","4","1"],
+    "closing_prefix":"KI15[",
+    "missing_candidate":"No secondary KI+quantity group after RI-RU-MA10",
+    "candidate_expected_slot":"conditional repeated-schema inference; no reserved blank independently demonstrated"
+  }
+}

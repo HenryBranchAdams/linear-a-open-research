@@ -1,0 +1,80 @@
+[
+  {
+    "id": "R32-O1",
+    "record": "SYZa2",
+    "raw_index": 2,
+    "raw_value": "JA-SU-MA-TU-OLIV",
+    "operation": "branch_segmentation",
+    "default": [
+      "JA-SU-MA-TU",
+      "OLIV"
+    ],
+    "alternative": [
+      "JA-SU-MA-TU-RE"
+    ],
+    "sources": [
+      "R32-S1",
+      "R32-S2"
+    ]
+  },
+  {
+    "id": "R32-O2",
+    "record": "SYZa2",
+    "raw_index": 3,
+    "raw_value": "1",
+    "operation": "quarantine_numeric_interpretation",
+    "replacement_kind": "unclassified_mark_not_counted_as_quantity",
+    "replacement_lexical_tokens": [],
+    "sources": [
+      "R32-S1"
+    ],
+    "limits": "Dot visible after first content-looking sign in drawing; do not claim a newly verified divider, an ancient numeral, or an audited original plate."
+  },
+  {
+    "id": "R32-O3",
+    "record": "SYZa2",
+    "raw_index": 5,
+    "raw_value": "U-NA-KA-NA-SI-OLE",
+    "operation": "separate_content_sign",
+    "default": [
+      "U-NA-KA-NA-SI",
+      "OLE"
+    ],
+    "sources": [
+      "R32-S1"
+    ]
+  },
+  {
+    "id": "R32-O4",
+    "record": "SYZa4",
+    "raw_index": 2,
+    "raw_value": "JA-I-NWA-ZA",
+    "operation": "add_source_uncertainty",
+    "component": "ZA",
+    "sources": [
+      "R32-S2"
+    ]
+  },
+  {
+    "id": "R32-O5",
+    "record": "KOZa1",
+    "raw_index": 4,
+    "raw_value": "DU-*314-RE",
+    "operation": "add_source_uncertainty",
+    "component": "group",
+    "sources": [
+      "R32-S1"
+    ]
+  },
+  {
+    "id": "R32-O6",
+    "record": "PKZa27",
+    "raw_index": 2,
+    "raw_value": "U-NA-KA-NA-SI",
+    "operation": "exclude_full_word_from_marker_filtered_source_qualified_hits",
+    "sources": [
+      "R32-S7"
+    ],
+    "novelty": "Inherited, not a new correction in32"
+  }
+]

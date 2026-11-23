@@ -1,0 +1,120 @@
+{
+  "verified_at": "2026-10-16T22:40:38.435579+00:00",
+  "scope": "File integrity, cited image availability, JSON identity uniqueness and no asserted action promotion. No independent material analysis, paleographic adjudication or semantic validation.",
+  "checks": [
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/Montecchi_Hanging_Nodules_AA2017.pdf",
+      "passed": true,
+      "bytes": 578196
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/Scavi_Phaistos_ASAtene2023.pdf",
+      "passed": true,
+      "bytes": 8310932
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/PH_Wa32_sigla.html",
+      "passed": true,
+      "bytes": 6223
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/PH_Wa32_sigla_word.html",
+      "passed": true,
+      "bytes": 4083
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/Militello1994_PHWa32_repository.html",
+      "passed": true,
+      "bytes": 41352
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/GORILA_II_selector150.html",
+      "passed": true,
+      "bytes": 30749
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/GORILA_II_selector150.jpg",
+      "passed": true,
+      "bytes": 80559
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/Hallager1995_Four_Nodules.pdf",
+      "passed": true,
+      "bytes": 2440992
+    },
+    {
+      "check": "retained_raw_digest",
+      "path": "raw/PH_Wa32_sigla_sign3.html",
+      "passed": true,
+      "bytes": 3716
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Montecchi2017_printed5.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Montecchi2017_printed9.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Montecchi2017_printed11.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Scavi2023_printed506.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Scavi2023_printed507.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "raw/GORILA_II_selector150.jpg",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Hallager1995_index4.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Hallager1995_index5.png",
+      "passed": true
+    },
+    {
+      "check": "cited_image_exists",
+      "path": "rendered/Hallager1995_index6.png",
+      "passed": true
+    },
+    {
+      "check": "unique_source_ids",
+      "passed": true
+    },
+    {
+      "check": "unique_observation_ids",
+      "passed": true
+    },
+    {
+      "check": "promoted_roles_absent",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "access_failure_count": 1,
+  "access_failure_note": "A3Tex direct public HTTP403 logged. Web text had been inspected; no raw page retained."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "short": "KA-PA",
+    "long": "KA-PA-QE",
+    "suffix": "QE",
+    "min_base_length": 2,
+    "short_observation": "ht6_kapa",
+    "long_observation": "ht6_kapaqe",
+    "short_strict": true,
+    "long_strict": true,
+    "both_complete_unqualified_in_audited_sources": true,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "SA-RO",
+    "long": "SA-RO-QE",
+    "suffix": "QE",
+    "min_base_length": 2,
+    "short_observation": "not separately audited",
+    "long_observation": "ht73_saroqe",
+    "short_strict": null,
+    "long_strict": false,
+    "both_complete_unqualified_in_audited_sources": false,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "A-RA-TU",
+    "long": "A-RA-TU-ME",
+    "suffix": "ME",
+    "min_base_length": 3,
+    "short_observation": "za7_aratu",
+    "long_observation": "wc3024_aratume",
+    "short_strict": true,
+    "long_strict": false,
+    "both_complete_unqualified_in_audited_sources": false,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "A-SA-SA-RA",
+    "long": "A-SA-SA-RA-ME",
+    "suffix": "ME",
+    "min_base_length": 3,
+    "short_observation": "pk4_asasara",
+    "long_observation": "pk11_asasarame",
+    "short_strict": false,
+    "long_strict": false,
+    "both_complete_unqualified_in_audited_sources": false,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "I-JA-PA",
+    "long": "I-JA-PA-ME",
+    "suffix": "ME",
+    "min_base_length": 3,
+    "short_observation": "io5_ijapa",
+    "long_observation": "kh7_ijapame",
+    "short_strict": false,
+    "long_strict": true,
+    "both_complete_unqualified_in_audited_sources": false,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "JA-SA-SA-RA",
+    "long": "JA-SA-SA-RA-ME",
+    "suffix": "ME",
+    "min_base_length": 3,
+    "short_observation": "io16_face_a",
+    "long_observation": "io6_jasasara",
+    "short_strict": false,
+    "long_strict": true,
+    "both_complete_unqualified_in_audited_sources": false,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "DU-RE-ZA",
+    "long": "DU-RE-ZA-SE",
+    "suffix": "SE",
+    "min_base_length": 3,
+    "short_observation": "kh20_dureza",
+    "long_observation": "za10_durezase_b",
+    "short_strict": false,
+    "long_strict": true,
+    "both_complete_unqualified_in_audited_sources": false,
+    "suffix_semantics_established": false
+  },
+  {
+    "short": "RU-MA-TA",
+    "long": "RU-MA-TA-SE",
+    "suffix": "SE",
+    "min_base_length": 3,
+    "short_observation": "ht29_rumata",
+    "long_observation": "za20_rumatase",
+    "short_strict": true,
+    "long_strict": true,
+    "both_complete_unqualified_in_audited_sources": true,
+    "suffix_semantics_established": false
+  }
+]

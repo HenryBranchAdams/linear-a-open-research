@@ -1,0 +1,158 @@
+{
+  "iteration": 30,
+  "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "repeated_lexical_record_count": 6,
+  "records": [
+    "HT10a",
+    "HT24a",
+    "HT25b",
+    "HT103",
+    "HT122a",
+    "HT123+124a"
+  ],
+  "observed_hits": [
+    {
+      "document": "HT103",
+      "label": "DA-KU-SE-NE",
+      "A": "13/2",
+      "B": "1",
+      "term": "KI-RA",
+      "C": "11/2",
+      "positions": [
+        8,
+        18,
+        21
+      ],
+      "source_flags": [
+        "raw_label_damage",
+        "raw_quantity_damage"
+      ]
+    }
+  ],
+  "lexical_filter_definition": "Editorial multi-sign shape, includes accounting terms, excludes initial star-number labels; not a semantic name classifier.",
+  "name_shape_sensitivity": {
+    "definition": "Allow initial star-number labels and exclude four accounting terms as repeated X labels; still not proven names.",
+    "records": [
+      "HT10a",
+      "HT24a",
+      "HT103",
+      "HT122a"
+    ],
+    "hits": [
+      {
+        "document": "HT103",
+        "label": "DA-KU-SE-NE",
+        "A": "13/2",
+        "B": "1",
+        "term": "KI-RA",
+        "C": "11/2",
+        "positions": [
+          8,
+          18,
+          21
+        ],
+        "source_flags": [
+          "raw_label_damage",
+          "raw_quantity_damage"
+        ]
+      }
+    ]
+  },
+  "nulls": {
+    "all_labels_within_face": {
+      "replicates": 20000,
+      "seed_stream": 20261015,
+      "histogram": {
+        "0": 15268,
+        "1": 2107,
+        "2": 1404,
+        "3": 1119,
+        "4": 100,
+        "5": 2
+      },
+      "mean_candidates": 0.4341,
+      "observed_candidates": 1,
+      "runs_at_least_observed": 4732,
+      "empirical_tail_frequency": 0.2366,
+      "target_observed": 1,
+      "target_histogram": {
+        "0": 19259,
+        "1": 741
+      },
+      "target_empirical_tail_frequency": 0.03705
+    },
+    "lexical_vs_other_within_face": {
+      "replicates": 20000,
+      "seed_stream": 20261015,
+      "histogram": {
+        "0": 12268,
+        "1": 4473,
+        "2": 1967,
+        "3": 1082,
+        "4": 198,
+        "5": 12
+      },
+      "mean_candidates": 0.62525,
+      "observed_candidates": 1,
+      "runs_at_least_observed": 7732,
+      "empirical_tail_frequency": 0.3866,
+      "target_observed": 1,
+      "target_histogram": {
+        "0": 16608,
+        "1": 3392
+      },
+      "target_empirical_tail_frequency": 0.1696
+    }
+  },
+  "HT103_published_branch_sensitivity": [
+    {
+      "HT103_first_quantity": "13/2",
+      "hits": [
+        {
+          "document": "HT103",
+          "label": "DA-KU-SE-NE",
+          "A": "13/2",
+          "B": "1",
+          "term": "KI-RA",
+          "C": "11/2",
+          "positions": [
+            8,
+            18,
+            21
+          ],
+          "source_flags": [
+            "raw_label_damage",
+            "raw_quantity_damage"
+          ]
+        }
+      ],
+      "count": 1
+    },
+    {
+      "HT103_first_quantity": "17/2",
+      "hits": [],
+      "count": 0
+    },
+    {
+      "HT103_first_quantity": "37/2",
+      "hits": [],
+      "count": 0
+    }
+  ],
+  "interpretation": "Exploratory numerical discovery is not evidence of a unique remainder meaning. Nulls do not model units, damaged alternatives, account scope or participant identity.",
+  "postselection": "HT103 and its exact equation were known before this run. Tail frequencies are diagnostics, not confirmatory p-values.",
+  "nonindependence": "Pairs share records and values; record-local shuffling preserves repeated-label clusters.",
+  "semantic_symmetry": {
+    "observed_equation": "A=B+C",
+    "whole_component_swap": [
+      "B=fulfilled,C=owed",
+      "B=owed,C=fulfilled"
+    ],
+    "indistinguishable_on_arithmetic": true,
+    "direction_reversal": [
+      "entity pays institution",
+      "institution pays entity"
+    ],
+    "direction_observable_in_equation": false
+  }
+}

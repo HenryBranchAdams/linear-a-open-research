@@ -1,0 +1,155 @@
+[
+  {
+    "url": "https://www.archetai.gr/images/pdfs/efimeris/Publ_A.E._2008.pdf",
+    "local": "raw/Archaeologiki_Ephemeris_2008.pdf",
+    "retrieved_at": "2026-10-16T21:41:31.694502+00:00",
+    "bytes": 102578123,
+    "sha256": "dbcf1221180b6cf07b354218e4d187f13641f1f5f38f14af6c646244f0552d07",
+    "http_status": 200,
+    "access": "Full original journal PDF downloaded from publisher/society archive; extraction and visual inspection pending",
+    "pdf_pages": 264,
+    "inspection_completed": "Relevant page images and text inspected; see SOURCE_LEDGER.json for exact pages."
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=117&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:42:42.416515+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=117&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 59080,
+    "local": "raw/GORILA_V_p65_cefael.html",
+    "sha256": "a4664a11fd439d17bba7dcd4d4d1e5da4a1ae591968d1ca46bc4b2bd3567db37",
+    "printed_page": 65,
+    "page_mapping_note": "Inherited iteration32 sp117 resolves to printed65; HTML option confirms sp116=64."
+  },
+  {
+    "url": "https://www.academia.edu/attachments/99367290/download_file?s=profile",
+    "attempted_at": "2026-10-16T21:42:42.417148+00:00",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://cefael.efa.gr/apps/library/services/images/?ce=3jdn0ojd71fskhf9i4qb09g5o4m2breb&f=EtCret_21-5_1985_117.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+    "attempted_at": "2026-10-16T21:43:36.793995+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/apps/library/services/images/?ce=3jdn0ojd71fskhf9i4qb09g5o4m2breb&f=EtCret_21-5_1985_117.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+    "content_type": "image/jpeg",
+    "bytes": 73769,
+    "local": "raw/GORILA_V_p65.jpg",
+    "sha256": "0b2398b2984594531194c39ef4e90790dbc8a280731823f9aa9b6908240276c1",
+    "printed_page": 65,
+    "page_label_verified_visually": true
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=116&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:44:26.730488+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=116&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 59078,
+    "sha256": "84eedb2f9c9b9a949df64755c1d588c31b57dcf0e1f4bd03c9b9ddc61d25b9ff",
+    "superseded_local_path": "raw/GORILA_V_p64_cefael.html",
+    "archive_status": "First catalogue HTML response was superseded by a fresh public-session retrieval before byte preservation; its old digest is provenance-only. The later response is retained. Source images are all retained."
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=1&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:44:26.731151+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=1&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 34293,
+    "local": "raw/GORILA_IV_first_cefael.html",
+    "sha256": "0b03969028bd6096c6a825e0c7be17fb13ad060c20d62f19cd1b619d035e0053"
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=116&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:45:12.857064+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=116&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 59078,
+    "local": "raw/GORILA_V_p64_cefael.html",
+    "sha256": "38ff343d9737be93dc625697e90120036106cc0c94e2fb16096e9f06bb4cc66f"
+  },
+  {
+    "url": "https://cefael.efa.gr/apps/library/services/images/?ce=s4c8e2cgm9gm4i52tfiv8pojti9s5rfk&f=EtCret_21-5_1985_116.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+    "attempted_at": "2026-10-16T21:45:15.736893+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/apps/library/services/images/?ce=s4c8e2cgm9gm4i52tfiv8pojti9s5rfk&f=EtCret_21-5_1985_116.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+    "content_type": "image/jpeg",
+    "bytes": 637959,
+    "local": "raw/GORILA_V_p64.jpg",
+    "sha256": "b229cad1eba778a3712f0cf36efeb18a1a51476568cea1b8b34fb10786d710e7",
+    "volume": 5,
+    "printed_page": 64,
+    "catalogue_selector": 116
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=60&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:45:12.857553+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=60&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 34990,
+    "local": "raw/GORILA_IV_p18_cefael.html",
+    "sha256": "cd612d5562e002b8016e1f5f774aafa05f0ecd7bf3b673703ec4d878707b91a9"
+  },
+  {
+    "url": "https://cefael.efa.gr/apps/library/services/images/?ce=ifv5q3gd54r8bhi67iscj0u01qeasevf&f=EtCret_21-4_1982_060.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-4_1982%2FEtCret_21-4_1982_VolumeBroche",
+    "attempted_at": "2026-10-16T21:45:15.517537+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/apps/library/services/images/?ce=ifv5q3gd54r8bhi67iscj0u01qeasevf&f=EtCret_21-4_1982_060.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-4_1982%2FEtCret_21-4_1982_VolumeBroche",
+    "content_type": "image/jpeg",
+    "bytes": 197855,
+    "local": "raw/GORILA_IV_p18.jpg",
+    "sha256": "bb25741832184457a7f96098c1def5c77eac6bc100e781da761f32e3c6aec8d4",
+    "volume": 4,
+    "printed_page": 18,
+    "catalogue_selector": 60
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=61&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:45:12.858167+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=61&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 34990,
+    "local": "raw/GORILA_IV_p19_cefael.html",
+    "sha256": "b31d0b6b22bc5acf59273e671aba8a2f3db57757829724a817444d8a7d2c15b7"
+  },
+  {
+    "url": "https://cefael.efa.gr/apps/library/services/images/?ce=e63m4iut1dsd9q1h7ta4tpn0m2uitp7d&f=EtCret_21-4_1982_061.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-4_1982%2FEtCret_21-4_1982_VolumeBroche",
+    "attempted_at": "2026-10-16T21:45:16.005162+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/apps/library/services/images/?ce=e63m4iut1dsd9q1h7ta4tpn0m2uitp7d&f=EtCret_21-4_1982_061.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-4_1982%2FEtCret_21-4_1982_VolumeBroche",
+    "content_type": "image/jpeg",
+    "bytes": 203068,
+    "local": "raw/GORILA_IV_p19.jpg",
+    "sha256": "d4f058a87656111e217fd137b85281e2fe32db5803c13055b01e20d60c5f632c",
+    "volume": 4,
+    "printed_page": 19,
+    "catalogue_selector": 61
+  },
+  {
+    "url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=62&site_id=1&max_image_size=1",
+    "attempted_at": "2026-10-16T21:45:17.685542+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=62&site_id=1&max_image_size=1",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "bytes": 34991,
+    "local": "raw/GORILA_IV_p20_cefael.html",
+    "sha256": "33b2f288d61ba5350dae68a7de406f47be41bbd678e04f793ce983f572bac85a"
+  },
+  {
+    "url": "https://cefael.efa.gr/apps/library/services/images/?ce=rlap6r1vqimfmp458br4os020n3j5aj2&f=EtCret_21-4_1982_062.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-4_1982%2FEtCret_21-4_1982_VolumeBroche",
+    "attempted_at": "2026-10-16T21:45:21.142702+00:00",
+    "http_status": 200,
+    "final_url": "https://cefael.efa.gr/apps/library/services/images/?ce=rlap6r1vqimfmp458br4os020n3j5aj2&f=EtCret_21-4_1982_062.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-4_1982%2FEtCret_21-4_1982_VolumeBroche",
+    "content_type": "image/jpeg",
+    "bytes": 177225,
+    "local": "raw/GORILA_IV_p20.jpg",
+    "sha256": "f0ca19eb54e1309b8978fe58b35c1b987ea6db58e0cda6fcc424011cb6f937bc",
+    "volume": 4,
+    "printed_page": 20,
+    "catalogue_selector": 62
+  }
+]

@@ -1,13 +1,13 @@
 {
-  "documentation_revision": "D2026-10-26",
-  "research_through": 44,
+  "documentation_revision": "D2026-11-18",
+  "research_through": 48,
   "kind": "current_operational_queue_not_new_scientific_claims",
   "active_candidates": 0,
   "active_semantic_experiments": 0,
   "not_a_rotation_schedule": true,
-  "priority_meaning": "Conditional value when a real source or relationship changes; no automatic rotation. C044 completed one graded category comparison; no semantic experiment is active.",
+  "priority_meaning": "Current evidence barriers follow Campaign 048. Historical entries remain dated.",
   "supersedes_operational_selection": "baseline/RESEARCH_QUEUE.json, whose frozen historical contents remain unchanged",
-  "selection_policy": "Next authorized campaign045 selects a changed evidence opportunity or a declared finite new-packet pass; keep one deep candidate with independent challenge.",
+  "selection_policy": "Latest user instruction permits sustained coordinated parallel research through failed leads. Historical single-candidate phase plans do not force a new permission gate; pursue available sources that can distinguish named alternatives.",
   "records": [
     {
       "id": "DQ-01",
@@ -60,18 +60,20 @@
     {
       "id": "DQ-03",
       "topic": "Materially different administrative object packet",
-      "status": "bounded_phases_completed_C044_graded_category_preference_no_active_test",
+      "status": "sustained_four_track_C046_completed",
       "priority_if_changed": null,
-      "blocker": "Through044 phases screened materially different strategies. C044 supports a graded local vessel-class preference; exclusive material/action/roles remain unresolved. Remaining declared packets supply no feasible third deep test. Not global source exhaustion.",
+      "blocker": "C046 supplies formal function, pictorial preference and explicit conditional reference/sign candidates, but no action-and-participant construction. This is not global source exhaustion.",
       "reopening_condition": "An actual new accessible primary packet with a concrete possible independent relation, or a declared finite discovery task seeking such a packet.",
-      "first_step": "Record the missing relation, finite source/candidate scope and stop; select one deep candidate with independent challenge if warranted.",
+      "first_step": "Select materially new accessible evidence; coordinate multiple useful tracks with explicit source scope and independent challenge as needed.",
       "stop_condition": "No stable target or decision-changing independent relation/path within the declared scope.",
       "evidence_paths": [
         "context/RESEARCH_PROTOCOL.md",
         "templates/ITERATION_BRIEF.md",
         "phases/2026-10-24/CANDIDATE_COMPARISON.md",
         "phases/2026-10-25/CANDIDATE_COMPARISON.md",
-        "phases/2026-10-25/review/PHASE_STOP_REVIEW.md"
+        "phases/2026-10-25/review/PHASE_STOP_REVIEW.md",
+        "iterations/045/REPORT.md",
+        "iterations/046/REPORT.md"
       ],
       "prior_queue_id": "B-Q02",
       "active": false,
@@ -501,9 +503,9 @@
     {
       "id": "DQ-044-01",
       "topic": "HT31 A410 vessel class and material extension",
-      "status": "completed_graded_local_preference_material_extension_unconfirmed",
-      "priority_if_changed": "highest_value_outstanding_source_target_for_latest_result",
-      "blocker": "Positive bronze morphology survives exact ceramic rival, but category exclusivity and exact event join remain unconfirmed. Duhoux2003 direct ceramic discussion and Puglisi2011 figures uninspected.",
+      "status": "C045_refined_preference_with_stronger_ceramic_control",
+      "priority_if_changed": "exact_material_or_complete_form_discriminator",
+      "blocker": "Knossos no.532 matches the rounded ceramic tripod basin; Pefka534 text adds component evidence. Combined bronze-form preference remains conditional; exact Pefka Fig.71 and Duhoux2003 section4.1.2 remain uninspected, and counted material/event extension is unresolved.",
       "reopening_condition": "Legitimate complete Duhoux2003 section4.1.2 with exact comparanda; a feature-matched ceramic specimen; target-specific A410 material use; or a directly joined vessel/account/event.",
       "first_step": "Inspect the actual new source/counterpart. Separate pictorial prototype, material extension, event scope and participant roles. Use prepared unsent request if correspondence is separately authorized.",
       "stop_condition": "Generic tripod membership, unchanged access routes, numerical kiln fits without event join, or another compatible paraphrase.",
@@ -511,10 +513,12 @@
         "iterations/044/REPORT.md",
         "iterations/044/CONTINUATION.md",
         "iterations/044/CONTINUATION_EVIDENCE_REQUEST.md",
-        "iterations/044/review/FINAL_REVIEW.md"
+        "iterations/044/review/FINAL_REVIEW.md",
+        "iterations/045/vessel/VESSEL_COMPARISON.md"
       ],
       "related_claim_ids": [
-        "LA-044-001"
+        "LA-044-001",
+        "LA-045-006"
       ],
       "related_source_ids": [
         "C044-S01",
@@ -522,7 +526,9 @@
         "C044-S03",
         "C044-S04",
         "C044-S05",
-        "C044-S06"
+        "C044-S06",
+        "C045-S09",
+        "C045-S10"
       ],
       "active": false,
       "semantic_test_admitted": true,
@@ -559,6 +565,375 @@
       ],
       "related_dispositions": [
         "B-D10"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-045-01",
+      "topic": "Fraction H and controlled H/K/H/F relations",
+      "status": "conditional_incompatibility_countermodels_retained",
+      "priority_if_changed": "named_decision_changing_observation",
+      "blocker": "Exact reading/scope, domain restriction and original ranking remain unresolved; H=1/7 and1/9 are restricted feasible witnesses.",
+      "reopening_condition": "Controlled H/K scope, original solver/model code, or an independent H/F relation with different predictions.",
+      "first_step": "Inspect the actual new constraint before recomputing. Preserve printed-domain ambiguity and source assumptions.",
+      "stop_condition": "Repeating exposed36-value enumeration or treating preferred ranked solutions as the entire domain.",
+      "evidence_paths": [
+        "iterations/045/fractions/FRACTION_REPORT.md",
+        "iterations/045/fractions/fraction_constraint_results.json"
+      ],
+      "related_claim_ids": [
+        "LA-045-001"
+      ],
+      "related_source_ids": [
+        "C045-S01",
+        "C045-S02",
+        "C045-S03",
+        "C045-S05"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-045-02",
+      "topic": "Numeral replacement and stale-total hypothesis",
+      "status": "reported_clean_separation_not_retained",
+      "priority_if_changed": "named_decision_changing_observation",
+      "blocker": "Physical rework does not supply a recoverable earlier/later account with stable total scope.",
+      "reopening_condition": "Readable old/replacement numerals with independently controlled total/list scope and chronological relation.",
+      "first_step": "Inspect primary apparatus and image with broad/narrow coding declared separately.",
+      "stop_condition": "Reclassifying general palimpsests to recover a desired p-value or treating faces as independent objects.",
+      "evidence_paths": [
+        "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+        "iterations/045/corpus/erasure_sensitivity_results.json"
+      ],
+      "related_claim_ids": [
+        "LA-045-002"
+      ],
+      "related_source_ids": [
+        "C045-S01",
+        "C045-S06"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-045-03",
+      "topic": "TE-associated heading and account scope",
+      "status": "closed_uniform_enclosing_total_rejected_conditionally",
+      "priority_if_changed": "named_decision_changing_observation",
+      "blocker": "Common-unit closed scope fails in HT19, but TE meaning and transaction direction remain unbound.",
+      "reopening_condition": "A source-controlled parallel with an exact scope or independently identified event relation.",
+      "first_step": "Compare closed-total, ordinary-entry and multiple-scope predictions without presupposing a lexical meaning.",
+      "stop_condition": "Another arithmetic restatement of48+2J>30 without a changed reading/scope relation.",
+      "evidence_paths": [
+        "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md",
+        "iterations/045/corpus/structure_audit_results.json"
+      ],
+      "related_claim_ids": [
+        "LA-045-003"
+      ],
+      "related_source_ids": [
+        "C045-S01",
+        "C045-S02"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-045-04",
+      "topic": "Petras PEZb7 marking stages and exact use join",
+      "status": "physical_sequence_retained_semantics_unresolved",
+      "priority_if_changed": "named_decision_changing_observation",
+      "blocker": "Firing sequence does not identify mark denotation, actors or an individual contents/capacity sample; reading/terminal mark remain disputed.",
+      "reopening_condition": "Critical reading/autopsy plus an exact inventory-specific contents, manufacture, inspection or use relationship.",
+      "first_step": "Start from Hallager2012 photo/facsimile and preserve asymmetric certainty; verify inventory identity before joining context.",
+      "stop_condition": "Reusing probable group oil, collective capacity or post-firing timing as an individual semantic binding.",
+      "evidence_paths": [
+        "iterations/045/anchors/RESEARCH_NOTES.md",
+        "iterations/045/anchors/EVIDENCE_OVERLAY.json",
+        "iterations/045/anchors/VOLUME_JOIN_AUDIT.json"
+      ],
+      "related_claim_ids": [
+        "LA-045-004",
+        "LA-045-005"
+      ],
+      "related_source_ids": [
+        "C045-S07",
+        "C045-S08"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-045-05",
+      "topic": "HT31 A410 exact ceramic rival and material extension",
+      "status": "prior_preference_retained_narrowed_basis",
+      "priority_if_changed": "named_decision_changing_observation",
+      "blocker": "Rounded-tripod form is shared with ceramic; exact complete alternative and actual counted material remain unresolved. Duplicate ring rows add no independent witness.",
+      "reopening_condition": "Pefka534 Fig.71, another exact complete ceramic counterpart, Duhoux2003 direct discussion, or A410 use with independently identified material.",
+      "first_step": "Compare the same combined features on each single exact object; separate source text, inspected image and reconstruction.",
+      "stop_condition": "Combining features from separate ceramic objects, unchanged blocked routes, or counting copied index placeholders.",
+      "evidence_paths": [
+        "iterations/045/vessel/VESSEL_COMPARISON.md",
+        "iterations/045/vessel/A410_CROSSWALK_RESULT.json"
+      ],
+      "related_claim_ids": [
+        "LA-045-006",
+        "LA-045-007"
+      ],
+      "related_source_ids": [
+        "C045-S09",
+        "C045-S10",
+        "C045-S11",
+        "C045-S12",
+        "C045-S13"
+      ],
+      "active": false,
+      "semantic_test_admitted": true
+    },
+    {
+      "id": "DQ-046-01",
+      "topic": "PA-I-TO reference class and administrative role",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 1,
+      "blocker": "No A-internal independently typed geographic/personal contrast; underdotted readings; direction and resource scope unresolved.",
+      "reopening_condition": "A geographic/personal slot contrast established without using PA-I-TO, or another independent reference discriminator, with source-controlled position.",
+      "first_step": "Read final challenge and homophone check before selecting a bounded contrast; do not type all co-listed labels as places.",
+      "stop_condition": "No independently discriminating relation within the declared packet; report any reading/source gain at its actual level.",
+      "related_claim_ids": [
+        "LA-046-001"
+      ],
+      "evidence_paths": [
+        "iterations/046/semantics/PAITO_FINAL_CHALLENGE.md",
+        "iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-046-02",
+      "topic": "SA-RA2 category versus named/institutional account",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 1,
+      "blocker": "Both surviving models fit observed tuples; resource switching shared by JA-*21F.",
+      "reopening_condition": "Independent referential/qualification relation, or controlled operation/revision with an independently grounded role.",
+      "first_step": "Retain exact20face/19object census, source overlay and peer control; do not rerun failed fixed basket as a new meaning test.",
+      "stop_condition": "No independently discriminating relation within the declared packet; report any reading/source gain at its actual level.",
+      "related_claim_ids": [
+        "LA-046-002",
+        "LA-046-003"
+      ],
+      "evidence_paths": [
+        "iterations/046/accounts/ACCOUNT_CATEGORY_REPORT.md",
+        "iterations/046/accounts/results/account_category_results.json"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-046-03",
+      "topic": "A321 pictorial prototype to phonetic or lexical interpretation",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 2,
+      "blocker": "No recovered sound or lexeme; phonetic function favored but not uniquely proved.",
+      "reopening_condition": "Systematic phonetic correspondence, independently grounded lexical context or instrument-linked inscription.",
+      "first_step": "Use4 accepted objects, optionalHT102 and brokenIOZa7; retain restored Archanes bars and material-study dependence.",
+      "stop_condition": "No independently discriminating relation within the declared packet; report any reading/source gain at its actual level.",
+      "related_claim_ids": [
+        "LA-046-005"
+      ],
+      "evidence_paths": [
+        "iterations/046/anchors/REPORT.md",
+        "iterations/046/anchors/READING_OVERLAYS.json"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-046-04",
+      "topic": "A646 root identity and PI function",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 2,
+      "blocker": "B root identity, A/B continuity and acrophony remain separate unestablished bridges.",
+      "reopening_condition": "Material/name-sign relation or new distributional contrast separating root from another production resource.",
+      "first_step": "Apply Un267 sign-reading branches; keep wi-ri-za/LANA distinct from *157 and KA+PO site confounding.",
+      "stop_condition": "No independently discriminating relation within the declared packet; report any reading/source gain at its actual level.",
+      "related_claim_ids": [
+        "LA-046-004"
+      ],
+      "evidence_paths": [
+        "iterations/046/rootsign/ROOT_SIGN_REPORT.md",
+        "iterations/046/semantics/ROOT_SIGN_REVIEW.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-046-05",
+      "topic": "A74 toothed-tool candidate and specific operation",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 2,
+      "blocker": "Textile association and comb shape do not select plucking, product/material state or delivery.",
+      "reopening_condition": "Operation-specific context or controlled administrative contrast; Melena original can improve source control but is not automatically decisive.",
+      "first_step": "Use Weingarten as inspected reproduction; preserve Nosch/Ulanowska multifunctional comparator and original-source access limits.",
+      "stop_condition": "No independently discriminating relation within the declared packet; report any reading/source gain at its actual level.",
+      "related_claim_ids": [
+        "LA-046-006"
+      ],
+      "evidence_paths": [
+        "iterations/046/anchors/REPORT.md",
+        "iterations/046/anchors/SOURCE_LEDGER.json"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-01",
+      "topic": "Fraction-qualified HT roundels",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 1,
+      "blocker": "Replacement and addition reverse the inferred amount ordering; common unit and obligatory slot unproved.",
+      "reopening_condition": "Independently linked explicit total in the same event, resource and unit, deciding whether the marked stamp contributes f or 1 + f.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-004"
+      ],
+      "evidence_paths": [
+        "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-02",
+      "topic": "HT 89 classifier contrast beyond one account",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 2,
+      "blocker": "At least one unclassified entry must participate under the units-7 reading; heterogeneous construction and unit/scope questions remain.",
+      "reopening_condition": "A second preserved, independently bounded comparable aggregate, plus context typing the categories.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-002"
+      ],
+      "evidence_paths": [
+        "iterations/047/analysis/constraints/exact_constraint_results.json",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-03",
+      "topic": "Reverse roundel groups and physical writing stages",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 3,
+      "blocker": "Matched groups are confounded by different counts or a possible covered stamp; reverse writing is not ordered.",
+      "reopening_condition": "Physical ordering of the reverse group relative to the patch, plus an independently typed referent, or a new clean pair with the same group, hand and count.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-004",
+        "LA-047-005"
+      ],
+      "evidence_paths": [
+        "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-04",
+      "topic": "HT 118 secondary KI scope",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 4,
+      "blocker": "The whole group is absent; summary 15[ is damaged; fourth-entry applicability is not established.",
+      "reopening_condition": "A complete parallel showing exhaustive KI applicability, and a secure complete summary or linked account.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-003"
+      ],
+      "evidence_paths": [
+        "iterations/047/source/SOURCE_INSPECTION.md",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-05",
+      "topic": "PH(?) 31 livestock segmentation",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 5,
+      "blocker": "The unwritten interval may follow a qualifier rather than a separate entry; the edge is lost.",
+      "reopening_condition": "A complete, independently read compound parallel with a preserved quantity position.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-001"
+      ],
+      "evidence_paths": [
+        "iterations/047/source/SOURCE_INSPECTION.md",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-06",
+      "topic": "Roundel face numerals and designation cohort",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 6,
+      "blocker": "GO 3 has no lexical designation; ZA 2 and HT 3016 reading branches remain unresolved.",
+      "reopening_condition": "Independent high-resolution reading of the HT 3016 strokes and ZA 2 terminal group; a fully documented new named numerical roundel.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-006"
+      ],
+      "evidence_paths": [
+        "iterations/047/analysis/roundel_initial/roundel_A_initial_results.json",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-047-07",
+      "topic": "KH Wc 2113 reported stamp additions",
+      "status": "completed_comparison_pending_new_discriminator",
+      "priority_if_changed": 7,
+      "blocker": "GORILA shows the face only; the added-impression sequence is publication-mediated.",
+      "reopening_condition": "Full rim photographs and the autopsy evidence behind Hallager's sequence, with overlap locations.",
+      "first_step": "Follow the exact source and comparison targets in C047 CONTINUATION; do not infer event identity from name/number matches.",
+      "stop_condition": "Retain narrowed reading, quantity or convention result if no independent semantic bridge distinguishes serious alternatives.",
+      "related_claim_ids": [
+        "LA-047-005"
+      ],
+      "evidence_paths": [
+        "iterations/047/source/SOURCE_INSPECTION.md",
+        "iterations/047/CONTINUATION.md"
+      ],
+      "active": false,
+      "semantic_test_admitted": false
+    },
+    {
+      "id": "DQ-048-01",
+      "topic": "Type HT 89 membership independently",
+      "status": "pending_new_evidence",
+      "blocker": "Arithmetic constrains inclusion. It leaves the category or relationship assigned to each written group open.",
+      "reopening_condition": "A second independently linked account identifies the same group, role or class from positive evidence.",
+      "related_claim_ids": [
+        "LA-048-001"
+      ],
+      "evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
       ],
       "active": false,
       "semantic_test_admitted": false

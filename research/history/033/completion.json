@@ -1,0 +1,40 @@
+{
+  "iteration": 33,
+  "date": "2026-10-16",
+  "bounded_analysis": "completed",
+  "mission": "not achieved: no independently established action and participant roles",
+  "original_ritual_apparatus_audit": "selected original editions and plates accessed and inspected; no object autopsy",
+  "account_context_access": "2019 author extract and original hand concordance; full2019 contextual chapter/diary appendix not accessed",
+  "production_experiments": [
+    "R33-BOUNDARY",
+    "R33-CONTEXT"
+  ],
+  "prior_claims_preserved": 62,
+  "new_claims": 5,
+  "cumulative_claims": 67,
+  "prior_experiments_preserved": 16,
+  "cumulative_experiments": 18,
+  "prior_sources_preserved": 25,
+  "cumulative_sources": 35,
+  "new_ancient_objects": 0,
+  "new_object_autopsies": 0,
+  "cohort_branches": 12,
+  "diagnostic_chains": 24,
+  "samples_per_chain": 2000,
+  "retained_samples": 48000,
+  "independent_review_checks": 193,
+  "independent_review": "passed after correction of an investigator source-reading error; no result-changing defect remains",
+  "source_QA_correction": "R33-QA001: purported numerical discrepancy withdrawn; publication pages agree",
+  "sampler_mixing_proven": false,
+  "quantities_scored": false,
+  "p_values_or_identity_probabilities_claimed": false,
+  "multi_agent_roles": [
+    "source investigation",
+    "accounts metadata investigation",
+    "root integration and calculation",
+    "independent review"
+  ],
+  "validation_record": "results/validation.json",
+  "portable_source_scope": "New full external publications and scans not redistributed; locators/digests and human-coded observations retained",
+  "previous_checkpoint": "history/Linear_A_Iteration_32.zip"
+}

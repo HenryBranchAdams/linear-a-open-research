@@ -1,0 +1,135 @@
+{
+  "schema": "C046-account-category-overlay-v1",
+  "date": "2026-11-11",
+  "status": "Retrospective, selected primary-source overlay; not a new edition of the entire corpus.",
+  "conventions": {
+    "SA-RA₂": "Conventional sign-value spelling of the exact graphic sequence; phonetic/language identification is not assumed.",
+    "resource_labels": "GRA, NI, OLE compounds, CYP and VIR+[?] follow the frozen index for exact matching; CYP is not translated as cypress or barley here. VIR+[?] denotes the conventional human-sign family, not an independently identified sex or occupation.",
+    "fractions": "Letter J or an unevaluated source glyph is retained in resource-set records. The decisive arithmetic uses only source-supported integers.",
+    "scope": "A label followed by resource entries until the next label is a proposed local accounting block, not a decoded syntactic constituency. Alternative shorter/longer scope is explicit in the model results.",
+    "identity": "Repeated exact written labels do not establish a single historical person, place, institution, event or obligation."
+  },
+  "blocks": [
+    {
+      "id": "HT18_PA-SE", "record": "HT18", "label": "PA-SE", "stop_before": "SA-RA₂",
+      "source": "GORILA I p35 (HT18.1–2); V p71 does not change these amounts",
+      "scope_status": "bounded peer block",
+      "resources": [{"resource":"GRA+QE","value":"20"},{"resource":"OLE+KI","value":"2"},{"resource":"*304","value":"3"}]
+    },
+    {
+      "id": "HT18_SARA", "record": "HT18", "label": "SA-RA₂", "stop_before": null,
+      "source": "GORILA I p35 (HT18.2–3); V p71",
+      "scope_status": "last block before vacat; whole inscription is written over erasure",
+      "resources": [{"resource":"GRA","value":"10"},{"resource":"NI","value":"10"}]
+    },
+    {
+      "id": "HT28a_JA", "record": "HT28a", "label": "JA-*21F", "stop_before": "SA-RA₂",
+      "source": "GORILA I pp52–53 (HT28a.1–3); V p71 corrects this label/commodity presentation",
+      "scope_status": "bounded peer block below repeated A-SI-JA-KA opening",
+      "resources": [{"resource":"GRA+QE","value":"5"},{"resource":"OLE+U","value":"2"},{"resource":"OLE+KI","source_fraction":"J"},{"resource":"OLE+MI","value":"1"},{"resource":"OLE+TU","source_fraction":"unevaluated glyph 𐝓"}]
+    },
+    {
+      "id": "HT28a_SARA", "record": "HT28a", "label": "SA-RA₂", "stop_before": "VIR+KA-VIN",
+      "source": "GORILA I pp52–53 (HT28a.3–4); V pp71–72",
+      "scope_status": "minimal undisputed three-resource segment; following human/KA sign with VIN6 is kept outside this vector",
+      "resources": [{"resource":"OLE+DI","value":"1"},{"resource":"NI","value":"2"},{"resource":"VIN","value":"3"}],
+      "scope_alternative": "Extending this block to include the following human/KA plus VIN6 segment adds another field; it does not erase the listed three entries."
+    },
+    {
+      "id": "HT28a_ARUDARA", "record": "HT28a", "label": "A-RU-DA-RA", "stop_before": "I-TA-JA",
+      "source": "GORILA I pp52–53 (HT28a.5–6); V pp71–72",
+      "scope_status": "bounded peer block",
+      "resources": [{"resource":"GRA","value":"5"},{"resource":"*304","value":"2"},{"resource":"OLE+DI","value":"3"}]
+    },
+    {
+      "id": "HT28b_SARA", "record": "HT28b", "label": "SA-RA₂", "stop_before": "PU-RA₂",
+      "source": "GORILA I pp52–53 (HT28b.2–3); V pp71–72",
+      "scope_status": "bounded four-resource block after A-SI-JA-KA and U-MI-NA-SI",
+      "resources": [{"resource":"GRA","value":"20"},{"resource":"OLE+DI","value":"5"},{"resource":"NI","value":"2"},{"resource":"VIN","value":"4"}]
+    },
+    {
+      "id": "HT28b_PURA", "record": "HT28b", "label": "PU-RA₂", "stop_before": "JA-*21F",
+      "source": "GORILA I pp52–53 (HT28b.3–4); V pp71–72",
+      "scope_status": "bounded single-resource peer entry",
+      "resources": [{"resource":"NI","value":"6"}]
+    },
+    {
+      "id": "HT28b_JA", "record": "HT28b", "label": "JA-*21F", "stop_before": "WI-DI-NA",
+      "source": "GORILA I pp52–53 (HT28b.4); V p71 confirms amended label",
+      "scope_status": "bounded single-resource peer entry; apparatus notes writing over erased underlying marks at VIN6",
+      "resources": [{"resource":"VIN","value":"6"}]
+    },
+    {
+      "id": "HT28b_WIDINA", "record": "HT28b", "label": "WI-DI-NA", "stop_before": null,
+      "source": "GORILA I pp52–53 (HT28b.5–6); V p71 retains damage/fraction ambiguity at end",
+      "scope_status": "two explicit integer entries before uncertain last line; do not treat as complete inventory",
+      "resources": [{"resource":"OLE+DI","value":"3"},{"resource":"VIN","value":"3"}]
+    },
+    {
+      "id": "HT90_SARA", "record": "HT90", "label": "SA-RA₂", "stop_before": "SI-RU-MA-RI-TA₂",
+      "source": "GORILA I pp142–143 (HT90.1–2); V p73 has no HT90 correction",
+      "scope_status": "bounded peer block after I-KU-RI-NA",
+      "resources": [{"resource":"GRA","value":"20"},{"resource":"NI","value":"10"},{"resource":"OLE+DI","value":"3"}]
+    },
+    {
+      "id": "HT90_PEER", "record": "HT90", "label": "SI-RU-MA-RI-TA₂", "stop_before": null,
+      "source": "GORILA I pp142–143 (HT90.2–4); V p73",
+      "scope_status": "last peer block before vacat; apparatus notes overwritten signs at start of line3",
+      "resources": [{"resource":"GRA","value":"1"},{"resource":"NI","value":"1"},{"resource":"OLE+MI","value":"1"},{"resource":"*304","value":"1"}]
+    },
+    {
+      "id": "HT93a_SARA", "record": "HT93a", "label": "SA-RA₂", "stop_before": "QA-QA-RU",
+      "source": "GORILA I pp146–147 (HT93a.4); V p73 changes other lines, not the SA-RA2 row",
+      "scope_status": "entry between the A-SE and QA-QA-RU commodity rows; no explicit resource sign directly with SA-RA2",
+      "resources": [], "untyped_count": "20",
+      "caution": "Do not silently copy the preceding I-GRA+PA sign into this row. The line4 apparatus questions the position of an upper tens mark; its precise attachment is not resolved here. No decisive arithmetic relies on this20."
+    },
+    {
+      "id": "HT102_SARA", "record": "HT102", "label": "SA-RA₂", "stop_before": "PA₃-NI",
+      "source": "GORILA I p169 (HT102.1–2); V p73",
+      "scope_status": "first quantified resource entry below KA-PA; later rows and final total do not enter the present arithmetic",
+      "resources": [{"resource":"GRA","value":"976"}],
+      "caution": "The written final total is1060[ in GORILA; do not silently restore1070 or homogenize GRA with GRA+PA."
+    },
+    {
+      "id": "HT105_SARA", "record": "HT105", "label": "SA-RA₂", "stop_before": null,
+      "source": "GORILA I pp172–173 (HT105.3); V p73 has no HT105 correction",
+      "scope_status": "local label + human-shaped sign +235 securely arranged; preceding KA-PA context is broken",
+      "resources": [{"resource":"VIR+[?]","value":"235"}],
+      "caution": "The preceding human-shaped sign with234 is graphically different; neither homogeneity nor a difference-of-one operation is inferred. Chotalishvili p158 mislabels this inscription HT103, but her figure4 is labelled HT105."
+    }
+  ],
+  "fixed_vector_discriminators": [
+    {"left":"HT18_SARA","right":"HT90_SARA","resources":["GRA","NI"]},
+    {"left":"HT90_SARA","right":"HT28b_SARA","resources":["GRA","NI"]},
+    {"left":"HT18_SARA","right":"HT28b_SARA","resources":["GRA","NI"]}
+  ],
+  "enclosing_total_case": {
+    "total_block":"HT28b_SARA",
+    "subsequent_blocks":["HT28b_PURA","HT28b_JA","HT28b_WIDINA"],
+    "matched_resources":["NI","VIN","OLE+DI"],
+    "assumptions":["SA-RA2's resource figures purport to total or bound the later entries on the same face", "Repeated exact resource signs have common units in this local scope", "Unrecorded additions are nonnegative", "No unmarked incoming-stock replenishment or subtraction is introduced"],
+    "surviving_alternative":"Treat SA-RA2's block as a peer account, or restrict any total to another independently justified scope. These alternatives are not rejected."
+  },
+  "within_object_controls": [
+    {"label":"SA-RA₂","left":"HT28a_SARA","right":"HT28b_SARA"},
+    {"label":"JA-*21F","left":"HT28a_JA","right":"HT28b_JA"}
+  ],
+  "alternative_scope_trials": [
+    {"name":"minimal_resource_blocks","effect":"GRA/NI nonproportionality and HT28b NI/VIN lower-bound contradiction apply."},
+    {"name":"SA-RA2_only_first_resource","effect":"The multicommodity-bundle premise loses its basis; first following exact resources still vary, including GRA and a human-shaped sign. No fixed-bundle rejection is claimed for this reduced scope."},
+    {"name":"SA-RA2_encloses_following_named_entries","effect":"HT28b fails as a closed same-unit total/bound because NI2<6 and VIN4<6 (and <9 including WI-DI-NA)."},
+    {"name":"SA-RA2_is_peer_named_or_institutional_account","effect":"Fits every selected block with independent resource quantities; survives."},
+    {"name":"SA-RA2_is_abstract_account_category","effect":"Fits the same selected observations with the same independent quantities; survives, without identifying an allocation direction."}
+  ],
+  "HT11b_conversion_check": {
+    "paper":"Chotalishvili2010–11 p159; figure5 p162",
+    "claimed_premises":"SA-RA2 20 followed by KA40+30+50+30+30=180",
+    "frozen_main_reading":"RU-RA₂; no20 directly after it",
+    "primary":"GORILA I pp22–23; V p71",
+    "apparatus_exact_short_quote":"pas entièrement impossible",
+    "apparatus_meaning":"SA-RA2 is admitted as an uncertain alternative, not categorically excluded. The first quick reading of this handwritten phrase was corrected after zoom inspection.",
+    "numeric_status":"GORILA's structured transcription gives no assigned20 after the word. Chotalishvili's conversion therefore depends on a different reading of line-end marks. Shape alone is not decisive: rounded tens marks occur elsewhere.",
+    "verdict":"The nine-KA conversion is not supported under the frozen/GORILA structured reading; retain a ratio of9 only as conditional on both the alternative word and numeric reading plus a common conversion scope. Even if20 is accepted, dividing a co-occurring180 by20 does not independently establish a fixed unit or tax/duty meaning. This does not prove all tax/duty models false."
+  }
+}

@@ -46,11 +46,11 @@ test('structured validation keeps source intake small and never silently grants 
   assert.equal(data.license, 'UNSPECIFIED');
   assert.equal(data.uncertainty, 'Not stated');
   assert.equal(data.exposure, 'Not declared');
-  assert.throws(() => validateContributionInput(brief({rights: ''})), /safe to share/);
+  assert.throws(() => validateContributionInput(brief({rights: ''})), /right to share/);
   assert.throws(() => validateContributionInput(brief({license: 'MIT'})), /supported license/);
   assert.throws(() => validateContributionInput(brief({body: 'x'.repeat(24001)})), /too long/);
   assert.throws(() => validateContributionInput(brief({sources: 'x'.repeat(4001)})), /too long/);
-  assert.throws(() => validateContributionInput(brief({mission: 'correction'})), /target/);
+  assert.throws(() => validateContributionInput(brief({mission: 'correction'})), /evidence or claim this concerns/);
   assert.throws(() => validateContributionInput(brief({mission: 'reproduction', target: 'C042'})), /method/);
   assert.throws(() => validateContributionInput(brief({relatedId: '../secret'})), /valid related contribution/);
 });

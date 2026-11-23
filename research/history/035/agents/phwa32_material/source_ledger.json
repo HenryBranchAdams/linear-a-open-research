@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "branch": "Iteration35/PHWa32_material",
+  "created_date_utc": "2026-10-17",
+  "source_classification_rule": "Original observations/source reports are separated from role inferences. Repeated corpus tradition is not independent replication. Missing original text remains unread.",
+  "sources": [
+    {
+      "id": "P35-S01",
+      "citation": "Louis Godart and Jean-Pierre Olivier, Recueil des inscriptions en lineaire A (GORILA), V (1985), pp219-221, 238-239.",
+      "source_type": "original critical corpus sign index",
+      "publication_family": "GORILA",
+      "novelty": "Original explicit sign classification newly inspected in Iteration35; source itself is historical.",
+      "urls": [
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=272&max_image_size=1",
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=290&max_image_size=1"
+      ],
+      "access": "Public original page images acquired and visually inspected.",
+      "pages": [
+        {
+          "printed": "220",
+          "selector": 272,
+          "decisive_entry": "Sign53 index, PH Wa32: 58-67-53-59",
+          "raw_path": "raw/GORILA_V_p220.jpg"
+        },
+        {
+          "printed": "238",
+          "selector": 290,
+          "decisive_entry": "Sign59 index repeats PH Wa32: 58-67-53-59",
+          "raw_path": "raw/GORILA_V_p238.jpg"
+        },
+        {
+          "printed": "219,221,239",
+          "selectors": [
+            271,
+            273,
+            291
+          ],
+          "purpose": "Nearby sign-index context, including headers53 and60; no comprehensive absence claim."
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/GORILA_V_p220.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_272.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_272.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:24:25.134712+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 134771,
+          "sha256": "a944d5ee635e29dcb0e49d57c5659953ab953d6df464675891c13ef54bfa0407"
+        },
+        {
+          "path": "raw/GORILA_V_p238.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_290.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_290.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:23:30.833176+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 89099,
+          "sha256": "d0e440821fe93791476612858c8407d428abc92570b8cad9239b042ca736ec0b"
+        },
+        {
+          "path": "raw/GORILA_V_p219.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_271.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_271.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:24:22.960230+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 105052,
+          "sha256": "9e64a4cd3204e0e2a40b577dd2549fa2d79f10569d42c5aa670e9a26622d2124"
+        },
+        {
+          "path": "raw/GORILA_V_p221.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_273.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_273.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:23:29.807082+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 30269,
+          "sha256": "6d9fb19ff24df6d1b831789397156648ac26d9f631c4ebb720b2eae2eb2b911d"
+        },
+        {
+          "path": "raw/GORILA_V_p239.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_291.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_291.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:24:26.934775+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 108050,
+          "sha256": "df11705d3f0b340489aa60a8e6370013a68722c1a534712c093acdb33783956f"
+        }
+      ],
+      "supports": [
+        "The original corpus explicitly classifies PHWa32 third sign as53 and prints the full sequence58-67-53-59."
+      ],
+      "limits": [
+        "The two index entries repeat the same publication, not independent evidence.",
+        "The index does not explain the later SigLA AB60 classification or adjudicate the disagreement by comparing target strokes.",
+        "No role or material relation follows from this sequence."
+      ]
+    },
+    {
+      "id": "P35-S02",
+      "citation": "Pietro Militello, Un nuovo frammento di tavoletta in lineare A da Festos (PH54), Annuario della Scuola Archeologica di Atene92 (nominal2014, issued2016), pp155-165.",
+      "source_type": "original scholarly article, publisher PDF",
+      "publication_family": "Militello_PH54_2014_2016",
+      "urls": [
+        "https://www.scuoladiatene.it/images/documents/Estratti%202014/MILITELLO.pdf"
+      ],
+      "access": "Complete15-page PDF acquired; relevant original pages visually inspected.",
+      "pages": [
+        {
+          "printed": "160",
+          "pdf_page_one_based": 10,
+          "purpose": "AB53 discussion explicitly lists PHWa32 among attestations",
+          "render": "rendered/Militello2014_page10.png"
+        },
+        {
+          "printed": "162",
+          "pdf_page_one_based": 12,
+          "purpose": "Contextual/dating discussion and n24 pointing to Militello2002 p67 for Wa32",
+          "render": "rendered/Militello2014_page12.png"
+        },
+        {
+          "printed": "165",
+          "pdf_page_one_based": 15,
+          "purpose": "Final article page and bibliography confirms Militello2002 citation"
+        },
+        {
+          "pdf_page_one_based": 1,
+          "purpose": "Cover gives volume2014 and SAIA2016 imprint"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Militello2014_Atena.pdf",
+          "url": "https://www.scuoladiatene.it/images/documents/Estratti%202014/MILITELLO.pdf",
+          "final_url": "https://www.scuoladiatene.it/images/documents/Estratti%202014/MILITELLO.pdf",
+          "retrieved_at": "2026-10-17T01:17:51.793863+00:00",
+          "status": 200,
+          "content_type": "application/pdf",
+          "bytes": 3840024,
+          "sha256": "6a1dd5e2c3cb3f90f821e704b7aa9de565dd16487ee575f323e4771ac81a523a"
+        }
+      ],
+      "supports": [
+        "PHWa32 is explicitly included in an AB53 attestation list.",
+        "The exact subsequent archaeological-context target for Wa32 is Militello2002 p67."
+      ],
+      "limits": [
+        "PH54 is the principal object studied; the Wa32 comparison is not a new target-specific critical discussion.",
+        "Potential inheritance from the same corpus tradition is not treated as independent replication.",
+        "No post2023 material or attachment analysis appears here."
+      ],
+      "web_refs": [
+        "turn127search36"
+      ]
+    },
+    {
+      "id": "P35-S03",
+      "citation": "Luca Girella, A View of MM IIIA at Phaistos: Pottery Production and Consumption at the Beginning of the Neopalatial Period, Aegean Archaeology9 (2007-2008), pp49-89; original volume cover Warsaw2010.",
+      "source_type": "original archaeological article, author-posted full PDF",
+      "publication_family": "Girella_MMIIIA",
+      "urls": [
+        "https://www.researchgate.net/profile/Luca_Girella/publication/331833328_A_View_of_MM_IIIA_at_Phaistos_Pottery_Production_and_Consumption_at_the_Beginning_of_the_Neopalatial_Period/links/5c8f71ad299bf14e7e82dce9/A-View-of-MM-IIIA-at-Phaistos-Pottery-Production-and-Consumption-at-the-Beginning-of-the-Neopalatial-Period.pdf"
+      ],
+      "access": "Complete42-page PDF acquired; original p78 visually inspected.",
+      "pages": [
+        {
+          "printed": "78",
+          "pdf_page_one_based": 31,
+          "selector": "footnote122 and paragraph referring to PH Wb32",
+          "render": "rendered/Girella2010_MMIIIA_page31.png"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Girella2010_MMIIIA.pdf",
+          "url": "https://www.researchgate.net/profile/Luca_Girella/publication/331833328_A_View_of_MM_IIIA_at_Phaistos_Pottery_Production_and_Consumption_at_the_Beginning_of_the_Neopalatial_Period/links/5c8f71ad299bf14e7e82dce9/A-View-of-MM-IIIA-at-Phaistos-Pottery-Production-and-Consumption-at-the-Beginning-of-the-Neopalatial-Period.pdf",
+          "final_url": "https://www.researchgate.net/profile/Luca-Girella/publication/331833328_A_View_of_MM_IIIA_at_Phaistos_Pottery_Production_and_Consumption_at_the_Beginning_of_the_Neopalatial_Period/links/5c8f71ad299bf14e7e82dce9/A-View-of-MM-IIIA-at-Phaistos-Pottery-Production-and-Consumption-at-the-Beginning-of-the-Neopalatial-Period.pdf",
+          "retrieved_at": "2026-10-17T01:16:10.260147+00:00",
+          "status": 200,
+          "content_type": "application/pdf",
+          "bytes": 3690949,
+          "sha256": "fef6ffc59a8e91ecd91cbabe9fc84837647f6e8f69d9d993b4f5ec4abdf4355d"
+        }
+      ],
+      "source_object_alias": "PH Wb32",
+      "project_object_mapping": "Mapped to PHWa32/Room10 by the same inscription and description; source alias is retained.",
+      "supports": [
+        "Footnote122 explicitly warns that the object stratigraphical position was seriously compromised because it belonged to a secondary LM I filling operation.",
+        "The same note identifies Fiandra1994 pp17-20 fig3a-b and Militello2002 as underlying routes."
+      ],
+      "limits": [
+        "This is a source report about stratigraphy, not a new excavation observation.",
+        "Secondary deposition does not itself date the object or determine its previous location.",
+        "Room10 alone cannot orient a transaction or establish participant role."
+      ],
+      "web_refs": [
+        "turn117search29",
+        "turn117search5",
+        "turn88view4"
+      ]
+    },
+    {
+      "id": "P35-S04",
+      "citation": "Erika Notti, The Linear A Documents from Phaistos: A New and Updated Overview, 16th International Mycenological Colloquium, Madrid3-6 September2025, Book of Abstracts, pp90-91.",
+      "source_type": "full conference abstract, official conference PDF",
+      "publication_family": "Notti_Madrid_2025_abstract",
+      "urls": [
+        "https://blogs.uned.es/madridmycenaeancolloquium/wp-content/uploads/sites/601/2025/09/Book-of-abstracts.pdf"
+      ],
+      "access": "Complete122-page abstract book acquired; full target abstract pp90-91 read; p90 rendered and visually inspected.",
+      "pages": [
+        {
+          "printed": "90-91",
+          "pdf_pages_one_based": [
+            90,
+            91
+          ],
+          "render": "rendered/Madrid2025_abstracts_page90.png"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Madrid2025_abstracts.pdf",
+          "url": "https://blogs.uned.es/madridmycenaeancolloquium/wp-content/uploads/sites/601/2025/09/Book-of-abstracts.pdf",
+          "final_url": "https://blogs.uned.es/madridmycenaeancolloquium/wp-content/uploads/sites/601/2025/09/Book-of-abstracts.pdf",
+          "retrieved_at": "2026-10-17T01:16:07.820050+00:00",
+          "status": 200,
+          "content_type": "application/pdf",
+          "bytes": 1802695,
+          "sha256": "4b6d4db0759c233bd8074a396fedf2e8c5d16c14a674b0c2826843aee9a3a8d5"
+        }
+      ],
+      "supports": [
+        "A post2023 source discusses PHWa32 and attributes vegetal material/papyrus identification to Fiandra.",
+        "The full abstract describes ongoing edition/autopsy/imaging work without presenting a completed PHWa32-specific material or attachment report."
+      ],
+      "limits": [
+        "An abstract is not the full conference presentation or all subsequent research.",
+        "The attribution to Fiandra is not a newly completed specialist result.",
+        "No target-specific direction, support writing, material origin or participant relation is established."
+      ],
+      "web_refs": [
+        "turn76view0",
+        "turn84view0",
+        "turn86view0"
+      ]
+    },
+    {
+      "id": "P35-S05",
+      "citation": "PAITO Linear A Epigraphic Project, Phaistos CLASS W page and three PHWa32 image files; inspected2026-10-17.",
+      "source_type": "primary project website and labeled object photographs",
+      "publication_family": "PAITO_Phaistos_ClassW",
+      "urls": [
+        "https://www.paitoproject.it/class-w-7/",
+        "https://www.paitoproject.it/festos/",
+        "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32-lato-a.jpg",
+        "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32-sig.jpg",
+        "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32inf.jpg"
+      ],
+      "access": "HTML and three original linked image binaries acquired; all images visually inspected.",
+      "page_metadata": {
+        "datePublished": "2025-01-14T14:38:48+00:00",
+        "dateModified": "2025-01-17T15:40:16+00:00",
+        "date_interpretation": "Website structured metadata only; not the date of completed critical edition."
+      },
+      "image_dimensions": [
+        {
+          "path": "raw/PH_Wa32_lato_a.jpg",
+          "width": 98,
+          "height": 76
+        },
+        {
+          "path": "raw/PH_Wa32_seal.jpg",
+          "width": 98,
+          "height": 66
+        },
+        {
+          "path": "raw/PH_Wa32_inferior.jpg",
+          "width": 98,
+          "height": 102
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Paito_ClassW.html",
+          "url": "https://www.paitoproject.it/class-w-7/",
+          "final_url": "https://www.paitoproject.it/class-w-7/",
+          "retrieved_at": "2026-10-17T01:16:49.412008+00:00",
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 61823,
+          "sha256": "0251d380a8e17420d52ee4100741e4bb1fcbc39d348c5114f711c96734d89770"
+        },
+        {
+          "path": "raw/Paito_Festos.html",
+          "url": "https://www.paitoproject.it/festos/",
+          "final_url": "https://www.paitoproject.it/festos/",
+          "retrieved_at": "2026-10-17T01:16:10.954896+00:00",
+          "status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 108985,
+          "sha256": "f190d75309a4877709e6c8ed7d23e6c7fb3a7d52b704651cc7e548a732a5f42d"
+        },
+        {
+          "path": "raw/PH_Wa32_lato_a.jpg",
+          "url": "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32-lato-a.jpg",
+          "final_url": "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32-lato-a.jpg",
+          "retrieved_at": "2026-10-17T01:16:51.073424+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 28977,
+          "sha256": "4017b026dc9e892b412377f94a16870e8f9422cecde29459f283f52959658727"
+        },
+        {
+          "path": "raw/PH_Wa32_seal.jpg",
+          "url": "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32-sig.jpg",
+          "final_url": "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32-sig.jpg",
+          "retrieved_at": "2026-10-17T01:16:51.639831+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 20592,
+          "sha256": "416d3240f5c7217c31e80f5d7577bcfc485272f59f2488589f61d957c8f0220e"
+        },
+        {
+          "path": "raw/PH_Wa32_inferior.jpg",
+          "url": "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32inf.jpg",
+          "final_url": "https://www.paitoproject.it/wp-content/uploads/2025/01/PH-Wa32inf.jpg",
+          "retrieved_at": "2026-10-17T01:16:52.267069+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 30073,
+          "sha256": "8302d32b03aad1f6799286b337b9c226f11b58a3160a0af08da18072698e019d"
+        }
+      ],
+      "supports": [
+        "Labeled PHWa32 object views are publicly available.",
+        "The actual acquired files have only98pixels in width; the CLASS W text says Coming soon."
+      ],
+      "limits": [
+        "These small images cannot support reliable fine-stroke or microtexture analysis.",
+        "No larger srcset/link was observed in this HTML; this is not proof no higher-resolution image exists elsewhere.",
+        "No material identification or actual attachment relation is newly observed."
+      ],
+      "web_refs": [
+        "turn76view1",
+        "turn88view0",
+        "turn91view0",
+        "turn91view1",
+        "turn91view2"
+      ]
+    },
+    {
+      "id": "P35-S06",
+      "citation": "Pietro Militello, La cretula HM1491: l’iscrizione (PHWa32), in Luigi Rocchetti (ed.), Sybrita. La valle di Amari fra Bronzo e Ferro, Incunabula Graeca96 (Rome1994), pp27-30. Institutional record only.",
+      "source_type": "institutional publication record/abstract; original chapter not acquired",
+      "urls": [
+        "https://www.iris.unict.it/handle/20.500.11769/67207"
+      ],
+      "access": "Repository HTML reacquired; states no associated files. Full chapter remains unread.",
+      "raw_files": [
+        {
+          "path": "raw/Militello1994_repository.html",
+          "url": "https://www.iris.unict.it/handle/20.500.11769/67207",
+          "final_url": "https://www.iris.unict.it/handle/20.500.11769/67207",
+          "retrieved_at": "2026-10-17T01:17:54.002683+00:00",
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "bytes": 41352,
+          "sha256": "e1fafa5159f8a69f5029df36bebd4876ff0b4f0284527842a50ebacd128bfadf"
+        }
+      ],
+      "supports": [
+        "Specific institutional access route lacks an associated full-text file."
+      ],
+      "limits": [
+        "Metadata and abstract cannot substitute for pp27-30 apparatus.",
+        "This repeat access check is an acquisition result, not newly independent evidence for a place reading."
+      ],
+      "web_refs": [
+        "turn96search0",
+        "turn127search0"
+      ]
+    },
+    {
+      "id": "P35-S07",
+      "citation": "Enrica Fiandra, La cretula del vano10 a Festos e le sue implicazioni nell’amministrazione tra MMIII e TM, in Luigi Rocchetti (ed.), Sybrita. La valle di Amari fra Bronzo e Ferro, Incunabula Graeca96 (Rome1994), pp15-26. Bibliographic route only.",
+      "source_type": "author-associated CIRAAS bibliography; original chapter not acquired",
+      "urls": [
+        "https://lacabalesta.it/ciraas/testi/biblioamministrazione.html",
+        "https://www.lacabalesta.it/ciraas/testi/pubblicazioni.html",
+        "https://www.lacabalesta.it/ciraas/testi/biblioteca.html",
+        "https://www.lacabalesta.it/ciraas/testi/contributi.html"
+      ],
+      "access": "Bibliography inspected via web tool. No chapter link observed. Publications route presented verification page; no bypass. Other site library/contribution routes did not expose the target chapter.",
+      "raw_files": [],
+      "sha256": null,
+      "sha256_reason": "Web-tool retrieval only; no local original chapter bytes acquired.",
+      "supports": [
+        "Specific bibliographic and site routes were located and checked."
+      ],
+      "limits": [
+        "Full pp15-26 and fig3a-b remain unread; no source claim from chapter is adopted through these notices.",
+        "No global unavailability claim."
+      ],
+      "web_refs": [
+        "turn76view2",
+        "turn81view3",
+        "turn117view0",
+        "turn117view1",
+        "turn117view2"
+      ]
+    },
+    {
+      "id": "P35-S08",
+      "citation": "Publisher catalogue listing for Rocchetti(ed.), Sybrita, Incunabula Graeca96, ISBN9788880110200.",
+      "source_type": "publisher catalogue, acquisition route only",
+      "urls": [
+        "https://www.libraweb.net/result1.php?chiave=INCUNABULA&valore=collana"
+      ],
+      "access": "Listing inspected via web tool; print listing observed, no full-text chapter link observed; no purchase attempted.",
+      "raw_files": [],
+      "sha256": null,
+      "sha256_reason": "Web-tool retrieval only, no target publication bytes acquired.",
+      "supports": [
+        "Specific volume is identified at a publisher route."
+      ],
+      "limits": [
+        "Listing is not original chapter access and carries no material-role result."
+      ],
+      "web_refs": [
+        "turn84view3",
+        "turn88view3"
+      ]
+    },
+    {
+      "id": "P35-S09",
+      "citation": "Godart and Olivier, GORILA V(1985), concordance generale, p89.",
+      "source_type": "original critical corpus concordance",
+      "publication_family": "GORILA",
+      "urls": [
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=141&max_image_size=1"
+      ],
+      "access": "Original page image acquired and visually inspected.",
+      "pages": [
+        {
+          "printed": "89",
+          "selector": 141,
+          "target_rows": [
+            "HT Wa1117",
+            "HT Wa1118"
+          ]
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/GORILA_V_p89.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_141.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_141.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:22:51.768116+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 217984,
+          "sha256": "50eb091d3b3a3c77797ad54bfaa39199e7e8d75a37d5457e86c9ab8b18c61cec"
+        }
+      ],
+      "supports": [
+        "HTWa1117 = HM T31.1; HTWa1118 = HM T76.1; both MR I B, GORILA II p15, blank scribe cells."
+      ],
+      "limits": [
+        "Modern HM1660/HM1668 and fragment1715 links are not given by these rows.",
+        "No participant, origin or destination role follows from old inventory concordance."
+      ]
+    },
+    {
+      "id": "P35-S10",
+      "citation": "Godart and Olivier, GORILA II(1979), p15, HTWa1117 and HTWa1118 photographs/drawings.",
+      "source_type": "original critical corpus object plate",
+      "publication_family": "GORILA",
+      "urls": [
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&sp=77&max_image_size=1"
+      ],
+      "access": "Original image acquired and visually inspected.",
+      "pages": [
+        {
+          "printed": "15",
+          "selector": 77,
+          "target_rows": [
+            "HT Wa1117 / HM T31.1",
+            "HT Wa1118 / HM T76.1"
+          ]
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/GORILA_II_selector77.jpg",
+          "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-2_1979_077.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-2_1979%2FEtCret_21-2_1979_VolumeBroche",
+          "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-2_1979_077.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-2_1979%2FEtCret_21-2_1979_VolumeBroche",
+          "retrieved_at": "2026-10-17T01:24:54.174973+00:00",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 199872,
+          "sha256": "e3fbbf02445cc6b344ffb762973633c89f7b476c736c35d473eedba95f06a8cd"
+        }
+      ],
+      "supports": [
+        "Both labeled object/drawing pairs display cross-shaped signs and the same old inventory labels as the concordance."
+      ],
+      "limits": [
+        "No modern-inventory correspondence established from these two labels.",
+        "No AB03/RO mapping is imported from Montecchi2016; this observation describes visible glyphs only.",
+        "Selector75 actually prints p13, so page offsets are not universal."
+      ]
+    },
+    {
+      "id": "P35-S11",
+      "citation": "Pietro Militello, Amministrazione e contabilita a Festos. II. Il contesto archeologico dei documenti palatini, Creta Antica3(2002), pp51-91; targetp67.",
+      "source_type": "institutional record and exact page citation in P35-S02; original chapter not acquired",
+      "urls": [
+        "https://www.iris.unict.it/handle/20.500.11769/1805"
+      ],
+      "access": "Institutional record inspected via web tool; no associated full-text file observed; targetp67 remains unread.",
+      "raw_files": [],
+      "sha256": null,
+      "sha256_reason": "No original article bytes acquired.",
+      "supports": [
+        "A newly exact context-reading target is supplied by the original2014/2016 article, p162n24."
+      ],
+      "limits": [
+        "The original2002 argument is not inferred from bibliographic metadata."
+      ],
+      "web_refs": [
+        "turn103search0",
+        "turn110search0"
+      ]
+    }
+  ]
+}

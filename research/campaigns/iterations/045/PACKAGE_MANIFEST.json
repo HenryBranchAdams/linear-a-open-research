@@ -1,0 +1,632 @@
+{
+  "campaign": 45,
+  "date": "2026-11-11",
+  "scope": "Private C045 evidence, analysis, review and reproduction packet. File integrity does not validate source readings or meanings. Full source books have separate references.",
+  "excludes": [
+    "PACKAGE_MANIFEST.json itself",
+    "Linear_A_Campaign_045.zip",
+    "runtime Python bytecode"
+  ],
+  "files": [
+    {
+      "path": "ADJUDICATION.md",
+      "size_bytes": 9880,
+      "sha256": "c3a3c38931866a02dcb104c123e686239987887d5f2cf709866db6ba33b141b6"
+    },
+    {
+      "path": "BRIEF.md",
+      "size_bytes": 2163,
+      "sha256": "cbc3d4dfeaec31ba01eee930c092eda5a9965adb148560e2cdd544277a872c5c"
+    },
+    {
+      "path": "REGISTRY_APPEND.json",
+      "size_bytes": 26549,
+      "sha256": "962428316208a5aeb71acfd815ab7007da61a3f8d74f73d68c6bed612e47945b"
+    },
+    {
+      "path": "REPORT.md",
+      "size_bytes": 19996,
+      "sha256": "13c8b1edb481210f21a61341dde091dc4f4ff80e5d24d537d6d0218280864d7b"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "size_bytes": 13467,
+      "sha256": "cbcaa46b64444a709f35c19c176401eaf316e78d3adcfda4a2dd047b28e3bef7"
+    },
+    {
+      "path": "REPRODUCTION_CHECK.json",
+      "size_bytes": 22402,
+      "sha256": "0db6cc462ce175f75380651142ae8fff6ba2d17a17a5e03c0c49c509e74eb405"
+    },
+    {
+      "path": "SOURCE_CAPTURE_REFERENCES.json",
+      "size_bytes": 1308,
+      "sha256": "81c3da01c284f794f3d76b0e9476ab8726dcca66c6576b00972e7ae913a60aed"
+    },
+    {
+      "path": "SOURCE_INDEX.json",
+      "size_bytes": 10640,
+      "sha256": "460352518cd741c781c2df7264cc4c5650eaf39bdfb94a543dc9fd2fbda1bab1"
+    },
+    {
+      "path": "anchors/EVIDENCE_OVERLAY.json",
+      "size_bytes": 8683,
+      "sha256": "7dc8ae6e68fefdc0d42ca38166a8a2e8016d93e94a47ab6b8153bf90ec0aef1e"
+    },
+    {
+      "path": "anchors/PRIVATE_VOLUME_SEARCH.json",
+      "size_bytes": 18619,
+      "sha256": "ce292a1558e3b6f5b00923102e53c810e281ccafaa3ccda8dbc07808e621f73b"
+    },
+    {
+      "path": "anchors/RESEARCH_NOTES.md",
+      "size_bytes": 16198,
+      "sha256": "f42c8caa56d500a2d6abc07d1707ed09130f627ba63aef65e7623fd58b0537e6"
+    },
+    {
+      "path": "anchors/SNAPSHOT_AUDIT.json",
+      "size_bytes": 2468,
+      "sha256": "c9c76013623ee5bbe6a39a4505204d2201269ab6dd38461584047d96487cc876"
+    },
+    {
+      "path": "anchors/SOURCES_TO_KEEP_PRIVATE.txt",
+      "size_bytes": 519,
+      "sha256": "841ee720363e914dfeda37b88630b5a06965b5a1173e1e010c255554eca4a81f"
+    },
+    {
+      "path": "anchors/SOURCE_LEDGER.json",
+      "size_bytes": 12985,
+      "sha256": "45548e3c7312ce78f9583194873abb98b24f96afe5226a7ed35f77af8654aa5b"
+    },
+    {
+      "path": "anchors/SYNTHESIS_REVIEW.md",
+      "size_bytes": 5291,
+      "sha256": "96aa5b4f9a1d4894efc09d14099bc469fbc997c4881eebf597121deae135232e"
+    },
+    {
+      "path": "anchors/VOLUME_JOIN_AUDIT.json",
+      "size_bytes": 3059,
+      "sha256": "0149a5ac083120ee3eb3a91f85b3f4bdbf48698c829bc6c80c9ce67041e39554"
+    },
+    {
+      "path": "anchors/audit_snapshot.py",
+      "size_bytes": 2945,
+      "sha256": "3a34fdd9f171d0c010365e9419d619f39d87e732e0b3e0e45cf99fcca869f1ed"
+    },
+    {
+      "path": "anchors/audit_volume.py",
+      "size_bytes": 2454,
+      "sha256": "326e31afd71b8549d39fbce1ec102d162d438073fddf129cbdc8619db7b98d0c"
+    },
+    {
+      "path": "anchors/sources/Hallager2012_pdf270.png",
+      "size_bytes": 469447,
+      "sha256": "14f74c5f9e5d9d46db90e71202950c2c8e39dbcff2f9521d1f3c39b0a1c1bce6"
+    },
+    {
+      "path": "anchors/sources/Hallager2012_pdf272.png",
+      "size_bytes": 497520,
+      "sha256": "bd8b00acc60e2f1bc9cac48a494f005b0ece09095e8e085e779232b465262ec3"
+    },
+    {
+      "path": "anchors/sources/Hallager2012_pdf273.png",
+      "size_bytes": 613556,
+      "sha256": "8994facdeec75f27b980a79810f5714d89bdb499d69136379dc21593c51b0749"
+    },
+    {
+      "path": "anchors/sources/Hallager2012_pdf274.png",
+      "size_bytes": 527749,
+      "sha256": "1b1c7e7b6de9c8889de988258c411af1821c97a328176f811d43e5895a2bfbe4"
+    },
+    {
+      "path": "corpus/ERASURE_SOURCE_AUDIT.md",
+      "size_bytes": 6946,
+      "sha256": "1b1b550c3226617ce72c0b8be52c0fef89f8a9a7adc3393471941e7b363a2317"
+    },
+    {
+      "path": "corpus/FRACTION_INDEPENDENT_REVIEW.md",
+      "size_bytes": 3819,
+      "sha256": "63c9177b749f46508681293c3e2ca09dbf282cbb841a69cbc80c6c4a773a34a9"
+    },
+    {
+      "path": "corpus/STRUCTURAL_SOURCE_AUDIT.md",
+      "size_bytes": 9498,
+      "sha256": "01dc3aeadaf4466aceb9fde45d7bf20138fe8b04b09f9f4c809f56a07d0052b9"
+    },
+    {
+      "path": "corpus/audit_erasures.py",
+      "size_bytes": 2006,
+      "sha256": "470b3149cd276fca1f58ce4772bbebfe2a371165d765c6c99931acc23cdbd73d"
+    },
+    {
+      "path": "corpus/audit_structures.py",
+      "size_bytes": 6819,
+      "sha256": "5d60eb8e900642ca71c741b67277131c76ed4a63d21a69a878375fe3b671fbca"
+    },
+    {
+      "path": "corpus/erasure_sensitivity_results.json",
+      "size_bytes": 1825,
+      "sha256": "60dff337f675127beb59ed922af664e466d2ec2468f550439b1faae4fddca0d2"
+    },
+    {
+      "path": "corpus/external_deemkeen/MANUSKRIPT_DRAFT_EN.md",
+      "size_bytes": 17563,
+      "sha256": "1ff951a9dd7e87b018300f889f44e6f6fdd08e7b0ac2e328b8ecd2acbf17b759"
+    },
+    {
+      "path": "corpus/external_deemkeen/check_arithmetic.py",
+      "size_bytes": 9260,
+      "sha256": "0301495d61ae0ea3a9f8e83ff1e4d7835a3c2fbb1d8a59d37be28e98f0aad11b"
+    },
+    {
+      "path": "corpus/external_deemkeen/corpus_lib.py",
+      "size_bytes": 3045,
+      "sha256": "7fb460e0847c595c65b95a85164ea599c968fd913814787e3cf68dad89b4bb2a"
+    },
+    {
+      "path": "corpus/external_deemkeen/data/gorila_apparatus.json",
+      "size_bytes": 5018,
+      "sha256": "9d888e3000d5bbc4bc5ad568daaa84e49479426c0b0cf9a1019d6a7775f12c12"
+    },
+    {
+      "path": "corpus/external_deemkeen/data/supplements.json",
+      "size_bytes": 4870,
+      "sha256": "646b4cfa466df66f5b9fe01d4006c1edef28a4f2296473ce091a298470031281"
+    },
+    {
+      "path": "corpus/external_deemkeen/erasures_results.txt",
+      "size_bytes": 4917,
+      "sha256": "727c325e17806adf31c2861287e295091ab416c6f2336139ea09ffaeb3204785"
+    },
+    {
+      "path": "corpus/external_deemkeen/fractions_results.txt",
+      "size_bytes": 16836,
+      "sha256": "b60285a439bd8a0972965ffc9e3112d83d27eb883ac47c5eff080012a523e116"
+    },
+    {
+      "path": "corpus/external_deemkeen/solve_fractions.py",
+      "size_bytes": 9496,
+      "sha256": "f3c1bc6d6f50c238152e668fab88bed75d3272c202f06ec99d112b7f0cc99c6d"
+    },
+    {
+      "path": "corpus/external_deemkeen/test_erasures.py",
+      "size_bytes": 4270,
+      "sha256": "2e0afd6d031a072d86e73518da2380ef22d1bbba85e89909c2f64c57d0af4f4e"
+    },
+    {
+      "path": "corpus/sources/gorila5_p69.png",
+      "size_bytes": 265835,
+      "sha256": "7b312ddd7d8a7412463f744f770deefdd9a5a4ae9782d949632a39b013308393"
+    },
+    {
+      "path": "corpus/sources/gorila5_p70.png",
+      "size_bytes": 301941,
+      "sha256": "f73ae3415af1c8c3fe0c645a588376f6018b639ad2a2ac4db16867f9c6948a99"
+    },
+    {
+      "path": "corpus/sources/gorila5_p71.png",
+      "size_bytes": 328841,
+      "sha256": "1a010de8ce62cbc1ce11e5ba5babb3ddb9a1fb6f49d50f795143a3a713f7de4f"
+    },
+    {
+      "path": "corpus/sources/gorila5_p72.png",
+      "size_bytes": 397955,
+      "sha256": "58ac85ddf5b2746622dd629c49a6efac8805245a0e8b08021d41e7602d8488b3"
+    },
+    {
+      "path": "corpus/sources/gorila5_p73.png",
+      "size_bytes": 376548,
+      "sha256": "611144d899ae5c14f9027ed646b95fea6e45624f75c390a0a81e78d1efa9d923"
+    },
+    {
+      "path": "corpus/sources/gorila5_p74.png",
+      "size_bytes": 380880,
+      "sha256": "b372100e9f92b7507db0f5132ccb90cee8c7d797712cc2f754cab495814299ee"
+    },
+    {
+      "path": "corpus/sources/gorila_p151.png",
+      "size_bytes": 148410,
+      "sha256": "62de5edeecc7e93e6bc653f465bf8161200855872efda9e157dbf251cf8105f2"
+    },
+    {
+      "path": "corpus/sources/gorila_p169.png",
+      "size_bytes": 185479,
+      "sha256": "300ade11e48e7246c84a4914563c5f53cce0271a8efc627b23687093ff3bd182"
+    },
+    {
+      "path": "corpus/sources/gorila_p171.png",
+      "size_bytes": 270170,
+      "sha256": "8ff50566dd40d5018eb181c2fc9d47b52a5c94192c37c82a4a79b8f65cc9afbc"
+    },
+    {
+      "path": "corpus/sources/gorila_p19.png",
+      "size_bytes": 278290,
+      "sha256": "e63b098600ae0af4098523c2a22c2b986c3c17b10abd3157b249f7ad2c34ec8c"
+    },
+    {
+      "path": "corpus/sources/gorila_p197.png",
+      "size_bytes": 223358,
+      "sha256": "63d7d2e5f03cee8a011a75f4ebf40a379adf642ce2b47446f17e9f07688c0c58"
+    },
+    {
+      "path": "corpus/sources/gorila_p201.png",
+      "size_bytes": 174646,
+      "sha256": "6f3e6c211fcac0a83b54809505ef0a7e325619f2a23e9e32aff25fb29f0f8289"
+    },
+    {
+      "path": "corpus/sources/gorila_p203.png",
+      "size_bytes": 155686,
+      "sha256": "63de8adb30f10d01180e2e1edc65059de5cd28f2ac9781b6e29627bd12111471"
+    },
+    {
+      "path": "corpus/sources/gorila_p211.png",
+      "size_bytes": 314470,
+      "sha256": "10e4528942c5206dfca145210557abdbcc38c202eedf8db3d2bdb7b1f08b2314"
+    },
+    {
+      "path": "corpus/sources/gorila_p213.png",
+      "size_bytes": 178500,
+      "sha256": "d6d84206007255862ed77c20e7c62188c24d0356416b97ac589854a84f346198"
+    },
+    {
+      "path": "corpus/sources/gorila_p239.png",
+      "size_bytes": 190219,
+      "sha256": "468d817f5de64769f692c6740d91440a5a29601b2db27018c0f2d57b5ed86992"
+    },
+    {
+      "path": "corpus/sources/gorila_p27.png",
+      "size_bytes": 176972,
+      "sha256": "ddfa0aeea0d35ed13d4620e4154258149bd7ec8ec3f2c4e7e29b5e3034450aa0"
+    },
+    {
+      "path": "corpus/sources/gorila_p35.png",
+      "size_bytes": 199888,
+      "sha256": "a1d1e8a60e2b96fb39e716b4a0f683e0daebc14d0c86697154252e41b9a057a1"
+    },
+    {
+      "path": "corpus/sources/gorila_p37.png",
+      "size_bytes": 192780,
+      "sha256": "3d1232f9b2f3265f4c4599580620614775042b992825df9e4507f058a575e4cb"
+    },
+    {
+      "path": "corpus/sources/gorila_p81.png",
+      "size_bytes": 163253,
+      "sha256": "cd3dbbf694ac712689995568d137243737b94cc7ba821936e878f02606e4fb5d"
+    },
+    {
+      "path": "corpus/sources_ledger.json",
+      "size_bytes": 11590,
+      "sha256": "7687fdfda692003848c62b3c5a932297aca2fcd760a6cf96eb8cd807cc09253e"
+    },
+    {
+      "path": "corpus/structure_audit_results.json",
+      "size_bytes": 18185,
+      "sha256": "45f88d9a4728ee41ae8b5963ef57aa4b8cd4d21c6aaf7b9226340d2092b0a0d8"
+    },
+    {
+      "path": "corpus/structure_audit_stdout.json",
+      "size_bytes": 4956,
+      "sha256": "2464acc2b1005342ad4e0ba484550de3171b56747940b3e9d12968433b639563"
+    },
+    {
+      "path": "data/discovery_snapshot.json",
+      "size_bytes": 427041,
+      "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+    },
+    {
+      "path": "fractions/FRACTION_AUDIT_CHARTER.md",
+      "size_bytes": 3181,
+      "sha256": "8e853be3127310a40bb75dc78fbdd92f13fd429c59d9f983c25a4e0d35bb94cc"
+    },
+    {
+      "path": "fractions/FRACTION_REPORT.md",
+      "size_bytes": 10082,
+      "sha256": "50a109a652c21edf6d61b4995b51b23ce55d500637c7965c17bd095fae47680b"
+    },
+    {
+      "path": "fractions/HISTORICAL_CIRCUIT_SEARCH.json",
+      "size_bytes": 23586,
+      "sha256": "026f8089c2e44384787c5e85b5db7371c50e5752ed3e43b3b8e08bbe87039cd4"
+    },
+    {
+      "path": "fractions/fraction_constraint_audit.py",
+      "size_bytes": 4424,
+      "sha256": "54a93b1d4faf60bb41c44ce00f376cf235d62df48750f92bcbaabd82ea9f51c5"
+    },
+    {
+      "path": "fractions/fraction_constraint_results.json",
+      "size_bytes": 23735,
+      "sha256": "e268e8864ad5a7da1fb1a8a83e272c2dcb3dab43a8221a6ae1a51f2e29589cd2"
+    },
+    {
+      "path": "fractions/fraction_pairs_initial.json",
+      "size_bytes": 1338,
+      "sha256": "c684b16047364d63a39dabe2f768d41fd99f033905cafbf0277139cd9cfc58d0"
+    },
+    {
+      "path": "fractions/fraction_runs_initial.json",
+      "size_bytes": 103356,
+      "sha256": "3bfd5a93d5211e733b4fae5009e371c02be4d37adb56f7eaa6df362070c0d419"
+    },
+    {
+      "path": "fractions/historical_round3_control/REPORT.md",
+      "size_bytes": 20860,
+      "sha256": "013fb3151987e6c3c459dd93c355395ec86307bddb47c3521729aa0f736a382e"
+    },
+    {
+      "path": "fractions/historical_round3_control/build_data.py",
+      "size_bytes": 10226,
+      "sha256": "a979f4325201f590ae0355e17420b9b7738e35e83ed93d2292d2bfe0da482402"
+    },
+    {
+      "path": "fractions/historical_round3_control/evidence.json",
+      "size_bytes": 33187,
+      "sha256": "27258add90d62d2e3c886fda0ea9151547e065370ec09810848e09c96f53c4a0"
+    },
+    {
+      "path": "fractions/historical_round3_control/results.json",
+      "size_bytes": 13788,
+      "sha256": "c9ddddb40490d2585a1a5b55e9d375c127988b1f798c69a7777c017d23d18dd5"
+    },
+    {
+      "path": "fractions/sources/Corazza_et_al_2021.pdf",
+      "size_bytes": 2672215,
+      "sha256": "b08c56357cda7fb1cf53b8bf6a97982b8f8fec9c6938032f00c345d8b1c83e39"
+    },
+    {
+      "path": "fractions/sources/Corazza_et_al_2021.txt",
+      "size_bytes": 70262,
+      "sha256": "61e61e85041bc2f7fc72fb7862fa339ee26e85075eb7f3680b9cbbf8d6c8a228"
+    },
+    {
+      "path": "fractions/sources/Corazza_thesis_2023.pdf",
+      "size_bytes": 5315250,
+      "sha256": "216e24ce75dff46742715ec4c291197908a07786529ad564894935765172623c"
+    },
+    {
+      "path": "fractions/sources/Corazza_thesis_2023.txt",
+      "size_bytes": 337642,
+      "sha256": "7a0ab2a4271e2ede6272cd4846a06aad05d28f0c5f6ac2f50969604a69ffffda"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p58.png",
+      "size_bytes": 335048,
+      "sha256": "2c6c6f5462dfd56350458271fc9c870418070799892a3df6b6cd01b8b7f5dbae"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p59.png",
+      "size_bytes": 149337,
+      "sha256": "a57429a604cf87b56c8585937503db50a1f48655d736453e6244a7df0da89879"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p60.png",
+      "size_bytes": 419373,
+      "sha256": "d44186f67b7d835814f428d30fdd54056698dab4825a7a42881d9df706e34aba"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p61.png",
+      "size_bytes": 189460,
+      "sha256": "3efa0b4f3a6f8338f688de1c63e7ce9a1ca21734995d983335ebaf3fd15b99c1"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p62.png",
+      "size_bytes": 508088,
+      "sha256": "46db28124c08d336b0aadd61b970f5b5a6b679853c52d2b46e7f358d6cd7c604"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p63.png",
+      "size_bytes": 157364,
+      "sha256": "e1b76e379e744b234c7b592316ccf4380330fc305afa0916934a28b65d891760"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p64.png",
+      "size_bytes": 315312,
+      "sha256": "f814c016a3c4d14a9602109ea1d63858a15a7bbf225f9c4562f492d830e120c8"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p65.png",
+      "size_bytes": 192477,
+      "sha256": "2b8d9124169047b177a6905376d249d5b2bd660b1b46e0bbcb04c0c9f752d0e3"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p66.png",
+      "size_bytes": 218809,
+      "sha256": "490bebb3946bef8a2fde701c7442b332b8636c2ad0b96caa68de3b1ca8bbf5b5"
+    },
+    {
+      "path": "fractions/sources/GORILA_I_p67.png",
+      "size_bytes": 113509,
+      "sha256": "11a530b28e81acc50ecb781babf4df8030299c81ea75eae3dc5975e60f7caa4f"
+    },
+    {
+      "path": "fractions/sources/Knappett2025_Fig9.jpg",
+      "size_bytes": 57746,
+      "sha256": "ec92c7435353630cf318ec20130f6656ef8f6c8f1aab48f31f6a72e86d97d05d"
+    },
+    {
+      "path": "inherited_state/NEXT.md",
+      "size_bytes": 11624,
+      "sha256": "297c3bcc0d45658c19e750796024bc23ebd34c735f0eabb0aa9a74fa80377262"
+    },
+    {
+      "path": "inherited_state/START_HERE.md",
+      "size_bytes": 4532,
+      "sha256": "4010f79b74ae7986af40420151ae366ae0239f710cf944a46258fc9248e0b6cc"
+    },
+    {
+      "path": "inherited_state/context/CURRENT_STATE.md",
+      "size_bytes": 18176,
+      "sha256": "d4f5666e75990e2dea20593811705beb50e8a51e28815d08f22f3e47984efe05"
+    },
+    {
+      "path": "inherited_state/context/DOCUMENTATION_MAP.md",
+      "size_bytes": 13453,
+      "sha256": "2badc0ab705444ccf4b02f271017eead1ac39c0c29ed9dd71cb64036e22e20b4"
+    },
+    {
+      "path": "inherited_state/context/DO_NOT_REUSE.md",
+      "size_bytes": 35214,
+      "sha256": "a2389cc5d945bc13b7ff6ff4229644fc286e1c324e08a839d32086314de0c21f"
+    },
+    {
+      "path": "inherited_state/registry/claims.json",
+      "size_bytes": 135012,
+      "sha256": "a2aaabdbfdc9e5eae47614c25c0bc7e63db66b7dc3e4aa4f5136d2e0539f6c1d"
+    },
+    {
+      "path": "inherited_state/registry/current_status.json",
+      "size_bytes": 4908,
+      "sha256": "f7b0a9dcd964a5e964be69c3e95a7cbd5ccfd9fd4a7137799c26f9bf13f5412c"
+    },
+    {
+      "path": "inherited_state/registry/experiments.json",
+      "size_bytes": 38087,
+      "sha256": "366cd8267e363e3332716d3b0db63461a02fb9feb137f39db492d6e72ba8e7c4"
+    },
+    {
+      "path": "inherited_state/registry/research_queue.json",
+      "size_bytes": 29740,
+      "sha256": "bdeaa280965fb0db9be469ded119af9312a562f2ea304c520d8fe368992a1f19"
+    },
+    {
+      "path": "inherited_state/registry/sources.json",
+      "size_bytes": 217422,
+      "sha256": "c4aed0f37556b0cf0325502b510382f59ba21dd8a32c86cc9593c666c55a640e"
+    },
+    {
+      "path": "inherited_state/registry/verification_expectations.json",
+      "size_bytes": 3553,
+      "sha256": "c3afa196c7ee404b10b5c8ae3ff2ec9fda98d37983148bdc32480e5a4b9554e7"
+    },
+    {
+      "path": "inherited_state/verify.py",
+      "size_bytes": 29793,
+      "sha256": "301b4dda6f7056157f55f5f77088e3025474b99146192f4797d2890392cbb8fb"
+    },
+    {
+      "path": "vessel/A410_CROSSWALK_RESULT.json",
+      "size_bytes": 3613,
+      "sha256": "d2672a7ec7d8cb4f3b887d07b6dfe973447d1f76fb6c89149ff955f8eca80323"
+    },
+    {
+      "path": "vessel/CERAMIC_COMPARISON_BRIEF.md",
+      "size_bytes": 3101,
+      "sha256": "123307e5ce5f152d2466737a9ba15c6984e9c2cd258c184d27f47dd3c9674924"
+    },
+    {
+      "path": "vessel/CROSS_TRACK_REVIEW.md",
+      "size_bytes": 9040,
+      "sha256": "e0ceb5a1b03854e6e0545bc385a3ac8b5ee65179bfe28b91543f07482852f53c"
+    },
+    {
+      "path": "vessel/CROSS_TRACK_REVIEW_INPUTS.json",
+      "size_bytes": 1623,
+      "sha256": "19e6feaaa4bd893ebf80ba84f6cd1954aacbfcaf43383ae904dbbc66b0945361"
+    },
+    {
+      "path": "vessel/Corazza2021_p5_review.png",
+      "size_bytes": 402498,
+      "sha256": "773441a110675f2d353137629053d5dffca8ddd042738bf7994555736a883ea7"
+    },
+    {
+      "path": "vessel/GORILA_I_HT31-094.jpg",
+      "size_bytes": 84740,
+      "sha256": "1b1c6925e6f08025b8ba0e18ed54e58187b5c734c151d1368100358d083d05ca"
+    },
+    {
+      "path": "vessel/GORILA_I_HT31-095.jpg",
+      "size_bytes": 47634,
+      "sha256": "1b2eda901a04f6878f128fe7a69da3c89836b26a340d8606a2dfb8aafc18a719"
+    },
+    {
+      "path": "vessel/KantaEtAl2024_Anetaki.pdf",
+      "size_bytes": 3104974,
+      "sha256": "87dad27b79ee3ef4539b844d7ed30a0069ac14acdd2ff75eed160f9baadf57d2"
+    },
+    {
+      "path": "vessel/Knappett2025_Fig9_PMC.jpg",
+      "size_bytes": 57746,
+      "sha256": "ec92c7435353630cf318ec20130f6656ef8f6c8f1aab48f31f6a72e86d97d05d"
+    },
+    {
+      "path": "vessel/MANIFEST.json",
+      "size_bytes": 2864,
+      "sha256": "a0acec6cd3a2be051235bcf9840ec28994567cf44b042420b57d4b7e9e5a46d0"
+    },
+    {
+      "path": "vessel/Pefka_Palaima2020.pdf",
+      "size_bytes": 1788181,
+      "sha256": "57ce4adacbf99e9995d10018d08701fcae53e72a981777f39a07bfae98fe6c8b"
+    },
+    {
+      "path": "vessel/SOURCE_LEDGER.json",
+      "size_bytes": 11751,
+      "sha256": "8156f5ab4a29f574b60c815f16415459ccd0f87dff607e072c946c3dc8de94e0"
+    },
+    {
+      "path": "vessel/VESSEL_COMPARISON.md",
+      "size_bytes": 12937,
+      "sha256": "d53b323127b80c444d158bca21f08e933d5cdecb78a32ea23d83e0e3a7320d5c"
+    },
+    {
+      "path": "vessel/Vandenabeele1974_p18.jpg",
+      "size_bytes": 90660,
+      "sha256": "b8b4a96b4ea1c18a3bd031c9d1ef9ba8246adda732cc7720779d76bcc22d390a"
+    },
+    {
+      "path": "vessel/Vandenabeele1974_p21.jpg",
+      "size_bytes": 79708,
+      "sha256": "7898bbfad92dd1cc4629c2f2d302c6b327f7229f273f5ac39bb0d096d5ab86b7"
+    },
+    {
+      "path": "vessel/a410_crosswalk_audit.py",
+      "size_bytes": 3825,
+      "sha256": "efee4b4b614b885a1c00a6074759bf4faa65d2d99c2691afbf1dd0ae28566db4"
+    },
+    {
+      "path": "vessel/duhoux2003_public_record.html",
+      "size_bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+    },
+    {
+      "path": "vessel/navarre-corpus/LICENSE",
+      "size_bytes": 7359,
+      "sha256": "8860dcf34a6c9566da204b896093753195eff3c0a41082f2e70af34063ec5a56"
+    },
+    {
+      "path": "vessel/navarre-corpus/README.md",
+      "size_bytes": 20320,
+      "sha256": "478055450599bb6bb0921408a421bdbc69d98e353e465f6938e96a1f052449fe"
+    },
+    {
+      "path": "vessel/navarre-corpus/linear_a/data/PROVENANCE.json",
+      "size_bytes": 29821,
+      "sha256": "87ca76c13ecdad223fb5cd170143f9994820eb514d6d899ca647cf8d95d14a23"
+    },
+    {
+      "path": "vessel/navarre-corpus/linear_a/data/corpus.json",
+      "size_bytes": 1554764,
+      "sha256": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8"
+    },
+    {
+      "path": "vessel/navarre-corpus/linear_a/data/corrections.json",
+      "size_bytes": 47115,
+      "sha256": "91fa50b55d3482667a7891f7b9287b0b3ca3059014345392ad0dae3a1e9c8754"
+    },
+    {
+      "path": "vessel/navarre-corpus/linear_a/data/gorila_sign_index_rows.json",
+      "size_bytes": 1140126,
+      "sha256": "857c12fcf562f7a6f7c5a8a29928d92f5ba8154e288be744c9572339644db945"
+    },
+    {
+      "path": "vessel/navarre-corpus/linear_a/data/rila_2025_concordances.json",
+      "size_bytes": 5866,
+      "sha256": "22315f06b53ad10a81cfd3e764ef8001e7d8f4d0c19ff7dacd57c64e832c64dc"
+    },
+    {
+      "path": "vessel/navarre-corpus/linear_a/data/signs.json",
+      "size_bytes": 273181,
+      "sha256": "7af75c6e5ee15e44d749222d6c6cebb09b9f9f0369b3dd5b6430451314a95387"
+    }
+  ]
+}

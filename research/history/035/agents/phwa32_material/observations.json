@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "branch": "Iteration35/PHWa32_material",
+  "pre_analysis_record": "ANALYSIS_PLAN.md",
+  "observations": [
+    {
+      "id": "P35-O01",
+      "object": "PHWa32",
+      "kind": "primary_corpus_classification",
+      "source_ids": [
+        "P35-S01"
+      ],
+      "locator": "GORILA V p220/selector272 and p238/selector290",
+      "source_observation": "The printed corpus explicitly assigns PHWa32 the sequence58-67-53-59 and includes it in the53 index.",
+      "material_observation": null,
+      "inference": "The RI reading branch now has direct original corpus-number support.",
+      "not_inferred": [
+        "SigLA is silently corrected",
+        "The specific AB53/AB60 discrepancy is fully adjudicated",
+        "Any linguistic or external participant role"
+      ],
+      "independence_note": "Two entries from the same corpus are one publication tradition, not two independent readings.",
+      "reading_branches_retained": [
+        "58-67-53-59 (GORILA)",
+        "58-67-60-59 (inherited SigLA)"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O02",
+      "object": "PHWa32",
+      "kind": "source_paleographic_attribution",
+      "source_ids": [
+        "P35-S02"
+      ],
+      "locator": "Militello2014/2016 p160/PDFpage10",
+      "source_observation": "PHWa32 is named in an AB53 attestation list within the PH54 paleographic discussion.",
+      "material_observation": null,
+      "inference": "Explicit AB53 attribution persists in scholarly paleographic discussion; it is more specific than phonetic spelling alone.",
+      "not_inferred": [
+        "A new independent autopsy of Wa32",
+        "A target-stroke comparison resolving the current source discrepancy"
+      ],
+      "independence_note": "May inherit GORILA; do not count as an independent statistical replication.",
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O03",
+      "object": "PHWa32",
+      "source_object_alias": "PH Wb32",
+      "kind": "source_report_about_archaeological_context",
+      "source_ids": [
+        "P35-S03"
+      ],
+      "locator": "Girella p78/PDFpage31 footnote122",
+      "source_observation": "The source says the sealing stratigraphical position was seriously compromised because it was part of a secondary LM I filling operation.",
+      "material_observation": null,
+      "inference": "Room10 findspot alone cannot serve as a primary-use or transaction-context anchor.",
+      "not_inferred": [
+        "The object must date to LM I",
+        "It originated at another named place",
+        "A particular movement direction",
+        "No older original context could ever be recovered"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O04",
+      "object": "PHWa32",
+      "kind": "bounded_post2023_publication_check",
+      "source_ids": [
+        "P35-S04"
+      ],
+      "locator": "Notti2025 abstract pp90-91/PDFpages90-91",
+      "source_observation": "The abstract attributes vegetal material/papyrus identification to Fiandra and discusses ongoing study and edition work. The complete two-page abstract gives no completed object-specific specialist analysis or diagnostic attachment topology.",
+      "material_observation": null,
+      "inference": "This post2023 publication does not advance the completed-material-result gate.",
+      "not_inferred": [
+        "No subsequent or unpublished result exists",
+        "Papyrus identity is newly established",
+        "Attachment to a written letter"
+      ],
+      "absence_scope": "Only the full abstract read here, not the presentation or all project outputs.",
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O05",
+      "object": "PHWa32",
+      "kind": "direct_observation_of_acquired_image_files",
+      "source_ids": [
+        "P35-S05"
+      ],
+      "locator": "CLASS W page and linked lato-a, sig, inferior files",
+      "source_observation": "The three labeled object images measure98x76,98x66,98x102pixels; the CLASS W page says Coming soon.",
+      "material_observation": null,
+      "inference": "These acquired views are inadequate for reliable microscopic contact topology or disputed-stroke reconstruction.",
+      "not_inferred": [
+        "The object lacks diagnostic features",
+        "No high-resolution images exist elsewhere"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O06",
+      "object": "PHWa32",
+      "kind": "bounded_access_status",
+      "source_ids": [
+        "P35-S06",
+        "P35-S07",
+        "P35-S08"
+      ],
+      "source_observation": "The original Fiandra1994 pp15-26 and Militello1994 pp27-30 were not acquired from the recorded institutional, author-associated, publisher and exact-title routes. The Militello record has no associated file.",
+      "material_observation": null,
+      "inference": "The planned original apparatus gate remains open; bibliographic notices cannot replace it.",
+      "not_inferred": [
+        "Global unavailability",
+        "Any content beyond the accessible record/abstract"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O07",
+      "object": "PHWa32",
+      "kind": "exact_next_source_locator",
+      "source_ids": [
+        "P35-S02",
+        "P35-S11"
+      ],
+      "locator": "Militello2014/2016 p162n24 -> Militello2002 p67",
+      "source_observation": "The original later article points to p67 specifically for Wa32; the original2002 target remains unread.",
+      "material_observation": null,
+      "inference": "Future context acquisition can target an exact page rather than an entire undifferentiated article.",
+      "not_inferred": [
+        "The unread page establishes primary deposition or event direction"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O08",
+      "objects": [
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "kind": "primary_corpus_inventory_concordance",
+      "source_ids": [
+        "P35-S09"
+      ],
+      "locator": "GORILA V p89/selector141",
+      "source_observation": "HTWa1117 maps to HM T31.1; HTWa1118 maps to HM T76.1; both date MR I B and reference GORILA II p15; both scribe cells are blank.",
+      "material_observation": null,
+      "inference": "The original old-inventory and plate links are established.",
+      "not_inferred": [
+        "Modern HM1660/HM1668/fragment1715 correspondence",
+        "Same seal device means same human participant",
+        "Any movement direction"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O09",
+      "objects": [
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "kind": "visual_observation_of_original_corpus_plate",
+      "source_ids": [
+        "P35-S10"
+      ],
+      "locator": "GORILA II p15/selector77",
+      "source_observation": "The labeled photographs and drawings display cross-shaped signs and the inventory labels HM T31.1/HM T76.1.",
+      "material_observation": "Cross-shaped incisions as represented by the original published photographs and drawings; no direct object autopsy.",
+      "inference": "The concordance points to the observed object-label pairs.",
+      "not_inferred": [
+        "AB03 equals RO",
+        "Modern-inventory correspondence",
+        "Sealing participant or direction"
+      ],
+      "role_assignment": null
+    },
+    {
+      "id": "P35-O10",
+      "object": "PHWa32",
+      "kind": "gate_synthesis",
+      "source_ids": [
+        "P35-S01",
+        "P35-S02",
+        "P35-S03",
+        "P35-S04",
+        "P35-S05"
+      ],
+      "source_observation": null,
+      "material_observation": null,
+      "inference": "No new source supplies the predeclared material/topology/directed-relation discriminator. Contact, attachment, written-document status and participant roles remain unresolved. GORILAAB53 versus SigLAAB60 is retained; context is explicitly limited by secondary-fill warning.",
+      "not_inferred": [
+        "Translation",
+        "Priority claim",
+        "A closed failure to decipher",
+        "Global absence of future discriminating evidence"
+      ],
+      "role_assignment": null,
+      "gate_status": {
+        "material_completed_result": "not_obtained",
+        "contact_vs_attachment": "unresolved",
+        "written_support": "unresolved",
+        "reading_consensus": "unresolved_source_discrepancy",
+        "event_direction": "unresolved",
+        "participant_role": "unassigned"
+      }
+    }
+  ]
+}

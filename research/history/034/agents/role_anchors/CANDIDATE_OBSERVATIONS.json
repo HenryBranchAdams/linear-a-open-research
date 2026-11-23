@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "iteration": 34,
+  "compiled_at": "2026-10-16T22:39:37.403373+00:00",
+  "agent": "recover_repository/role_anchors",
+  "purpose": "Test whether physical documentary mechanics independently anchor an action or participant role.",
+  "result": "No direction or participant-role anchor established for the inspected Phaistos packet. Document attachment remains a possible model; organic contact alone does not select it.",
+  "observations": [
+    {
+      "id": "RA34-O01",
+      "object_id": "PH Wa32",
+      "museum_id": "HM1491",
+      "date_branches": [
+        {
+          "value": "MMIII",
+          "source": "RA34-S03"
+        },
+        {
+          "value": "MMIIIA",
+          "source": "RA34-S01",
+          "printed_page": "11"
+        }
+      ],
+      "findspot": {
+        "site": "Phaistos",
+        "room": "10",
+        "source": "RA34-S01",
+        "printed_page": "11",
+        "primary_excavation_context_not_independently_reconstructed": true
+      },
+      "physical_class": "hanging nodule",
+      "dimensions_cm": [
+        2.9,
+        1.9,
+        2.2
+      ],
+      "reading_branches": [
+        {
+          "branch": "SigLA_RA",
+          "transliteration": "SU-KI-RA-TA",
+          "sign_ids": [
+            "AB58",
+            "AB67",
+            "AB60",
+            "AB59"
+          ],
+          "status": "explicit retained HTML; third sign sure-reading markup",
+          "source": "RA34-S03"
+        },
+        {
+          "branch": "published_RI",
+          "transliteration": "SU-KI-RI-TA",
+          "sign_ids": null,
+          "status": "visually verified transliteration in2023 report; also2017 discussion; no new numerical sign transcription supplied",
+          "sources": [
+            "RA34-S02",
+            "RA34-S01"
+          ]
+        }
+      ],
+      "reading_adjudication": null,
+      "sequence_boundary_adjudication": null,
+      "plate": {
+        "source": "RA34-S04",
+        "printed_page": "90",
+        "selector": "150"
+      },
+      "material_observation": {
+        "value": "tentative papyrus-like surface contact",
+        "source": "RA34-S02",
+        "printed_page": "507",
+        "specimen_or_fibre_species_secure": false,
+        "specialist_result_status": "awaited in2023 report",
+        "attachment_to_written_document_demonstrated": false,
+        "note": "These false fields mean not demonstrated by accessed sources, not evidence that a document did not exist.",
+        "written_organic_document_reported_in_accessed_sources": false
+      },
+      "place_identity": {
+        "candidate": "Sukirita/Sybrita",
+        "source": "RA34-S06",
+        "status": "author abstract proposal; full argument unaccessed; comparison not identity proof",
+        "RA_branch_effect": "Do not silently replace the third sign to fit the geographical comparison."
+      },
+      "clay_provenance": {
+        "scientific_result_accessed": false,
+        "origin": null,
+        "destination": null,
+        "note": "No PH Wa32 petrographic/chemical origin determination supplied by the inspected report; this is a bounded evidence statement, not a claim that no study exists."
+      },
+      "live_mechanism_models": [
+        {
+          "id": "written_document_attachment",
+          "status": "compatible but unselected",
+          "missing_discriminator": "attachment geometry plus evidence of a written perishable support and temporal relation to clay use"
+        },
+        {
+          "id": "commodity_or_container_label",
+          "status": "compatible but unselected",
+          "missing_discriminator": "retained attachment/contact uniquely linking the nodule to identifiable goods or container"
+        },
+        {
+          "id": "organic_contact_during_manufacture_or_resting",
+          "status": "source-motivated competing mechanism, not demonstrated for this nodule",
+          "missing_discriminator": "microtopographic/stratigraphic evidence separating forming/resting contact from attached support"
+        },
+        {
+          "id": "retained_or_transferred_label_record",
+          "status": "not excluded",
+          "missing_discriminator": "secure original placement and transaction-stage relation"
+        }
+      ],
+      "live_direction_models": [
+        "incoming from a proposed place",
+        "outgoing to a proposed place",
+        "non-directional place/category association"
+      ],
+      "source_explicit_direction_rival": {
+        "source": "RA34-S01",
+        "printed_page": "11",
+        "both_from_and_to_retained": true
+      },
+      "action": null,
+      "participant_roles": {
+        "sender": null,
+        "recipient": null,
+        "issuer": null,
+        "seal_user": null
+      },
+      "meaning_promotion": false,
+      "changes_from_prior_iteration": "Adds source-specific contact-versus-attachment control and explicit conflicting third-sign branches; creates no new attestation or translation."
+    },
+    {
+      "id": "RA34-O02",
+      "object_id": "PH12b",
+      "source": "RA34-S02",
+      "printed_pages": [
+        "506",
+        "507"
+      ],
+      "figure": "68",
+      "observed_or_reported_mechanics": "Organic contact is interpreted in the field report as skin/parchment covering a work surface during tablet preparation/writing.",
+      "status": "published tentative interpretation supported by authors’ laboratory work; no independent replication here",
+      "control_for": "RA34-O01",
+      "inference": "An organic impression can arise through manufacture or contact with a work surface; it is therefore not sufficient alone to infer attachment to a written perishable document.",
+      "limits": [
+        "Different object and material; does not establish the exact mechanism on PH Wa32.",
+        "Does not falsify all document-tag models."
+      ],
+      "lexical_reading_examined": false,
+      "action": null,
+      "participant_roles": null
+    },
+    {
+      "id": "RA34-O03",
+      "object_id": "PH Wa52",
+      "museum_id": "HM689",
+      "source": "RA34-S05",
+      "printed_pages": [
+        "11",
+        "12",
+        "13"
+      ],
+      "date": "MMII",
+      "physical_class": "fragmentary single-stringed pear-shaped hanging nodule",
+      "internal_cord_observation": "large knot impression",
+      "faces": {
+        "A": "dog-head seal impression",
+        "B": "probable AB131a (L82a)",
+        "C": "missing"
+      },
+      "reading": {
+        "sign": "AB131a",
+        "certainty": "most likely, per original edition",
+        "commodity_value": "WINE possible but explicitly uncertain in original discussion",
+        "verb_value": null
+      },
+      "seal": {
+        "catalogue": "CMS II.5 no.300",
+        "equivalent": "Levi1957 type189",
+        "motif": "dog head",
+        "same_seal_on": {
+          "number": 2,
+          "object_class": "small-box sealings",
+          "classification": "Fiandra typeG",
+          "individual_object_ids": null,
+          "autopsy_of_linked_objects_this_iteration": false
+        }
+      },
+      "context": {
+        "direct_catalogue_location": "Palace at Phaistos",
+        "room": "Vano25",
+        "room_certainty": "inferred by Hallager from catalogue convention; not exact findspot documentation"
+      },
+      "clay_provenance": {
+        "description": "light brown to reddish, finely gritted, few white spots, slightly porous",
+        "scientific_origin_result": null
+      },
+      "inference_limits": [
+        "Same seal links a stamping device across media, subject to the edition’s attribution.",
+        "It does not fix a unique historical user, owner, issuer, recipient, or direction.",
+        "A jar and wine contents are reconstructed; no retained jar attachment is reported in the inspected edition."
+      ],
+      "action": null,
+      "participant_roles": {
+        "issuer": null,
+        "recipient": null,
+        "supplier": null,
+        "seal_owner": null
+      },
+      "meaning_promotion": false,
+      "changes_from_prior_iteration": "Concrete original-edition media bridge acquired; later unqualified wine/findspot summary now source-graded."
+    },
+    {
+      "id": "RA34-O04",
+      "object_id": "KH Wc2010 and seal158 tripod set",
+      "source": "RA34-S09",
+      "status": "screened; not counted as new project evidence",
+      "role_rivals": [
+        "recipient of tripods",
+        "supplier/smith delivering tripods"
+      ],
+      "discriminator_missing": "Independently anchored transfer direction and identity of seal user.",
+      "limits": "Visible scholarly text only; no new object or seal-count audit; prior roundel tests remain excluded."
+    },
+    {
+      "id": "RA34-O05",
+      "object_id": "HM Σ-Τ789θ",
+      "seal_id": "CMS II.5 no.205",
+      "source": "RA34-S10",
+      "status": "future acquisition lead, abstract only",
+      "potential_relation": "nodulus and direct sealings connected through a metal-ring seal",
+      "exact_inscription": null,
+      "role_anchor": null,
+      "next_requirement": "Obtain full2024 paper lawfully; verify exact objects, impressions and context before designing any role test."
+    }
+  ],
+  "discrimination_requirements": [
+    {
+      "gate": "material identification",
+      "needed": "Completed specialist microscopy/material result identifying the PH Wa32 contact and its uncertainty.",
+      "sufficient_for_role": false
+    },
+    {
+      "gate": "attachment versus forming contact",
+      "needed": "Object-specific cord/contact topology, folds or physical attachment relationship; preferably surviving writing or unequivocal document-sealing mechanics.",
+      "sufficient_for_role": false
+    },
+    {
+      "gate": "third-sign adjudication",
+      "needed": "Accessible original/revised sign apparatus explaining RI versus the explicit SigLA RA record.",
+      "sufficient_for_role": false
+    },
+    {
+      "gate": "place and origin",
+      "needed": "Independent identification of the named place plus actual PH Wa32 clay/material provenance and find-context chain.",
+      "sufficient_for_role": false,
+      "note": "Even nonlocal clay would require controls for movement of clay, nodule, document and goods."
+    },
+    {
+      "gate": "directed transaction and participant link",
+      "needed": "Linked records or physically constrained transaction sequence connecting a named participant with an independently known source/destination or action.",
+      "sufficient_for_role": "Only in combination with a stable inscription/identity link and explicit competing-role test."
+    }
+  ],
+  "not_reused": [
+    "seal142 label/hand clustering",
+    "seal169 versus170 textile bridge",
+    "PYR Wc4 2+3 direction reversal",
+    "ZA Wc2 and numeral/seal-count ambiguities",
+    "GO Wc1/HT Wc3024/MA Wc5 scale tests",
+    "HT Wc3009/3010 exact pair",
+    "AT125 same-seal bridge",
+    "THE Zb6 manufacture-arrival versus FROM/TO argument"
+  ],
+  "packaging": [
+    "ROLE_ANCHOR_AUDIT.md",
+    "SOURCE_LEDGER.json",
+    "CANDIDATE_OBSERVATIONS.json",
+    "DOWNLOAD_LOG.json",
+    "VERIFICATION.json"
+  ],
+  "do_not_package": [
+    "raw/ full external publications",
+    "rendered/ page images",
+    "text/ full publication extractions"
+  ]
+}

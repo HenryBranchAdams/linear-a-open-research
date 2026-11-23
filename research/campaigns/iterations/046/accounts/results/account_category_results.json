@@ -1,0 +1,975 @@
+{
+  "schema": "C046-account-category-results-v1",
+  "inputs": {
+    "corpus_file": "discovery_snapshot.json",
+    "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "overlay_file": "account_source_overlay.json",
+    "overlay_sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225"
+  },
+  "scope": "descriptive corpus census plus retrospective source-selected model comparisons; no blind validation or inferential p-values",
+  "exact_census": {
+    "corpus_record_count": 1721,
+    "occurrences": 20,
+    "face_records": 20,
+    "objects": 19,
+    "next_token_counts": {
+      "GRA": 8,
+      "OLE+DI": 1,
+      "CYP": 5,
+      "*308": 1,
+      "*401+*304": 1,
+      "MI+JA+KA": 1,
+      "20": 1,
+      "<end>": 1,
+      "VIR+[?]": 1
+    },
+    "integer_precedes_count": 11,
+    "KU_RO_before_records": [
+      "HT94a",
+      "HT100"
+    ],
+    "KU_RO_after_records": [
+      "HT102",
+      "HT130"
+    ],
+    "KI_RO_after_records": [
+      "HT30",
+      "HT34"
+    ],
+    "records": [
+      {
+        "record": "HT18",
+        "object": "HT18",
+        "support": "Tablet",
+        "token_index": 10,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT28a",
+        "object": "HT28",
+        "support": "Tablet",
+        "token_index": 20,
+        "next_nonseparator_token": "OLE+DI",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT28b",
+        "object": "HT28",
+        "support": "Tablet",
+        "token_index": 5,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT30",
+        "object": "HT30",
+        "support": "Tablet",
+        "token_index": 3,
+        "next_nonseparator_token": "CYP",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": true
+      },
+      {
+        "record": "HT32",
+        "object": "HT32",
+        "support": "Tablet",
+        "token_index": 2,
+        "next_nonseparator_token": "*308",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT33",
+        "object": "HT33",
+        "support": "Tablet",
+        "token_index": 0,
+        "next_nonseparator_token": "*401+*304",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT34",
+        "object": "HT34",
+        "support": "Tablet",
+        "token_index": 5,
+        "next_nonseparator_token": "MI+JA+KA",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": true
+      },
+      {
+        "record": "HT90",
+        "object": "HT90",
+        "support": "Tablet",
+        "token_index": 2,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT93a",
+        "object": "HT93",
+        "support": "Tablet",
+        "token_index": 23,
+        "next_nonseparator_token": "20",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT94a",
+        "object": "HT94",
+        "support": "Tablet",
+        "token_index": 19,
+        "next_nonseparator_token": "CYP",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": true,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT97b",
+        "object": "HT97",
+        "support": "Tablet",
+        "token_index": 0,
+        "next_nonseparator_token": null,
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT99a",
+        "object": "HT99",
+        "support": "Tablet",
+        "token_index": 3,
+        "next_nonseparator_token": "CYP",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT100",
+        "object": "HT100",
+        "support": "Tablet",
+        "token_index": 21,
+        "next_nonseparator_token": "CYP",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": true,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT101",
+        "object": "HT101",
+        "support": "Tablet",
+        "token_index": 13,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT102",
+        "object": "HT102",
+        "support": "Tablet",
+        "token_index": 2,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": true,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT105",
+        "object": "HT105",
+        "support": "Tablet",
+        "token_index": 7,
+        "next_nonseparator_token": "VIR+[?]",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT114a",
+        "object": "HT114",
+        "support": "Tablet",
+        "token_index": 2,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": false,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT121",
+        "object": "HT121",
+        "support": "Tablet",
+        "token_index": 4,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT125a",
+        "object": "HT125",
+        "support": "Tablet",
+        "token_index": 14,
+        "next_nonseparator_token": "GRA",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": false,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      },
+      {
+        "record": "HT130",
+        "object": "HT130",
+        "support": "Tablet",
+        "token_index": 5,
+        "next_nonseparator_token": "CYP",
+        "an_integer_token_precedes": true,
+        "KU-RO_before": false,
+        "KU-RO_after": true,
+        "KI-RO_before": false,
+        "KI-RO_after": false
+      }
+    ],
+    "warning": "Immediate adjacency and line breaks are frozen-index features; do not identify semantic scope automatically."
+  },
+  "overlay_frozen_correspondence_checks": [
+    {
+      "block": "HT18_PA-SE",
+      "start_token": 0,
+      "stop_token": 10,
+      "resources": [
+        {
+          "resource": "GRA+QE",
+          "source_selected_value": "20",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+KI",
+          "source_selected_value": "2",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "*304",
+          "source_selected_value": "3",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT18_SARA",
+      "start_token": 10,
+      "stop_token": 16,
+      "resources": [
+        {
+          "resource": "GRA",
+          "source_selected_value": "10",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "NI",
+          "source_selected_value": "10",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28a_JA",
+      "start_token": 3,
+      "stop_token": 20,
+      "resources": [
+        {
+          "resource": "GRA+QE",
+          "source_selected_value": "5",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+U",
+          "source_selected_value": "2",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+KI",
+          "source_selected_value": null,
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+MI",
+          "source_selected_value": "1",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+TU",
+          "source_selected_value": null,
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28a_SARA",
+      "start_token": 20,
+      "stop_token": 30,
+      "resources": [
+        {
+          "resource": "OLE+DI",
+          "source_selected_value": "1",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "NI",
+          "source_selected_value": "2",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "VIN",
+          "source_selected_value": "3",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28a_ARUDARA",
+      "start_token": 33,
+      "stop_token": 43,
+      "resources": [
+        {
+          "resource": "GRA",
+          "source_selected_value": "5",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "*304",
+          "source_selected_value": "2",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+DI",
+          "source_selected_value": "3",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28b_SARA",
+      "start_token": 5,
+      "stop_token": 18,
+      "resources": [
+        {
+          "resource": "GRA",
+          "source_selected_value": "20",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+DI",
+          "source_selected_value": "5",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "NI",
+          "source_selected_value": "2",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "VIN",
+          "source_selected_value": "4",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28b_PURA",
+      "start_token": 18,
+      "stop_token": 22,
+      "resources": [
+        {
+          "resource": "NI",
+          "source_selected_value": "6",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28b_JA",
+      "start_token": 22,
+      "stop_token": 26,
+      "resources": [
+        {
+          "resource": "VIN",
+          "source_selected_value": "6",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT28b_WIDINA",
+      "start_token": 26,
+      "stop_token": 34,
+      "resources": [
+        {
+          "resource": "OLE+DI",
+          "source_selected_value": "3",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "VIN",
+          "source_selected_value": "3",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT90_SARA",
+      "start_token": 2,
+      "stop_token": 12,
+      "resources": [
+        {
+          "resource": "GRA",
+          "source_selected_value": "20",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "NI",
+          "source_selected_value": "10",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+DI",
+          "source_selected_value": "3",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT90_PEER",
+      "start_token": 12,
+      "stop_token": 24,
+      "resources": [
+        {
+          "resource": "GRA",
+          "source_selected_value": "1",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "NI",
+          "source_selected_value": "1",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "OLE+MI",
+          "source_selected_value": "1",
+          "frozen_correspondence": true
+        },
+        {
+          "resource": "*304",
+          "source_selected_value": "1",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT93a_SARA",
+      "start_token": 23,
+      "stop_token": 26,
+      "resources": []
+    },
+    {
+      "block": "HT102_SARA",
+      "start_token": 2,
+      "stop_token": 6,
+      "resources": [
+        {
+          "resource": "GRA",
+          "source_selected_value": "976",
+          "frozen_correspondence": true
+        }
+      ]
+    },
+    {
+      "block": "HT105_SARA",
+      "start_token": 7,
+      "stop_token": 11,
+      "resources": [
+        {
+          "resource": "VIR+[?]",
+          "source_selected_value": "235",
+          "frozen_correspondence": true
+        }
+      ]
+    }
+  ],
+  "fixed_proportional_basket_tests": [
+    {
+      "left": "HT18_SARA",
+      "right": "HT90_SARA",
+      "left_vector": {
+        "GRA": "10",
+        "NI": "10"
+      },
+      "right_vector": {
+        "GRA": "20",
+        "NI": "10"
+      },
+      "required_right_over_left_scales": {
+        "GRA": "2",
+        "NI": "1"
+      },
+      "proportional": false,
+      "cross_products": [
+        {
+          "dimensions": [
+            "GRA",
+            "NI"
+          ],
+          "left_a_times_right_b": "100",
+          "left_b_times_right_a": "200",
+          "equal": false
+        }
+      ],
+      "limits": "Applies to the proposed multiresource scope and constant per-resource written units. It is not a proof against variable bundles or alternative units/scopes."
+    },
+    {
+      "left": "HT90_SARA",
+      "right": "HT28b_SARA",
+      "left_vector": {
+        "GRA": "20",
+        "NI": "10"
+      },
+      "right_vector": {
+        "GRA": "20",
+        "NI": "2"
+      },
+      "required_right_over_left_scales": {
+        "GRA": "1",
+        "NI": "1/5"
+      },
+      "proportional": false,
+      "cross_products": [
+        {
+          "dimensions": [
+            "GRA",
+            "NI"
+          ],
+          "left_a_times_right_b": "40",
+          "left_b_times_right_a": "200",
+          "equal": false
+        }
+      ],
+      "limits": "Applies to the proposed multiresource scope and constant per-resource written units. It is not a proof against variable bundles or alternative units/scopes."
+    },
+    {
+      "left": "HT18_SARA",
+      "right": "HT28b_SARA",
+      "left_vector": {
+        "GRA": "10",
+        "NI": "10"
+      },
+      "right_vector": {
+        "GRA": "20",
+        "NI": "2"
+      },
+      "required_right_over_left_scales": {
+        "GRA": "2",
+        "NI": "1/5"
+      },
+      "proportional": false,
+      "cross_products": [
+        {
+          "dimensions": [
+            "GRA",
+            "NI"
+          ],
+          "left_a_times_right_b": "20",
+          "left_b_times_right_a": "200",
+          "equal": false
+        }
+      ],
+      "limits": "Applies to the proposed multiresource scope and constant per-resource written units. It is not a proof against variable bundles or alternative units/scopes."
+    }
+  ],
+  "enclosing_total_same_face_test": {
+    "assumptions": [
+      "SA-RA2's resource figures purport to total or bound the later entries on the same face",
+      "Repeated exact resource signs have common units in this local scope",
+      "Unrecorded additions are nonnegative",
+      "No unmarked incoming-stock replenishment or subtraction is introduced"
+    ],
+    "dimensions": [
+      {
+        "resource": "NI",
+        "purported_total_or_bound": "2",
+        "later_explicit_positive_entries": [
+          {
+            "block": "HT28b_PURA",
+            "value": "6"
+          }
+        ],
+        "later_lower_bound": "6",
+        "total_minus_later_lower_bound": "-4",
+        "negative_residual": true,
+        "single_later_entry_exceeds": true
+      },
+      {
+        "resource": "VIN",
+        "purported_total_or_bound": "4",
+        "later_explicit_positive_entries": [
+          {
+            "block": "HT28b_JA",
+            "value": "6"
+          },
+          {
+            "block": "HT28b_WIDINA",
+            "value": "3"
+          }
+        ],
+        "later_lower_bound": "9",
+        "total_minus_later_lower_bound": "-5",
+        "negative_residual": true,
+        "single_later_entry_exceeds": true
+      },
+      {
+        "resource": "OLE+DI",
+        "purported_total_or_bound": "5",
+        "later_explicit_positive_entries": [
+          {
+            "block": "HT28b_WIDINA",
+            "value": "3"
+          }
+        ],
+        "later_lower_bound": "3",
+        "total_minus_later_lower_bound": "2",
+        "negative_residual": false,
+        "single_later_entry_exceeds": false
+      }
+    ],
+    "closed_total_or_bound_compatible": false,
+    "surviving_alternative": "Treat SA-RA2's block as a peer account, or restrict any total to another independently justified scope. These alternatives are not rejected."
+  },
+  "same_object_exact_label_controls": [
+    {
+      "label": "SA-RA₂",
+      "object": "HT28",
+      "left": "HT28a_SARA",
+      "right": "HT28b_SARA",
+      "left_exact_resource_sequence": [
+        "OLE+DI",
+        "NI",
+        "VIN"
+      ],
+      "right_exact_resource_sequence": [
+        "GRA",
+        "OLE+DI",
+        "NI",
+        "VIN"
+      ],
+      "same_exact_resource_set": false,
+      "same_first_resource": false,
+      "intersecting_exact_resources": [
+        "NI",
+        "OLE+DI",
+        "VIN"
+      ],
+      "shared_written_outer_opening": true,
+      "historical_referent_identity_established": false
+    },
+    {
+      "label": "JA-*21F",
+      "object": "HT28",
+      "left": "HT28a_JA",
+      "right": "HT28b_JA",
+      "left_exact_resource_sequence": [
+        "GRA+QE",
+        "OLE+U",
+        "OLE+KI",
+        "OLE+MI",
+        "OLE+TU"
+      ],
+      "right_exact_resource_sequence": [
+        "VIN"
+      ],
+      "same_exact_resource_set": false,
+      "same_first_resource": false,
+      "intersecting_exact_resources": [],
+      "shared_written_outer_opening": true,
+      "historical_referent_identity_established": false
+    }
+  ],
+  "surviving_account_interpretations": {
+    "name_account_model": {
+      "latent_interpretation": "persistent named/person/place/institutional account",
+      "observed_tuples": [
+        {
+          "block": "HT18_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "10"
+        },
+        {
+          "block": "HT18_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "10"
+        },
+        {
+          "block": "HT28a_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "OLE+DI",
+          "quantity": "1"
+        },
+        {
+          "block": "HT28a_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "2"
+        },
+        {
+          "block": "HT28a_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "VIN",
+          "quantity": "3"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "20"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "OLE+DI",
+          "quantity": "5"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "2"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "VIN",
+          "quantity": "4"
+        },
+        {
+          "block": "HT90_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "20"
+        },
+        {
+          "block": "HT90_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "10"
+        },
+        {
+          "block": "HT90_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "OLE+DI",
+          "quantity": "3"
+        },
+        {
+          "block": "HT102_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "976"
+        },
+        {
+          "block": "HT105_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "VIR+[?]",
+          "quantity": "235"
+        }
+      ]
+    },
+    "abstract_category_model": {
+      "latent_interpretation": "abstract accounting category qualified by local context",
+      "observed_tuples": [
+        {
+          "block": "HT18_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "10"
+        },
+        {
+          "block": "HT18_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "10"
+        },
+        {
+          "block": "HT28a_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "OLE+DI",
+          "quantity": "1"
+        },
+        {
+          "block": "HT28a_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "2"
+        },
+        {
+          "block": "HT28a_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "VIN",
+          "quantity": "3"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "20"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "OLE+DI",
+          "quantity": "5"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "2"
+        },
+        {
+          "block": "HT28b_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "VIN",
+          "quantity": "4"
+        },
+        {
+          "block": "HT90_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "20"
+        },
+        {
+          "block": "HT90_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "NI",
+          "quantity": "10"
+        },
+        {
+          "block": "HT90_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "OLE+DI",
+          "quantity": "3"
+        },
+        {
+          "block": "HT102_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "GRA",
+          "quantity": "976"
+        },
+        {
+          "block": "HT105_SARA",
+          "written_label": "SA-RA₂",
+          "resource": "VIR+[?]",
+          "quantity": "235"
+        }
+      ]
+    },
+    "observed_tuples_identical": true,
+    "inference": "The selected quantities and block memberships alone cannot choose between these constructions. This is a sufficiency/non-identifiability demonstration, not a probabilistic model fit or a proof that every possible future observation is nondiagnostic."
+  },
+  "alternative_scopes": [
+    {
+      "name": "minimal_resource_blocks",
+      "effect": "GRA/NI nonproportionality and HT28b NI/VIN lower-bound contradiction apply."
+    },
+    {
+      "name": "SA-RA2_only_first_resource",
+      "effect": "The multicommodity-bundle premise loses its basis; first following exact resources still vary, including GRA and a human-shaped sign. No fixed-bundle rejection is claimed for this reduced scope."
+    },
+    {
+      "name": "SA-RA2_encloses_following_named_entries",
+      "effect": "HT28b fails as a closed same-unit total/bound because NI2<6 and VIN4<6 (and <9 including WI-DI-NA)."
+    },
+    {
+      "name": "SA-RA2_is_peer_named_or_institutional_account",
+      "effect": "Fits every selected block with independent resource quantities; survives."
+    },
+    {
+      "name": "SA-RA2_is_abstract_account_category",
+      "effect": "Fits the same selected observations with the same independent quantities; survives, without identifying an allocation direction."
+    }
+  ],
+  "HT11b_conversion": {
+    "frozen_contains_SA_RA2": false,
+    "frozen_contains_RU_RA2": true,
+    "frozen_contains_integer20": false,
+    "known_KA_entries": [
+      40,
+      30,
+      50,
+      30,
+      30
+    ],
+    "KA_entries_sum": 180,
+    "conditional_180_divided_by_assumed20": "9",
+    "condition_supported_in_frozen_reading": false,
+    "source_note": {
+      "paper": "Chotalishvili2010–11 p159; figure5 p162",
+      "claimed_premises": "SA-RA2 20 followed by KA40+30+50+30+30=180",
+      "frozen_main_reading": "RU-RA₂; no20 directly after it",
+      "primary": "GORILA I pp22–23; V p71",
+      "apparatus_exact_short_quote": "pas entièrement impossible",
+      "apparatus_meaning": "SA-RA2 is admitted as an uncertain alternative, not categorically excluded. The first quick reading of this handwritten phrase was corrected after zoom inspection.",
+      "numeric_status": "GORILA's structured transcription gives no assigned20 after the word. Chotalishvili's conversion therefore depends on a different reading of line-end marks. Shape alone is not decisive: rounded tens marks occur elsewhere.",
+      "verdict": "The nine-KA conversion is not supported under the frozen/GORILA structured reading; retain a ratio of9 only as conditional on both the alternative word and numeric reading plus a common conversion scope. Even if20 is accepted, dividing a co-occurring180 by20 does not independently establish a fixed unit or tax/duty meaning. This does not prove all tax/duty models false."
+    }
+  },
+  "strongest_supported_function": "SA-RA2 is a recurrent resource-account designation in the selected accounting syntax, including local peer blocks and different following resource families. This does not identify a particular person, place, institution, abstract category, transfer direction or lexical meaning.",
+  "mission_action_and_participant_roles_met": false,
+  "scholarship_priority_claim": false
+}

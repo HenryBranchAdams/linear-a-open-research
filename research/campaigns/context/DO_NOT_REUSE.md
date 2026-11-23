@@ -1,3 +1,11 @@
+# Interpretive limits through Campaign 048
+
+For HT 89, the total values 67, 77 and 87 are sensitivity cases from the published stroke markings. Only 87 is the editors’ preferred total. Neither positive inclusion of the two labels nor the surviving signs establish a missing obligatory classifier, its meaning, any transaction direction or the reason for its absence.
+
+[Campaign 048 report](../iterations/048/REPORT.md)
+
+## Historical record through Campaign 047
+
 # Do not reuse these as established findings
 
 These are evidential dispositions, not bans on reconsideration. Reopen a claim only when new evidence addresses the stated failure; record the stable ID and what changed. Do not convert a failed shortcut into a claim that Linear A can never be deciphered.
@@ -207,3 +215,55 @@ See [C042 adjudication](../iterations/042/ADJUDICATION.md), [phase candidate dec
 - The acquired Militello2011 Creta Antica kiln article does not close the separate older Pasiphae2011 findspots dependency. No unused validation, new archaeological discovery, full construction or automatic ongoing research is claimed.
 
 See [C044 adjudication](../iterations/044/ADJUDICATION.md), [current candidate comparison](../phases/2026-10-25/CANDIDATE_COMPARISON.md) and [exposure record](../phases/2026-10-25/EXPOSURE_AND_DEPENDENCE.json).
+
+
+## C045 — 11 November 2026: fractions, accounts, Petras and vessel controls
+
+- HT34.3 H–K conditionally requires H>K only under the reading, common unit and decreasing-order assumptions. Credit Bourdeau's prior observation. Do not call H deciphered or present H=1/16 as globally disproven.
+- H=1/7 and1/9 are feasible witnesses in a restricted reconstruction with eleven fixed proposed values. The28 preferred published solutions are not the whole printed feasible domain. Original solver code, full solution set and ranking were not reproduced.
+- The printed L-series ratio inconsistency is documented; follow the declared series/final values without silently changing the source. Exploratory token-level fraction counts are not independently edited entries.
+- A balanced HT123 olive column does not settle disputed readings or scope in another column. The unavailable KNZg58 sequence was not a new checked witness.
+- The erasure preprint's stated broad rule gives5/6 versus2/8 after including HT104 and HT117a controls. The positive descriptive association survives; its clean separation does not. Narrow coding branches are sensitivity analyses, not a new confirmatory test.
+- A palimpsest does not establish two readable states of the same account. Fourteen face records are twelve objects. Do not infer stale-total causation without old/replacement numerals, scope and chronology.
+- HT19 rejects a closed common-unit initial total/stock enclosing all later positive amounts. It does not translate TE, refute all stock accounts or identify receipt/issue direction. Keep HT17 source38 versus frozen37 as branches.
+- HT9a/b's four-label circular incompatibility depends on doubtful PA-DE and *306-TU on the reverse. Excluding either removes that conflict. It is not a robust rejection of the published selected subset or an independent discovery relative to round3.
+- PEZb7/SM12069 b is certainly pre-firing and a apparently post-firing in Hallager2012. Do not strengthen apparently to certainly, infer two people, equate post-firing with all production completed, or infer the mark's denotation from its application time.
+- PEZb7's disputed sign and terminal mark are not securely JA-WA-PI1 in the inspected edition. The AB21 alternative is f, not OCR r. PEZg6 is a terracotta rod with one edited I-NA-[unknown]-TE group; preserve its source-specific context conflict.
+- PEWy5/PEZg5 is a possible alias, not two independent supports or a proven collapse. Exact original inventory concordance remains missing.
+- Petras probable oil storage is qualified group context (Tsipopoulou p.55); about20,000L is collective capacity (Warren p.358). Neither gives the target vessel a measured capacity, residue or identified participant. Whole-volume search absence is bounded to that inspected volume and OCR/search quality.
+- Knossos ceramic no.532 weakens rounded-basin/tripod shape as a material diagnostic. Pefka534 supplies text-level component evidence; Fig.71 is uninspected. Do not combine one ceramic body's shape with another's handles to invent a full-form rival.
+- C044's conditional bronze prototype preference survives with a narrower diagnostic basis. Exclusive material extension, PU-KO's meaning, and its heading-versus-entry scope remain unresolved. Two versus three handles remains a mismatch.
+- Three A410 derivative rows are HT31 plus duplicated unread placeholders for one Knossos ring. Raw glyph matches and copied database rows are not independent edited witnesses. Source images retained privately are not a new public critical edition.
+
+See the [C045 adjudication](../iterations/045/ADJUDICATION.md), [complete report](../iterations/045/REPORT.md) and [reproduction receipt](../iterations/045/REPRODUCTION_CHECK.json). No new action-and-role construction or exclusive semantic binding was established.
+
+
+## C046 — reference, account and pictorial limits (11 November2026)
+
+| Do not promote to an established finding | Retain instead |
+| --- | --- |
+| PA-I-TO is an independently typed A place, source or recipient | Lead Phaistos working interpretation under qualified readings/continuity; A class and transfer roles unresolved |
+| B derivatives plus Egyptian format are three independent A identifications | They classify and contextualize their own referents; the cross-script identity bridge remains conditional |
+| No personal pa-i-to was found, so no homophone existed | Bounded primary-source check only; no likelihood ratio or automatic equality of rivals |
+| SA-RA₂'s varying resources prove an abstract category | JA-*21F changes resources on the same object too; named/institutional account survives |
+| Fixed basket failure identifies tax, issue or receipt | Conditional numerical exclusion under scope/unit assumptions; no action selected |
+| GORILA rejects SA-RA₂ on HT11b | Apparatus admits it as not entirely impossible; main reading RU-RA₂ and proposed20 remain distinct branches |
+| HT105's234/235 proves a one-person addition | Different anthropomorphic signs and damage prevent a before/after operation inference |
+| A321 depicts a sistrum, therefore the word means sistrum | Picture and probable phonetic function are different links; no sound or lexeme recovered |
+| IOZa7 preserves an A321 word ending; HT102 is a secure fifth | IOZa7 breaks on the right; HT102 MA-ZU/A321 is optional; HT6a group stays on line3 while10 moves to4 |
+| A646 has100, so its material is root | Neighboring A537 also has100; units unbound; graphic/root/continuity/acrophony/sound links remain separate |
+| Un267 *157 is unqualified in every source |2025 paper underdots the sign; LiBER does not; both qualify the first digit of16 |
+| Mazow identifies *157 as wool | Her technical discussion concerns LANA; it does not identify the separate sign |
+| A74 proves plucking, plucked wool or inbound delivery | Toothed-tool/textile candidate with fibre preparation, weaving and other classifications live |
+| A new paper or reprinted seal gives independent ancient evidence | Trace edition/object/analytical lineage; repeated source families remain dependent |
+
+Use the [controlling C046 adjudication](../iterations/046/ADJUDICATION.md). These limits do not prohibit graded pictorial support, positive formal account function or explicit conditional reference hypotheses. Physical joins are not the only route to progress.
+
+
+## Campaign 047 — omission-specific limits
+
+Do not reuse HT 49a KI 1, HT 50a OLE+E J or KH 11 *306 1 as ancient numeral omissions. Their blank fields are artifacts of a secondary representation. Do not treat erased HT 86b as an intact current obligation record, or infer 20 from its parallel. HT Wc 3024 writes 6. GO Wc 3 contains separate numerical groups and lacks a syllabic designation; it does not contain an observed non-A word. Do not add its groups to 22. HT Wc 3004's fraction belongs on the rim.
+
+HT 118 lacks an entire KI group. An inferred zero requires exact T=15 and common exhaustive scope. HT 89's units-only test forces at least one unclassified entry into the bounded aggregate, not each of them; exact 87 requires both. Neither establishes a mandatory classifier position. The absence of a rim fraction is optional qualification, not a recognized zero. Replacement and addition predict opposite quantity order. A covered impression establishes a material sequence, not fulfillment.
+
+PH Wc 41's older one-stamp account is corrected to two in Perna's 1994 Zakro paper, pp. 36–37. Preserve that source conflict. Do not infer a universal absence-to-zero/one rule, a population rate from 90 curated records or 664 discovery flags, transaction direction from balance or stamp counts, or blind predictive success from the retrospective Ma 123 ablation. See the [adjudication](../iterations/047/ADJUDICATION.md).

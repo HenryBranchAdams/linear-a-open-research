@@ -1,0 +1,47 @@
+{
+  "schema": "linear_a.campaign36_37.package_review.v1",
+  "reviewer": "/root/strategy_review",
+  "date_utc": "2026-10-17",
+  "status": "accepted_no_substantive_blockers",
+  "package_root": "campaign36_37/package/Linear_A_Iterations_36_37",
+  "scope": "Final scientific claims, access distinctions, new registry suffixes and operational stop decision",
+  "reviewed": [
+    "REPORT.md",
+    "NEXT.md",
+    "context/CURRENT_STATE.md",
+    "EVIDENCE_PREREQUISITES.md",
+    "registry/claims.json: LA-036-001",
+    "registry/experiments.json: R36-VESSEL-SEMANTIC-FEASIBILITY and R37-PHAISTOS-FULL-ARGUMENT-ACCESS",
+    "registry/sources.json: V36-S01 through V36-S04 and P37-S02 through P37-S04"
+  ],
+  "findings": {
+    "run36_class_B_preserved": true,
+    "run37_class_A_preserved": true,
+    "new_semantic_result_claimed": false,
+    "serious_rival_rejection_claimed": false,
+    "held_out_linguistic_prediction_claimed": false,
+    "source_limited_failure_distinguished_from_evidence_limited_failure": true,
+    "prospective_and_adaptive_scope_preserved": true,
+    "stable_object_and_alias_distinctions_preserved": true,
+    "partial_access_and_findplace_qualifiers_preserved": true,
+    "semantic_experiment_records_mislabeled": false,
+    "automatic_continuation_stopped": true,
+    "concrete_reopening_conditions_present": true,
+    "no_run37_scientific_claim_invented": true
+  },
+  "minor_suggestion": {
+    "file": "REPORT.md",
+    "current_heading": "Scientific result",
+    "suggested_heading": "Result",
+    "reason": "Summary table includes an access-only outcome",
+    "blocking": false,
+    "rereview_required": false
+  },
+  "out_of_scope": [
+    "Repeating source discovery",
+    "Full inherited-prefix byte comparison",
+    "Final archive or upload verification",
+    "Any new linguistic computation"
+  ],
+  "release_recommendation": "Proceed after normal preservation and saving; retain the explicit pause and null semantic fields"
+}

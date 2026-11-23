@@ -1,0 +1,139 @@
+{
+  "run": "vessel36",
+  "registered_protocol": "preregistration.json",
+  "decision": "park_semantic_branch",
+  "decided_at_utc": "2026-10-17T03:58:17.629178+00:00",
+  "registration_refinement": {
+    "source": "independent strategy review after registration",
+    "note": "C/P/R are nonexclusive families. The registered controlled-comparison examples are sufficient routes, not mandatory sample-size conditions. An unanticipated direct independent binding could qualify. No such binding was acquired."
+  },
+  "gates": {
+    "G1": {
+      "status": "partial",
+      "passed": "Published one-sign reading and NM1160 object designation secured from original corpus image.",
+      "not_passed": "Exact findplace is qualified by later scholarship; no object-specific independent production/use/contents or participant relationship acquired."
+    },
+    "G2": {
+      "status": "not_met",
+      "reason": "Acquired sources provide no independent observation with different predictions under serious content/category, producer/workshop, and recipient/owner interpretations."
+    },
+    "G3": {
+      "status": "not_attempted",
+      "reason": "No eligible semantic rule was established and no genuinely unused independent witness was designated. A prediction was not retrofitted to the inspected singleton."
+    }
+  },
+  "observations": [
+    {
+      "id": "V36-O01",
+      "object": "KN Zb34",
+      "fact": "GORILA IV p79 labels the object NM1160, Pithos, and publishes a photograph, drawing and normalized compound sign; no accompanying numeral or separate phonetic word is printed on that object page.",
+      "sources": [
+        "V36-S01"
+      ],
+      "scope": "Published edition and its image, not object autopsy or a census of every ancient mark on the vessel.",
+      "newness": "Original page inspected in this run; single sign/no number already reported by the inherited 2005 parallel citation. Not a new ancient attestation."
+    },
+    {
+      "id": "V36-O02",
+      "object": "KN Zb34",
+      "fact": "GORILA IV pXIX presents KN Zb34 among that volume’s previously unedited inscriptions; note2 credits information to I. Sakellarakis. The authors call its main sign the wine ideogram.",
+      "sources": [
+        "V36-S01"
+      ],
+      "scope": "Edition history and published conventional identification. The wine gloss is not independent evidence for actual contents or the TE component’s meaning.",
+      "newness": "Source-history verification; no decipherment claim."
+    },
+    {
+      "id": "V36-O03",
+      "object": "KN Zb34",
+      "fact": "GORILA IV ppXXXII–XXXIII connect the row to NM1160 and list discovery in1878 in the Third West Magazine; its notes69–70 point to BCH4(1880),pp124–127. Firth2016 TableA1 p246 prints West Mag.III(?) and p247 explicitly states that its exact findplace is not known because it came from Kalokairinos’s early excavations.",
+      "sources": [
+        "V36-S01",
+        "V36-S02"
+      ],
+      "scope": "Preserve the unqualified corpus entry alongside the later explicit qualification. Do not convert it into a secure room/event association. The 1880 source was not acquired in this bounded run.",
+      "newness": "Context qualification adopted for this branch; no new archaeological observation."
+    },
+    {
+      "id": "V36-O04",
+      "object": "KN Zb34",
+      "fact": "Firth2016 p235 discusses long use lives and initially intended contents of Knossian pithoi. His contents inference uses the logogram interpretation and the inscription list; it does not report an independent chemical or directly observed fill identification for NM1160.",
+      "sources": [
+        "V36-S02"
+      ],
+      "scope": "Scope-limited account of inspected argument; not a claim that no possible analytical data exist anywhere.",
+      "newness": "Existing scholarly interpretation audited for independence, not replicated semantic evidence."
+    },
+    {
+      "id": "V36-O05",
+      "object": "KN Zb34",
+      "fact": "SigLA identifies this as a one-sign, zero-word pithos record and assigns LM IA. Its current link-to-corpus parameter sp=2121 returned an empty page; manual navigation of the public corpus located printed p79 at selector121.",
+      "sources": [
+        "V36-S03"
+      ],
+      "scope": "SigLA is a modern scholarly database; its period field was not independently established by the inspected object page. The link repair is an access correction, not ancient evidence.",
+      "newness": "Source access only."
+    },
+    {
+      "id": "V36-O06",
+      "object": "THE Zb13",
+      "fact": "The inherited critical overlay retains A588 as the best-supported component, while initial mark, numbers and remaining group are uncertain; it constrains a prefiring inscription phase but does not bind any component to producer, contents, or intended recipient.",
+      "sources": [
+        "V36-I01"
+      ],
+      "scope": "Inherited Iteration35 result, not re-acquired or counted again as an advance."
+    }
+  ],
+  "discrimination_matrix": [
+    {
+      "observation": "Shared published A588 form",
+      "C": "compatible",
+      "P": "compatible",
+      "R": "compatible",
+      "independent_role_or_category_binding": false
+    },
+    {
+      "observation": "KN Zb34 is a pithos with one published compound sign and no following numeral",
+      "C": "compatible; category marks need not include quantities",
+      "P": "compatible; producer designation may be abbreviated",
+      "R": "compatible; recipient/owner designation may be abbreviated",
+      "independent_role_or_category_binding": false
+    },
+    {
+      "observation": "Inherited THE Zb13 prefiring inscription phase",
+      "C": "compatible; anticipated contents/category may be marked before firing",
+      "P": "compatible",
+      "R": "compatible; intended recipient or commission may precede firing",
+      "independent_role_or_category_binding": false
+    },
+    {
+      "observation": "KNossos and Akrotiri find locations",
+      "C": "compatible",
+      "P": "compatible; source or producer affiliation not independently located",
+      "R": "compatible; findspot not direction or intended endpoint",
+      "independent_role_or_category_binding": false
+    }
+  ],
+  "semantic_meaning_promoted": null,
+  "participant_role_promoted": null,
+  "serious_rival_falsified": null,
+  "new_ancient_attestations": 0,
+  "independent_predictive_tests": 0,
+  "net_result": "The proposed parallel does not currently clear the gate into semantic testing. Source integrity improved; the substantive research decision is to close this branch under present evidence instead of seeking another generic parallel.",
+  "reopen_only_if": [
+    "An exact object-specific independent production, contents, capacity, commission or allocation relation is acquired that binds a relevant written component or creates different predictions under specified serious rivals.",
+    "A comparison separates producer, product and recipient effects, or a direct independent binding makes such a comparison unnecessary."
+  ],
+  "not_reopening_conditions": [
+    "Another occurrence of A588 alone",
+    "General prefiring writing or pithos typology",
+    "A source that merely repeats wine+TE",
+    "An unqualified findspot field copied from the old corpus",
+    "New counts or ratios of the same records"
+  ],
+  "conventional_base_sign_status": "AB131 as VIN is retained as conventional scholarly background. No new independent actual-content identification or meaning of the inserted AB04/TE component is established.",
+  "review_status": {
+    "strategy_review": "Independent reviewer visually inspected original GORILA p79 and ppXIX,XXXII–XXXIII, and Firth extracted pp235,246–247; agrees parking is supported, with published-entry rather than complete-autopsy scope.",
+    "root": "Root independently inspected original pages and Firth material and agreed to park."
+  }
+}

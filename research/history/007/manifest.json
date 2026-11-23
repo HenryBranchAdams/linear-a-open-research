@@ -1,0 +1,147 @@
+{
+  "title": "Linear A research iteration 7",
+  "research_date": "2026-09-06",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2066,
+      "sha256": "7ba536b1ece7733300a59f5976ca84a5f03e1c33ec6b419c2b9f7baed9f8fe0c"
+    },
+    {
+      "path": "code/analyze.py",
+      "bytes": 13863,
+      "sha256": "2553efa31b9740bef4ed99986353318e0e7c1c5206fbad89cf15e1c5e167b972"
+    },
+    {
+      "path": "code/build_data.py",
+      "bytes": 12048,
+      "sha256": "1ffecd071577d21c1fa9e8ec439b789b94e917a6045bb3d527ea0b672cc88c2b"
+    },
+    {
+      "path": "code/build_report.py",
+      "bytes": 8084,
+      "sha256": "b1c974bcb531daa68900bd4f414b007ec7f99636726d50598ea54709b0ed06be"
+    },
+    {
+      "path": "code/reproduce.py",
+      "bytes": 1564,
+      "sha256": "5c626a8cfb2cc23aabdf6cae86084401ea21a385c4beed41086f5eb0ed8e8477"
+    },
+    {
+      "path": "data/index_provenance.json",
+      "bytes": 509,
+      "sha256": "b6f018aeb486b199ad1959d6761392139b40bad820e7fdfab24df3221c400e22"
+    },
+    {
+      "path": "data/observations.json",
+      "bytes": 25646,
+      "sha256": "749629d62180a81668470052fc1c01f04eb6b074251e672713e11066085aced0"
+    },
+    {
+      "path": "data/screening_index.csv",
+      "bytes": 19707,
+      "sha256": "9722d073a30d134f333c1f3771e140bc3412f666f6d285545e838feb74bf34f6"
+    },
+    {
+      "path": "data/sources.json",
+      "bytes": 11171,
+      "sha256": "b1857a49d90ff1094f91c3f8663014ef0090156a0e5f64baf00521d71af7538a"
+    },
+    {
+      "path": "data/suffix_pair_audit.json",
+      "bytes": 1006,
+      "sha256": "7bb3f8d0b9d22b037ce2b6d4394d5990dbc4acccb630a49ef27355abc457711b"
+    },
+    {
+      "path": "data/vowel_pair_audit.json",
+      "bytes": 1551,
+      "sha256": "4963dc31d27591692c3bbf78d215f250bc0044fe0c57399d7949a5b33d2f9f05"
+    },
+    {
+      "path": "research/REPORT.md",
+      "bytes": 22314,
+      "sha256": "cd719a2f9cfb3116b53dd5551fad93bf3148eeeff8d1d23a338f3046b747fa03"
+    },
+    {
+      "path": "research/REPORT.template.md",
+      "bytes": 14732,
+      "sha256": "4a27b447345886243fadf5f28941b83e1b323377a74fdab3f078cfae727020c3"
+    },
+    {
+      "path": "research/report.html",
+      "bytes": 36903,
+      "sha256": "4949a67ba0784175c33200b77dfcc67f6c55fb2cd56e264a6462bddb8666e7f5"
+    },
+    {
+      "path": "results/browser_qa.json",
+      "bytes": 316,
+      "sha256": "84d4471ea14bad0fb40a732b657a086eaa3307ee096e5351001223c8b4a830f7"
+    },
+    {
+      "path": "results/claim_ledger.csv",
+      "bytes": 1654,
+      "sha256": "bb29c55085e3fba59eb99adcf08ea5be035359e8d25645b34a69d65c4e6b31ae"
+    },
+    {
+      "path": "results/ending_context_tests.json",
+      "bytes": 1496,
+      "sha256": "1453f3df19ec02d16983911e8b29a616dd66dd59e0e386b70b98a3778b0886ce"
+    },
+    {
+      "path": "results/final_cv_pairs.json",
+      "bytes": 3232,
+      "sha256": "f67de0fd0b6856930dad70514d4e5bada5ff33a378f2dab4872195d238ef8be1"
+    },
+    {
+      "path": "results/html_qa.json",
+      "bytes": 148,
+      "sha256": "fff31373ee2d125bae8856fbf69bf54bcb6244d518cefd2d4540e2005c77c375"
+    },
+    {
+      "path": "results/pithos_role_countermodels.json",
+      "bytes": 1418,
+      "sha256": "dc7f972ffe4e7ff53703e93ae236c826797fc3b88fb69cca4d4e39a65019edc9"
+    },
+    {
+      "path": "results/reproduction_log.txt",
+      "bytes": 1113,
+      "sha256": "78569c407560b44659ea3449313b59691ba9d68e583f4f1f5a4693fbc486d145"
+    },
+    {
+      "path": "results/sensitivity.json",
+      "bytes": 2217,
+      "sha256": "086c806a7c48f44a590e8d37619531b12509c7c45afff61e4db279cd6f81775a"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 901,
+      "sha256": "d1ad567b36275b2bf52960e64938c461c7b6648f4e6470af8e9e40e3595030da"
+    },
+    {
+      "path": "results/tana_family.json",
+      "bytes": 4151,
+      "sha256": "9dc28c781da3da26bb3650317a061e37762fc132c6384b6be660ce708e7696ff"
+    },
+    {
+      "path": "results/tests.txt",
+      "bytes": 1475,
+      "sha256": "4754a086797c910618c4da3d0c51210b7724e91337a18d297a40d7d1a96840a0"
+    },
+    {
+      "path": "results/three_corner_candidates.json",
+      "bytes": 1443,
+      "sha256": "b7ce003f746381dc31295f3f7eeac04a653026c582d160721d29592ca47120bc"
+    },
+    {
+      "path": "sources/access_notes.md",
+      "bytes": 2988,
+      "sha256": "ae4fef158e8089ac6ff775bdceb5b2f09827cdc159ad3cded825b0a3f9faa9b2"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "bytes": 3768,
+      "sha256": "810be394d7a5847977e78c7e5cd3d77c2c9480909935a1624aa9b29cc130f00c"
+    }
+  ],
+  "no_font_or_source_image_files": true
+}

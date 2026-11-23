@@ -1,0 +1,337 @@
+{
+  "packet": "C045 archaeological anchors",
+  "retrieved_date_utc": "2026-11-11",
+  "source_records": [
+    {
+      "editor": "Metaxia Tsipopoulou",
+      "book": "Petras, Siteia: 25 years of excavations and studies",
+      "series": "Monographs of the Danish Institute at Athens16",
+      "year": 2012,
+      "official_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+      "landing_url": "https://tidsskrift.dk/MoDIA/article/view/127204",
+      "local": "sources/Petras2012.pdf",
+      "pdf_pages": 370,
+      "sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+      "landing_upload_date": "2021-05-31",
+      "access": "Complete official source downloaded by ordinary HTTP; no purchase, contact, credentials or restriction bypass.",
+      "id": "A045-S1",
+      "author": "Erik Hallager",
+      "title": "Literacy at Petras and three hitherto unpublished Linear A inscriptions",
+      "printed_pages": "265-275",
+      "source_type": "Original epigraphic publication",
+      "read_pages": [
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "visually_inspected_pages": [
+        268,
+        270,
+        271,
+        272
+      ],
+      "figure_pixels_inspected": [
+        3,
+        4,
+        5
+      ],
+      "claim_scope": [
+        "Exact PEZb7/8 and PEZg6 inventory and published reading branches",
+        "Source-attributed firing sequence with qualifiers retained",
+        "Original PEZg6 material/context and terminal dots"
+      ],
+      "limits": [
+        "No physical object autopsy",
+        "No full subsequent RILA-S1 critical apparatus",
+        "Different-person, contents and ritual-use statements remain interpretations",
+        "Photo and drawing of one object are not independent witnesses"
+      ]
+    },
+    {
+      "id": "A045-S2",
+      "author": "Erik Hallager",
+      "title": "Three Unpublished Linear A Inscriptions from Petras",
+      "year": 2010,
+      "type": "Preliminary conference abstract",
+      "url": "https://www.ascsa.edu.gr/uploads/media/program_En2.pdf",
+      "access": "Public indexed PDF text read",
+      "claim_scope": [
+        "Earlier HouseII context attribution, contrasted without harmonization against S1 SectorIII"
+      ],
+      "limits": [
+        "Earlier preliminary account; not a second ancient witness",
+        "No local PDF snapshot retained"
+      ]
+    },
+    {
+      "id": "A045-S3",
+      "author": "Barbara Montecchi",
+      "title": "Rebus compositions in Linear A?",
+      "journal": "Kadmos61",
+      "pages": "97-106",
+      "year": 2023,
+      "issue_year": 2022,
+      "doi": "10.1515/kadmos-2022-0004",
+      "urls": [
+        "https://flore.unifi.it/handle/2158/1265288",
+        "https://www.researchgate.net/publication/368971474_Rebus_compositions_in_Linear_A",
+        "https://www.academia.edu/97858791/Rebus_Compositions_in_Linear_A"
+      ],
+      "access": "Institutional abstract and author summary read; file explicitly closed; ResearchGate request-only; author Academia preview frontmatter only",
+      "claim_scope": [
+        "Scholarly proposed human-family/rebus branch for PEZb7 exists"
+      ],
+      "limits": [
+        "Full argument not acquired or adjudicated",
+        "No request for copy sent; no closed file accessed"
+      ]
+    },
+    {
+      "id": "A045-S4",
+      "author": "L. Vance Watrous et al.",
+      "title": "Excavations at Gournia, 2010–2012",
+      "year": 2015,
+      "journal": "Hesperia84(3)",
+      "pages": "397-465",
+      "doi": "10.2972/hesperia.84.3.0397",
+      "urls": [
+        "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+        "https://www.researchgate.net/publication/281443284_Excavations_at_Gournia_2010-2012"
+      ],
+      "access": "Public author-uploaded original text read; source photos not independently inspected",
+      "read_pages": [
+        446,
+        447,
+        448,
+        451,
+        452,
+        453
+      ],
+      "claim_scope": [
+        "GOWc3 exact inventory/context, impressions/countermarks and numerical alternatives",
+        "Screened other incised Gournia carriers; sign stability insufficient"
+      ],
+      "limits": [
+        "Original microscopic observation reported, not replicated",
+        "Generic roundel removal/one-person interpretation not independent participant evidence",
+        "No exact inscribed-vessel to botanical/residue sample join"
+      ]
+    },
+    {
+      "editor": "Metaxia Tsipopoulou",
+      "book": "Petras, Siteia: 25 years of excavations and studies",
+      "series": "Monographs of the Danish Institute at Athens16",
+      "year": 2012,
+      "official_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+      "landing_url": "https://tidsskrift.dk/MoDIA/article/view/127204",
+      "local": "sources/Petras2012.pdf",
+      "pdf_pages": 370,
+      "sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+      "landing_upload_date": "2021-05-31",
+      "access": "Complete official source downloaded by ordinary HTTP; no purchase, contact, credentials or restriction bypass.",
+      "id": "A045-S5",
+      "author": "Nektaria Mavroudi",
+      "title": "House II.1 at Petras, Siteia: its architectural life",
+      "printed_pages": "221-233",
+      "source_type": "Architecture study based on excavation notebooks and site analysis",
+      "read_pages": [
+        221,
+        226,
+        227,
+        228,
+        229
+      ],
+      "claim_scope": [
+        "RoomK nodulus and 1996fig15 citation; general household context"
+      ],
+      "limits": [
+        "Does not establish exact PEWy5/PEZg5 alias inventory",
+        "Textile-workshop interpretation is explicitly debated, not independent content evidence for marked objects"
+      ]
+    },
+    {
+      "editor": "Metaxia Tsipopoulou",
+      "book": "Petras, Siteia: 25 years of excavations and studies",
+      "series": "Monographs of the Danish Institute at Athens16",
+      "year": 2012,
+      "official_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+      "landing_url": "https://tidsskrift.dk/MoDIA/article/view/127204",
+      "local": "sources/Petras2012.pdf",
+      "pdf_pages": 370,
+      "sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+      "landing_upload_date": "2021-05-31",
+      "access": "Complete official source downloaded by ordinary HTTP; no purchase, contact, credentials or restriction bypass.",
+      "id": "A045-S6",
+      "author": "Metaxia Tsipopoulou",
+      "title": "Introduction: 25 years of excavations and studies at Petras",
+      "read_pages": [
+        45,
+        53,
+        54,
+        55
+      ],
+      "source_type": "Excavator overview",
+      "claim_scope": [
+        "Qualified oil-storage suggestion for36pithoi inNorthMagazines including two inscribed",
+        "Tablet disturbed-context statement"
+      ],
+      "limits": [
+        "No exact contents/sample joins forSM12069 orSM11906",
+        "Footnote39 refers toHallager for inscriptions; do not multiply as independent epigraphic support"
+      ]
+    },
+    {
+      "editor": "Metaxia Tsipopoulou",
+      "book": "Petras, Siteia: 25 years of excavations and studies",
+      "series": "Monographs of the Danish Institute at Athens16",
+      "year": 2012,
+      "official_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+      "landing_url": "https://tidsskrift.dk/MoDIA/article/view/127204",
+      "local": "sources/Petras2012.pdf",
+      "pdf_pages": 370,
+      "sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+      "landing_upload_date": "2021-05-31",
+      "access": "Complete official source downloaded by ordinary HTTP; no purchase, contact, credentials or restriction bypass.",
+      "id": "A045-S7",
+      "author": "Kostis S. Christakis",
+      "title": "Petras, Siteia: political, economic and ideological trajectories of a polity",
+      "printed_pages": "205-218",
+      "read_pages": [
+        205,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218
+      ],
+      "source_type": "Contextual storage/economic study and conference discussion",
+      "claim_scope": [
+        "NorthMagazines36pithoi and accesslayout",
+        "Explicit call for volumetric analysis in p218 discussion"
+      ],
+      "limits": [
+        "No exact inventory-specific capacity or content join acquired",
+        "Earlier cited Christakis2008 and Tsipopoulou2002 not acquired in this track"
+      ]
+    },
+    {
+      "editor": "Metaxia Tsipopoulou",
+      "book": "Petras, Siteia: 25 years of excavations and studies",
+      "series": "Monographs of the Danish Institute at Athens16",
+      "year": 2012,
+      "official_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+      "landing_url": "https://tidsskrift.dk/MoDIA/article/view/127204",
+      "local": "sources/Petras2012.pdf",
+      "pdf_pages": 370,
+      "sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+      "landing_upload_date": "2021-05-31",
+      "access": "Complete official source downloaded by ordinary HTTP; no purchase, contact, credentials or restriction bypass.",
+      "id": "A045-S8",
+      "author": "Peter M. Warren",
+      "title": "Petras in context: localism, regionalism, internationalism",
+      "printed_pages": "355-360",
+      "read_pages": [
+        355,
+        357,
+        358
+      ],
+      "source_type": "Conference synthesis",
+      "claim_scope": [
+        "Approximate collective20000L for36pithoi in p358, citing Tsipopoulou2002p140 andChristakis"
+      ],
+      "limits": [
+        "Collective estimate is not individualpithos capacity",
+        "No numericaldivision admitted as an individual measurement"
+      ]
+    },
+    {
+      "id": "A045-S9",
+      "author": "Metaxia Tsipopoulou",
+      "title": "Petras, Siteia I: A Minoan Palatial Settlement in Eastern Crete. Excavation of Houses I.1 and I.2",
+      "year": 2016,
+      "series": "Prehistory Monographs53",
+      "url": "https://api.pageplace.de/preview/DT0400.9781623034085_A29779002/preview-9781623034085_A29779002.pdf",
+      "access": "Official retail49-pagepublicpreview inspected for title, year, contents and context",
+      "claim_scope": [
+        "Source-discovery exclusion: differentHouseI.1/I.2context"
+      ],
+      "limits": [
+        "Not a new2025publication despite searchdate",
+        "Does not provide NorthMagazines targetinventoryjoin in inspectedpreview"
+      ]
+    }
+  ],
+  "local_reading_files": [
+    {
+      "path": "sources/Hallager2012_pdf270.png",
+      "bytes": 469447,
+      "sha256": "14f74c5f9e5d9d46db90e71202950c2c8e39dbcff2f9521d1f3c39b0a1c1bce6",
+      "proposed_public_commit": false
+    },
+    {
+      "path": "sources/Hallager2012_pdf272.png",
+      "bytes": 497520,
+      "sha256": "bd8b00acc60e2f1bc9cac48a494f005b0ece09095e8e085e779232b465262ec3",
+      "proposed_public_commit": false
+    },
+    {
+      "path": "sources/Hallager2012_pdf273.png",
+      "bytes": 613556,
+      "sha256": "8994facdeec75f27b980a79810f5714d89bdb499d69136379dc21593c51b0749",
+      "proposed_public_commit": false
+    },
+    {
+      "path": "sources/Hallager2012_pdf274.png",
+      "bytes": 527749,
+      "sha256": "1b1c7e7b6de9c8889de988258c411af1821c97a328176f811d43e5895a2bfbe4",
+      "proposed_public_commit": false
+    },
+    {
+      "path": "sources/Petras2012.pdf",
+      "bytes": 181992451,
+      "sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+      "proposed_public_commit": false
+    }
+  ],
+  "whole_volume_search_report": "VOLUME_JOIN_AUDIT.json",
+  "source_publication_policy": "Only original notes, fact overlays, locators and hashes proposed for public integration. Full copyrightedsource and pageimages retained asprivate verification copies.",
+  "research_access_failures": [
+    {
+      "target": "Tsipopoulou-Hallager1996SMEA37",
+      "routes": [
+        "https://smea.ispc.cnr.it/?page_id=1357",
+        "old petras-excavations.gr author PDF",
+        "Academia author page"
+      ],
+      "result": "Official route inaccessible; oldauthorlink redirects away; insufficientprimarycontent inauthorpreview. Original1996not acquired."
+    },
+    {
+      "target": "Flouda2024 DOI10.19272/202433301008",
+      "result": "Author/RGrequest-only; no request sent; not used to bindreferents."
+    },
+    {
+      "target": "Younger othertexts.html",
+      "url": "https://people.ku.edu/~jyounger/LinearA/othertexts.html",
+      "result": "Actualpageinaccessible; derivative PI1circulation observed only, not adopted asprimary authority."
+    }
+  ],
+  "validation": {
+    "all_local_json_parses": true,
+    "frozen_snapshot_edited": false,
+    "new_ancient_witnesses": 0,
+    "action_participant_mission_met": false
+  }
+}

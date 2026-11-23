@@ -1,0 +1,246 @@
+{
+  "iteration": 35,
+  "updated_date": "2026-10-17",
+  "claims": [
+    {
+      "id": "LA-035-001",
+      "claim": "THEZb13 has a source-supported prefiring inscription phase, excluding whole-text first creation only after receipt of an already fired vessel.",
+      "disposition": "restricted_physical_order_promoted_semantics_unassigned",
+      "witnesses": [
+        "THEZb13",
+        "AkrotiriA8534",
+        "KarnavaI2"
+      ],
+      "evidence_path": "results/production_order_results.json",
+      "additional_evidence_paths": [
+        "data/production_order.json",
+        "agents/review/THE_Zb13_CRITICAL_OVERLAY.json",
+        "agents/phwa32_material/THE_Zb13_INDEPENDENT_TIMING_REVIEW.md"
+      ],
+      "basis_and_limits": "Original2005p219 reports incisions and impressions before paint, paint before wet-clay deformation, and firing after deformation. This is an investigator-reported ensemble chronology, not an independent date for every component. There is no required every-incision-before-every-stamp edge. Algorithm checks source-conditioned order, not translation.",
+      "strongest_rival": "A prefiring maker, workshop, intended-recipient, contents, category or account designation remains compatible; later additions and unmarked delivery/acceptance are not universally excluded.",
+      "evidence_needed_to_reopen_or_advance": "A stable written component linked to an independently established manufacturing, commission, allocation or handling relationship that differs under rival participant roles.",
+      "evidence_access_level": "Full2005 first edition and2018 monograph inspected; decisive original pages independently reviewed; no object autopsy.",
+      "dependencies": [
+        "REV35-S04",
+        "REV35-S01",
+        "R35-PRODUCTION-ORDER"
+      ],
+      "action_meaning": null,
+      "participant_role": null
+    },
+    {
+      "id": "LA-035-002",
+      "claim": "THEZb13 normalized KA-A-SI-TE and the trailing second120 cannot be treated as a secure complete designation and repeated account.",
+      "disposition": "critical_overlay_added_raw_unchanged",
+      "witnesses": [
+        "THEZb13"
+      ],
+      "evidence_path": "agents/review/THE_Zb13_CRITICAL_OVERLAY.json",
+      "additional_evidence_paths": [
+        "agents/review/AKROTIRI_AND_THE_Zb13_FINDINGS.md",
+        "agents/review/SOURCES.json"
+      ],
+      "basis_and_limits": "First-edition uncertain signs, erased components and number/word-boundary alternatives are retained. One tentative120 appears in its transcription; the extra final indexed120 has no corresponding second entry there. Notti's100 correction and the first edition's reported220 addition remain alternatives. A588 is the best-supported shared component, with modifier and role unassigned.",
+      "strongest_rival": "Damaged classification, tally, quantity correction/addition and a partly preserved designation remain possible; no stock change or ten-unit seal calibration is established.",
+      "evidence_needed_to_reopen_or_advance": "A target-specific critical reedition distinguishing incisions, erasures and numeral/sign boundaries, followed by independent event/unit identification before any accounting inference.",
+      "evidence_access_level": "Original2005pp219–221 and later firsthand reassessment inspected; frozen raw entry retained verbatim.",
+      "dependencies": [
+        "REV35-S04",
+        "REV35-S03",
+        "REV35-S01"
+      ],
+      "action_meaning": null,
+      "participant_role": null
+    },
+    {
+      "id": "LA-035-003",
+      "claim": "PHWa32 has direct GORILAAB53 support against the SigLAAB60 branch, and a source-reported secondary-fill context that prevents treating Room10 as an original event anchor.",
+      "disposition": "reading_branches_and_context_qualification_preserved",
+      "witnesses": [
+        "PHWa32/HM1491",
+        "source_alias_PHWb32"
+      ],
+      "evidence_path": "agents/phwa32_material/observations.json",
+      "additional_evidence_paths": [
+        "agents/phwa32_material/audit.md",
+        "agents/phwa32_material/source_ledger.json"
+      ],
+      "basis_and_limits": "GORILAVp220 and238 explicitly print58–67–53–59. Later PH54 paleographic discussion listsWa32 asAB53; repeated tradition is not independent voting. Girellap78n122 reports compromised stratigraphy in secondaryLMI fill. The2025 abstract and tiny project images expose no completed object-specific specialist report or attachment topology in the inspected material. No target-stroke comparison explains SigLAAB60.",
+      "strongest_rival": "Resting/manufacture contact, packaging attachment and written-support attachment remain live; place-like association need not mark origin or destination.",
+      "evidence_needed_to_reopen_or_advance": "Fiandra1994pp15–26/fig3, Militello1994pp27–30, Militello2002p67 or a completed diagnostic material/imaging report, with independent use/event orientation.",
+      "evidence_access_level": "Original corpus images and archaeological article, complete2025 abstract and98pixel public images inspected; named1994/2002 originals unread.",
+      "dependencies": [
+        "P35-S01",
+        "P35-S02",
+        "P35-S03",
+        "P35-S04",
+        "P35-S05",
+        "RA34-S03",
+        "LA-034-005"
+      ],
+      "action_meaning": null,
+      "participant_role": null
+    },
+    {
+      "id": "LA-035-004",
+      "claim": "PHWa52's individual box-sealing packet remains unidentified; original and later enumerations cannot be collapsed into a complete three-object census.",
+      "disposition": "bounded_packet_and_access_constraints_recorded",
+      "witnesses": [
+        "PHWa52/HMs689",
+        "CMSII.5.300",
+        "HMs789",
+        "HMs789theta",
+        "CMSII.5.205"
+      ],
+      "evidence_path": "agents/seal_relations/observations.json",
+      "additional_evidence_paths": [
+        "agents/seal_relations/audit.md",
+        "agents/seal_relations/source_ledger.json"
+      ],
+      "basis_and_limits": "Publisher-linked Levi text enumerates four undertype189/Inv689; Hallager describes one inscribed nodule and two boxes without claiming an exhaustive count. Arachne gives unsuffixed689/789 carrier links without exact box/theta IDs. Generic negative inscription metadata cannot erase the published inscription. Flouda2024 full15page article remains uninspected.",
+      "strongest_rival": "Different source enumeration scopes and multiple objects under an unsuffixed inventory remain possible; common device alone identifies neither an administrator nor a transaction direction.",
+      "evidence_needed_to_reopen_or_advance": "Individual inventory suffixes, original reverse/closure images, fullFlouda2024 and an independently located attachment/opening/use event.",
+      "evidence_access_level": "Original Hallager pages; publisher-linked Levi text extraction, not page images; public catalogue fields; Floudaabstract/access metadata only.",
+      "dependencies": [
+        "SR-S01",
+        "SR-S02",
+        "SR-S04",
+        "SR-S05",
+        "SR-S06",
+        "LA-034-005"
+      ],
+      "action_meaning": null,
+      "participant_role": null
+    },
+    {
+      "id": "LA-035-005",
+      "claim": "The ZA/HT seal-group crosswalk supports a qualified device/sign comparison but no independently directed transaction or identified participant.",
+      "disposition": "exact_crosswalk_with_provenance_and_membership_conditions",
+      "witnesses": [
+        "ZAWa36/HMs94",
+        "HTWa1117/HMs1660",
+        "HTWa1118/HMs1668",
+        "HTWa1031/HMs1715",
+        "CMSII.6.68",
+        "CMSII.7.45"
+      ],
+      "evidence_path": "sources/root/RELATION_AUDIT.md",
+      "additional_evidence_paths": [
+        "agents/seal_relations/observations.json",
+        "agents/seal_relations/audit.md",
+        "agents/phwa32_material/observations.json",
+        "sources/root/source_ledger.json",
+        "agents/seal_relations/HTWa1031_SIGN_CONTRAST_ADDENDUM.md",
+        "data/conditional_device_sign.json"
+      ],
+      "basis_and_limits": "Original GORILA old inventories and explicit Arachne modern inscriptions establish object crosswalks. Clay similarity is macroscopic; indexed originalCMS retains uncertain findspot/alternativeAj.Triada. Halbherr1903col36no13 confirms three examples but neither a complete later census nor an independent modern device crosswalk. HMs1715's poor impression weakens any within-device sign contrast involving it. Actor and direction fields stay null. Original corpus AB01 onHTWa1031 contrasts with AB02 on1117/1118. If the thirddevice assignment is retained, one fixed incised sign per device fails in this packet; excluding1715 removes that counterexample.",
+      "strongest_rival": "Shipment, local retention, movement of a seal/material, museum misallocation or third-impression grouping error remain live at their respective source gates.",
+      "evidence_needed_to_reopen_or_advance": "Full originalCMS captions/concordances, reliable third-device attribution, and object-specific provenance plus independently located marking/attachment events.",
+      "evidence_access_level": "OriginalGORILA images, explicit publicArachne fields, fullMontecchi andHalbherr1903; CMSII.7 original text only in indexed excerpts; no physical autopsy or laboratory analysis.",
+      "dependencies": [
+        "P35-S09",
+        "P35-S10",
+        "SR-S08",
+        "SR-S09",
+        "ROOT35-S01",
+        "ROOT35-S02",
+        "ROOT35-S03",
+        "ARC34-S01",
+        "SR-S10",
+        "SR-S11",
+        "SR-S12"
+      ],
+      "action_meaning": null,
+      "participant_role": null
+    },
+    {
+      "id": "LA-035-006",
+      "claim": "The inspected Akrotiri hanging-nodule sources do not join an exact analytical sample to a readable designation and a located writing/dispatch event.",
+      "disposition": "bounded_sample_inscription_join_unmet",
+      "witnesses": [
+        "N69/A8942/CMSVSuppl3.401",
+        "N70/A11695"
+      ],
+      "evidence_path": "agents/review/AKROTIRI_OBJECT_CROSSWALK.json",
+      "additional_evidence_paths": [
+        "agents/review/AKROTIRI_AND_THE_Zb13_FINDINGS.md",
+        "agents/review/SOURCES.json"
+      ],
+      "basis_and_limits": "N69 lower half missing: incision status unknown, not certainly uninscribed. No readable designation recovered onN70. Macroscopic pasteD/E and author import assessments are separate from exact sample attribution. The2018 account and2008 aggregate analytical report expose no target-specific sample table in inspected material. Müller2005p789 remains citation-only and is not equated with the later2005–06 programme.",
+      "strongest_rival": "The earlier chemical attribution could be valid; absence of a later sample table does not refute it. Material, unfinished-object and sealed-item movement are different mechanisms.",
+      "evidence_needed_to_reopen_or_advance": "OriginalMüller2005p789 and exact analytical sample records joined to a legible written object; independent production/marking location before sender/recipient assignment.",
+      "evidence_access_level": "Full2018 monograph and original2008authors institutional report; exact object catalogue pages inspected; earlier analytical source not independently recovered.",
+      "dependencies": [
+        "REV35-S01",
+        "REV35-S02",
+        "ARC34-S01"
+      ],
+      "action_meaning": null,
+      "participant_role": null
+    }
+  ],
+  "experiments": [
+    {
+      "id": "R35-PRODUCTION-ORDER",
+      "title": "THEZb13 critical reading and source-conditioned physical-order test",
+      "input": [
+        "data/production_order.json",
+        "agents/review/THE_Zb13_CRITICAL_OVERLAY.json"
+      ],
+      "code": "code/production_order.py",
+      "outputs": [
+        "results/production_order_results.json"
+      ],
+      "method": "First-edition material observations encoded as a partial order; compare rival phase orders and omit each edge to expose dependence. Keep uncertain readings separate.",
+      "finding": "A prefiring inscription phase excludes whole-text first creation solely after firing. Incision/stamping order and all participant roles remain unresolved.",
+      "limitations": "Retrospective source selection; no individual object autopsy, statistical test, quantity fit, complete designation or independent date for every component."
+    },
+    {
+      "id": "R35-PHWA32-SOURCE-GATES",
+      "title": "PHWa32 sign-index, secondary-context and material-result audit",
+      "input": [
+        "agents/phwa32_material/source_ledger.json"
+      ],
+      "outputs": [
+        "agents/phwa32_material/observations.json",
+        "agents/phwa32_material/audit.md"
+      ],
+      "method": "Inspect original corpus classification, primary context discussion and bounded newer publication/image routes against separate reading, attachment and direction gates.",
+      "finding": "GORILAAB53 branch and secondaryfill qualification are source-supported; target-specific attachment and directed-role gates remain unmet.",
+      "limitations": "AB53/AB60 disagreement retained; tiny public images; named1994/2002 original arguments remain unread; no global absence claim."
+    },
+    {
+      "id": "R35-LINKED-SEALINGS",
+      "title": "Exact sealing-object and device/sign/provenance crosswalk audit",
+      "input": [
+        "agents/seal_relations/source_ledger.json",
+        "sources/root/source_ledger.json",
+        "agents/phwa32_material/observations.json"
+      ],
+      "outputs": [
+        "agents/seal_relations/observations.json",
+        "sources/root/RELATION_AUDIT.md",
+        "data/conditional_device_sign.json",
+        "agents/seal_relations/HTWa1031_SIGN_CONTRAST_ADDENDUM.md"
+      ],
+      "method": "Follow exact corpus, museum and device identifiers; distinguish carrier versus impression, indexed-original versus database fields, partial enumeration versus complete census, and device identity versus actor role.",
+      "finding": "Modern HT1117/1118/1031 crosswalks recovered. PH52 individual boxes and Flouda full argument remain inaccessible. ZA/HT movement remains unoriented and third-device attribution qualified. Conditional third-member retention produces an original-source AB01/AB02 counterexample to a fixed one-sign-per-device rule; omitting1715 removes it.",
+      "limitations": "No object autopsy, laboratory clay provenance, primary complete census or independent historical no13-to-CMS mapping; catalogue images can include multiple objects."
+    },
+    {
+      "id": "R35-AKROTIRI-SAMPLE-JOIN",
+      "title": "Akrotiri analytical-sample, object and readable-inscription join",
+      "input": [
+        "agents/review/SOURCES.json"
+      ],
+      "outputs": [
+        "agents/review/AKROTIRI_OBJECT_CROSSWALK.json",
+        "agents/review/AKROTIRI_AND_THE_Zb13_FINDINGS.md"
+      ],
+      "method": "Inspect exactN69/N70 inventories and preservation against macroscopic and analytical provenance claims; keep sampling programmes distinct.",
+      "finding": "No exact sample/readable-designation/marking-event join recovered. N69 incision status is unknown; the earlier chemical claim is not refuted by later missing tables.",
+      "limitations": "Müller2005p789 citation-only; aggregate analytical results not attributed to named objects; no exhaustive search or global availability claim."
+    }
+  ]
+}

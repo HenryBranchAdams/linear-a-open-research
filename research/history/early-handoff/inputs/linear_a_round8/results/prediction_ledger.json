@@ -1,0 +1,26 @@
+[
+  {
+    "test": "Independently read TI in ZA9",
+    "result_now": "Not obtained",
+    "would_establish": "A prefixed TI spelling at Zakros; reject strict TE-only-in-ZA rule for this sample.",
+    "would_not_establish": "Meaning of TI, identity of word base, or an action."
+  },
+  {
+    "test": "Independently read TE in ZA9",
+    "result_now": "Only tentative editorial suggestion",
+    "would_establish": "Another A-TA-NA-TE witness.",
+    "would_not_establish": "Missing A-TA-NA-TI form or transfer direction."
+  },
+  {
+    "test": "A-TA-NA-TI in frozen index",
+    "result_now": "Not present",
+    "would_establish": "A string occurrence only; boundaries and source must then be checked.",
+    "would_not_establish": "An independently validated grammatical paradigm."
+  },
+  {
+    "test": "Correlated TE/TI change for a second identified base, with independently identified roles",
+    "result_now": "No qualifying witness assembled",
+    "would_establish": "Evidence for a productive role-sensitive contrast if independently replicated.",
+    "would_not_establish": "An action verb unless separately anchored."
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "iteration26": {
+    "TI_token_count": 106,
+    "TI_record_count": 90,
+    "encoded_TI_sign_count": 111,
+    "classification": [
+      {
+        "category": "compound",
+        "damage": false,
+        "tokens": 3
+      },
+      {
+        "category": "final_sequence",
+        "damage": false,
+        "tokens": 33
+      },
+      {
+        "category": "final_sequence",
+        "damage": true,
+        "tokens": 16
+      },
+      {
+        "category": "nonfinal_sequence",
+        "damage": false,
+        "tokens": 34
+      },
+      {
+        "category": "nonfinal_sequence",
+        "damage": true,
+        "tokens": 8
+      },
+      {
+        "category": "standalone",
+        "damage": false,
+        "tokens": 5
+      },
+      {
+        "category": "standalone",
+        "damage": true,
+        "tokens": 7
+      }
+    ],
+    "all_final_TI_type_count": 42,
+    "clean_multisign_base_types": [
+      "DA-KU-SE-NE-TI",
+      "JA-KU-TI",
+      "RI-RU-MA-TI"
+    ]
+  },
+  "iteration27": {
+    "type_count": 355,
+    "TI_opportunities": 21,
+    "TI_with_bare": 3,
+    "TI_same_site_bare": 1,
+    "matched_expected_bare": 1.8335076794545948,
+    "unmatched_TI_types": []
+  },
+  "checks": {
+    "all_TI_raw_counts_match_except_encoded_compounds": true,
+    "no_raw_TI_missing_in_transliteration": true,
+    "unmatched_record_has_no_raw_TI": true,
+    "HT20_negative_control": true,
+    "HT104_three_TI_groups": true,
+    "only_three_clean_multisign_base_types": true,
+    "damaged_SA_MA_not_promoted": true,
+    "compound_not_in_TI_opportunities": true,
+    "TI_opportunity_matches_audit": true,
+    "PH31_source_damage_qualification_applied": true
+  }
+}

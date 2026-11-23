@@ -1,0 +1,1193 @@
+{
+  "blocks": {
+    "A": 25,
+    "K": 15,
+    "R": 10,
+    "T": 30,
+    "F": 15,
+    "unpaired_label": "RI-RU-MA"
+  },
+  "main_sum": 35,
+  "main_minus_written_total": 5,
+  "recorded_KI_sum": 15,
+  "edited_final_KI": {
+    "value": 15,
+    "notation": "15[",
+    "trailing_break": true,
+    "numeric_completion_secure": false
+  },
+  "KI_sum_equals_edited_endpoint": true,
+  "not_recorded_KI_labels": [
+    "RI-RU-MA"
+  ],
+  "subset_search": {
+    "grammar": "Unweighted subsets of unchanged MAIN entries only",
+    "case_count": 16,
+    "matches": [],
+    "cases": [
+      {
+        "included": [],
+        "sum": 0,
+        "matches": false
+      },
+      {
+        "included": [
+          "RI-RU-MA"
+        ],
+        "sum": 10,
+        "matches": false
+      },
+      {
+        "included": [
+          "A-RI-SU"
+        ],
+        "sum": 4,
+        "matches": false
+      },
+      {
+        "included": [
+          "A-RI-SU",
+          "RI-RU-MA"
+        ],
+        "sum": 14,
+        "matches": false
+      },
+      {
+        "included": [
+          "QA-QA-RU"
+        ],
+        "sum": 6,
+        "matches": false
+      },
+      {
+        "included": [
+          "QA-QA-RU",
+          "RI-RU-MA"
+        ],
+        "sum": 16,
+        "matches": false
+      },
+      {
+        "included": [
+          "QA-QA-RU",
+          "A-RI-SU"
+        ],
+        "sum": 10,
+        "matches": false
+      },
+      {
+        "included": [
+          "QA-QA-RU",
+          "A-RI-SU",
+          "RI-RU-MA"
+        ],
+        "sum": 20,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI"
+        ],
+        "sum": 15,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "RI-RU-MA"
+        ],
+        "sum": 25,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "A-RI-SU"
+        ],
+        "sum": 19,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "A-RI-SU",
+          "RI-RU-MA"
+        ],
+        "sum": 29,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "QA-QA-RU"
+        ],
+        "sum": 21,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "QA-QA-RU",
+          "RI-RU-MA"
+        ],
+        "sum": 31,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "QA-QA-RU",
+          "A-RI-SU"
+        ],
+        "sum": 25,
+        "matches": false
+      },
+      {
+        "included": [
+          "MA-DI",
+          "QA-QA-RU",
+          "A-RI-SU",
+          "RI-RU-MA"
+        ],
+        "sum": 35,
+        "matches": false
+      }
+    ]
+  },
+  "signed_block_search": {
+    "grammar": "a*A+k*K+r*R=T; each coefficient belongs to {-1,0,1}",
+    "case_count": 27,
+    "matches": [
+      {
+        "coefficients": [
+          1,
+          1,
+          -1
+        ],
+        "value": 30,
+        "matches": true
+      }
+    ],
+    "cases": [
+      {
+        "coefficients": [
+          -1,
+          -1,
+          -1
+        ],
+        "value": -50,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          -1,
+          0
+        ],
+        "value": -40,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          -1,
+          1
+        ],
+        "value": -30,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          0,
+          -1
+        ],
+        "value": -35,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          0,
+          0
+        ],
+        "value": -25,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          0,
+          1
+        ],
+        "value": -15,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          1,
+          -1
+        ],
+        "value": -20,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          1,
+          0
+        ],
+        "value": -10,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          -1,
+          1,
+          1
+        ],
+        "value": 0,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          -1,
+          -1
+        ],
+        "value": -25,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          -1,
+          0
+        ],
+        "value": -15,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          -1,
+          1
+        ],
+        "value": -5,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          0,
+          -1
+        ],
+        "value": -10,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          0,
+          0
+        ],
+        "value": 0,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          0,
+          1
+        ],
+        "value": 10,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          1,
+          -1
+        ],
+        "value": 5,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          1,
+          0
+        ],
+        "value": 15,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          0,
+          1,
+          1
+        ],
+        "value": 25,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          -1,
+          -1
+        ],
+        "value": 0,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          -1,
+          0
+        ],
+        "value": 10,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          -1,
+          1
+        ],
+        "value": 20,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          0,
+          -1
+        ],
+        "value": 15,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          0,
+          0
+        ],
+        "value": 25,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          0,
+          1
+        ],
+        "value": 35,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          1,
+          -1
+        ],
+        "value": 30,
+        "matches": true
+      },
+      {
+        "coefficients": [
+          1,
+          1,
+          0
+        ],
+        "value": 40,
+        "matches": false
+      },
+      {
+        "coefficients": [
+          1,
+          1,
+          1
+        ],
+        "value": 50,
+        "matches": false
+      }
+    ],
+    "limits": "Not exhaustive over all accounting models; post-exposure, not a preregistered or probabilistic test."
+  },
+  "scope_search": {
+    "conditional_final_KI": 15,
+    "case_count": 12,
+    "equation": "A + alpha*K + c*R = T + beta*F",
+    "matches": [
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": -1,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 0,
+        "gross_balances": true,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": true
+      }
+    ],
+    "cases": [
+      {
+        "alpha": 0,
+        "beta": 0,
+        "c": -1,
+        "start_gross": 25,
+        "end_gross": 30,
+        "gross_residual": -15,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 0,
+        "c": 0,
+        "start_gross": 25,
+        "end_gross": 30,
+        "gross_residual": -5,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 0,
+        "c": 1,
+        "start_gross": 25,
+        "end_gross": 30,
+        "gross_residual": 5,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 1,
+        "c": -1,
+        "start_gross": 25,
+        "end_gross": 45,
+        "gross_residual": -30,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 1,
+        "c": 0,
+        "start_gross": 25,
+        "end_gross": 45,
+        "gross_residual": -20,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 1,
+        "c": 1,
+        "start_gross": 25,
+        "end_gross": 45,
+        "gross_residual": -10,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": -1,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 0,
+        "gross_balances": true,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": true
+      },
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": 0,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 10,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": 1,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 20,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 1,
+        "c": -1,
+        "start_gross": 40,
+        "end_gross": 45,
+        "gross_residual": -15,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 1,
+        "c": 0,
+        "start_gross": 40,
+        "end_gross": 45,
+        "gross_residual": -5,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 1,
+        "c": 1,
+        "start_gross": 40,
+        "end_gross": 45,
+        "gross_residual": 5,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 0,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      }
+    ],
+    "conditions": [
+      "Edited numbers exact for the experiment",
+      "One shared unit and conserved pool",
+      "No hidden flows or conversions",
+      "KI consistently labels one category",
+      "Unpaired row is one inflow, one outflow, or nonflow"
+    ]
+  },
+  "single_cell_sensitivity": {
+    "discrepancy": 5,
+    "admissible_changes": [
+      {
+        "field": "MA-DI.main",
+        "old": 15,
+        "new": 10,
+        "main_sum_balances": true,
+        "all_row_main_plus_KI_multiples_of_five": true,
+        "KI_can_be_subset_of_row_main": true
+      },
+      {
+        "field": "QA-QA-RU.main",
+        "old": 6,
+        "new": 1,
+        "main_sum_balances": true,
+        "all_row_main_plus_KI_multiples_of_five": true,
+        "KI_can_be_subset_of_row_main": false
+      },
+      {
+        "field": "RI-RU-MA.main",
+        "old": 10,
+        "new": 5,
+        "main_sum_balances": true,
+        "all_row_main_plus_KI_multiples_of_five": true,
+        "KI_can_be_subset_of_row_main": true
+      },
+      {
+        "field": "KU-RO",
+        "old": 30,
+        "new": 35,
+        "main_sum_balances": true,
+        "all_row_main_plus_KI_multiples_of_five": true,
+        "KI_can_be_subset_of_row_main": true
+      }
+    ],
+    "limits": "Only one number altered; nonnegative integers; excludes hidden rows, units, erasures, and scope changes. No change is adopted into evidence."
+  },
+  "permutation_diagnostic": {
+    "case_count": 6,
+    "matches": 1,
+    "cases": [
+      {
+        "KI_assignment": [
+          1,
+          4,
+          10
+        ],
+        "sums": [
+          16,
+          10,
+          14
+        ],
+        "all_multiples_of_five": false
+      },
+      {
+        "KI_assignment": [
+          1,
+          10,
+          4
+        ],
+        "sums": [
+          16,
+          16,
+          8
+        ],
+        "all_multiples_of_five": false
+      },
+      {
+        "KI_assignment": [
+          4,
+          1,
+          10
+        ],
+        "sums": [
+          19,
+          7,
+          14
+        ],
+        "all_multiples_of_five": false
+      },
+      {
+        "KI_assignment": [
+          4,
+          10,
+          1
+        ],
+        "sums": [
+          19,
+          16,
+          5
+        ],
+        "all_multiples_of_five": false
+      },
+      {
+        "KI_assignment": [
+          10,
+          1,
+          4
+        ],
+        "sums": [
+          25,
+          7,
+          8
+        ],
+        "all_multiples_of_five": false
+      },
+      {
+        "KI_assignment": [
+          10,
+          4,
+          1
+        ],
+        "sums": [
+          25,
+          10,
+          5
+        ],
+        "all_multiples_of_five": true
+      }
+    ],
+    "inference": "Descriptive rearrangement diagnostic ONLY. This is not a valid significance test for a post-selected pattern."
+  },
+  "heterogeneous_row_stress_test": {
+    "grammar": "T = sum(all main) + sum(d_i*KI_i); d_i in {-1,0,1}",
+    "case_count": 27,
+    "matches": [
+      {
+        "KI_coefficients": [
+          -1,
+          1,
+          1
+        ],
+        "value": 30,
+        "matches": true
+      },
+      {
+        "KI_coefficients": [
+          0,
+          -1,
+          -1
+        ],
+        "value": 30,
+        "matches": true
+      }
+    ],
+    "cases": [
+      {
+        "KI_coefficients": [
+          -1,
+          -1,
+          -1
+        ],
+        "value": 20,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          -1,
+          0
+        ],
+        "value": 21,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          -1,
+          1
+        ],
+        "value": 22,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          0,
+          -1
+        ],
+        "value": 24,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          0,
+          0
+        ],
+        "value": 25,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          0,
+          1
+        ],
+        "value": 26,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          1,
+          -1
+        ],
+        "value": 28,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          1,
+          0
+        ],
+        "value": 29,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          -1,
+          1,
+          1
+        ],
+        "value": 30,
+        "matches": true
+      },
+      {
+        "KI_coefficients": [
+          0,
+          -1,
+          -1
+        ],
+        "value": 30,
+        "matches": true
+      },
+      {
+        "KI_coefficients": [
+          0,
+          -1,
+          0
+        ],
+        "value": 31,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          -1,
+          1
+        ],
+        "value": 32,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          0,
+          -1
+        ],
+        "value": 34,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          0,
+          0
+        ],
+        "value": 35,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          0,
+          1
+        ],
+        "value": 36,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          1,
+          -1
+        ],
+        "value": 38,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          1,
+          0
+        ],
+        "value": 39,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          0,
+          1,
+          1
+        ],
+        "value": 40,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          -1,
+          -1
+        ],
+        "value": 40,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          -1,
+          0
+        ],
+        "value": 41,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          -1,
+          1
+        ],
+        "value": 42,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          0,
+          -1
+        ],
+        "value": 44,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          0,
+          0
+        ],
+        "value": 45,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          0,
+          1
+        ],
+        "value": 46,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          1,
+          -1
+        ],
+        "value": 48,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          1,
+          0
+        ],
+        "value": 49,
+        "matches": false
+      },
+      {
+        "KI_coefficients": [
+          1,
+          1,
+          1
+        ],
+        "value": 50,
+        "matches": false
+      }
+    ],
+    "limits": "Permits different interpretations of identically marked rows. No independent justification for these exceptions has been established."
+  },
+  "hypothetical_final_KI_16": {
+    "conditional_final_KI": 16,
+    "case_count": 12,
+    "equation": "A + alpha*K + c*R = T + beta*F",
+    "matches": [],
+    "cases": [
+      {
+        "alpha": 0,
+        "beta": 0,
+        "c": -1,
+        "start_gross": 25,
+        "end_gross": 30,
+        "gross_residual": -15,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": -1,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 0,
+        "c": 0,
+        "start_gross": 25,
+        "end_gross": 30,
+        "gross_residual": -5,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 0,
+        "c": 1,
+        "start_gross": 25,
+        "end_gross": 30,
+        "gross_residual": 5,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 1,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 1,
+        "c": -1,
+        "start_gross": 25,
+        "end_gross": 46,
+        "gross_residual": -31,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": -1,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 1,
+        "c": 0,
+        "start_gross": 25,
+        "end_gross": 46,
+        "gross_residual": -21,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 0,
+        "beta": 1,
+        "c": 1,
+        "start_gross": 25,
+        "end_gross": 46,
+        "gross_residual": -11,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 1,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": -1,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 0,
+        "gross_balances": true,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": -1,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": 0,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 10,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 0,
+        "c": 1,
+        "start_gross": 40,
+        "end_gross": 30,
+        "gross_residual": 20,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 1,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 1,
+        "c": -1,
+        "start_gross": 40,
+        "end_gross": 46,
+        "gross_residual": -16,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": -1,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 1,
+        "c": 0,
+        "start_gross": 40,
+        "end_gross": 46,
+        "gross_residual": -6,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": null,
+        "KI_conservation_feasible": false,
+        "all_constraints_satisfied": false
+      },
+      {
+        "alpha": 1,
+        "beta": 1,
+        "c": 1,
+        "start_gross": 40,
+        "end_gross": 46,
+        "gross_residual": 4,
+        "gross_balances": false,
+        "row_subset_valid": true,
+        "final_subset_valid": true,
+        "implied_KI_in_unpaired_flow": 1,
+        "KI_conservation_feasible": true,
+        "all_constraints_satisfied": false
+      }
+    ],
+    "conditions": [
+      "Edited numbers exact for the experiment",
+      "One shared unit and conserved pool",
+      "No hidden flows or conversions",
+      "KI consistently labels one category",
+      "Unpaired row is one inflow, one outflow, or nonflow"
+    ]
+  },
+  "note_on_16": "A sensitivity endpoint discussed in prior art, NOT an accepted reading or restoration."
+}

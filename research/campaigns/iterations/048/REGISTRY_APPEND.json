@@ -1,0 +1,554 @@
+{
+  "claims": [
+    {
+      "id": "LA-048-001",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "MA-I-MI 24 and TA-RA 5 must both contribute under the six-tens reading, bounded addition, a common unit and a single discrepancy of at most one unit.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "dependencies": [
+        "C048-HT89",
+        "LA-047-002"
+      ],
+      "basis_and_limits": "The six-stroke floor rests on the facsimile and normalized copy. Allowing a lower reading, additional quantities or a different operation can change membership.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-002",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "An unchanged unwritten E-*82 amount of 50 cannot enter an exact combined total of 95 with any subset of the nine visible ZA 15 amounts under the tested additive models.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "dependencies": [
+        "C048-ZAKROS"
+      ],
+      "basis_and_limits": "An altered amount, split rows or other lost quantities change the test. No independent evidence makes the 50 due in the second account.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-003",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "Twelve exhaustive whole-row partitions give 78 and 17 on the integer branch, and only one preserves adjacency. That partition places KA-DI in the modified wine group.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "dependencies": [
+        "C048-ZA15BINS"
+      ],
+      "basis_and_limits": "Allowing a genuine positive fraction, rounding or split rows changes the constraints. Group membership and account function remain distinct questions.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-004",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "The other surviving occurrence of ME-ZA permits twelve positions in the published circular sequence when the remaining ranks are fixed.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json",
+        "iterations/048/analysis/overlays.json"
+      ],
+      "dependencies": [
+        "C048-MEZA"
+      ],
+      "basis_and_limits": "The available external ordering supplies only a partial prediction. The physical correction on HT 85b also involves other signs.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-005",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "The HT 93a entry of 20 cannot equal just the two compared roundels, even with additional whole units, under the two tested proper-fraction conventions. Stamp orientation cannot account for all modifier placements.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/notes/ROUND_TESTS.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "dependencies": [
+        "C048-ROUNDELS"
+      ],
+      "basis_and_limits": "No independently established same-event or metrological link; these are tests of restricted models.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-006",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "The damaged HT 100 quantity allows distinct balances if KI counts, lies outside scope, or is deducted. The comparison does not identify the missing KI group on HT 118.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "dependencies": [
+        "C048-KI"
+      ],
+      "basis_and_limits": "Cases 4, 6 and 8 use the principal readings and an exhaustive upper block. A 3-D observation of the edge is not a completed numeral reading.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-007",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "The KH 6 comparison fails to distinguish punctuation from numerals at the two disputed strokes. The four stroke assignments can all be balanced by different lost contributions.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/notes/PH31_KH6.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "dependencies": [
+        "C048-LIVESTOCK"
+      ],
+      "basis_and_limits": "This assumes the final 8 is a total and the restored unit is one. It does not establish an expected missing amount on PH(?) 31b.4.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-008",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "On the standard whole-unit, uninterrupted-numeral reading of HT 118, the chipped KI summary is bounded by 15–19. A fourth KI contribution, if defined under a common exhaustive scope, is 0–4.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/notes/ki/METHOD.md"
+      ],
+      "dependencies": [
+        "C048-KI3D",
+        "LA-047-003"
+      ],
+      "basis_and_limits": "The lower bound and tens field depend on the inspected geometry; the range privileges no individual completion. Independent account scope, exact ending and a fourth slot remain unresolved.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-048-009",
+      "iteration": 48,
+      "updated_date": "2026-11-18",
+      "claim": "The source-qualified final values for the two U-*325-ZA entries on HT 10a are 4 and 10. The frozen index carries 4 and 14.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Edition-based comparison or explicit model enumeration",
+      "evidence_path": "iterations/048/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/overlays.json"
+      ],
+      "dependencies": [
+        "C048-ERASURE",
+        "LA-047-001"
+      ],
+      "basis_and_limits": "The published earlier 14 and later 10 describe stages, not three simultaneous quantities. Match to a real-world transfer remains unavailable.",
+      "action_meaning": null,
+      "participant_role": null,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_to_scholarship": false,
+      "unused_validation": false
+    }
+  ],
+  "experiments": [
+    {
+      "id": "C048-HT89",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "HT89",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S01",
+        "C048-S02",
+        "C048-S03"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "finding": "MA-I-MI 24 and TA-RA 5 must both contribute under the six-tens reading, bounded addition, a common unit and a single discrepancy of at most one unit.",
+      "limitations": "The six-stroke floor rests on the facsimile and normalized copy. Allowing a lower reading, additional quantities or a different operation can change membership.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-ZAKROS",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "ZAKROS",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S04",
+        "C048-S05"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "finding": "An unchanged unwritten E-*82 amount of 50 cannot enter an exact combined total of 95 with any subset of the nine visible ZA 15 amounts under the tested additive models.",
+      "limitations": "An altered amount, split rows or other lost quantities change the test. No independent evidence makes the 50 due in the second account.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-ZA15BINS",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "ZA15BINS",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S04",
+        "C048-S05"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "finding": "Twelve exhaustive whole-row partitions give 78 and 17 on the integer branch, and only one preserves adjacency. That partition places KA-DI in the modified wine group.",
+      "limitations": "Allowing a genuine positive fraction, rounding or split rows changes the constraints. Group membership and account function remain distinct questions.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-MEZA",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "MEZA",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S01",
+        "C048-S06"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json",
+        "iterations/048/analysis/overlays.json"
+      ],
+      "finding": "The other surviving occurrence of ME-ZA permits twelve positions in the published circular sequence when the remaining ranks are fixed.",
+      "limitations": "The available external ordering supplies only a partial prediction. The physical correction on HT 85b also involves other signs.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-ROUNDELS",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "ROUNDELS",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S01",
+        "C048-S07",
+        "C048-S08",
+        "C048-S09"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/notes/ROUND_TESTS.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "finding": "The HT 93a entry of 20 cannot equal just the two compared roundels, even with additional whole units, under the two tested proper-fraction conventions. Stamp orientation cannot account for all modifier placements.",
+      "limitations": "No independently established same-event or metrological link; these are tests of restricted models.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-KI",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "KI",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S01",
+        "C048-S02",
+        "C048-S10"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "finding": "The damaged HT 100 quantity allows distinct balances if KI counts, lies outside scope, or is deducted. The comparison does not identify the missing KI group on HT 118.",
+      "limitations": "Cases 4, 6 and 8 use the principal readings and an exhaustive upper block. A 3-D observation of the edge is not a completed numeral reading.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-LIVESTOCK",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "LIVESTOCK",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S04",
+        "C048-S11",
+        "C048-S12"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/notes/PH31_KH6.md",
+        "iterations/048/analysis/results.json"
+      ],
+      "finding": "The KH 6 comparison fails to distinguish punctuation from numerals at the two disputed strokes. The four stroke assignments can all be balanced by different lost contributions.",
+      "limitations": "This assumes the final 8 is a total and the restored unit is one. It does not establish an expected missing amount on PH(?) 31b.4.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-KI3D",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "KI3D",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S01",
+        "C048-S02",
+        "C048-S10"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/notes/ki/METHOD.md"
+      ],
+      "finding": "On the standard whole-unit, uninterrupted-numeral reading of HT 118, the chipped KI summary is bounded by 15–19. A fourth KI contribution, if defined under a common exhaustive scope, is 0–4.",
+      "limitations": "The lower bound and tens field depend on the inspected geometry; the range privileges no individual completion. Independent account scope, exact ending and a fourth slot remain unresolved.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C048-ERASURE",
+      "iteration": 48,
+      "status": "completed_reviewed",
+      "title": "ERASURE",
+      "kind": "Source comparison and conditional analysis",
+      "input": [
+        "C048-S01",
+        "C048-S06"
+      ],
+      "outputs": [
+        "iterations/048/REPORT.md",
+        "iterations/048/analysis/overlays.json"
+      ],
+      "finding": "The source-qualified final values for the two U-*325-ZA entries on HT 10a are 4 and 10. The frozen index carries 4 and 14.",
+      "limitations": "The published earlier 14 and later 10 describe stages, not three simultaneous quantities. Match to a real-world transfer remains unavailable.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "C048-S01",
+      "iteration": 48,
+      "title": "GORILA I: HT 89, HT 94, HT 13, HT 85, HT 10, HT 100 and HT 118",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S02",
+      "iteration": 48,
+      "title": "GORILA V: normalized readings, corrections and scribal attributions",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S03",
+      "iteration": 48,
+      "title": "Montecchi, Planning a Feast in Neopalatial Crete",
+      "source_url": "https://www.academia.edu/3442747/Planning_a_Feast_in_Neopalatial_Crete_a_Look_at_the_Linear_A_Evidence",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S04",
+      "iteration": 48,
+      "title": "GORILA III: Zakros and Khania tablet editions",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S05",
+      "iteration": 48,
+      "title": "Facchetti, Comparable Name-Lists in Linear A",
+      "source_url": "https://www.academia.edu/1239973/Comparable_Name_Lists_in_Linear_A_Giulio_Facchetti_",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S06",
+      "iteration": 48,
+      "title": "Davis and Valério, circular list and Hagia Triada lexical-order evidence",
+      "source_url": "https://www.researchgate.net/publication/352343395_Names_and_designations_of_people_in_Linear_A_A_contextual_study_of_tablets_HT_85_and_117",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S07",
+      "iteration": 48,
+      "title": "Perna, The Roundels of Haghia Triada",
+      "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/notes/ROUND_TESTS.md",
+      "evidence_paths": [
+        "iterations/048/notes/ROUND_TESTS.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S08",
+      "iteration": 48,
+      "title": "Palaima, Seal-Users and Script-Users",
+      "source_url": "https://sites.utexas.edu/scripts/files/2020/05/1994-TGP-SealUserandScriptUsers.pdf",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/notes/ROUND_TESTS.md",
+      "evidence_paths": [
+        "iterations/048/notes/ROUND_TESTS.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S09",
+      "iteration": 48,
+      "title": "GORILA II: roundel and sealing plates",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/notes/ROUND_TESTS.md",
+      "evidence_paths": [
+        "iterations/048/notes/ROUND_TESTS.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S10",
+      "iteration": 48,
+      "title": "INSCRIBE: HT 118 digital record and geometry",
+      "source_url": "https://www.inscribercproject.com/Clay_tablet_HT_118.php",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/REPORT.md",
+      "evidence_paths": [
+        "iterations/048/REPORT.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S11",
+      "iteration": 48,
+      "title": "Schrijver, Talking Neolithic: proposed PH and KH livestock interpretation",
+      "source_url": "https://dspace.library.uu.nl/bitstream/handle/1874/385335/Talking_Neolithic_11_publ_Peter_Schrijver.pdf",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/notes/PH31_KH6.md",
+      "evidence_paths": [
+        "iterations/048/notes/PH31_KH6.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    },
+    {
+      "id": "C048-S12",
+      "iteration": 48,
+      "title": "INSCRIBE: KH 6 text and object record",
+      "source_url": "https://www.inscribercproject.com/Clay_tablet_KH_6.php",
+      "retrieval_date": "2026-11-18",
+      "authored_record": "iterations/048/notes/PH31_KH6.md",
+      "evidence_paths": [
+        "iterations/048/notes/PH31_KH6.md"
+      ],
+      "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+    }
+  ]
+}

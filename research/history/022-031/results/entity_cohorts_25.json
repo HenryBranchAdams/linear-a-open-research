@@ -1,0 +1,2322 @@
+{
+  "broad": {
+    "exploratory_top_pairs": [
+      {
+        "a": "HT95a",
+        "b": "HT95b",
+        "common": [
+          "DA-ME",
+          "DI-DE-RU",
+          "KU-NI-SU",
+          "MI-NU-TE",
+          "QE-RA₂-U",
+          "SA-RU"
+        ],
+        "jaccard": 1.0,
+        "overlap": 6
+      },
+      {
+        "a": "HT9a",
+        "b": "HT9b",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "DI-NA-U",
+          "PA-DE",
+          "QE-PU",
+          "TA-I-AROM"
+        ],
+        "jaccard": 0.75,
+        "overlap": 6
+      },
+      {
+        "a": "HT86a",
+        "b": "HT95a",
+        "common": [
+          "DI-DE-RU",
+          "MI-NU-TE",
+          "SA-RU"
+        ],
+        "jaccard": 0.42857142857142855,
+        "overlap": 3
+      },
+      {
+        "a": "HT86a",
+        "b": "HT95b",
+        "common": [
+          "DI-DE-RU",
+          "MI-NU-TE",
+          "SA-RU"
+        ],
+        "jaccard": 0.42857142857142855,
+        "overlap": 3
+      },
+      {
+        "a": "HT10a",
+        "b": "HT85a",
+        "common": [
+          "DA-RE",
+          "DA-RI-DA",
+          "U-*325-ZA"
+        ],
+        "jaccard": 0.3,
+        "overlap": 3
+      },
+      {
+        "a": "HT122a",
+        "b": "HT9a",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "PA-DE"
+        ],
+        "jaccard": 0.17647058823529413,
+        "overlap": 3
+      },
+      {
+        "a": "HT122a",
+        "b": "HT9b",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "PA-DE"
+        ],
+        "jaccard": 0.17647058823529413,
+        "overlap": 3
+      },
+      {
+        "a": "HT10b",
+        "b": "HT7a",
+        "common": [
+          "DA-RE",
+          "TA-NA-TI"
+        ],
+        "jaccard": 0.2222222222222222,
+        "overlap": 2
+      },
+      {
+        "a": "HT13",
+        "b": "HT85a",
+        "common": [
+          "DA-SI-*118",
+          "KU-ZU-NI"
+        ],
+        "jaccard": 0.18181818181818182,
+        "overlap": 2
+      },
+      {
+        "a": "HT122a",
+        "b": "HT13",
+        "common": [
+          "DA-SI-*118",
+          "TE-KI"
+        ],
+        "jaccard": 0.11764705882352941,
+        "overlap": 2
+      },
+      {
+        "a": "HT122a",
+        "b": "HT85a",
+        "common": [
+          "DA-RI-DA",
+          "DA-SI-*118"
+        ],
+        "jaccard": 0.1111111111111111,
+        "overlap": 2
+      },
+      {
+        "a": "HT17",
+        "b": "HT19",
+        "common": [
+          "SA-RO"
+        ],
+        "jaccard": 0.3333333333333333,
+        "overlap": 1
+      },
+      {
+        "a": "HT117b",
+        "b": "HT39",
+        "common": [
+          "KU-RE-JU"
+        ],
+        "jaccard": 0.25,
+        "overlap": 1
+      },
+      {
+        "a": "HT118",
+        "b": "HT69",
+        "common": [
+          "MA-DI"
+        ],
+        "jaccard": 0.25,
+        "overlap": 1
+      },
+      {
+        "a": "HT86a",
+        "b": "HT86b",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.25,
+        "overlap": 1
+      },
+      {
+        "a": "HT120",
+        "b": "HT97a",
+        "common": [
+          "PA-I-TO"
+        ],
+        "jaccard": 0.2,
+        "overlap": 1
+      },
+      {
+        "a": "HT69",
+        "b": "HT97a",
+        "common": [
+          "MA-DI"
+        ],
+        "jaccard": 0.2,
+        "overlap": 1
+      },
+      {
+        "a": "HT16",
+        "b": "HT25a",
+        "common": [
+          "DI-NA-U"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT3",
+        "b": "HT46a",
+        "common": [
+          "MU-RU"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT3",
+        "b": "HT69",
+        "common": [
+          "MA-DI"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT86b",
+        "b": "HT95a",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT86b",
+        "b": "HT95b",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT117b",
+        "b": "HT87",
+        "common": [
+          "DI-KI-SE"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT118",
+        "b": "HT122b",
+        "common": [
+          "QA-QA-RU"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT119",
+        "b": "HT47a",
+        "common": [
+          "KU-PA₃-NA-TU"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT140",
+        "b": "HT8b",
+        "common": [
+          "KA-PA"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT16",
+        "b": "HT9a",
+        "common": [
+          "DI-NA-U"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT16",
+        "b": "HT9b",
+        "common": [
+          "DI-NA-U"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT26a",
+        "b": "HT97a",
+        "common": [
+          "TA-TI"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT86b",
+        "b": "HT94b",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      }
+    ],
+    "faces": 95,
+    "incidences": 325,
+    "label_face_frequency": {
+      "*188-*308": 1,
+      "*188-*86": 1,
+      "*188-DU": 1,
+      "*21F-TU": 1,
+      "*21F-TU-NE": 1,
+      "*28B-TI": 1,
+      "*305-RU": 1,
+      "*306-KI-TA₂": 1,
+      "*306-TU": 4,
+      "*306-TU-JA": 1,
+      "*312-TA": 1,
+      "*318-*306": 1,
+      "*322-RI": 1,
+      "*323-*317": 1,
+      "*323-*344": 1,
+      "*324-DI-RA": 3,
+      "*327-JU": 1,
+      "*403-VS": 1,
+      "*406-VS": 1,
+      "*415-VS-SU-PU": 1,
+      "*416-VS-KA-RO-PA₃": 1,
+      "*539-*118": 1,
+      "*554-*118": 1,
+      "*815-PA-TA-QE": 1,
+      "*815-QA-PA₃": 1,
+      "*815-SU-PA₃-RA": 1,
+      "*86-KA": 1,
+      "*86-SI-*118-KA": 1,
+      "*86-SI-NI": 1,
+      "A-I": 1,
+      "A-NA": 1,
+      "A-RA-JU": 1,
+      "A-RA-JU-U-DE-ZA": 1,
+      "A-RA-NA-RE": 1,
+      "A-RE-DA-I": 1,
+      "A-RI-NI-TA": 1,
+      "A-RI-SU": 1,
+      "A-RU": 2,
+      "A-RU-RA": 1,
+      "A-SI": 1,
+      "A-SU-JA": 1,
+      "A-TU": 1,
+      "DA-*47-KU": 1,
+      "DA-I": 1,
+      "DA-KI": 1,
+      "DA-KU-NA": 1,
+      "DA-KU-SE-NE": 1,
+      "DA-KU-SE-NE-TI": 1,
+      "DA-ME": 2,
+      "DA-MI-NU": 1,
+      "DA-NE-KU-TI": 1,
+      "DA-QE-RA": 1,
+      "DA-RE": 5,
+      "DA-RI-DA": 3,
+      "DA-RU-*329": 1,
+      "DA-SI-*118": 4,
+      "DA-TA-RE": 1,
+      "DE-DI": 1,
+      "DE-JU-KU": 1,
+      "DE-ME-TE": 1,
+      "DI-DE-RU": 3,
+      "DI-DI-ZA-KE": 1,
+      "DI-JA-I": 1,
+      "DI-KI-SE": 2,
+      "DI-NA": 1,
+      "DI-NA-RO": 1,
+      "DI-NA-U": 4,
+      "DI-RE-DI-NA": 1,
+      "DI-RI-NA": 1,
+      "DU-AROM-A": 1,
+      "DU-DA-MA": 1,
+      "DU-JA": 1,
+      "DU-ME-DI": 1,
+      "DU-NE-MI": 1,
+      "DU-PA₃-NA": 1,
+      "DU-RI-TE": 1,
+      "DU-SU-NI": 1,
+      "DU-ZU-WA": 1,
+      "I-*308": 1,
+      "I-DU-NE-SI": 1,
+      "I-DU-TI": 1,
+      "I-KA": 1,
+      "I-KI-RA": 1,
+      "I-MI-SA-RA": 1,
+      "I-RU-JA": 1,
+      "JA-*345": 1,
+      "JA-MI-DA-RE": 1,
+      "JA-RE-MI": 1,
+      "KA-DU-MA-NE": 1,
+      "KA-JU": 1,
+      "KA-KI": 1,
+      "KA-KU": 1,
+      "KA-NU-TI": 1,
+      "KA-PA": 2,
+      "KA-PA-QE": 1,
+      "KA-PO-RU": 1,
+      "KA-RI-*310-I": 1,
+      "KA-RO-NA": 1,
+      "KA-SA-RU": 1,
+      "KA-TI": 1,
+      "KA-U-ZU-NI": 1,
+      "KE-KI-RU": 1,
+      "KI-*310-RE": 1,
+      "KI-DA-RO": 2,
+      "KI-DI-NI": 1,
+      "KI-KI-NA": 1,
+      "KI-MA-RU": 1,
+      "KI-RA": 1,
+      "KI-RE-TA-NA": 1,
+      "KI-RE-TA₂": 1,
+      "KI-TA": 1,
+      "KO-JA": 1,
+      "KO-RU": 1,
+      "KO-SA-I-TI": 1,
+      "KU-DA": 1,
+      "KU-KU-DA-RA": 1,
+      "KU-MA-JU": 1,
+      "KU-ME-TA": 1,
+      "KU-NI-SU": 2,
+      "KU-PA": 1,
+      "KU-PA₃-NA-TU": 2,
+      "KU-PA₃-NU": 6,
+      "KU-PA₃-PA₃": 1,
+      "KU-RA-MU": 1,
+      "KU-RE-JU": 2,
+      "KU-RU-KU": 1,
+      "KU-ZU-NI": 2,
+      "MA-*321": 1,
+      "MA-DI": 5,
+      "MA-I-MI": 1,
+      "MA-RE": 1,
+      "MA-RI-RE-I": 1,
+      "MA-RU": 1,
+      "MA-RU-ME": 1,
+      "MA-SI": 1,
+      "MA-ZU": 1,
+      "ME-ZA": 2,
+      "MI-KA": 1,
+      "MI-KI-SE-NA": 1,
+      "MI-NU-TE": 3,
+      "MI-RU-TA-RA-RE": 1,
+      "MI-TU": 1,
+      "MU-RU": 2,
+      "NA-*21F-NE-MI-NA": 1,
+      "NA-DA-RE": 1,
+      "NA-TI": 1,
+      "NE-MI-NA": 1,
+      "O-RA₂-DI-NE": 1,
+      "O-TI": 1,
+      "PA-DA-SU-TI": 1,
+      "PA-DE": 3,
+      "PA-I-KI": 1,
+      "PA-I-TO": 2,
+      "PA-JA": 1,
+      "PA-JA-RE": 3,
+      "PA-RA-NE": 2,
+      "PA-SE-JA": 1,
+      "PA-TA-NE": 2,
+      "PA₃-*188": 1,
+      "PA₃-KA-RA-TI": 1,
+      "PA₃-NI": 1,
+      "PA₃-NI-NA": 1,
+      "PI-SA": 1,
+      "PI-TA-JA": 1,
+      "PI-TA-KE-SI": 1,
+      "PI-TA-RA": 1,
+      "QA-*118-SA": 1,
+      "QA-*310-I": 4,
+      "QA-QA-RU": 2,
+      "QA-RA₂-WA": 1,
+      "QA-RU": 1,
+      "QE-KA": 2,
+      "QE-PI-TA": 1,
+      "QE-PU": 2,
+      "QE-RA₂-JA": 1,
+      "QE-RA₂-U": 2,
+      "QE-SU-PU": 1,
+      "QE-TU": 1,
+      "RA-TI-SE": 1,
+      "RA₂-TI": 1,
+      "RE-DI-SE": 1,
+      "RE-ZA": 2,
+      "RI-*305": 1,
+      "RI-JA": 1,
+      "RI-KA-TA": 1,
+      "RI-MI-SI": 1,
+      "RI-RU-MA": 1,
+      "RI-TA-MA-NU-WI": 1,
+      "RO-KE": 1,
+      "RO-NI": 1,
+      "RU-MA": 1,
+      "RU-MA-TA": 2,
+      "RU-NI": 1,
+      "RU-SA": 1,
+      "SA-*323-MI": 1,
+      "SA-DI": 1,
+      "SA-JA-MA": 1,
+      "SA-MA": 2,
+      "SA-MA-RO": 1,
+      "SA-MA-TI": 1,
+      "SA-RA-DI": 1,
+      "SA-RA-RA": 1,
+      "SA-RE-JU": 1,
+      "SA-RO": 2,
+      "SA-RO-QE": 1,
+      "SA-RU": 5,
+      "SA-VIN": 1,
+      "SE-KU-TU": 1,
+      "SI-CYP": 1,
+      "SI-DA-RE": 2,
+      "SI-DI-JA": 1,
+      "SI-KI-RA": 1,
+      "SI-RA": 1,
+      "SI-RU": 1,
+      "SI-TU-RA₂-RE": 1,
+      "SU-PU₂-*188": 1,
+      "SU-RE": 1,
+      "TA-I-AROM": 3,
+      "TA-NA-TI": 4,
+      "TA-NE": 1,
+      "TA-PI-SI-DI": 1,
+      "TA-RA": 1,
+      "TA-RI-NA": 1,
+      "TA-TI": 2,
+      "TE-*301": 2,
+      "TE-JA-RE": 1,
+      "TE-KE": 1,
+      "TE-KI": 2,
+      "TE-NI": 1,
+      "TE-TU": 3,
+      "TI-DU-NI": 1,
+      "TU-JU-MA": 1,
+      "TU-MA": 1,
+      "TU-PA-RI": 1,
+      "TU-SU-PU₂": 1,
+      "U-*325-ZA": 2,
+      "U-*49": 1,
+      "U-DE-ZA": 1,
+      "U-DI-MI": 1,
+      "U-NU-*21F": 1,
+      "U-RE-WI": 1,
+      "U-SU": 1,
+      "U-TI": 1,
+      "WA-DU-NI-MI": 2,
+      "WI-DU": 1,
+      "WI-SA": 1,
+      "ZU-DU": 1,
+      "ZU-JU-PU₂": 1,
+      "ZU-SU": 1
+    },
+    "null": {
+      "accepted_swaps": 3151618,
+      "attempts_between_samples": 3250,
+      "burn_attempts": 32500,
+      "row_and_column_margins_preserved": true,
+      "samples": 1000,
+      "seed": 24025,
+      "total_attempts": 3282500,
+      "warning": "Descriptive permutation diagnostic, not calibrated proof: connected support/mixing not proved; inherited pairs selected from prior literature."
+    },
+    "prespecified_pairs": [
+      {
+        "a": "HT87",
+        "b": "HT117b",
+        "common": [
+          "DI-KI-SE"
+        ],
+        "jaccard": 0.14285714285714285,
+        "n_a": 6,
+        "n_b": 2,
+        "null_histogram": {
+          "0": 968,
+          "1": 31,
+          "2": 1
+        },
+        "null_mean_overlap": 0.033,
+        "null_tail_fraction_plus_one": 0.03296703296703297,
+        "overlap": 1
+      },
+      {
+        "a": "HT88",
+        "b": "HT117a",
+        "common": [
+          "KU-PA₃-NU"
+        ],
+        "jaccard": 0.045454545454545456,
+        "n_a": 8,
+        "n_b": 15,
+        "null_histogram": {
+          "0": 758,
+          "1": 216,
+          "2": 25,
+          "3": 1
+        },
+        "null_mean_overlap": 0.269,
+        "null_tail_fraction_plus_one": 0.24275724275724275,
+        "overlap": 1
+      },
+      {
+        "a": "HT1",
+        "b": "HT117a",
+        "common": [
+          "KU-PA₃-NU"
+        ],
+        "jaccard": 0.05555555555555555,
+        "n_a": 4,
+        "n_b": 15,
+        "null_histogram": {
+          "0": 854,
+          "1": 139,
+          "2": 7
+        },
+        "null_mean_overlap": 0.153,
+        "null_tail_fraction_plus_one": 0.14685314685314685,
+        "overlap": 1
+      },
+      {
+        "a": "HT85b",
+        "b": "HT97a",
+        "common": [
+          "MA-DI"
+        ],
+        "jaccard": 0.08333333333333333,
+        "n_a": 8,
+        "n_b": 5,
+        "null_histogram": {
+          "0": 891,
+          "1": 104,
+          "2": 5
+        },
+        "null_mean_overlap": 0.114,
+        "null_tail_fraction_plus_one": 0.10989010989010989,
+        "overlap": 1
+      },
+      {
+        "a": "HT85a",
+        "b": "HT122a",
+        "common": [
+          "DA-RI-DA",
+          "DA-SI-*118"
+        ],
+        "jaccard": 0.1111111111111111,
+        "n_a": 7,
+        "n_b": 13,
+        "null_histogram": {
+          "0": 790,
+          "1": 189,
+          "2": 21
+        },
+        "null_mean_overlap": 0.231,
+        "null_tail_fraction_plus_one": 0.02197802197802198,
+        "overlap": 2
+      },
+      {
+        "a": "HT9a",
+        "b": "HT9b",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "DI-NA-U",
+          "PA-DE",
+          "QE-PU",
+          "TA-I-AROM"
+        ],
+        "jaccard": 0.75,
+        "n_a": 7,
+        "n_b": 7,
+        "null_histogram": {
+          "0": 895,
+          "1": 98,
+          "2": 6,
+          "3": 1
+        },
+        "null_mean_overlap": 0.113,
+        "null_tail_fraction_plus_one": 0.000999000999000999,
+        "overlap": 6
+      },
+      {
+        "a": "HT85a",
+        "b": "HT85b",
+        "common": [],
+        "jaccard": 0.0,
+        "n_a": 7,
+        "n_b": 8,
+        "null_histogram": {
+          "0": 878,
+          "1": 115,
+          "2": 6,
+          "3": 1
+        },
+        "null_mean_overlap": 0.13,
+        "null_tail_fraction_plus_one": 1.0,
+        "overlap": 0
+      },
+      {
+        "a": "HT117a",
+        "b": "HT117b",
+        "common": [],
+        "jaccard": 0.0,
+        "n_a": 15,
+        "n_b": 2,
+        "null_histogram": {
+          "0": 935,
+          "1": 65
+        },
+        "null_mean_overlap": 0.065,
+        "null_tail_fraction_plus_one": 1.0,
+        "overlap": 0
+      },
+      {
+        "a": "HT88",
+        "b": "HT94b",
+        "common": [],
+        "jaccard": 0.0,
+        "n_a": 8,
+        "n_b": 7,
+        "null_histogram": {
+          "0": 866,
+          "1": 128,
+          "2": 6
+        },
+        "null_mean_overlap": 0.14,
+        "null_tail_fraction_plus_one": 1.0,
+        "overlap": 0
+      }
+    ],
+    "sets": {
+      "HT1": [
+        "A-RA-NA-RE",
+        "DI-DI-ZA-KE",
+        "KU-PA₃-NU",
+        "ZU-SU"
+      ],
+      "HT102": [
+        "DI-RI-NA",
+        "I-KA",
+        "MA-ZU"
+      ],
+      "HT103": [
+        "DA-KU-NA",
+        "DA-KU-SE-NE",
+        "KI-RA"
+      ],
+      "HT104": [
+        "DA-KU-SE-NE-TI",
+        "I-DU-TI",
+        "PA-DA-SU-TI"
+      ],
+      "HT108": [
+        "DI-NA-RO",
+        "DU-SU-NI",
+        "RA₂-TI"
+      ],
+      "HT109": [
+        "A-RA-JU"
+      ],
+      "HT10a": [
+        "*305-RU",
+        "DA-RE",
+        "DA-RI-DA",
+        "ME-ZA",
+        "SA-MA",
+        "U-*325-ZA"
+      ],
+      "HT10b": [
+        "*312-TA",
+        "DA-RE",
+        "KA-SA-RU",
+        "TA-NA-TI",
+        "TA-RI-NA",
+        "U-TI"
+      ],
+      "HT110a": [
+        "KU-PA"
+      ],
+      "HT111a": [
+        "QA-RU",
+        "QE-KA"
+      ],
+      "HT111b": [
+        "SA-DI"
+      ],
+      "HT113": [
+        "WI-SA"
+      ],
+      "HT114b": [
+        "SA-VIN"
+      ],
+      "HT115a": [
+        "KA-PO-RU",
+        "NA-*21F-NE-MI-NA",
+        "PA-RA-NE",
+        "RI-TA-MA-NU-WI",
+        "SE-KU-TU"
+      ],
+      "HT115b": [
+        "*306-TU-JA",
+        "A-I",
+        "DU-PA₃-NA",
+        "PA-RA-NE"
+      ],
+      "HT117a": [
+        "DA-MI-NU",
+        "DA-NE-KU-TI",
+        "KI-DA-RO",
+        "KO-SA-I-TI",
+        "KU-KU-DA-RA",
+        "KU-PA₃-NU",
+        "KU-RA-MU",
+        "MA-RU",
+        "MI-RU-TA-RA-RE",
+        "MI-TU",
+        "NA-DA-RE",
+        "TE-JA-RE",
+        "TU-JU-MA",
+        "U-DI-MI",
+        "U-SU"
+      ],
+      "HT117b": [
+        "DI-KI-SE",
+        "KU-RE-JU"
+      ],
+      "HT118": [
+        "A-RI-SU",
+        "MA-DI",
+        "QA-QA-RU",
+        "RI-RU-MA"
+      ],
+      "HT119": [
+        "*306-TU",
+        "*327-JU",
+        "JA-*345",
+        "KO-JA",
+        "KU-PA₃-NA-TU",
+        "RI-MI-SI"
+      ],
+      "HT11a": [
+        "*322-RI",
+        "A-RU-RA",
+        "A-SU-JA",
+        "KA-RO-NA"
+      ],
+      "HT11b": [
+        "*86-KA"
+      ],
+      "HT12": [
+        "DA-I"
+      ],
+      "HT120": [
+        "PA-I-TO"
+      ],
+      "HT122a": [
+        "*306-TU",
+        "*324-DI-RA",
+        "DA-RI-DA",
+        "DA-SI-*118",
+        "JA-MI-DA-RE",
+        "KU-DA",
+        "KU-PA₃-NU",
+        "PA-DE",
+        "PA-TA-NE",
+        "QA-*310-I",
+        "SI-DA-RE",
+        "TE-KI",
+        "U-DE-ZA"
+      ],
+      "HT122b": [
+        "*306-KI-TA₂",
+        "A-RA-JU-U-DE-ZA",
+        "DA-RE",
+        "QA-QA-RU"
+      ],
+      "HT123+124b": [
+        "*188-*308",
+        "*188-DU",
+        "PI-SA"
+      ],
+      "HT126a": [
+        "A-NA",
+        "SI-DI-JA",
+        "U-*49"
+      ],
+      "HT127a": [
+        "DA-*47-KU",
+        "DU-NE-MI"
+      ],
+      "HT13": [
+        "DA-SI-*118",
+        "I-DU-NE-SI",
+        "KU-ZU-NI",
+        "RE-ZA",
+        "TE-KI",
+        "TE-TU"
+      ],
+      "HT130": [
+        "SI-CYP"
+      ],
+      "HT135a": [
+        "MI-KA",
+        "NE-MI-NA"
+      ],
+      "HT135b": [
+        "TA-NE"
+      ],
+      "HT140": [
+        "*86-SI-*118-KA",
+        "*86-SI-NI",
+        "KA-PA"
+      ],
+      "HT146": [
+        "RI-*305",
+        "RI-KA-TA"
+      ],
+      "HT15": [
+        "DU-AROM-A"
+      ],
+      "HT16": [
+        "DI-NA-U"
+      ],
+      "HT17": [
+        "SA-RO",
+        "SI-DA-RE"
+      ],
+      "HT19": [
+        "DU-ME-DI",
+        "SA-RO"
+      ],
+      "HT20": [
+        "KU-MA-JU",
+        "SA-RE-JU"
+      ],
+      "HT23a": [
+        "KO-RU"
+      ],
+      "HT24a": [
+        "KI-MA-RU",
+        "MA-RU-ME"
+      ],
+      "HT24b": [
+        "*539-*118"
+      ],
+      "HT25a": [
+        "A-RI-NI-TA",
+        "DI-NA-U",
+        "I-KI-RA",
+        "RU-NI",
+        "U-RE-WI",
+        "ZU-JU-PU₂"
+      ],
+      "HT26a": [
+        "MI-KI-SE-NA",
+        "TA-TI",
+        "U-NU-*21F"
+      ],
+      "HT26b": [
+        "*188-*86",
+        "I-*308",
+        "KA-U-ZU-NI",
+        "RO-NI"
+      ],
+      "HT27a": [
+        "I-MI-SA-RA",
+        "SA-RA-DI"
+      ],
+      "HT29": [
+        "A-RE-DA-I",
+        "DI-JA-I",
+        "KA-DU-MA-NE",
+        "KI-TA",
+        "PA-JA-RE",
+        "RU-MA-TA",
+        "SA-*323-MI"
+      ],
+      "HT3": [
+        "DI-NA",
+        "KU-PA₃-NU",
+        "MA-DI",
+        "MU-RU",
+        "QE-RA₂-JA",
+        "SI-TU-RA₂-RE"
+      ],
+      "HT30": [
+        "SA-RA-RA"
+      ],
+      "HT31": [
+        "*415-VS-SU-PU",
+        "*416-VS-KA-RO-PA₃",
+        "*815-PA-TA-QE",
+        "*815-QA-PA₃",
+        "*815-SU-PA₃-RA",
+        "SA-JA-MA"
+      ],
+      "HT32": [
+        "SU-RE"
+      ],
+      "HT36": [
+        "DU-ZU-WA"
+      ],
+      "HT37": [
+        "KA-KI",
+        "KI-*310-RE"
+      ],
+      "HT38": [
+        "*403-VS",
+        "*554-*118"
+      ],
+      "HT39": [
+        "KU-RE-JU",
+        "SA-MA-TI",
+        "TA-I-AROM"
+      ],
+      "HT4": [
+        "DU-RI-TE",
+        "TA-PI-SI-DI"
+      ],
+      "HT41a": [
+        "PA-JA",
+        "QE-TU"
+      ],
+      "HT46a": [
+        "MU-RU"
+      ],
+      "HT47a": [
+        "KI-DA-RO",
+        "KU-PA₃-NA-TU"
+      ],
+      "HT49a": [
+        "A-RU",
+        "KU-PA₃-NU",
+        "SI-RA",
+        "TA-NA-TI",
+        "TI-DU-NI",
+        "TU-SU-PU₂"
+      ],
+      "HT5": [
+        "MA-SI",
+        "WI-DU"
+      ],
+      "HT51b": [
+        "KU-ME-TA"
+      ],
+      "HT55a": [
+        "MA-RE",
+        "SI-RU"
+      ],
+      "HT55b": [
+        "RI-JA"
+      ],
+      "HT57a": [
+        "DA-QE-RA"
+      ],
+      "HT62+73": [
+        "*28B-TI",
+        "KA-KU",
+        "PA-I-KI",
+        "SA-RO-QE"
+      ],
+      "HT63": [
+        "KA-TI"
+      ],
+      "HT64": [
+        "RU-MA"
+      ],
+      "HT69": [
+        "MA-DI"
+      ],
+      "HT6a": [
+        "KA-PA-QE",
+        "MA-*321",
+        "O-RA₂-DI-NE",
+        "PI-TA-JA",
+        "QE-PI-TA"
+      ],
+      "HT6b": [
+        "DA-KI",
+        "DU-DA-MA",
+        "MA-RI-RE-I",
+        "PA₃-NI-NA",
+        "RA-TI-SE",
+        "SA-MA",
+        "WA-DU-NI-MI"
+      ],
+      "HT70": [
+        "QA-*118-SA"
+      ],
+      "HT79+83": [
+        "TU-PA-RI"
+      ],
+      "HT7a": [
+        "DA-RE",
+        "DU-JA",
+        "I-RU-JA",
+        "TA-NA-TI",
+        "TE-TU"
+      ],
+      "HT7b": [
+        "*21F-TU-NE",
+        "DA-RU-*329"
+      ],
+      "HT85a": [
+        "DA-RE",
+        "DA-RI-DA",
+        "DA-SI-*118",
+        "KU-ZU-NI",
+        "PA₃-NI",
+        "TE-KE",
+        "U-*325-ZA"
+      ],
+      "HT85b": [
+        "KI-RE-TA₂",
+        "MA-DI",
+        "ME-ZA",
+        "QA-*310-I",
+        "QE-KA",
+        "RE-DI-SE",
+        "TE-TU",
+        "WA-DU-NI-MI"
+      ],
+      "HT86a": [
+        "DI-DE-RU",
+        "MI-NU-TE",
+        "QA-RA₂-WA",
+        "SA-RU"
+      ],
+      "HT86b": [
+        "SA-RU"
+      ],
+      "HT87": [
+        "A-TU",
+        "DI-KI-SE",
+        "JA-RE-MI",
+        "KU-RU-KU",
+        "PI-TA-KE-SI",
+        "QE-SU-PU"
+      ],
+      "HT88": [
+        "DA-TA-RE",
+        "KA-JU",
+        "KI-KI-NA",
+        "KU-PA₃-NU",
+        "KU-PA₃-PA₃",
+        "PA-JA-RE",
+        "RE-ZA",
+        "SA-MA-RO"
+      ],
+      "HT89": [
+        "MA-I-MI",
+        "TA-RA"
+      ],
+      "HT8a": [
+        "KI-RE-TA-NA",
+        "PA₃-KA-RA-TI",
+        "QA-*310-I",
+        "SI-KI-RA",
+        "TE-*301"
+      ],
+      "HT8b": [
+        "KA-PA",
+        "PA-JA-RE",
+        "PA₃-*188",
+        "QA-*310-I",
+        "SU-PU₂-*188"
+      ],
+      "HT93a": [
+        "*406-VS",
+        "DE-JU-KU",
+        "KI-DI-NI",
+        "O-TI",
+        "PA-SE-JA"
+      ],
+      "HT94a": [
+        "*318-*306"
+      ],
+      "HT94b": [
+        "*21F-TU",
+        "DE-DI",
+        "DE-ME-TE",
+        "KE-KI-RU",
+        "PA-TA-NE",
+        "SA-RU",
+        "TU-MA"
+      ],
+      "HT95a": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "QE-RA₂-U",
+        "SA-RU"
+      ],
+      "HT95b": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "QE-RA₂-U",
+        "SA-RU"
+      ],
+      "HT96a": [
+        "*323-*317",
+        "*323-*344",
+        "PI-TA-RA",
+        "RU-SA",
+        "TE-NI"
+      ],
+      "HT97a": [
+        "KA-NU-TI",
+        "MA-DI",
+        "NA-TI",
+        "PA-I-TO",
+        "TA-TI"
+      ],
+      "HT98a": [
+        "DI-RE-DI-NA",
+        "KA-RI-*310-I",
+        "RO-KE",
+        "TA-NA-TI",
+        "TE-*301"
+      ],
+      "HT99b": [
+        "DA-SI-*118",
+        "RU-MA-TA",
+        "ZU-DU"
+      ],
+      "HT9a": [
+        "*306-TU",
+        "*324-DI-RA",
+        "A-RU",
+        "DI-NA-U",
+        "PA-DE",
+        "QE-PU",
+        "TA-I-AROM"
+      ],
+      "HT9b": [
+        "*306-TU",
+        "*324-DI-RA",
+        "A-SI",
+        "DI-NA-U",
+        "PA-DE",
+        "QE-PU",
+        "TA-I-AROM"
+      ]
+    },
+    "strict_raw_filter": false,
+    "unique_labels": 249
+  },
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "selection_rule": "Exact multi-sign label immediately followed by integer/fraction, skipping newline/divider; no glosses; excludes explicit accounting operators KI-RO/KU-RO/PO-TO-KU-RO/SA-RA2.",
+  "strict": {
+    "exploratory_top_pairs": [
+      {
+        "a": "HT95a",
+        "b": "HT95b",
+        "common": [
+          "DA-ME",
+          "DI-DE-RU",
+          "KU-NI-SU",
+          "MI-NU-TE",
+          "QE-RA₂-U",
+          "SA-RU"
+        ],
+        "jaccard": 1.0,
+        "overlap": 6
+      },
+      {
+        "a": "HT9a",
+        "b": "HT9b",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "DI-NA-U",
+          "PA-DE",
+          "QE-PU",
+          "TA-I-AROM"
+        ],
+        "jaccard": 0.75,
+        "overlap": 6
+      },
+      {
+        "a": "HT86a",
+        "b": "HT95a",
+        "common": [
+          "DI-DE-RU",
+          "MI-NU-TE",
+          "SA-RU"
+        ],
+        "jaccard": 0.42857142857142855,
+        "overlap": 3
+      },
+      {
+        "a": "HT86a",
+        "b": "HT95b",
+        "common": [
+          "DI-DE-RU",
+          "MI-NU-TE",
+          "SA-RU"
+        ],
+        "jaccard": 0.42857142857142855,
+        "overlap": 3
+      },
+      {
+        "a": "HT10a",
+        "b": "HT85a",
+        "common": [
+          "DA-RE",
+          "DA-RI-DA",
+          "U-*325-ZA"
+        ],
+        "jaccard": 0.3,
+        "overlap": 3
+      },
+      {
+        "a": "HT122a",
+        "b": "HT9a",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "PA-DE"
+        ],
+        "jaccard": 0.1875,
+        "overlap": 3
+      },
+      {
+        "a": "HT122a",
+        "b": "HT9b",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "PA-DE"
+        ],
+        "jaccard": 0.1875,
+        "overlap": 3
+      },
+      {
+        "a": "HT10b",
+        "b": "HT7a",
+        "common": [
+          "DA-RE",
+          "TA-NA-TI"
+        ],
+        "jaccard": 0.2222222222222222,
+        "overlap": 2
+      },
+      {
+        "a": "HT13",
+        "b": "HT85a",
+        "common": [
+          "DA-SI-*118",
+          "KU-ZU-NI"
+        ],
+        "jaccard": 0.2,
+        "overlap": 2
+      },
+      {
+        "a": "HT122a",
+        "b": "HT13",
+        "common": [
+          "DA-SI-*118",
+          "TE-KI"
+        ],
+        "jaccard": 0.13333333333333333,
+        "overlap": 2
+      },
+      {
+        "a": "HT122a",
+        "b": "HT85a",
+        "common": [
+          "DA-RI-DA",
+          "DA-SI-*118"
+        ],
+        "jaccard": 0.11764705882352941,
+        "overlap": 2
+      },
+      {
+        "a": "HT16",
+        "b": "HT25a",
+        "common": [
+          "DI-NA-U"
+        ],
+        "jaccard": 0.3333333333333333,
+        "overlap": 1
+      },
+      {
+        "a": "HT17",
+        "b": "HT19",
+        "common": [
+          "SA-RO"
+        ],
+        "jaccard": 0.3333333333333333,
+        "overlap": 1
+      },
+      {
+        "a": "HT86a",
+        "b": "HT86b",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.25,
+        "overlap": 1
+      },
+      {
+        "a": "HT118",
+        "b": "HT122b",
+        "common": [
+          "QA-QA-RU"
+        ],
+        "jaccard": 0.2,
+        "overlap": 1
+      },
+      {
+        "a": "HT120",
+        "b": "HT97a",
+        "common": [
+          "PA-I-TO"
+        ],
+        "jaccard": 0.2,
+        "overlap": 1
+      },
+      {
+        "a": "HT86b",
+        "b": "HT94b",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.2,
+        "overlap": 1
+      },
+      {
+        "a": "HT1",
+        "b": "HT49a",
+        "common": [
+          "KU-PA₃-NU"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT117b",
+        "b": "HT87",
+        "common": [
+          "DI-KI-SE"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT122b",
+        "b": "HT7a",
+        "common": [
+          "DA-RE"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT26a",
+        "b": "HT97a",
+        "common": [
+          "TA-TI"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT86b",
+        "b": "HT95a",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT86b",
+        "b": "HT95b",
+        "common": [
+          "SA-RU"
+        ],
+        "jaccard": 0.16666666666666666,
+        "overlap": 1
+      },
+      {
+        "a": "HT10a",
+        "b": "HT122b",
+        "common": [
+          "DA-RE"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT10b",
+        "b": "HT122b",
+        "common": [
+          "DA-RE"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT115a",
+        "b": "HT115b",
+        "common": [
+          "PA-RA-NE"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT13",
+        "b": "HT99b",
+        "common": [
+          "DA-SI-*118"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT16",
+        "b": "HT9a",
+        "common": [
+          "DI-NA-U"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT16",
+        "b": "HT9b",
+        "common": [
+          "DI-NA-U"
+        ],
+        "jaccard": 0.14285714285714285,
+        "overlap": 1
+      },
+      {
+        "a": "HT118",
+        "b": "HT97a",
+        "common": [
+          "MA-DI"
+        ],
+        "jaccard": 0.125,
+        "overlap": 1
+      }
+    ],
+    "faces": 75,
+    "incidences": 251,
+    "label_face_frequency": {
+      "*188-*308": 1,
+      "*188-DU": 1,
+      "*21F-TU-NE": 1,
+      "*305-RU": 1,
+      "*306-TU": 4,
+      "*306-TU-JA": 1,
+      "*312-TA": 1,
+      "*318-*306": 1,
+      "*322-RI": 1,
+      "*323-*317": 1,
+      "*323-*344": 1,
+      "*324-DI-RA": 3,
+      "*327-JU": 1,
+      "*403-VS": 1,
+      "*406-VS": 1,
+      "*415-VS-SU-PU": 1,
+      "*539-*118": 1,
+      "*554-*118": 1,
+      "*815-PA-TA-QE": 1,
+      "*815-QA-PA₃": 1,
+      "*815-SU-PA₃-RA": 1,
+      "*86-KA": 1,
+      "*86-SI-*118-KA": 1,
+      "A-RA-JU": 1,
+      "A-RA-NA-RE": 1,
+      "A-RE-DA-I": 1,
+      "A-RI-NI-TA": 1,
+      "A-RI-SU": 1,
+      "A-RU": 2,
+      "A-SI": 1,
+      "A-SU-JA": 1,
+      "DA-*47-KU": 1,
+      "DA-I": 1,
+      "DA-KI": 1,
+      "DA-KU-NA": 1,
+      "DA-KU-SE-NE": 1,
+      "DA-KU-SE-NE-TI": 1,
+      "DA-ME": 2,
+      "DA-MI-NU": 1,
+      "DA-NE-KU-TI": 1,
+      "DA-RE": 5,
+      "DA-RI-DA": 3,
+      "DA-RU-*329": 1,
+      "DA-SI-*118": 4,
+      "DA-TA-RE": 1,
+      "DE-DI": 1,
+      "DE-JU-KU": 1,
+      "DI-DE-RU": 3,
+      "DI-DI-ZA-KE": 1,
+      "DI-KI-SE": 2,
+      "DI-NA-RO": 1,
+      "DI-NA-U": 4,
+      "DI-RE-DI-NA": 1,
+      "DI-RI-NA": 1,
+      "DU-AROM-A": 1,
+      "DU-DA-MA": 1,
+      "DU-JA": 1,
+      "DU-ME-DI": 1,
+      "DU-PA₃-NA": 1,
+      "DU-ZU-WA": 1,
+      "I-DU-NE-SI": 1,
+      "I-DU-TI": 1,
+      "I-KA": 1,
+      "I-RU-JA": 1,
+      "JA-*345": 1,
+      "JA-MI-DA-RE": 1,
+      "JA-RE-MI": 1,
+      "KA-DU-MA-NE": 1,
+      "KA-JU": 1,
+      "KA-KI": 1,
+      "KA-NU-TI": 1,
+      "KA-PA": 1,
+      "KA-PA-QE": 1,
+      "KA-PO-RU": 1,
+      "KA-RI-*310-I": 1,
+      "KA-RO-NA": 1,
+      "KA-SA-RU": 1,
+      "KA-TI": 1,
+      "KA-U-ZU-NI": 1,
+      "KE-KI-RU": 1,
+      "KI-*310-RE": 1,
+      "KI-DA-RO": 1,
+      "KI-DI-NI": 1,
+      "KI-KI-NA": 1,
+      "KI-RA": 1,
+      "KI-RE-TA-NA": 1,
+      "KI-RE-TA₂": 1,
+      "KO-JA": 1,
+      "KO-RU": 1,
+      "KO-SA-I-TI": 1,
+      "KU-DA": 1,
+      "KU-KU-DA-RA": 1,
+      "KU-MA-JU": 1,
+      "KU-NI-SU": 2,
+      "KU-PA": 1,
+      "KU-PA₃-NA-TU": 1,
+      "KU-PA₃-NU": 5,
+      "KU-PA₃-PA₃": 1,
+      "KU-RA-MU": 1,
+      "KU-RE-JU": 1,
+      "KU-RU-KU": 1,
+      "KU-ZU-NI": 2,
+      "MA-*321": 1,
+      "MA-DI": 3,
+      "MA-I-MI": 1,
+      "MA-RI-RE-I": 1,
+      "MA-RU": 1,
+      "MA-RU-ME": 1,
+      "MA-ZU": 1,
+      "ME-ZA": 2,
+      "MI-KI-SE-NA": 1,
+      "MI-NU-TE": 3,
+      "MI-RU-TA-RA-RE": 1,
+      "MI-TU": 1,
+      "MU-RU": 1,
+      "NA-*21F-NE-MI-NA": 1,
+      "NA-DA-RE": 1,
+      "NA-TI": 1,
+      "O-RA₂-DI-NE": 1,
+      "PA-DA-SU-TI": 1,
+      "PA-DE": 3,
+      "PA-I-TO": 2,
+      "PA-JA": 1,
+      "PA-JA-RE": 2,
+      "PA-RA-NE": 2,
+      "PA-TA-NE": 2,
+      "PA₃-*188": 1,
+      "PA₃-KA-RA-TI": 1,
+      "PA₃-NI": 1,
+      "PA₃-NI-NA": 1,
+      "PI-SA": 1,
+      "PI-TA-JA": 1,
+      "PI-TA-KE-SI": 1,
+      "PI-TA-RA": 1,
+      "QA-*310-I": 4,
+      "QA-QA-RU": 2,
+      "QA-RA₂-WA": 1,
+      "QE-KA": 1,
+      "QE-PI-TA": 1,
+      "QE-PU": 2,
+      "QE-RA₂-U": 2,
+      "QE-SU-PU": 1,
+      "RA-TI-SE": 1,
+      "RE-DI-SE": 1,
+      "RE-ZA": 1,
+      "RI-*305": 1,
+      "RI-KA-TA": 1,
+      "RI-MI-SI": 1,
+      "RI-RU-MA": 1,
+      "RI-TA-MA-NU-WI": 1,
+      "RO-KE": 1,
+      "RU-MA-TA": 1,
+      "RU-SA": 1,
+      "SA-*323-MI": 1,
+      "SA-MA": 2,
+      "SA-MA-RO": 1,
+      "SA-RA-RA": 1,
+      "SA-RE-JU": 1,
+      "SA-RO": 2,
+      "SA-RU": 5,
+      "SA-VIN": 1,
+      "SE-KU-TU": 1,
+      "SI-CYP": 1,
+      "SI-DA-RE": 2,
+      "SI-KI-RA": 1,
+      "SI-RU": 1,
+      "SU-PU₂-*188": 1,
+      "SU-RE": 1,
+      "TA-I-AROM": 2,
+      "TA-NA-TI": 3,
+      "TA-RA": 1,
+      "TA-RI-NA": 1,
+      "TA-TI": 2,
+      "TE-*301": 2,
+      "TE-JA-RE": 1,
+      "TE-KE": 1,
+      "TE-KI": 2,
+      "TE-NI": 1,
+      "TE-TU": 2,
+      "TU-JU-MA": 1,
+      "TU-MA": 1,
+      "TU-SU-PU₂": 1,
+      "U-*325-ZA": 2,
+      "U-DI-MI": 1,
+      "U-RE-WI": 1,
+      "U-SU": 1,
+      "U-TI": 1,
+      "WA-DU-NI-MI": 2,
+      "ZU-DU": 1,
+      "ZU-SU": 1
+    },
+    "null": {
+      "accepted_swaps": 2403605,
+      "attempts_between_samples": 2510,
+      "burn_attempts": 25100,
+      "row_and_column_margins_preserved": true,
+      "samples": 1000,
+      "seed": 24026,
+      "total_attempts": 2535100,
+      "warning": "Descriptive permutation diagnostic, not calibrated proof: connected support/mixing not proved; inherited pairs selected from prior literature."
+    },
+    "prespecified_pairs": [
+      {
+        "a": "HT87",
+        "b": "HT117b",
+        "common": [
+          "DI-KI-SE"
+        ],
+        "jaccard": 0.16666666666666666,
+        "n_a": 5,
+        "n_b": 2,
+        "null_histogram": {
+          "0": 970,
+          "1": 30
+        },
+        "null_mean_overlap": 0.03,
+        "null_tail_fraction_plus_one": 0.030969030969030968,
+        "overlap": 1
+      },
+      {
+        "a": "HT88",
+        "b": "HT117a",
+        "common": [
+          "KU-PA₃-NU"
+        ],
+        "jaccard": 0.045454545454545456,
+        "n_a": 8,
+        "n_b": 15,
+        "null_histogram": {
+          "0": 694,
+          "1": 258,
+          "2": 41,
+          "3": 7
+        },
+        "null_mean_overlap": 0.361,
+        "null_tail_fraction_plus_one": 0.3066933066933067,
+        "overlap": 1
+      },
+      {
+        "a": "HT1",
+        "b": "HT117a",
+        "common": [
+          "KU-PA₃-NU"
+        ],
+        "jaccard": 0.05555555555555555,
+        "n_a": 4,
+        "n_b": 15,
+        "null_histogram": {
+          "0": 802,
+          "1": 185,
+          "2": 13
+        },
+        "null_mean_overlap": 0.211,
+        "null_tail_fraction_plus_one": 0.19880119880119881,
+        "overlap": 1
+      },
+      {
+        "a": "HT85b",
+        "b": "HT97a",
+        "common": [
+          "MA-DI"
+        ],
+        "jaccard": 0.09090909090909091,
+        "n_a": 7,
+        "n_b": 5,
+        "null_histogram": {
+          "0": 898,
+          "1": 97,
+          "2": 5
+        },
+        "null_mean_overlap": 0.107,
+        "null_tail_fraction_plus_one": 0.1028971028971029,
+        "overlap": 1
+      },
+      {
+        "a": "HT85a",
+        "b": "HT122a",
+        "common": [
+          "DA-RI-DA",
+          "DA-SI-*118"
+        ],
+        "jaccard": 0.11764705882352941,
+        "n_a": 7,
+        "n_b": 12,
+        "null_histogram": {
+          "0": 783,
+          "1": 190,
+          "2": 26,
+          "3": 1
+        },
+        "null_mean_overlap": 0.245,
+        "null_tail_fraction_plus_one": 0.027972027972027972,
+        "overlap": 2
+      },
+      {
+        "a": "HT9a",
+        "b": "HT9b",
+        "common": [
+          "*306-TU",
+          "*324-DI-RA",
+          "DI-NA-U",
+          "PA-DE",
+          "QE-PU",
+          "TA-I-AROM"
+        ],
+        "jaccard": 0.75,
+        "n_a": 7,
+        "n_b": 7,
+        "null_histogram": {
+          "0": 876,
+          "1": 121,
+          "2": 3
+        },
+        "null_mean_overlap": 0.127,
+        "null_tail_fraction_plus_one": 0.000999000999000999,
+        "overlap": 6
+      },
+      {
+        "a": "HT85a",
+        "b": "HT85b",
+        "common": [],
+        "jaccard": 0.0,
+        "n_a": 7,
+        "n_b": 7,
+        "null_histogram": {
+          "0": 851,
+          "1": 140,
+          "2": 9
+        },
+        "null_mean_overlap": 0.158,
+        "null_tail_fraction_plus_one": 1.0,
+        "overlap": 0
+      },
+      {
+        "a": "HT117a",
+        "b": "HT117b",
+        "common": [],
+        "jaccard": 0.0,
+        "n_a": 15,
+        "n_b": 2,
+        "null_histogram": {
+          "0": 898,
+          "1": 98,
+          "2": 4
+        },
+        "null_mean_overlap": 0.106,
+        "null_tail_fraction_plus_one": 1.0,
+        "overlap": 0
+      },
+      {
+        "a": "HT88",
+        "b": "HT94b",
+        "common": [],
+        "jaccard": 0.0,
+        "n_a": 8,
+        "n_b": 5,
+        "null_histogram": {
+          "0": 904,
+          "1": 92,
+          "2": 4
+        },
+        "null_mean_overlap": 0.1,
+        "null_tail_fraction_plus_one": 1.0,
+        "overlap": 0
+      }
+    ],
+    "sets": {
+      "HT1": [
+        "A-RA-NA-RE",
+        "DI-DI-ZA-KE",
+        "KU-PA₃-NU",
+        "ZU-SU"
+      ],
+      "HT102": [
+        "DI-RI-NA",
+        "I-KA",
+        "MA-ZU"
+      ],
+      "HT103": [
+        "DA-KU-NA",
+        "DA-KU-SE-NE",
+        "KI-RA"
+      ],
+      "HT104": [
+        "DA-KU-SE-NE-TI",
+        "I-DU-TI",
+        "PA-DA-SU-TI"
+      ],
+      "HT108": [
+        "DI-NA-RO"
+      ],
+      "HT109": [
+        "A-RA-JU"
+      ],
+      "HT10a": [
+        "*305-RU",
+        "DA-RE",
+        "DA-RI-DA",
+        "ME-ZA",
+        "SA-MA",
+        "U-*325-ZA"
+      ],
+      "HT10b": [
+        "*312-TA",
+        "DA-RE",
+        "KA-SA-RU",
+        "TA-NA-TI",
+        "TA-RI-NA",
+        "U-TI"
+      ],
+      "HT110a": [
+        "KU-PA"
+      ],
+      "HT114b": [
+        "SA-VIN"
+      ],
+      "HT115a": [
+        "KA-PO-RU",
+        "NA-*21F-NE-MI-NA",
+        "PA-RA-NE",
+        "RI-TA-MA-NU-WI",
+        "SE-KU-TU"
+      ],
+      "HT115b": [
+        "*306-TU-JA",
+        "DU-PA₃-NA",
+        "PA-RA-NE"
+      ],
+      "HT117a": [
+        "DA-MI-NU",
+        "DA-NE-KU-TI",
+        "KI-DA-RO",
+        "KO-SA-I-TI",
+        "KU-KU-DA-RA",
+        "KU-PA₃-NU",
+        "KU-RA-MU",
+        "MA-RU",
+        "MI-RU-TA-RA-RE",
+        "MI-TU",
+        "NA-DA-RE",
+        "TE-JA-RE",
+        "TU-JU-MA",
+        "U-DI-MI",
+        "U-SU"
+      ],
+      "HT117b": [
+        "DI-KI-SE",
+        "KU-RE-JU"
+      ],
+      "HT118": [
+        "A-RI-SU",
+        "MA-DI",
+        "QA-QA-RU",
+        "RI-RU-MA"
+      ],
+      "HT119": [
+        "*306-TU",
+        "*327-JU",
+        "JA-*345",
+        "KO-JA",
+        "KU-PA₃-NA-TU",
+        "RI-MI-SI"
+      ],
+      "HT11a": [
+        "*322-RI",
+        "A-SU-JA",
+        "KA-RO-NA"
+      ],
+      "HT11b": [
+        "*86-KA"
+      ],
+      "HT12": [
+        "DA-I"
+      ],
+      "HT120": [
+        "PA-I-TO"
+      ],
+      "HT122a": [
+        "*306-TU",
+        "*324-DI-RA",
+        "DA-RI-DA",
+        "DA-SI-*118",
+        "JA-MI-DA-RE",
+        "KU-DA",
+        "KU-PA₃-NU",
+        "PA-DE",
+        "PA-TA-NE",
+        "QA-*310-I",
+        "SI-DA-RE",
+        "TE-KI"
+      ],
+      "HT122b": [
+        "DA-RE",
+        "QA-QA-RU"
+      ],
+      "HT123+124b": [
+        "*188-*308",
+        "*188-DU",
+        "PI-SA"
+      ],
+      "HT127a": [
+        "DA-*47-KU"
+      ],
+      "HT13": [
+        "DA-SI-*118",
+        "I-DU-NE-SI",
+        "KU-ZU-NI",
+        "TE-KI",
+        "TE-TU"
+      ],
+      "HT130": [
+        "SI-CYP"
+      ],
+      "HT140": [
+        "*86-SI-*118-KA"
+      ],
+      "HT146": [
+        "RI-*305",
+        "RI-KA-TA"
+      ],
+      "HT15": [
+        "DU-AROM-A"
+      ],
+      "HT16": [
+        "DI-NA-U"
+      ],
+      "HT17": [
+        "SA-RO",
+        "SI-DA-RE"
+      ],
+      "HT19": [
+        "DU-ME-DI",
+        "SA-RO"
+      ],
+      "HT20": [
+        "KU-MA-JU",
+        "SA-RE-JU"
+      ],
+      "HT23a": [
+        "KO-RU"
+      ],
+      "HT24a": [
+        "MA-RU-ME"
+      ],
+      "HT24b": [
+        "*539-*118"
+      ],
+      "HT25a": [
+        "A-RI-NI-TA",
+        "DI-NA-U",
+        "U-RE-WI"
+      ],
+      "HT26a": [
+        "MI-KI-SE-NA",
+        "TA-TI"
+      ],
+      "HT26b": [
+        "KA-U-ZU-NI"
+      ],
+      "HT29": [
+        "A-RE-DA-I",
+        "KA-DU-MA-NE",
+        "SA-*323-MI"
+      ],
+      "HT3": [
+        "MU-RU"
+      ],
+      "HT30": [
+        "SA-RA-RA"
+      ],
+      "HT31": [
+        "*415-VS-SU-PU",
+        "*815-PA-TA-QE",
+        "*815-QA-PA₃",
+        "*815-SU-PA₃-RA"
+      ],
+      "HT32": [
+        "SU-RE"
+      ],
+      "HT36": [
+        "DU-ZU-WA"
+      ],
+      "HT37": [
+        "KA-KI",
+        "KI-*310-RE"
+      ],
+      "HT38": [
+        "*403-VS",
+        "*554-*118"
+      ],
+      "HT41a": [
+        "PA-JA"
+      ],
+      "HT49a": [
+        "A-RU",
+        "KU-PA₃-NU",
+        "TU-SU-PU₂"
+      ],
+      "HT55a": [
+        "SI-RU"
+      ],
+      "HT63": [
+        "KA-TI"
+      ],
+      "HT6a": [
+        "KA-PA-QE",
+        "MA-*321",
+        "O-RA₂-DI-NE",
+        "PI-TA-JA",
+        "QE-PI-TA"
+      ],
+      "HT6b": [
+        "DA-KI",
+        "DU-DA-MA",
+        "MA-RI-RE-I",
+        "PA₃-NI-NA",
+        "RA-TI-SE",
+        "SA-MA",
+        "WA-DU-NI-MI"
+      ],
+      "HT7a": [
+        "DA-RE",
+        "DU-JA",
+        "I-RU-JA",
+        "TA-NA-TI",
+        "TE-TU"
+      ],
+      "HT7b": [
+        "*21F-TU-NE",
+        "DA-RU-*329"
+      ],
+      "HT85a": [
+        "DA-RE",
+        "DA-RI-DA",
+        "DA-SI-*118",
+        "KU-ZU-NI",
+        "PA₃-NI",
+        "TE-KE",
+        "U-*325-ZA"
+      ],
+      "HT85b": [
+        "KI-RE-TA₂",
+        "MA-DI",
+        "ME-ZA",
+        "QA-*310-I",
+        "QE-KA",
+        "RE-DI-SE",
+        "WA-DU-NI-MI"
+      ],
+      "HT86a": [
+        "DI-DE-RU",
+        "MI-NU-TE",
+        "QA-RA₂-WA",
+        "SA-RU"
+      ],
+      "HT86b": [
+        "SA-RU"
+      ],
+      "HT87": [
+        "DI-KI-SE",
+        "JA-RE-MI",
+        "KU-RU-KU",
+        "PI-TA-KE-SI",
+        "QE-SU-PU"
+      ],
+      "HT88": [
+        "DA-TA-RE",
+        "KA-JU",
+        "KI-KI-NA",
+        "KU-PA₃-NU",
+        "KU-PA₃-PA₃",
+        "PA-JA-RE",
+        "RE-ZA",
+        "SA-MA-RO"
+      ],
+      "HT89": [
+        "MA-I-MI",
+        "TA-RA"
+      ],
+      "HT8a": [
+        "KI-RE-TA-NA",
+        "PA₃-KA-RA-TI",
+        "QA-*310-I",
+        "SI-KI-RA",
+        "TE-*301"
+      ],
+      "HT8b": [
+        "KA-PA",
+        "PA-JA-RE",
+        "PA₃-*188",
+        "QA-*310-I",
+        "SU-PU₂-*188"
+      ],
+      "HT93a": [
+        "*406-VS",
+        "DE-JU-KU",
+        "KI-DI-NI"
+      ],
+      "HT94a": [
+        "*318-*306"
+      ],
+      "HT94b": [
+        "DE-DI",
+        "KE-KI-RU",
+        "PA-TA-NE",
+        "SA-RU",
+        "TU-MA"
+      ],
+      "HT95a": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "QE-RA₂-U",
+        "SA-RU"
+      ],
+      "HT95b": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "QE-RA₂-U",
+        "SA-RU"
+      ],
+      "HT96a": [
+        "*323-*317",
+        "*323-*344",
+        "PI-TA-RA",
+        "RU-SA",
+        "TE-NI"
+      ],
+      "HT97a": [
+        "KA-NU-TI",
+        "MA-DI",
+        "NA-TI",
+        "PA-I-TO",
+        "TA-TI"
+      ],
+      "HT98a": [
+        "DI-RE-DI-NA",
+        "KA-RI-*310-I",
+        "RO-KE",
+        "TA-NA-TI",
+        "TE-*301"
+      ],
+      "HT99b": [
+        "DA-SI-*118",
+        "RU-MA-TA",
+        "ZU-DU"
+      ],
+      "HT9a": [
+        "*306-TU",
+        "*324-DI-RA",
+        "A-RU",
+        "DI-NA-U",
+        "PA-DE",
+        "QE-PU",
+        "TA-I-AROM"
+      ],
+      "HT9b": [
+        "*306-TU",
+        "*324-DI-RA",
+        "A-SI",
+        "DI-NA-U",
+        "PA-DE",
+        "QE-PU",
+        "TA-I-AROM"
+      ]
+    },
+    "strict_raw_filter": true,
+    "unique_labels": 190
+  }
+}

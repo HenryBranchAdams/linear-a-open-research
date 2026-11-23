@@ -1,0 +1,48 @@
+{
+  "scope": "Computational reproduction only; does not validate human source overlay or semantics.",
+  "command": [
+    "python",
+    "phase046_agents/accounts/account_category_analysis.py",
+    "--corpus",
+    "linear_a_canonical/Linear_A_Research_Current/corpus/discovery_snapshot.json",
+    "--overlay",
+    "phase046_agents/accounts/account_source_overlay.json",
+    "--output",
+    "/workspace/scratch/d054f73438ae/phase046_agents/accounts/reproduction_q8lf4ng6"
+  ],
+  "cwd": "/workspace/scratch/d054f73438ae",
+  "returncode": 0,
+  "stdout": {
+    "exact_occurrences": 20,
+    "objects": 19,
+    "overlay_blocks_verified_against_frozen_tokens": 14,
+    "integer_basket_tests": 3,
+    "proportional_tests": 0,
+    "HT28b_negative_residual_resources": [
+      "NI",
+      "VIN"
+    ],
+    "same_object_control_labels": [
+      "SA-RA₂",
+      "JA-*21F"
+    ],
+    "category_vs_named_account_discriminated": false
+  },
+  "script_sha256": "96946d760e7c48696540d0be1521841ba01fe068ce97233e1f42002eaccc6e8c",
+  "overlay_sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225",
+  "outputs": [
+    {
+      "file": "account_category_results.json",
+      "recorded_sha256": "d330b6872c7f29c064a74e850b333dabd58d2c53c7ddb886027916b37bb2f04d",
+      "rerun_sha256": "d330b6872c7f29c064a74e850b333dabd58d2c53c7ddb886027916b37bb2f04d",
+      "byte_identical": true
+    },
+    {
+      "file": "sara_exact_contexts.json",
+      "recorded_sha256": "16dcebb15d88eb49f73e53e48ee21629052071035986f4e338a8d87aefcaa291",
+      "rerun_sha256": "16dcebb15d88eb49f73e53e48ee21629052071035986f4e338a8d87aefcaa291",
+      "byte_identical": true
+    }
+  ],
+  "status": "PASS"
+}

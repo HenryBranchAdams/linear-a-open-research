@@ -1,0 +1,48 @@
+test_01_census_simple_count (test_analysis.Iteration19Tests.test_01_census_simple_count) ... ok
+test_02_census_document_count (test_analysis.Iteration19Tests.test_02_census_document_count) ... ok
+test_03_composites_separate (test_analysis.Iteration19Tests.test_03_composites_separate) ... ok
+test_04_site_counts (test_analysis.Iteration19Tests.test_04_site_counts) ... ok
+test_05_occurrence_keys_unique (test_analysis.Iteration19Tests.test_05_occurrence_keys_unique) ... ok
+test_06_incomplete_function_audit_not_complete (test_analysis.Iteration19Tests.test_06_incomplete_function_audit_not_complete) ... ok
+test_07_ht9_declines_ties (test_analysis.Iteration19Tests.test_07_ht9_declines_ties) ... ok
+test_08_ht9_totals (test_analysis.Iteration19Tests.test_08_ht9_totals) ... ok
+test_09_front_total_discrepancy_preserved (test_analysis.Iteration19Tests.test_09_front_total_discrepancy_preserved) ... ok
+test_10_entry_and_written_differences_not_conflated (test_analysis.Iteration19Tests.test_10_entry_and_written_differences_not_conflated) ... ok
+test_11_exact_permutation (test_analysis.Iteration19Tests.test_11_exact_permutation) ... ok
+test_12_duplicates_do_not_change_fraction (test_analysis.Iteration19Tests.test_12_duplicates_do_not_change_fraction) ... ok
+test_13_violation_histogram (test_analysis.Iteration19Tests.test_13_violation_histogram) ... ok
+test_14_all_leave_one_out_runs (test_analysis.Iteration19Tests.test_14_all_leave_one_out_runs) ... ok
+test_15_reading_variant_separate (test_analysis.Iteration19Tests.test_15_reading_variant_separate) ... ok
+test_16_uniform_scale_rejected (test_analysis.Iteration19Tests.test_16_uniform_scale_rejected) ... ok
+test_17_constant_deduction_rejected (test_analysis.Iteration19Tests.test_17_constant_deduction_rejected) ... ok
+test_18_correction_quantity_actually_matters (test_analysis.Iteration19Tests.test_18_correction_quantity_actually_matters) ... ok
+test_19_erased_strokes_excluded (test_analysis.Iteration19Tests.test_19_erased_strokes_excluded) ... ok
+test_20_active_associated_strokes_change_arithmetic (test_analysis.Iteration19Tests.test_20_active_associated_strokes_change_arithmetic) ... ok
+test_21_unassociated_strokes_not_forced_into_total (test_analysis.Iteration19Tests.test_21_unassociated_strokes_not_forced_into_total) ... ok
+test_22_unknown_association_is_indeterminate (test_analysis.Iteration19Tests.test_22_unknown_association_is_indeterminate) ... ok
+test_23_unknown_erasure_is_indeterminate (test_analysis.Iteration19Tests.test_23_unknown_erasure_is_indeterminate) ... ok
+test_24_indeterminate_not_zero_closure (test_analysis.Iteration19Tests.test_24_indeterminate_not_zero_closure) ... ok
+test_25_bad_source_state_rejected (test_analysis.Iteration19Tests.test_25_bad_source_state_rejected) ... ok
+test_26_circular_reference_excluded (test_analysis.Iteration19Tests.test_26_circular_reference_excluded) ... ok
+test_27_scope_switch_changes_eligibility (test_analysis.Iteration19Tests.test_27_scope_switch_changes_eligibility) ... ok
+test_28_commodity_switch_changes_eligibility (test_analysis.Iteration19Tests.test_28_commodity_switch_changes_eligibility) ... ok
+test_29_missing_quantity_not_zero (test_analysis.Iteration19Tests.test_29_missing_quantity_not_zero) ... ok
+test_30_broken_quantity_excluded (test_analysis.Iteration19Tests.test_30_broken_quantity_excluded) ... ok
+test_31_word_internal_not_operator (test_analysis.Iteration19Tests.test_31_word_internal_not_operator) ... ok
+test_32_exposed_case_not_new_confirmation (test_analysis.Iteration19Tests.test_32_exposed_case_not_new_confirmation) ... ok
+test_33_genuine_numeric_violation_detected (test_analysis.Iteration19Tests.test_33_genuine_numeric_violation_detected) ... ok
+test_34_segmentation_changes_ht8_result (test_analysis.Iteration19Tests.test_34_segmentation_changes_ht8_result) ... ok
+test_35_ht103_preserves_unselected_rows (test_analysis.Iteration19Tests.test_35_ht103_preserves_unselected_rows) ... ok
+test_36_kira_not_kiro (test_analysis.Iteration19Tests.test_36_kira_not_kiro) ... ok
+test_37_kira_position_is_not_semantics (test_analysis.Iteration19Tests.test_37_kira_position_is_not_semantics) ... ok
+test_38_countermodels_observationally_equivalent (test_analysis.Iteration19Tests.test_38_countermodels_observationally_equivalent) ... ok
+test_39_query_cache_mismatch_rejected (test_analysis.Iteration19Tests.test_39_query_cache_mismatch_rejected) ... ok
+test_40_identical_query_accepted (test_analysis.Iteration19Tests.test_40_identical_query_accepted) ... ok
+test_41_new_confirmation_count (test_analysis.Iteration19Tests.test_41_new_confirmation_count) ... ok
+test_42_permutation_input_guard (test_analysis.Iteration19Tests.test_42_permutation_input_guard) ... ok
+test_43_deterministic_analysis (test_analysis.Iteration19Tests.test_43_deterministic_analysis) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.176s
+
+OK

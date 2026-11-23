@@ -1,0 +1,227 @@
+{
+  "input_sha256": "5cd3cbcc8b1e020ca87c6fd9785e50013b0872cab389dce41d3215ce3541d957",
+  "HT89": {
+    "all_subset_count": 32,
+    "sum_all": "87",
+    "matching_subsets": [
+      {
+        "included_entry_ids": [
+          "HT89-q23",
+          "HT89-q22",
+          "HT89-q24",
+          "HT89-q13",
+          "HT89-q5"
+        ],
+        "excluded_entry_ids": [],
+        "sum": "87",
+        "equals_accepted_total": true
+      }
+    ],
+    "classifier_omission_exclusion_trials": [
+      {
+        "exclude_because_classifier_unwritten": [],
+        "sum": "87",
+        "residual_to_accepted_total": "0",
+        "matches_total": true
+      },
+      {
+        "exclude_because_classifier_unwritten": [
+          "HT89-q5"
+        ],
+        "sum": "82",
+        "residual_to_accepted_total": "5",
+        "matches_total": false
+      },
+      {
+        "exclude_because_classifier_unwritten": [
+          "HT89-q24"
+        ],
+        "sum": "63",
+        "residual_to_accepted_total": "24",
+        "matches_total": false
+      },
+      {
+        "exclude_because_classifier_unwritten": [
+          "HT89-q24",
+          "HT89-q5"
+        ],
+        "sum": "58",
+        "residual_to_accepted_total": "29",
+        "matches_total": false
+      }
+    ],
+    "rival_models": [
+      {
+        "model": "Shared classification carried by context; all five entries in same aggregate",
+        "predicted_sum": "87",
+        "compatible_with_87": true,
+        "limit": "Does not prove the same exact omitted classifier or what category/operation is meant."
+      },
+      {
+        "model": "Different local subclasses but all included in a broader aggregate",
+        "predicted_sum": "87",
+        "compatible_with_87": true,
+        "limit": "Same arithmetic as inheritance. Exact classifier content remains unselected."
+      },
+      {
+        "model": "Only classifier-written entries belong to this aggregate",
+        "predicted_sum": "58",
+        "compatible_with_87": false,
+        "limit": "Rejected only under accepted total, closed list and common counting scope."
+      }
+    ],
+    "source_conditions": [
+      "Accepted reading KU-RO87; GORILA underdots8 (tens component), while units7 is unqualified; source-team dossier retains numeral damage",
+      "The five quantities form the closed upper list before this total",
+      "The quantity slots have common counting scope for this aggregate",
+      "No unobserved entry or convenient restoration is added to make a rival balance"
+    ],
+    "units_only_source_check": "Enlarged published edition dots only the 8; final 7 is unqualified. Facsimile shows four upper and three lower unit strokes, with fracture just below the lower units; lower tens stroke is damaged. Crops: HT89_total_edition_crop.png and HT89_total_facsimile_crop.png in the source dossier.",
+    "reading_sensitivity": [
+      {
+        "condition": "Total exactly87",
+        "result": "Unique subset match is all five listed entries; the two unclassified entries contribute29."
+      },
+      {
+        "condition": "Only final units7 retained; do not select a restoration for the qualified tens digit",
+        "possible_subset_totals": [
+          "27",
+          "37",
+          "47",
+          "87"
+        ],
+        "admissible_subsets": [
+          {
+            "included_entry_ids": [
+              "HT89-q24",
+              "HT89-q13"
+            ],
+            "excluded_entry_ids": [
+              "HT89-q23",
+              "HT89-q22",
+              "HT89-q5"
+            ],
+            "sum": "37",
+            "equals_accepted_total": false
+          },
+          {
+            "included_entry_ids": [
+              "HT89-q22",
+              "HT89-q5"
+            ],
+            "excluded_entry_ids": [
+              "HT89-q23",
+              "HT89-q24",
+              "HT89-q13"
+            ],
+            "sum": "27",
+            "equals_accepted_total": false
+          },
+          {
+            "included_entry_ids": [
+              "HT89-q23",
+              "HT89-q24"
+            ],
+            "excluded_entry_ids": [
+              "HT89-q22",
+              "HT89-q13",
+              "HT89-q5"
+            ],
+            "sum": "47",
+            "equals_accepted_total": false
+          },
+          {
+            "included_entry_ids": [
+              "HT89-q23",
+              "HT89-q22",
+              "HT89-q24",
+              "HT89-q13",
+              "HT89-q5"
+            ],
+            "excluded_entry_ids": [],
+            "sum": "87",
+            "equals_accepted_total": true
+          }
+        ],
+        "every_admissible_subset_contains_an_unclassified_entry": true,
+        "both_unclassified_entries_always_included": false,
+        "result": "All three omission-only exclusions63,82,58 fail to end in7. At least one unclassified entry must contribute within this closed-list model; both require the accepted87 reading."
+      },
+      {
+        "condition": "No total reading constraint retained, or aggregate boundary not closed",
+        "result": "Numerical proof of inclusion is unavailable; do not turn the missing proof into exclusion."
+      }
+    ],
+    "independence": "One object and one total. Five entries and32 model subsets are not independent confirmations. Removing this object removes this aggregate-membership witness.",
+    "status_limit": "Aggregate membership is constrained; exact inherited classifier, administrative state and direction remain unidentified."
+  },
+  "HT118": {
+    "known_secondary_sum": "15",
+    "unwritten_quantity_symbol": "q",
+    "observed_closing_prefix": "KI15[",
+    "source_closing_complete": false,
+    "closed_shared_scope_equation": "q = T - 15",
+    "branches": [
+      {
+        "assumptions": [
+          "Closing total exactly15 with no lost numerical contribution",
+          "All four designations contribute nonnegative quantities to the same closed secondary total"
+        ],
+        "solution": "q = 0",
+        "solution_type": "inferred conditional value",
+        "observed_zero": false
+      },
+      {
+        "assumptions": [
+          "Closing total T = 15 + r, r >= 0",
+          "Same closed secondary scope"
+        ],
+        "solution": "q = r; any nonnegative r admitted by the reading and unit constraints remains possible",
+        "solution_type": "parameterized nonidentifiability",
+        "witnesses": [
+          {
+            "r": "0",
+            "q": "0"
+          },
+          {
+            "r": "1",
+            "q": "1"
+          },
+          {
+            "r": "2",
+            "q": "2"
+          }
+        ],
+        "witnesses_are_mathematical_assignments_not_restorations": true
+      },
+      {
+        "assumptions": [
+          "RI-RU-MA entry need not belong to closing KI scope"
+        ],
+        "solution": "Closing15 may aggregate the three written KI amounts only; no equation determines a secondary q for RI-RU-MA",
+        "solution_type": "scope alternative",
+        "q": null
+      }
+    ],
+    "rival_observational_equivalence": [
+      "Zero-valued secondary item with KI and numeral suppressed",
+      "No secondary KI field applies to this entry",
+      "Different secondary scope",
+      "Unentered field whose value is not recoverable if closing amount or scope changes"
+    ],
+    "administrative_meanings_not_selected": [
+      "zero due",
+      "zero delivered",
+      "no stock",
+      "exempt",
+      "fulfilled"
+    ],
+    "next_discriminator": "A complete total and independent proof of identical secondary scope would constrain q; a separate semantic bridge must then identify what KI measures and the operation/direction.",
+    "main_column_warning": "Visible primary amounts sum35 while written KU-RO30; this cautions against treating every column as an independently secure exhaustive total."
+  },
+  "zero_provenance": {
+    "empty_subset_sum": "modern additive identity",
+    "conditional_q0": "inferred under explicit scope/reading assumptions",
+    "recorded_zero_numerals_in_input": 0
+  }
+}

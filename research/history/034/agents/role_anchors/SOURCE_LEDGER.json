@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0",
+  "iteration": 34,
+  "agent": "recover_repository/role_anchors",
+  "compiled_at": "2026-10-16T22:39:37.403373+00:00",
+  "working_directory": "/workspace/scratch/e24ef13420df/iteration34/agents/role_anchors",
+  "source_grades": {
+    "primary_observation": "Published object inspection, critical edition or direct database record; source-specific uncertainty retained.",
+    "interpretation": "Author model distinct from physically observed relation.",
+    "abstract_only": "Only metadata/abstract read; underlying argument unverified.",
+    "not_accessed": "Citation traced but source not read."
+  },
+  "page_convention": "PDF indices are zero-based; PDF page numbers are one-based; printed pages separately recorded.",
+  "raw_publications_policy": "Retained for local research only; parent should package authored notes/JSON/log, not full external publications or page images.",
+  "sources": [
+    {
+      "id": "RA34-S01",
+      "citation": "Barbara Montecchi, Classification, Use, and Function of Hanging Nodules in the Neopalatial Administrative Practices (Minoan Crete), Archäologischer Anzeiger 2017/1, 1–18. Digital offprint carries 2019 copyright.",
+      "source_type": "original scholarly study of casts and administrative mechanics; earlier PH Wa32 material observation cited from Fiandra 1994",
+      "urls": [
+        "https://d-nb.info/1256091359/34",
+        "https://publications.dainst.org/journals/aa/article/download/2025/6624"
+      ],
+      "access": "full PDF retained; relevant text read; printed pp.5,9,11 visually inspected",
+      "pages": [
+        {
+          "printed": "5",
+          "pdf_page_1_based": 6,
+          "pdf_index_0_based": 5,
+          "image": "rendered/Montecchi2017_printed5.png"
+        },
+        {
+          "printed": "9",
+          "pdf_page_1_based": 10,
+          "pdf_index_0_based": 9,
+          "image": "rendered/Montecchi2017_printed9.png"
+        },
+        {
+          "printed": "11",
+          "pdf_page_1_based": 12,
+          "pdf_index_0_based": 11,
+          "image": "rendered/Montecchi2017_printed11.png"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Montecchi_Hanging_Nodules_AA2017.pdf",
+          "sha256": "c7bb0824b8402ebe74729cf9569a1e3022c8c7a18b1b24a7ca2a92f56744f536",
+          "retrieved_at": "2026-10-16T22:30:18.971813+00:00",
+          "http_status": 200
+        }
+      ],
+      "relevant_objects": [
+        "PH Wa32",
+        "PH Wa52",
+        "HT HMs451/5",
+        "ZA HMs1143",
+        "HT HMs546/1",
+        "HT HMs1657"
+      ],
+      "supports": [
+        "Several cord arrangements can yield similar exterior hole counts.",
+        "PH Wa32 received-from and sent-to alternatives are both explicitly entertained.",
+        "PH Wa32 papyrus claim is mediated through Fiandra1994 p.17."
+      ],
+      "limits": [
+        "Does not independently resolve place identity, source/destination, or named participant.",
+        "PH Wa52 wine and findspot assertions require qualification by original Hallager1995."
+      ],
+      "web_refs": [
+        "turn32view0",
+        "turn35view0",
+        "turn35view1"
+      ]
+    },
+    {
+      "id": "RA34-S02",
+      "citation": "Erika Notti and Alessandro Greco, epigraphic section in Scavi della missione archeologica italiana a Festòs, ASAtene 101 (2023), especially 506–507.",
+      "source_type": "primary field and museum re-examination report",
+      "urls": [
+        "https://cris.unibo.it/retrieve/f31e104d-26f2-44d5-951e-178816f7ebe9/Annuario%20Scuola%20Atene%202023_Scavi%20di%20Fest%C3%B2s.pdf"
+      ],
+      "access": "full PDF retained; pp.506–508 visually inspected; font-encoded text extraction is unreliable",
+      "pages": [
+        {
+          "printed": "506",
+          "pdf_page_1_based": 60,
+          "pdf_index_0_based": 59,
+          "image": "rendered/Scavi2023_printed506.png",
+          "figure": "68: PH12b organic-contact illustration"
+        },
+        {
+          "printed": "507",
+          "pdf_page_1_based": 61,
+          "pdf_index_0_based": 60,
+          "image": "rendered/Scavi2023_printed507.png",
+          "section_authors": "Erika Notti – Alessandro Greco"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Scavi_Phaistos_ASAtene2023.pdf",
+          "sha256": "8aacd76a7e3e383cf9a7d6bb2bac5c67b6239c09012e0f107228c49d3f06e4ff",
+          "retrieved_at": "2026-10-16T22:31:11.448042+00:00",
+          "http_status": 200
+        }
+      ],
+      "relevant_objects": [
+        "PH Wa32",
+        "PH12b"
+      ],
+      "supports": [
+        "PH Wa32 is written su-ki-ri-ta in the report.",
+        "Possible papyrus-like contact is reported tentatively; specialist investigations are awaited.",
+        "PH12b is interpreted as written/formatted on a skin/parchment-covered work surface."
+      ],
+      "limits": [
+        "No completed botanical identification, ancient perishable writing, fixed document attachment, or clay-provenance result for PH Wa32 is supplied on these pages.",
+        "The PH12b comparison supplies a rival mechanism; it does not prove PH Wa32 was made on the same support."
+      ],
+      "web_refs": [
+        "turn38search48"
+      ],
+      "web_open_note": "Web fetch failed at turn39view1; direct public PDF download succeeded and was visually inspected."
+    },
+    {
+      "id": "RA34-S03",
+      "citation": "SigLA, PH Wa32 document, word and third-sign records, accessed 2026-10-16.",
+      "source_type": "direct epigraphic database records",
+      "urls": [
+        "https://sigla.phis.me/document/PH%20Wa%2032/",
+        "https://sigla.phis.me/document/PH%20Wa%2032/index-word.html",
+        "https://sigla.phis.me/document/PH%20Wa%2032/index-3.html"
+      ],
+      "access": "raw HTML retained and inspected; ordinary web text renderer omits the decisive sign markup",
+      "raw_files": [
+        {
+          "path": "raw/PH_Wa32_sigla.html",
+          "sha256": "afafd20e8604d5bd582047ba739a0721236b6accb85198ee2c0a63ae1d505b91",
+          "retrieved_at": "2026-10-16T22:31:11.450916+00:00",
+          "http_status": 200
+        },
+        {
+          "path": "raw/PH_Wa32_sigla_word.html",
+          "sha256": "5615b8c67c0c9c15a5613c405b921c1ed2388ab008efaade76eb5f313c2dcd1e",
+          "retrieved_at": "2026-10-16T22:31:11.455027+00:00",
+          "http_status": 200
+        },
+        {
+          "path": "raw/PH_Wa32_sigla_sign3.html",
+          "sha256": "53748248ade11ec86ac29945d937eb4ae0bdb58268a78d07a5231a1d79474bd7",
+          "retrieved_at": "2026-10-16T22:32:50.604676+00:00",
+          "http_status": 200
+        }
+      ],
+      "relevant_objects": [
+        "PH Wa32"
+      ],
+      "supports": [
+        "Document markup enumerates AB58–AB67–AB60–AB59.",
+        "Third-sign page explicitly labels AB60 ra and uses sure-reading markup."
+      ],
+      "limits": [
+        "No explanatory apparatus for difference from published su-ki-ri-ta; do not infer that either branch has been adjudicated.",
+        "Conventional phonetic readings are not translations."
+      ],
+      "web_refs": [
+        "turn38search9",
+        "turn39view3",
+        "turn46search5",
+        "turn46search6"
+      ]
+    },
+    {
+      "id": "RA34-S04",
+      "citation": "Louis Godart and Jean-Pierre Olivier, GORILA II (1979), printed p.90, PH Wa32.",
+      "source_type": "critical corpus plate with object photographs and drawing",
+      "urls": [
+        "https://cefael.efa.gr/detail.php?actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&sp=150&site_id=1&max_image_size=1"
+      ],
+      "access": "catalogue HTML and page image retained; printed p.90 visually inspected",
+      "pages": [
+        {
+          "printed": "90",
+          "selector": "150",
+          "image": "raw/GORILA_II_selector150.jpg"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/GORILA_II_selector150.html",
+          "sha256": "14facc0395917b06786e6885ea2136c8e51e5b97b15c1565e44665baf8725cb6",
+          "retrieved_at": "2026-10-16T22:32:50.603387+00:00",
+          "http_status": 200
+        },
+        {
+          "path": "raw/GORILA_II_selector150.jpg",
+          "sha256": "9e2c7587545833b2a480eed2cd684aac20006a372ac6569b0a83d657f2b852e8",
+          "retrieved_at": "2026-10-16T22:32:52.883092+00:00",
+          "http_status": 200
+        }
+      ],
+      "relevant_objects": [
+        "PH Wa32",
+        "HM1491"
+      ],
+      "supports": [
+        "Object identification HM1491; dimensions 2.90 × 1.90 × 2.20 cm; photographs and four-sign drawing available."
+      ],
+      "limits": [
+        "Do not cite selector150 as a printed page. The page is 90, not 92.",
+        "No new adjudication of the third sign or sequence boundary has been made from this plate."
+      ]
+    },
+    {
+      "id": "RA34-S05",
+      "citation": "Erik Hallager, Four inscribed hanging nodules in the Heraklion Museum, Proceedings of the Danish Institute at Athens 1 (1995), 9–20, especially 11–13.",
+      "source_type": "original object edition and autopsy discussion",
+      "urls": [
+        "https://tidsskrift.dk/pdia/article/view/15453",
+        "https://tidsskrift.dk/pdia/article/download/15453/14975/39233"
+      ],
+      "access": "full PDF retained; pp.11–13 visually inspected and relevant discussion read",
+      "pages": [
+        {
+          "printed": "11",
+          "pdf_page_1_based": 5,
+          "pdf_index_0_based": 4,
+          "image": "rendered/Hallager1995_index4.png"
+        },
+        {
+          "printed": "12",
+          "pdf_page_1_based": 6,
+          "pdf_index_0_based": 5,
+          "image": "rendered/Hallager1995_index5.png"
+        },
+        {
+          "printed": "13",
+          "pdf_page_1_based": 7,
+          "pdf_index_0_based": 6,
+          "image": "rendered/Hallager1995_index6.png",
+          "figures": "5–7: PH Wa52, inscription and seal"
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "raw/Hallager1995_Four_Nodules.pdf",
+          "sha256": "dcd2a3b9d63a8b72b72ea3d19a3a0c8b9ff98f8d2938b04f0d4a4ea74e75d46b",
+          "retrieved_at": "2026-10-16T22:32:50.604142+00:00",
+          "http_status": 200
+        }
+      ],
+      "relevant_objects": [
+        "PH Wa52",
+        "HM689",
+        "CMS II.5 no.300"
+      ],
+      "supports": [
+        "Large internal knot impression; sideA seal; sideB probably AB131a; sideC missing.",
+        "The same dog-head seal impressed two small-box sealings, described as Fiandra typeG.",
+        "Vano25 attribution is inferred from museum-catalogue practice.",
+        "The discussion explicitly declines certainty that the early Phaistos sign has WINE meaning."
+      ],
+      "limits": [
+        "Object IDs of the two box sealings were not independently recovered.",
+        "Same seal is not a named person, a unique user, or a transfer direction.",
+        "Macroscopic clay descriptions are not scientific provenance measurements."
+      ],
+      "web_refs": [
+        "turn42search0",
+        "turn44view0",
+        "turn46view0",
+        "turn48view1"
+      ]
+    },
+    {
+      "id": "RA34-S06",
+      "citation": "Pietro Maria Militello, La cretula HM1491: l’iscrizione (PH Wa32), 1994; institutional repository abstract.",
+      "source_type": "primary-author abstract and bibliographic record; full paper not accessed",
+      "urls": [
+        "https://www.iris.unict.it/handle/20.500.11769/67207"
+      ],
+      "access": "repository HTML retained; record has no associated files",
+      "raw_files": [
+        {
+          "path": "raw/Militello1994_PHWa32_repository.html",
+          "sha256": "f8f91fb60774fc50dde87bb9bc1327dc21d292bfea2d76e0e66a7748235ee68e",
+          "retrieved_at": "2026-10-16T22:31:11.455916+00:00",
+          "http_status": 200
+        }
+      ],
+      "relevant_objects": [
+        "PH Wa32",
+        "HM1491"
+      ],
+      "supports": [
+        "Abstract attributes a Sukirita–Sybrita identification to re-examination of the inscription."
+      ],
+      "limits": [
+        "Sign argument, comparison, find-context reasoning and full material discussion not inspected; identity is a scholarly proposal, not a verified location anchor."
+      ],
+      "web_refs": [
+        "turn39view2",
+        "turn46search0",
+        "turn56search0"
+      ]
+    },
+    {
+      "id": "RA34-S07",
+      "citation": "Enrica Fiandra, La cretula del vano 10 a Festòs e le sue implicazioni nell’amministrazione tra MMIII e TM, in Sybrita: La valle di Amari fra Bronzo e Ferro (1994), 15–26.",
+      "source_type": "original publication referenced by later sources; not acquired",
+      "urls": [],
+      "access": "not accessed; bibliographic reference traced through Montecchi2017 and Notti–Greco2023",
+      "pages": [
+        {
+          "printed": "17",
+          "access": "cited by Montecchi2017 p.9 and p.11; not directly inspected"
+        }
+      ],
+      "raw_files": [],
+      "relevant_objects": [
+        "PH Wa32"
+      ],
+      "supports": [],
+      "limits": [
+        "Do not attribute direct inspection or completed identification to this source."
+      ]
+    },
+    {
+      "id": "RA34-S08",
+      "citation": "A3Tex, The Adriadne’s threads – A Minoan and Mycenaean brand, project page, accessed 2026-10-16.",
+      "source_type": "primary project progress webpage",
+      "urls": [
+        "https://www.a3tex.com/progetti/the-adriadnes-threads-a-minoan-and-mycenaean-brand/"
+      ],
+      "access": "web-tool page text inspected; subsequent raw public HTTP download returned403; no raw page retained",
+      "raw_files": [],
+      "relevant_objects": [
+        "PH Wa32"
+      ],
+      "supports": [
+        "Project page discusses possible organic wrapping/material and future analysis."
+      ],
+      "limits": [
+        "No completed PH Wa32 clay-provenance result or secure papyrus diagnosis was identified.",
+        "Prospective XRF mentioned elsewhere on the page must not be transferred to PH Wa32.",
+        "Undated page; publication date not inferred from image-path or search-engine dates."
+      ],
+      "web_refs": [
+        "turn48view0",
+        "turn51search5"
+      ],
+      "download_log_local": "raw/A3Tex_Ariadnes_Threads.html",
+      "download_log_note": "Entry records403; file does not exist."
+    },
+    {
+      "id": "RA34-S09",
+      "citation": "Judith Weingarten, When One Equals One: The Minoan Roundel, in Non-scribal Communication Media in the Bronze Age Aegean and Surrounding Areas (2017), especially 100–105.",
+      "source_type": "original scholarly argument, visible article text",
+      "urls": [
+        "https://www.academia.edu/35702481/WHEN_ONE_EQUALS_ONE_THE_MINOAN_ROUNDEL"
+      ],
+      "access": "article text visible through web tool; original PDF and images not retained or independently inspected",
+      "raw_files": [],
+      "relevant_objects": [
+        "KH Wc2010",
+        "CMS V Supp.1A no.158"
+      ],
+      "supports": [
+        "For the tripod roundel set, a receiving-owner interpretation is challenged by a supplier/smith alternative."
+      ],
+      "limits": [
+        "Participant direction depends on historical/economic assumptions; impression habits alone do not identify recipient or supplier.",
+        "Existing project roundel tests were not repeated or counted as new evidence."
+      ],
+      "web_refs": [
+        "turn32view1",
+        "turn33view1",
+        "turn35view2"
+      ]
+    },
+    {
+      "id": "RA34-S10",
+      "citation": "Georgia Flouda, Agency and materiality entangled: New insights into Minoan clay sealed documents from Protopalatial Phaistos, Pasiphae18 (2024), 117–131, DOI10.19272/202433301008.",
+      "source_type": "primary-author abstract; full paper unavailable in this session",
+      "urls": [
+        "https://www.academia.edu/122500245/Flouda_Georgia_2024_Agency_and_materiality_entangled_new_insights_into_Minoan_clay_sealed_documents_from_Protopalatial_Phaistos_in_L_Godart_and_A_Sacconi_eds_70o_Anniversario_della_decifrazione_della_Linear_B_1953_2023_Pasiphae_XVIII_pp_117_131_PDF_sent_uppon_request_",
+        "https://www.libraweb.net/articoli.php?chiave=202433301&rivista=333"
+      ],
+      "access": "one-page author abstract and publisher contents read; full text not acquired; no contact sent",
+      "raw_files": [],
+      "relevant_objects": [
+        "HM Σ-Τ789θ",
+        "CMS II.5 no.205"
+      ],
+      "supports": [
+        "Abstract identifies a nodulus and direct-sealing link via a metal-ring seal."
+      ],
+      "limits": [
+        "No exact inscribed sequence or independently fixed participant role verified.",
+        "Future acquisition lead only; do not treat abstract interpretation of palace administrator as an observed role anchor."
+      ],
+      "web_refs": [
+        "turn52view0",
+        "turn53view0",
+        "turn52view1",
+        "turn53view2"
+      ]
+    }
+  ]
+}

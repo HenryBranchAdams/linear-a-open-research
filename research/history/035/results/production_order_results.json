@@ -1,0 +1,142 @@
+{
+  "schema": "source_conditioned_order_results_v1",
+  "experiment_id": "R35-PRODUCTION-ORDER",
+  "object": "THEZb13",
+  "input_sha256": "d6782fe1b43b5655eb45b5f26d9e7642503039d36d288f343cd0d410936ac5e1",
+  "source": "REV35-S04",
+  "source_page": 219,
+  "mandatory_edges": [
+    {
+      "id": "E1",
+      "before": "incision_ensemble",
+      "after": "paint_application",
+      "basis": "Investigators report paint in incision edges and sides.",
+      "scope": "Published ensemble observation; not an independent autopsy of every mark."
+    },
+    {
+      "id": "E2",
+      "before": "seal_impressions",
+      "after": "paint_application",
+      "basis": "Investigators place the impressions before the paint.",
+      "scope": "Published observation; does not order stamping against individual incisions."
+    },
+    {
+      "id": "E3",
+      "before": "paint_application",
+      "after": "wet_clay_deformation",
+      "basis": "Exposed yellow clay in the deepest distortion underlies the investigators' relative-order inference.",
+      "scope": "Source interpretation of the material traces."
+    },
+    {
+      "id": "E4",
+      "before": "wet_clay_deformation",
+      "after": "firing",
+      "basis": "The distortion occurred in plastic clay; the investigators place firing last.",
+      "scope": "Original production sequence of this vessel."
+    }
+  ],
+  "rival_orders": [
+    {
+      "id": "POSTFIRING-ADDITION",
+      "before": "firing",
+      "after": "incision_ensemble",
+      "interpretation": "The whole surviving inscription was first created only after this vessel's original firing, for example on receipt of an already fired finished vessel.",
+      "status": "contradicted_by_source_order",
+      "opposing_path": [
+        "incision_ensemble",
+        "paint_application",
+        "wet_clay_deformation",
+        "firing"
+      ]
+    },
+    {
+      "id": "PREFIRING-ADDITION",
+      "before": "incision_ensemble",
+      "after": "firing",
+      "interpretation": "The inscription has a prefiring execution phase, as reported for the ensemble; this does not independently date every component or identify a participant role.",
+      "status": "entailed_by_source_order",
+      "supporting_path": [
+        "incision_ensemble",
+        "paint_application",
+        "wet_clay_deformation",
+        "firing"
+      ]
+    }
+  ],
+  "incision_and_stamping": {
+    "incision_before_stamping": {
+      "status": "compatible_not_entailed",
+      "supporting_path": null
+    },
+    "stamping_before_incision": {
+      "status": "compatible_not_entailed",
+      "supporting_path": null
+    },
+    "interleaving_excluded": false,
+    "number_of_ancient_sequences": null
+  },
+  "edge_omission_diagnostics": [
+    {
+      "omitted_edge": "E1",
+      "postfiring_order": {
+        "status": "compatible_not_entailed",
+        "supporting_path": null
+      },
+      "interpretation": "Dependency diagnostic only; removing an encoded observation does not refute that observation."
+    },
+    {
+      "omitted_edge": "E2",
+      "postfiring_order": {
+        "status": "contradicted_by_source_order",
+        "opposing_path": [
+          "incision_ensemble",
+          "paint_application",
+          "wet_clay_deformation",
+          "firing"
+        ]
+      },
+      "interpretation": "Dependency diagnostic only; removing an encoded observation does not refute that observation."
+    },
+    {
+      "omitted_edge": "E3",
+      "postfiring_order": {
+        "status": "compatible_not_entailed",
+        "supporting_path": null
+      },
+      "interpretation": "Dependency diagnostic only; removing an encoded observation does not refute that observation."
+    },
+    {
+      "omitted_edge": "E4",
+      "postfiring_order": {
+        "status": "compatible_not_entailed",
+        "supporting_path": null
+      },
+      "interpretation": "Dependency diagnostic only; removing an encoded observation does not refute that observation."
+    }
+  ],
+  "semantic_result": {
+    "action_meaning": null,
+    "participant_role": null,
+    "complete_designation_stable": false,
+    "quantity_value_assigned": null
+  },
+  "compatible_role_interpretations": [
+    "production or workshop record",
+    "commission or intended recipient designation before firing",
+    "recipient involvement before firing",
+    "contents, capacity, account or classification designation",
+    "successive tally",
+    "later unmarked delivery, acceptance or use"
+  ],
+  "limitations": [
+    "Consistency is conditional on the cited material observations.",
+    "Graph nodes summarize production phases; unordered phases can include interleaved component events.",
+    "The published ensemble chronology does not independently date every shallow numerical stroke or rule out every possible later addition.",
+    "Compatibility is not confirmation or a likelihood estimate.",
+    "This is an order constraint on execution, not a translation of an expressed event.",
+    "No second120, 120-to100 stock event, unit conversion, individual seal user or shared writer/sealer is assumed."
+  ],
+  "statistical_test": false,
+  "held_out_prediction": false,
+  "new_ancient_witness": false
+}

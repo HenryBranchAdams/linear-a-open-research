@@ -1,0 +1,113 @@
+{
+  "historical_function_access": "Function transcribed from retrieved text, not an authenticated raw script or complete historical test-suite rerun.",
+  "old_baseline": {
+    "ht34_reference": 100,
+    "ht34_pa3": 70,
+    "ht34_kiro_current": 30,
+    "ht34_erased": 7,
+    "ht34_residual": 30,
+    "ht34_current_closes": true,
+    "ht34_erased_state_closes": false,
+    "ht118_ki_sum": 15,
+    "ht118_written_ki_total": 15,
+    "ht118_ki_closes": true,
+    "participant_class": "masculine personal name"
+  },
+  "old_status_mutation": {
+    "ht34_reference": 100,
+    "ht34_pa3": 70,
+    "ht34_kiro_current": 30,
+    "ht34_erased": 7,
+    "ht34_residual": 30,
+    "ht34_current_closes": true,
+    "ht34_erased_state_closes": false,
+    "ht118_ki_sum": 15,
+    "ht118_written_ki_total": 15,
+    "ht118_ki_closes": true,
+    "participant_class": "masculine personal name"
+  },
+  "old_status_mutation_is_identical": true,
+  "old_main_quantity_mutation_is_identical": true,
+  "replacement_erased_associated": {
+    "reference": 100,
+    "PA3": 70,
+    "source_state_of_seven": "erased",
+    "association_assumption": "yes",
+    "shared_scope_assumption": true,
+    "current_KI_RO_candidates": [
+      30
+    ],
+    "closure_if_common_scope": {
+      "30": true
+    },
+    "closure_verdict": "closes",
+    "current_closes": true,
+    "semantic_status": "No lexical meaning, participant role, or erasure chronology is established."
+  },
+  "replacement_written_associated": {
+    "reference": 100,
+    "PA3": 70,
+    "source_state_of_seven": "written_current",
+    "association_assumption": "yes",
+    "shared_scope_assumption": true,
+    "current_KI_RO_candidates": [
+      37
+    ],
+    "closure_if_common_scope": {
+      "37": false
+    },
+    "closure_verdict": "does_not_close",
+    "current_closes": false,
+    "semantic_status": "No lexical meaning, participant role, or erasure chronology is established."
+  },
+  "replacement_written_unassociated": {
+    "reference": 100,
+    "PA3": 70,
+    "source_state_of_seven": "written_current",
+    "association_assumption": "no",
+    "shared_scope_assumption": true,
+    "current_KI_RO_candidates": [
+      30
+    ],
+    "closure_if_common_scope": {
+      "30": true
+    },
+    "closure_verdict": "closes",
+    "current_closes": true,
+    "semantic_status": "No lexical meaning, participant role, or erasure chronology is established."
+  },
+  "replacement_written_association_unknown": {
+    "reference": 100,
+    "PA3": 70,
+    "source_state_of_seven": "written_current",
+    "association_assumption": "unknown",
+    "shared_scope_assumption": true,
+    "current_KI_RO_candidates": [
+      30,
+      37
+    ],
+    "closure_if_common_scope": {
+      "30": true,
+      "37": false
+    },
+    "closure_verdict": "unresolved_source_state_or_association",
+    "current_closes": null,
+    "semantic_status": "No lexical meaning, participant role, or erasure chronology is established."
+  },
+  "replacement_default_unconfirmed_scope": {
+    "reference": 100,
+    "PA3": 70,
+    "source_state_of_seven": "erased",
+    "association_assumption": "unknown",
+    "shared_scope_assumption": null,
+    "current_KI_RO_candidates": [
+      30
+    ],
+    "closure_if_common_scope": {
+      "30": true
+    },
+    "closure_verdict": "conditional_on_unconfirmed_common_scope",
+    "current_closes": null,
+    "semantic_status": "No lexical meaning, participant role, or erasure chronology is established."
+  }
+}

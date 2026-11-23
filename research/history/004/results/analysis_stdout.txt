@@ -1,0 +1,231 @@
+{
+  "scope": {
+    "core_objects": 31,
+    "auxiliary_records": 4,
+    "ht_roundels_read": 18,
+    "failed_paths": [
+      "HTWc3018",
+      "HTWc3020",
+      "HTWc3021",
+      "HTWc3022"
+    ]
+  },
+  "fixed_seal": {
+    "seal": "CMS II.6 142",
+    "documents": 12,
+    "distinct_primary_labels": 8,
+    "labels": [
+      "*333-DI-NA-SU-KA",
+      "*333-DI-SU-KA",
+      "KA-RE-RO",
+      "PA-SE-JA",
+      "TA-NI-KA",
+      "WA-DI-NI",
+      "WA-O-MI",
+      "ZU-DI-RA"
+    ],
+    "strict_seal_equals_one_invariant_label": false
+  },
+  "hand_tests": {
+    "strict": {
+      "n_records": 7,
+      "mapping": {
+        "HT:107": [
+          "PA-SE-JA"
+        ],
+        "HT:108": [
+          "TA-NI-KA"
+        ],
+        "HT:109": [
+          "WA-DI-NI"
+        ],
+        "HT:110": [
+          "ZU-DI-RA"
+        ]
+      },
+      "violations": {},
+      "selected_ids": [
+        "HTWc3001",
+        "HTWc3002",
+        "HTWc3004",
+        "HTWc3007",
+        "HTWc3008",
+        "HTWc3011",
+        "HTWc3012"
+      ]
+    },
+    "accept_doubtful_label": {
+      "n_records": 8,
+      "mapping": {
+        "HT:107": [
+          "PA-SE-JA"
+        ],
+        "HT:108": [
+          "TA-NI-KA"
+        ],
+        "HT:109": [
+          "WA-DI-NI"
+        ],
+        "HT:110": [
+          "ZU-DI-RA"
+        ]
+      },
+      "violations": {},
+      "selected_ids": [
+        "HTWc3001",
+        "HTWc3002",
+        "HTWc3004",
+        "HTWc3005",
+        "HTWc3007",
+        "HTWc3008",
+        "HTWc3011",
+        "HTWc3012"
+      ]
+    },
+    "accept_doubtful_hands": {
+      "n_records": 9,
+      "mapping": {
+        "HT:107": [
+          "PA-SE-JA"
+        ],
+        "HT:108": [
+          "TA-NI-KA"
+        ],
+        "HT:109": [
+          "*333-DI-NA-SU-KA",
+          "*333-DI-SU-KA",
+          "WA-DI-NI"
+        ],
+        "HT:110": [
+          "ZU-DI-RA"
+        ]
+      },
+      "violations": {
+        "HT:109": [
+          "*333-DI-NA-SU-KA",
+          "*333-DI-SU-KA",
+          "WA-DI-NI"
+        ]
+      },
+      "selected_ids": [
+        "HTWc3001",
+        "HTWc3002",
+        "HTWc3004",
+        "HTWc3007",
+        "HTWc3008",
+        "HTWc3009",
+        "HTWc3010",
+        "HTWc3011",
+        "HTWc3012"
+      ]
+    }
+  },
+  "minimal_pair_search": {
+    "distinct_labels": 8,
+    "pairs_examined": 28,
+    "one_sign_insertion_pairs": [
+      {
+        "shorter": "*333-DI-SU-KA",
+        "longer": "*333-DI-NA-SU-KA",
+        "insertions": [
+          {
+            "index": 2,
+            "sign": "NA"
+          }
+        ],
+        "records": [
+          "HTWc3009",
+          "HTWc3010"
+        ],
+        "impression_counts": [
+          4,
+          4
+        ],
+        "secure_same_seal": true,
+        "secure_same_hand": false
+      }
+    ],
+    "selection_warning": "Post-hoc selected seal family; no p-value or discovery-priority claim."
+  },
+  "textile_connections": {
+    "*301": {
+      "path": [
+        "sign:*301",
+        "seal:CMS V Supp.1A 169",
+        "sign:*164"
+      ],
+      "single_seal_cuts": [
+        "seal:CMS V Supp.1A 169"
+      ]
+    },
+    "*74": {
+      "path": [
+        "sign:*74",
+        "seal:CMS V Supp.1A 169",
+        "sign:*164"
+      ],
+      "single_seal_cuts": [
+        "seal:CMS V Supp.1A 169"
+      ]
+    }
+  },
+  "category_control": {
+    "seal": "CMS V Supp.1A 170",
+    "categories": [
+      "*411",
+      "*568"
+    ],
+    "inference": "Shared seal establishes association, not lexical equivalence; no unconditional sign-to-name mapping."
+  },
+  "allocation": {
+    "by_seal_as_tabulated": {
+      "CMS II.6 234": 2,
+      "CMS II.6 235": 3
+    },
+    "total": 5,
+    "swapped_seal_assignment_also_tested": {
+      "CMS II.6 234": 3,
+      "CMS II.6 235": 2
+    },
+    "incoming_and_outgoing_models": [
+      {
+        "direction": "inbound_to_recordkeeper",
+        "allocated_units": {
+          "CMS II.6 234": 2,
+          "CMS II.6 235": 3
+        },
+        "total_units": 5,
+        "matches_numeric_observations": true
+      },
+      {
+        "direction": "outbound_from_recordkeeper",
+        "allocated_units": {
+          "CMS II.6 234": 2,
+          "CMS II.6 235": 3
+        },
+        "total_units": 5,
+        "matches_numeric_observations": true
+      }
+    ],
+    "not_recovered": [
+      "commodity",
+      "action",
+      "direction",
+      "names",
+      "English sentence"
+    ]
+  },
+  "search_for_replication": {
+    "target_seal": "CMS II.6 110",
+    "matching_roundels_in_selected_records": [],
+    "negative_result_is_not_global_absence": true,
+    "other_target": "CMS II.6 33",
+    "other_target_result": "TELA roundel located, but no *301/*74 nodule for this seal established in the targeted search."
+  },
+  "verdict": {
+    "independently_deciphered_sentence": false,
+    "new_word_meaning_established": false,
+    "priority_established": false,
+    "positive_output": "Matched sign contrast and a reproducible dependency audit."
+  }
+}

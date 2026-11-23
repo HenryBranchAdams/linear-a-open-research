@@ -1,0 +1,117 @@
+{
+  "schema": "C046-reproduction-v1",
+  "status": "passed",
+  "tracks": [
+    {
+      "track": "accounts",
+      "script": "accounts/account_category_analysis.py",
+      "script_sha256": "96946d760e7c48696540d0be1521841ba01fe068ce97233e1f42002eaccc6e8c",
+      "inputs": [
+        {
+          "path": "semantics/data/discovery_snapshot.json",
+          "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        },
+        {
+          "path": "accounts/account_source_overlay.json",
+          "sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225"
+        }
+      ],
+      "outputs": [
+        {
+          "retained_output": "accounts/results/account_category_results.json",
+          "sha256": "d330b6872c7f29c064a74e850b333dabd58d2c53c7ddb886027916b37bb2f04d",
+          "bytes": 26974,
+          "byte_identical": true,
+          "json_values_equal": true
+        },
+        {
+          "retained_output": "accounts/results/sara_exact_contexts.json",
+          "sha256": "16dcebb15d88eb49f73e53e48ee21629052071035986f4e338a8d87aefcaa291",
+          "bytes": 22030,
+          "byte_identical": true,
+          "json_values_equal": true
+        }
+      ]
+    },
+    {
+      "track": "semantics",
+      "script": "semantics/semantic_anchor_audit.py",
+      "script_sha256": "46d1a785fc07e4b513a09450f033fec026c36138310045d703805a687426e1f9",
+      "inputs": [
+        {
+          "path": "semantics/data/discovery_snapshot.json",
+          "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        },
+        {
+          "path": "semantics/data/navarre_corpus_e4cb48b.json",
+          "sha256": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8"
+        },
+        {
+          "path": "semantics/CRITICAL_OVERLAY.json",
+          "sha256": "7edfbf1046a2772daed1c153be50dd8f532ce30f296c5c99771d2e31999eda22"
+        }
+      ],
+      "outputs": [
+        {
+          "retained_output": "semantics/SEMANTIC_ANCHOR_RESULTS.json",
+          "sha256": "489892412226344a2a0d56e34706e17c9abcf1fe75dcc6dddfe58e9ee6c84128",
+          "bytes": 5982,
+          "byte_identical": true,
+          "json_values_equal": true
+        }
+      ]
+    },
+    {
+      "track": "anchors",
+      "script": "anchors/audit_packet.py",
+      "script_sha256": "529b586aaddd25d8ed6773ea12932b67f75eb0db931764e4948e5b012832d8e3",
+      "inputs": [
+        {
+          "path": "semantics/data/discovery_snapshot.json",
+          "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        },
+        {
+          "path": "anchors/READING_OVERLAYS.json",
+          "sha256": "b5e220c84a0b656dce27084f35a06c64143249753fdb030fd90a445d3b598e0f"
+        }
+      ],
+      "outputs": [
+        {
+          "retained_output": "anchors/AUDIT_OUTPUT.json",
+          "sha256": "b9ef819c7bcfd3f3b1b01b1bf5e40e5a5ed36f7fb32867dac6afc9f0aa6f25c5",
+          "bytes": 3225,
+          "byte_identical": true,
+          "json_values_equal": true
+        }
+      ]
+    },
+    {
+      "track": "rootsign",
+      "script": "rootsign/a646_audit.py",
+      "script_sha256": "549ad6e6d790fbfe09bb299b5e37804d359c0a7588abb46d773fec36708df8c3",
+      "inputs": [
+        {
+          "path": "semantics/data/discovery_snapshot.json",
+          "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        }
+      ],
+      "outputs": [
+        {
+          "retained_output": "rootsign/A646_AUDIT_RESULTS.json",
+          "sha256": "c8eac5d2030878d8ce365e879530ded5669a96dcf6068c3fe0a8df0f2f4b9bf2",
+          "bytes": 6339,
+          "byte_identical": true,
+          "json_values_equal": true
+        }
+      ]
+    }
+  ],
+  "audit_count": 4,
+  "outputs_compared": 5,
+  "scope": "Exact computational reproduction in temporary directories. Source readings, scope choices, object identity, pictorial comparisons and semantic interpretations remain human inputs, not validated outputs.",
+  "source_or_network_access_performed": false,
+  "frozen_corpus_changed": false,
+  "unused_ancient_validation_claimed": false,
+  "qualitative_model_generator_rerun": false,
+  "qualitative_model_generator_note": "anchors/build_packet.py retains original workspace-dependent manual ledger construction. The portable audit recomputes census and summaries only."
+}

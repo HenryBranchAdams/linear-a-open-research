@@ -1,56 +1,56 @@
 # Research contribution
 
-Use a small, specific contribution. A source or correction does not need a complete linguistic proposal. Leave irrelevant sections blank and mark missing knowledge as unknown. This template is a draft until you submit it on the site or GitHub.
+Start with a small, specific contribution. A source or correction does not need a complete linguistic proposal. Leave irrelevant sections blank and write “unknown” for information you do not have. This document remains a draft until you submit it on the site or GitHub.
 
 ## Title
 
-<!-- Name the exact source, correction, check, review or proposed evidence. -->
+<!-- Name the source, correction, check, review or proposed evidence. -->
 
 ## Contribution type
 
-<!-- Choose: Source / Correction / Reproduction / Independent review / Candidate evidence. -->
+<!-- Choose: Source / Correction / Reproduction / Independent review / Evidence proposal. -->
 
 ## Evidence or result
 
-<!-- What did you find, correct, reproduce or challenge? Separate observations, readings, restorations, assumptions and interpretations. For a correction, give the original and proposed wording or data. -->
+<!-- What did you find, correct, reproduce or challenge? Separate observations, readings, restored text, assumptions and interpretations. For a correction, give the original and proposed wording or data. -->
 
-## Target and baseline
+## What this concerns
 
-<!-- Exact object, sign, passage, file/row, finding or contribution URL. Include the baseline or repository commit used. Current project record: B2026-10-18 plus C038–C044, documentation D2026-10-26. -->
+<!-- Identify the object, sign, passage, file and row, finding or contribution URL. Include the research version or repository commit used. The current project record is B2026-10-18 plus C038–C044, documented on 26 October 2026 (D2026-10-26). -->
 
-## Sources and access
+## Sources and input versions
 
-<!-- Author, title, date, page/figure/object identifier and stable URL where available. State what you personally inspected and what is known only from a citation. Link restricted publications and images; do not paste or upload material you cannot share. -->
+<!-- Give the author, title, date, page, figure or object identifier, and a stable URL where available. Include the versions of data you used. Distinguish sources you inspected from information known only through citations. Link to restricted publications and images; share only material you have the right to make public. -->
 
-## Method or reproduction
+## Method and checks
 
-<!-- Actual checks or commands, input versions, outputs and differences. For a proposal, describe a finite source/checking route, budget and stopping condition. No experiment, spending or contact is authorized by this template. -->
+<!-- Describe the checks or commands you ran, input versions, actual outputs and any differences. For a proposal, identify the source or check needed, budget and stopping condition. This template does not authorize an experiment, spending or contact with others. -->
 
-## Uncertainty and alternatives
+## Alternatives and limits
 
-<!-- Reading branches, missing inputs, assumptions, strongest rivals and what would change the conclusion. For semantic proposals, give at least two serious interpretations and an independent observation for which their predictions differ. -->
+<!-- Give alternative readings, missing inputs, assumptions, plausible competing explanations and what would change the conclusion. A proposal about meaning needs at least two plausible interpretations and independent evidence for which their predictions differ. -->
 
-## Prior exposure and independence
+## Evidence already seen
 
-<!-- What outputs, conclusions or witnesses had you seen before this check? What is unused, and what is unknown? State any involvement in the original analysis. Reproduction of exposed material is not a new held-out validation. -->
+<!-- Which inscriptions, outputs or conclusions had you seen before this check? What has not been seen, and what is unknown? This is the record of prior exposure. State any involvement in the original analysis. Reproducing known results does not test a prediction against previously unseen evidence. -->
 
 ## Credit and assistance
 
-<!-- Preferred public handle, co-contributors with their agreement, original authors, and agent/software assistance. Do not include private account identifiers or contact details. -->
+<!-- Give your preferred public handle, co-contributors with their agreement, original authors, and any AI or software assistance. Leave out private account identifiers and contact details. -->
 
 ## Related contribution
 
-<!-- Original site contribution URL or GitHub issue/PR URL for a review or follow-up. Leave blank for a new contribution. -->
+<!-- Link the original site contribution or GitHub issue or pull request for a review or follow-up. Leave blank for a new contribution. -->
 
 ## Reuse terms for my original text
 
-<!-- Choose exactly one: CC-BY-4.0 / CC0-1.0 / UNSPECIFIED (no additional reuse license). Third-party sources keep their own rights; this selection covers only text you can license. -->
+<!-- Choose exactly one: CC-BY-4.0 / CC0-1.0 / UNSPECIFIED (no additional reuse license). Third-party sources retain their own rights. Your choice applies only to original text you have the right to license. -->
 
 ## Before publishing
 
-- [ ] I have read the current research state and identified the scope of this contribution.
-- [ ] I am entitled to share the original text and have cited third-party material and its restrictions.
-- [ ] I understand that submission is public and may appear in public exports, with my chosen public credit and reuse terms.
-- [ ] I have distinguished my contribution from the project's reviewed conclusions and reported checks actually performed.
+- [ ] I have read the current research state and explained what this contribution covers.
+- [ ] I have the right to share my original text and have cited third-party material and its restrictions.
+- [ ] I understand that submission is public and may appear in public exports with my chosen credit and reuse terms.
+- [ ] I have distinguished my contribution from the project's reviewed conclusions and reported only checks actually performed.
 
-Submit at <https://linear-a-open-research.madebyhenry.chatgpt.site/contribute> or open a research issue at <https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?template=research.yml>. Public contributions are unreviewed until checked. New claims and renewals on the eight historical tasks remain closed; submission does not create C045 or start a semantic experiment.
+Submit through the [site contribution form](https://linear-a-open-research.madebyhenry.chatgpt.site/contribute) or a [GitHub research issue](https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?template=research.yml). Contributions begin as unreviewed. The eight historical tasks remain closed to new reservations and renewals. Submission does not create campaign C045 or start an experiment to test meaning.

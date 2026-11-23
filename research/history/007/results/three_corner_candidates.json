@@ -1,0 +1,86 @@
+[
+  {
+    "stable_signs": [
+      "SA",
+      "SA",
+      "RA"
+    ],
+    "last_sign_consonant_label": "M",
+    "prefixes": [
+      "",
+      "JA"
+    ],
+    "vowels": [
+      "A",
+      "E"
+    ],
+    "observed": [
+      "SA-SA-RA-ME",
+      "JA-SA-SA-RA-MA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "missing": [
+      "SA-SA-RA-MA"
+    ],
+    "filled_cells": 3,
+    "inspected_boundary_problem_cells": [
+      "JA-SA-SA-RA-MA"
+    ],
+    "all_present_forms_have_strict_selected_observation": false
+  },
+  {
+    "stable_signs": [
+      "SA",
+      "SA",
+      "RA"
+    ],
+    "last_sign_consonant_label": "M",
+    "prefixes": [
+      "A",
+      "JA"
+    ],
+    "vowels": [
+      "A",
+      "E"
+    ],
+    "observed": [
+      "A-SA-SA-RA-ME",
+      "JA-SA-SA-RA-MA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "missing": [
+      "A-SA-SA-RA-MA"
+    ],
+    "filled_cells": 3,
+    "inspected_boundary_problem_cells": [
+      "JA-SA-SA-RA-MA"
+    ],
+    "all_present_forms_have_strict_selected_observation": false
+  },
+  {
+    "stable_signs": [
+      "TA",
+      "NA"
+    ],
+    "last_sign_consonant_label": "T",
+    "prefixes": [
+      "",
+      "A"
+    ],
+    "vowels": [
+      "E",
+      "I"
+    ],
+    "observed": [
+      "TA-NA-TE",
+      "TA-NA-TI",
+      "A-TA-NA-TE"
+    ],
+    "missing": [
+      "A-TA-NA-TI"
+    ],
+    "filled_cells": 3,
+    "inspected_boundary_problem_cells": [],
+    "all_present_forms_have_strict_selected_observation": true
+  }
+]

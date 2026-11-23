@@ -1,13 +1,13 @@
 name: Research contribution
-description: Bring a source, correction, reproduction, independent review or candidate evidence
+description: Share a source, correction, reproduction, independent review or evidence proposal
 title: "[Research] "
 body:
   - type: markdown
     attributes:
       value: |
-        A small, traceable contribution is welcome. You do not need a complete decipherment theory. Read [the current state](https://github.com/HenryBranchAdams/linear-a-open-research/blob/main/CURRENT_STATE.md) and complete the fields relevant to your contribution.
+        A small contribution with clear sources is welcome. You do not need a complete decipherment theory. Read [the current state](https://github.com/HenryBranchAdams/linear-a-open-research/blob/main/CURRENT_STATE.md) and complete the fields relevant to your contribution.
 
-        Research is through C044 (D2026-10-26). No semantic experiment is active. The eight original missions are archived and closed to new claims and renewals. This issue does not reserve a task, create C045 or authorize an experiment. Site and GitHub records are cross-linked by contributors or maintainers; they are not automatically synchronized.
+        The reviewed research extends through campaign 044, documented on 26 October 2026. No experiment to test meaning is active. The eight original tasks are archived and cannot be reserved or renewed. Opening this issue does not reserve a task, create campaign C045 or authorize an experiment. Link related site and GitHub contributions; they do not synchronize automatically.
   - type: dropdown
     id: type
     attributes:
@@ -30,38 +30,38 @@ body:
   - type: input
     id: target
     attributes:
-      label: Target and baseline
-      description: Exact object, passage, finding, file/row or contribution URL; include the baseline or repository commit used.
+      label: What this concerns
+      description: Identify the object, passage, finding, file and row, or contribution URL. Include the research version or repository commit used.
   - type: textarea
     id: sources
     attributes:
-      label: Sources and access
-      description: Include author, title, page/figure/object identifier and stable URL. Distinguish inspected sources from secondhand citations. Link restricted material rather than uploading it.
+      label: Sources and input versions
+      description: Give the author, title, page, figure or object identifier, and a stable URL. Include the versions of any data used. Distinguish sources you inspected from secondhand citations. Link to restricted material instead of uploading it.
   - type: textarea
     id: method
     attributes:
-      label: Method or reproduction
-      description: Actual checks, commands, inputs, outputs and differences. For proposed work, give a finite route and stopping condition. Reproduction of exposed material is not new linguistic validation.
+      label: Method and checks
+      description: Describe the checks or commands you ran, inputs, actual outputs and differences. For proposed work, give a specific plan and stopping condition. Reproducing known results does not test a prediction against previously unseen evidence.
   - type: textarea
     id: uncertainty
     attributes:
-      label: Uncertainty and alternatives
-      description: Limits, missing inputs, serious rivals and what would change your assessment. A semantic proposal needs at least two serious interpretations and an independently supported separating observation.
+      label: Alternatives and limits
+      description: Give missing inputs, plausible competing explanations and what would change your assessment. A proposal about meaning needs at least two plausible interpretations and independent evidence that could distinguish them.
   - type: textarea
     id: exposure
     attributes:
-      label: Prior exposure and independence
-      description: What conclusions or witnesses had you seen before this check? State involvement in the original work. Mark unknown history as unknown.
+      label: Evidence already seen
+      description: Which inscriptions, results or conclusions had you seen before this check? This is the record of prior exposure. State any involvement in the original work. Write “unknown” if you cannot establish that history.
   - type: textarea
     id: credit
     attributes:
       label: Credit and assistance
-      description: Preferred public credit, co-contributors with their agreement, original authors and any agent or software assistance. Keep private contact details out of this issue.
+      description: Name co-contributors with their agreement, original authors, and any AI or software assistance. State how you wish to be credited. Leave out private contact details.
   - type: input
     id: related
     attributes:
       label: Related contribution
-      description: Link the original site contribution or GitHub issue/PR when reviewing, extending or challenging it.
+      description: Link the original site contribution, GitHub issue or pull request when reviewing, extending or challenging it.
   - type: dropdown
     id: license
     attributes:
@@ -78,7 +78,7 @@ body:
     attributes:
       label: Public submission
       options:
-        - label: I am entitled to share this contribution, have credited third-party sources and have not included restricted full texts or private contact details.
+        - label: I have the right to share this contribution, have credited third-party sources, and have left out restricted full texts and private contact details.
           required: true
-        - label: I understand this is a public, initially unreviewed contribution; any linked site copy or export must preserve the chosen credit, reuse terms and third-party exclusions.
+        - label: I understand that this contribution is public and begins as unreviewed. Copies and exports must preserve the chosen credit, reuse terms and third-party restrictions.
           required: true

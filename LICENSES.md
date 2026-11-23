@@ -1,6 +1,8 @@
 # Licensing and provenance
 Project-owned software: MIT (see LICENSE). Project-owned research prose: CC BY 4.0, attributed to Henry Adams and credited contributors. Historical scholarly quotations and third-party datasets are excluded from that grant.
 
+New community contributions state their own reuse permission on each public record. A contributor’s choice applies only to their original text. It does not change the rights in cited sources or earlier contributions. Public access alone does not grant a reuse license.
+
 The frozen SigLA sequence inventory in research/base/corpus/ is credited to Ester Salgarella and Silvia Castellan, SigLA (https://sigla.phis.me/), captured 7 September 2026. Its recorded license is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). SigLA-derived datasets and outputs retain that license, attribution, noncommercial restriction, and share-alike requirements. Do not relabel them MIT or CC BY. Derived research/history/014 corpus files have the same restriction. Text records are not independent editions or complete words.
 
 Kami template copyright (c) tw93, MIT. Retained license: LICENSE-KAMI.
@@ -21,3 +23,11 @@ Boska 400 and 500 are by Indian Type Foundry, obtained through the official Font
 ## 27 October 2026 synchronization through C044
 
 The public campaign projection contains project-authored reports, attributed observations, structured evidence, review and analysis records. The discovery snapshot and SigLA-derived outputs retain CC BY-NC-SA4.0 and the existing Salgarella/Castellan attribution. Third-party catalogue metadata and short excerpts retain their source rights. Complete publications, plates and full-text web caches are not included. Private Library identifiers, organization inventories, nested archive duplicates and interrupted-transfer files are omitted; their hashes and reasons are recorded in research/campaigns/PUBLISHED_FILES.json. Original published record bytes are preserved. This projection does not claim the complete private snapshot’s broader archive verification.
+
+## 22 November 2026 synchronization through C048
+
+Campaigns C045–C048 add project-authored reports, evidence overlays, analyses and reviews. Their SigLA-derived discovery snapshots and outputs retain the existing CC BY-NC-SA 4.0 terms and attribution. The mixed-source Navarre corpus copy and its derivative references retain the license and field-specific exceptions in `research/campaigns/iterations/045/vessel/navarre-corpus/LICENSE`; credit Matt Navarre, *Minoan Linear A – Computational Research Project*, https://github.com/Navarre-AI/linear-a and https://lineara.eu. The exact retained license governs those files; the project's prose/software grants do not override it.
+
+Full third-party publications, source figures, complete text/HTML caches, privately indexed captures and third-party code without a retained redistribution license remain excluded. Source ledgers preserve links, citations and hashes. A single C048 private recovery link is replaced with its public relative report link; the original and public hashes and this non-scientific change are recorded in the publication manifest. Earlier reports retain their original wording and must be read with current dispositions.
+
+JetBrains Mono is by the JetBrains Mono Project Authors, copyright 2020, and remains under the SIL Open Font License 1.1. The existing bundled font is reused unchanged for record identifiers. See [the included font license](LICENSE-JetBrainsMono.txt) and the [official font project](https://github.com/JetBrains/JetBrainsMono).

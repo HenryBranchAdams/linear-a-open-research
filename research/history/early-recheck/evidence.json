@@ -1,0 +1,1655 @@
+{
+  "metadata": {
+    "title": "Linear A: targeted recheck, not a decipherment",
+    "date": "2026-09-04",
+    "curation": "Manual entry of selected published readings and excerpts viewed in this conversation.",
+    "primary_epigraphic_basis": "John G. Younger, Linear A Texts, mirrored by LinearA Explorer; most entries cite Godart and Olivier, GORILA.",
+    "not_done": [
+      "No complete corpus download or corpus-wide parsing",
+      "No fresh physical or photographic autopsy of all signs",
+      "No blind held-out evaluation",
+      "No language-family likelihood computation",
+      "No English translation validated"
+    ],
+    "selection_bias": "Cases selected for diagnostic value. Counts apply only to this sample; no population frequencies or p-values follow.",
+    "transliteration": "Linear B-derived sign labels are working labels, not confirmed Minoan pronunciation.",
+    "status_legend": {
+      "P": "preserved in consulted reading",
+      "D": "doubtful reading",
+      "R": "restored, not surviving",
+      "G": "unfilled gap"
+    },
+    "additional_primary_sources": [
+      {
+        "author": "Rose Thomas",
+        "title": "Some reflections on morphology in the language of the Linear A libation formula",
+        "doi": "10.1515/kadmos-2020-0001",
+        "access": "Publisher abstract only"
+      },
+      {
+        "author": "Orazio Monti",
+        "title": "Some observations on the language of Linear A",
+        "doi": "10.1515/kadmos-2022-0005",
+        "access": "Publisher abstract only"
+      },
+      {
+        "author": "Ester Salgarella and Simon Castellan",
+        "title": "SigLA",
+        "url": "https://sigla.phis.me/about.html",
+        "access": "About, browse, and selected metadata pages; not a complete SigLA export"
+      },
+      {
+        "author": "Ester Salgarella",
+        "title": "Writing in Bronze Age Crete",
+        "doi": "10.1017/9781009520041",
+        "access": "Publisher summary, not complete text"
+      }
+    ]
+  },
+  "ritual_excerpts": [
+    {
+      "id": "KO Za 1",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KOZa1.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ],
+        "variable": [
+          {
+            "sign": "TU",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          }
+        ],
+        "middle_1": [
+          {
+            "sign": "DU",
+            "status": "D"
+          },
+          {
+            "sign": "PU3",
+            "status": "P"
+          },
+          {
+            "sign": "RE",
+            "status": "D"
+          }
+        ],
+        "middle_2": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "DA",
+            "status": "P"
+          },
+          {
+            "sign": "A",
+            "status": "P"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          }
+        ],
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "MA",
+            "status": "P"
+          }
+        ],
+        "siru": [
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "sasara_absent_in_preserved_formula": true,
+      "notes": "PU3 is the transcription used in this mirror. DU and RE are doubtful. No SASARA word in this preserved formula."
+    },
+    {
+      "id": "SY Za 1",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/SYZa1.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "D"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ],
+        "variable": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "DA",
+            "status": "P"
+          },
+          {
+            "sign": "MI",
+            "status": "P"
+          }
+        ],
+        "following": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Fragmentary beyond the variable word; absence of later words is not evidence of omission."
+    },
+    {
+      "id": "SY Za 2",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/SYZa2.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ],
+        "variable": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SU",
+            "status": "P"
+          },
+          {
+            "sign": "MA",
+            "status": "P"
+          },
+          {
+            "sign": "TU",
+            "status": "P"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          }
+        ],
+        "extra": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "following_logograms": {
+        "variable": "OLIV_or_RE",
+        "una": "OLE"
+      },
+      "sasara_absent_in_preserved_formula": true,
+      "notes": "OLIV versus syllabic RE is uncertain. OLE follows UNA sequence on face b. Surfaces have different orientations; this is not a continuous prose sentence."
+    },
+    {
+      "id": "SY Za 3",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/SYZa3.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "R"
+          }
+        ],
+        "other": [
+          {
+            "sign": null,
+            "status": "G"
+          },
+          {
+            "sign": "SE",
+            "status": "D"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          }
+        ],
+        "next": [
+          {
+            "sign": "TE",
+            "status": "D"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ],
+        "siru": [
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "SE and isolated TE are especially doubtful; not used as UNA family forms."
+    },
+    {
+      "id": "IO Za 2",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa2.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ],
+        "variable": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "DI",
+            "status": "P"
+          },
+          {
+            "sign": "KI",
+            "status": "P"
+          },
+          {
+            "sign": "TU",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "R"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "R"
+          },
+          {
+            "sign": "NA",
+            "status": "R"
+          },
+          {
+            "sign": "KA",
+            "status": "R"
+          },
+          {
+            "sign": "NA",
+            "status": "R"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          }
+        ],
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "MA",
+            "status": "P"
+          }
+        ],
+        "siru": [
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          }
+        ],
+        "closing": [
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          },
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "TI",
+            "status": "P"
+          },
+          {
+            "sign": "NU",
+            "status": "P"
+          }
+        ],
+        "last": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Most of UNA sequence and final ME of SASARA are supplied in the gap; not independent complete attestations. Word divider before IPINAMA is uncertain."
+    },
+    {
+      "id": "PK Za 11",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa11.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "D"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "E",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": "A",
+            "status": "D"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "P"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "TI",
+            "status": "P"
+          }
+        ],
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "D"
+          },
+          {
+            "sign": "MI",
+            "status": "D"
+          },
+          {
+            "sign": "NA",
+            "status": "D"
+          }
+        ],
+        "siru": [
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ],
+        "closing": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "PA",
+            "status": "P"
+          },
+          {
+            "sign": "QA",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Middle fragments omitted here, not absent on object. Final SIRU sign disputed (TE/DU); not silently restored. First SASARA sign doubtful."
+    },
+    {
+      "id": "PK Za 12",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa12.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "D"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": null,
+            "status": "G"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "P"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "R"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "RU and terminal JA-SI survive; NA in the one-sign lacuna is only a proposed restoration. Other middle and final fragments not transcribed here."
+    },
+    {
+      "id": "TL Za 1",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/TLZa1.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "WA",
+            "status": "P"
+          },
+          {
+            "sign": "JA",
+            "status": "P"
+          }
+        ],
+        "variable": [
+          {
+            "sign": "O",
+            "status": "P"
+          },
+          {
+            "sign": "SU",
+            "status": "P"
+          },
+          {
+            "sign": "QA",
+            "status": "P"
+          },
+          {
+            "sign": "RE",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "D"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "D"
+          },
+          {
+            "sign": "SI",
+            "status": "R"
+          }
+        ],
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "R"
+          },
+          {
+            "sign": "PI",
+            "status": "R"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "MA",
+            "status": "P"
+          }
+        ],
+        "siru": [
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "D"
+          },
+          {
+            "sign": "TE",
+            "status": "R"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Final SI, initial I-PI, and final TE supplied across breaks; not a fully preserved standard tail."
+    },
+    {
+      "id": "IO Za 16",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa16.html",
+      "sequences": {
+        "before": [
+          {
+            "sign": null,
+            "status": "G"
+          },
+          {
+            "sign": "*123",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "P"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "No terminal NA-SI counted; those signs are a suggested completion, not preserved. SASARA JA and UNA RU survive."
+    },
+    {
+      "id": "PK Za 8",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa8.html",
+      "sequences": {
+        "sasara": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ],
+        "una": [
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "D"
+          }
+        ],
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "D"
+          },
+          {
+            "sign": null,
+            "status": "G"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Earlier heavily disputed fragments not transcribed. UNA terminal SI treated as doubtful; no confident opening reconstructed."
+    },
+    {
+      "id": "PK Za 15",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa15.html",
+      "sequences": {
+        "variable": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "DI",
+            "status": "P"
+          },
+          {
+            "sign": "KI",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          },
+          {
+            "sign": "DU",
+            "status": "D"
+          },
+          {
+            "sign": "PU2",
+            "status": "P"
+          },
+          {
+            "sign": "RE",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Single surviving formula-associated word; not a complete sentence."
+    },
+    {
+      "id": "PS Za 2",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PSZa2.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "TI",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Intervening fragment not transcribed. Root and opening are not obtained by completion."
+    },
+    {
+      "id": "IO Za 6",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa6.html",
+      "sequences": {
+        "opening": [
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "U",
+            "status": "P"
+          },
+          {
+            "sign": "TI",
+            "status": "P"
+          },
+          {
+            "sign": "NU",
+            "status": "P"
+          }
+        ],
+        "variable": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "P"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "ZU",
+            "status": "D"
+          },
+          {
+            "sign": "DI",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          }
+        ],
+        "sasara": [
+          {
+            "sign": "JA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "SA",
+            "status": "P"
+          },
+          {
+            "sign": "RA",
+            "status": "P"
+          },
+          {
+            "sign": "ME",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Possible internal word boundary in middle sequence; retained as in primary reading rather than imposed."
+    },
+    {
+      "id": "IO Za 15",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa15.html",
+      "sequences": {
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "MA",
+            "status": "P"
+          }
+        ],
+        "siru": [
+          {
+            "sign": "SI",
+            "status": "P"
+          },
+          {
+            "sign": "RU",
+            "status": "D"
+          },
+          {
+            "sign": "TE",
+            "status": "R"
+          }
+        ]
+      },
+      "genre": "stone ritual object",
+      "notes": "Fragmentary; does not independently preserve complete SIRUTE."
+    },
+    {
+      "id": "AP Za 2",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/APZa2.html",
+      "sequences": {
+        "una_fragment": [
+          {
+            "sign": null,
+            "status": "G"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "SI",
+            "status": "P"
+          }
+        ],
+        "ipina": [
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "MA",
+            "status": "P"
+          }
+        ],
+        "other": [
+          {
+            "sign": null,
+            "status": "G"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "MI",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          },
+          {
+            "sign": "TE",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "stone vessel",
+      "notes": "Fragment order/reassembly disputed. Only local sequences retained; not used to infer whole-formula order."
+    },
+    {
+      "id": "ZA Zb 3",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/ZAZb3.html",
+      "sequences": {
+        "opening_related": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "TA",
+            "status": "D"
+          },
+          {
+            "sign": "I",
+            "status": "P"
+          },
+          {
+            "sign": "*301",
+            "status": "P"
+          },
+          {
+            "sign": "DE",
+            "status": "P"
+          },
+          {
+            "sign": "KA",
+            "status": "P"
+          }
+        ],
+        "following_1": [
+          {
+            "sign": "A",
+            "status": "P"
+          },
+          {
+            "sign": "RE",
+            "status": "P"
+          },
+          {
+            "sign": "PI",
+            "status": "P"
+          },
+          {
+            "sign": "RE",
+            "status": "P"
+          },
+          {
+            "sign": "NA",
+            "status": "P"
+          }
+        ],
+        "following_2": [
+          {
+            "sign": "TI",
+            "status": "P"
+          },
+          {
+            "sign": "TI",
+            "status": "P"
+          },
+          {
+            "sign": "KU",
+            "status": "P"
+          }
+        ]
+      },
+      "genre": "wine storage jar",
+      "logogram_quantity": {
+        "sign": "VINa",
+        "quantity": 32
+      },
+      "notes": "TA doubtful. Related I-*301 form appears in a storage-jar text; not automatically a cultic declaration. No specific liter conversion assumed."
+    }
+  ],
+  "arithmetic_cases": [
+    {
+      "id": "HT85a_personnel",
+      "document": "HT85",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT85.html",
+      "amounts": [
+        "12",
+        "12",
+        "6",
+        "24",
+        "5",
+        "3",
+        "4"
+      ],
+      "written_total": "66",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "Entity readings partly doubtful, but amounts retained as published. Not a random corpus sample."
+    },
+    {
+      "id": "HT88_KIRO_section",
+      "document": "HT88",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT88.html",
+      "amounts": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "written_total": "6",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "Only the six one-unit entries after KIRO; not the personnel/fig quantities above the blank line."
+    },
+    {
+      "id": "HT94b_KIRO_section",
+      "document": "HT94",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT94.html",
+      "amounts": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "written_total": "5",
+      "marker": "KU-RO",
+      "quality": "doubtful total",
+      "caveat": "Total 5 is underlined/doubtful in the source. Later entries belong to another section."
+    },
+    {
+      "id": "HT117a_first_list",
+      "document": "HT117",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT117.html",
+      "amounts": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "written_total": "10",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "First list only, before dividing line. Later lists are not included."
+    },
+    {
+      "id": "HT94a_mixed_personnel_categories",
+      "document": "HT94",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT94.html",
+      "amounts": [
+        "62",
+        "20",
+        "7",
+        "18",
+        "4"
+      ],
+      "written_total": "110",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "Source explicitly notes non-reconciliation; no numeral is silently changed."
+    },
+    {
+      "id": "HT13_literal_damaged_reading",
+      "document": "HT13",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT13.html",
+      "amounts": [
+        "11/2",
+        "56",
+        "55/2",
+        "18",
+        "19",
+        "5"
+      ],
+      "written_total": "261/2",
+      "marker": "KU-RO",
+      "quality": "damaged first amount",
+      "caveat": "RE-ZA number damaged; 5 + J is taken literally, J=1/2. This is a conditional residual, not proof of a scribal error."
+    },
+    {
+      "id": "HT122_include_postsubtotal_entry",
+      "document": "HT122",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT122.html",
+      "amounts": [
+        "31",
+        "1",
+        "65"
+      ],
+      "written_total": "97",
+      "marker": "PO-TO-KU-RO",
+      "quality": "doubtful final digit",
+      "caveat": "Final 7 of 97 is doubtful. KU-DA 1 follows first subtotal. B-side itemization incomplete; this checks published higher-level figures only."
+    },
+    {
+      "id": "HT122_omit_postsubtotal_entry",
+      "document": "HT122",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT122.html",
+      "amounts": [
+        "31",
+        "65"
+      ],
+      "written_total": "97",
+      "marker": "PO-TO-KU-RO",
+      "quality": "deliberately incomplete scope",
+      "caveat": "Negative control: omits the surviving KU-DA 1 entry. Not a different ancient account."
+    }
+  ],
+  "paired_accounts": [
+    {
+      "id": "HT28",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT28.html",
+      "headings": {
+        "a": [
+          "A-SI-JA-KA"
+        ],
+        "b": [
+          "A-SI-JA-KA",
+          "U-MI-NA-SI"
+        ]
+      },
+      "category": "SA-RA2",
+      "values": {
+        "a": {
+          "OLE+DI": "1",
+          "FIC": "2",
+          "VINa": "3"
+        },
+        "b": {
+          "GRA": "20",
+          "OLE+DI": "5",
+          "FIC": "2",
+          "VINa": "4"
+        }
+      },
+      "uncertainty": {
+        "b.VINa": "Both logogram and numeral 4 doubtful"
+      },
+      "caveat": "Selected SARa2 bundles only, not complete sides. Interpretation of a/b as fulfilled/outstanding is a hypothesis, not a directly translated label. Missing GRA on a is not automatically numeric zero."
+    },
+    {
+      "id": "HT95",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT95.html",
+      "headings": {
+        "a": [
+          "DA-DU-MA-TA"
+        ],
+        "b": [
+          "A-DU"
+        ]
+      },
+      "commodity": "GRA on a; inherited type on b is assumed for comparison",
+      "values": {
+        "a": {
+          "DA-ME": "10",
+          "MI-NU-TE": "10",
+          "SA-RU": "20",
+          "KU-NI-SU": "10",
+          "DI-DE-RU": "10",
+          "QE-RA2-U": "7"
+        },
+        "b": {
+          "DA-ME": "10",
+          "MI-NU-TE": "10",
+          "SA-RU": "10",
+          "KU-NI-SU": "10",
+          "DI-DE-RU": "10",
+          "QE-RA2-U": "10"
+        }
+      },
+      "uncertainty": {
+        "a.MI-NU-TE": "NU doubtful",
+        "a.KU-NI-SU": "SU doubtful"
+      },
+      "caveat": "Same six labels on both sides, order differs. a-minus-b is not interpreted as paid/owed without independent evidence."
+    }
+  ],
+  "context_checks": [
+    {
+      "id": "HT30",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT30.html",
+      "observed_headings": [
+        "SA-RA2",
+        "KI-RO"
+      ],
+      "absent_term": "A-DU",
+      "commodity_overlap": [
+        "*303",
+        "FIC",
+        "VINa",
+        "BOSm",
+        "OLE+TA"
+      ],
+      "notes": "First *303 quantity/gap complex; no complete matched original assessment. *303 not called copper. This document alone cannot test A-DU = SA-RA2 + KI-RO."
+    },
+    {
+      "id": "HT88",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT88.html",
+      "groups": [
+        {
+          "heading": "A-DU",
+          "type": "VIR+KA",
+          "amount": 20
+        },
+        {
+          "heading": "RE-ZA",
+          "type": "personnel?",
+          "amount": 6
+        },
+        {
+          "heading": "KI-KI-NA",
+          "type": "FIC",
+          "amount": 7
+        }
+      ],
+      "notes": "People and a fig commodity have incompatible units absent a conversion. Duhoux previously proposed double writing FIC + KI-KI-NA; literal fig versus variety/attribute remains uncertain."
+    }
+  ]
+}

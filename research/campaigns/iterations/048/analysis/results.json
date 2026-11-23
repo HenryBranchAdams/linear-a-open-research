@@ -1,0 +1,432 @@
+{
+  "HT89": {
+    "values": [
+      23,
+      22,
+      24,
+      13,
+      5
+    ],
+    "cases": {
+      "0": [
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          87,
+          87
+        ]
+      ],
+      "1": [
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          87,
+          87
+        ]
+      ],
+      "2": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          69,
+          67
+        ],
+        [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          65,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          87,
+          87
+        ]
+      ],
+      "4": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          69,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          74,
+          77
+        ],
+        [
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          63,
+          67
+        ],
+        [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          65,
+          67
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          64,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          87,
+          87
+        ]
+      ],
+      "9": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          69,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          69,
+          77
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          58,
+          67
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          60,
+          67
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          59,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          82,
+          77
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          82,
+          87
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          74,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          74,
+          77
+        ],
+        [
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          63,
+          67
+        ],
+        [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          65,
+          67
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          64,
+          67
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          87,
+          87
+        ]
+      ]
+    },
+    "error_needed_to_exclude": {
+      "(4,)": 2,
+      "(2,)": 4,
+      "(2, 4)": 9
+    },
+    "weaker_countermodel": {
+      "candidate_total": 57,
+      "selected": [
+        23,
+        22,
+        13
+      ],
+      "sum": 58
+    }
+  },
+  "ZA15": {
+    "0": {
+      "exact_partitions_17_members": [
+        [
+          "a3_I-TI-NI-SA",
+          "a4_MI-ZA-SE",
+          "a6to7_SA-MI-DA-E"
+        ],
+        [
+          "a3_I-TI-NI-SA",
+          "a5_SI-PI(doubtful)-KI",
+          "a6_JA-SA-MU"
+        ],
+        [
+          "a3_I-TI-NI-SA",
+          "a5_SI-PI(doubtful)-KI",
+          "a7_*364-KE-MA-SE"
+        ],
+        [
+          "a3_I-TI-NI-SA",
+          "a6to7_SA-MI-DA-E",
+          "b1_KA-DI_plain-VIN"
+        ],
+        [
+          "a4_MI-ZA-SE",
+          "a4to5_Ib-NU-MA-RE",
+          "a6_JA-SA-MU",
+          "b1_KA-DI_plain-VIN"
+        ],
+        [
+          "a4_MI-ZA-SE",
+          "a4to5_Ib-NU-MA-RE",
+          "a7_*364-KE-MA-SE",
+          "b1_KA-DI_plain-VIN"
+        ],
+        [
+          "a4_MI-ZA-SE",
+          "a6_JA-SA-MU",
+          "a6to7_SA-MI-DA-E",
+          "a7_*364-KE-MA-SE"
+        ],
+        [
+          "a4to5_Ib-NU-MA-RE",
+          "a5_SI-PI(doubtful)-KI",
+          "a6_JA-SA-MU",
+          "a6to7_SA-MI-DA-E"
+        ],
+        [
+          "a4to5_Ib-NU-MA-RE",
+          "a5_SI-PI(doubtful)-KI",
+          "a6to7_SA-MI-DA-E",
+          "a7_*364-KE-MA-SE"
+        ],
+        [
+          "a6_JA-SA-MU",
+          "a6to7_SA-MI-DA-E",
+          "a7_*364-KE-MA-SE",
+          "b1_KA-DI_plain-VIN"
+        ],
+        [
+          "a4_MI-ZA-SE",
+          "a5_SI-PI(doubtful)-KI",
+          "a6_JA-SA-MU",
+          "a6to7_SA-MI-DA-E",
+          "b1_KA-DI_plain-VIN"
+        ],
+        [
+          "a4_MI-ZA-SE",
+          "a5_SI-PI(doubtful)-KI",
+          "a6to7_SA-MI-DA-E",
+          "a7_*364-KE-MA-SE",
+          "b1_KA-DI_plain-VIN"
+        ]
+      ],
+      "exact_ka_di_in_78": 6,
+      "floor_both_bins_count": 12,
+      "exact_one_cut_count": 1,
+      "min_with_50_above_95": "107",
+      "max_with_50_below_95": "88",
+      "with_50_exact_95_count": 0
+    },
+    "1/2": {
+      "exact_partitions_17_members": [],
+      "exact_ka_di_in_78": 0,
+      "floor_both_bins_count": 12,
+      "exact_one_cut_count": 0,
+      "min_with_50_above_95": "107",
+      "max_with_50_below_95": "177/2",
+      "with_50_exact_95_count": 0
+    }
+  },
+  "HT85b": {
+    "permitted_gaps_after_rank": [
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "published_gap_after": 8,
+    "ht10a_final_amounts_for_repeated_label": [
+      4,
+      10
+    ],
+    "ht10a_frozen_index_amounts": [
+      4,
+      14
+    ]
+  },
+  "HT118_four_row_conditional_q": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "HT94a": [
+    111
+  ],
+  "HT100_missing_x": {
+    "included": 4,
+    "outside": 6,
+    "deducted": 8
+  },
+  "KH6_stroke_cases": [
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "HT93_two_roundels_at_one_half": [
+    "11/2",
+    "13/2"
+  ]
+}

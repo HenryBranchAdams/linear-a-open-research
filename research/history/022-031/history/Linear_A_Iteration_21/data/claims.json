@@ -1,0 +1,115 @@
+{
+  "iteration": 21,
+  "date": "2026-10-13",
+  "claims": [
+    {
+      "id": "C21-01",
+      "claim": "GORILA I prints damaged ]6 J; GORILA V allows ]8 possible for HT103.3",
+      "status": "verified_in_published_edition",
+      "sources": [
+        "GORILA I pp170-171",
+        "GORILA V p73"
+      ],
+      "limit": "Does not select 6, 8, or any lost leading digits."
+    },
+    {
+      "id": "C21-02",
+      "claim": "KI-RA is a remainder of the repeated DA-KU-SE-NE account",
+      "status": "downgraded_conditional_hypothesis",
+      "supersedes": "Iteration 20 strong functional remainder assertion.",
+      "requires": [
+        "first amount exactly 6½",
+        "separation of PA₃ as a heading",
+        "same account and measurement unit",
+        "appropriate scope rather than independent additive entries"
+      ],
+      "sources": [
+        "C21-01",
+        "Facchetti2002 pp178-179"
+      ]
+    },
+    {
+      "id": "C21-03",
+      "claim": "No second source-clean repeated lexical-label difference candidate found",
+      "status": "executed_discovery_scan_result",
+      "sources": [
+        "results/results.json",
+        "results/review_checks.json"
+      ],
+      "limit": "Snapshot of 1,721 records, including 435 tablet records and 1,280 parsed quantitative rows; editorial token rules; not a proof about the entire corpus."
+    },
+    {
+      "id": "C21-04",
+      "claim": "KI-RO heads additive unit lists closing with KU-RO 6, 5 and 10.",
+      "status": "supported_accounting_structure",
+      "sources": [
+        "HT88",
+        "HT94b",
+        "HT117a",
+        "KIRA_KIRO_SOURCE_AUDIT.md"
+      ],
+      "limit": "Does not independently establish action, missingness, debt, supplier or recipient."
+    },
+    {
+      "id": "C21-05",
+      "claim": "HT 104 TI is an affix marking a participant role.",
+      "status": "unestablished",
+      "sources": [
+        "GORILA I p171 TIideogramalternative"
+      ],
+      "limit": "No human marker or source/recipient direction independent of the affix hypothesis."
+    },
+    {
+      "id": "C21-06",
+      "claim": "HT 20 provides a verified PA-DA-SU base for a second HT 104 suffix pair.",
+      "status": "superseded_under_standard_reading",
+      "sources": [
+        "GORILA I p37",
+        "SigLA HT20 PA-RO-SU"
+      ],
+      "limit": "The historical DA reading requires a new epigraphic defense."
+    },
+    {
+      "id": "C21-07",
+      "claim": "HT34 unequivocally100=70+30",
+      "status": "conditional_on_erasure_excluded_reading",
+      "sources": [
+        "GORILA I p65"
+      ],
+      "alternatives": [
+        "30[[7]]",
+        "37"
+      ]
+    },
+    {
+      "id": "C21-08",
+      "claim": "HT 123 same-X branch has an ordinary KI-RO subtotal equal to 6 or 7 with proper fraction X.",
+      "status": "excluded_under_stated_assumptions",
+      "sources": [
+        "Cash&CashHT123",
+        "results/results.json"
+      ],
+      "arithmetic": "Sum = 5/2 + 2X < 9/2; equality would need X = 7/4 or 9/4.",
+      "limit": "The second quantity is damaged and permits other reading branches."
+    },
+    {
+      "id": "C21-09",
+      "claim": "HT 104 conventionally has 45½ + 20½ + 29 = 95.",
+      "status": "conditional_arithmetic_closure",
+      "sources": [
+        "GORILA I p171",
+        "Corazzaetal2021"
+      ],
+      "limit": "Damaged second J and possibility of an additional fraction sign."
+    },
+    {
+      "id": "C21-10",
+      "claim": "An action plus independent participant roles has been established",
+      "status": "not_achieved",
+      "sources": [
+        "REPORT.md"
+      ],
+      "limit": "Accounting structure does not establish a translated sentence."
+    }
+  ]
+}

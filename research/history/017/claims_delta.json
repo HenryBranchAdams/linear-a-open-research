@@ -1,0 +1,68 @@
+{
+  "iteration": "017",
+  "date": "2026-10-06",
+  "baseline": "Critical review through iteration 16, not the superseded breakthrough prose",
+  "claims": [
+    {
+      "id": "LA17-C01",
+      "claim": "No unweighted subset of the unchanged main HT118 quantities equals KU-RO30.",
+      "status": "computed_under_explicit_reading_and_same_unit_assumptions",
+      "evidence": "results/ht118.json:subset_search",
+      "limits": "Not a proof against all partial-scope or category models."
+    },
+    {
+      "id": "LA17-C02",
+      "claim": "The finite signed-block grammar admits A+K-R=30 as its sole matching expression.",
+      "status": "computed_bounded_fit",
+      "evidence": "results/ht118.json:signed_block_search",
+      "limits": "The expression was published in 2021; uniqueness is only within 27 declared expressions."
+    },
+    {
+      "id": "LA17-C03",
+      "claim": "Under the specified conserved-pool model and final KI15, the fit requires row KI additional but final KI included, with the unpaired10 exiting the pool.",
+      "status": "conditional_model_constraint",
+      "evidence": "results/ht118.json:scope_search",
+      "limits": "Does not prove this account model, lexical meanings, or historical actor roles; different assumptions can fit."
+    },
+    {
+      "id": "LA17-C04",
+      "claim": "The multiples-of-five row pattern survives all four admissible single-cell main-total repairs in the tested grammar.",
+      "status": "computed_nondiscrimination_result",
+      "evidence": "results/ht118.json:single_cell_sensitivity",
+      "limits": "No numerical repair adopted into the transcription."
+    },
+    {
+      "id": "LA17-C05",
+      "claim": "The reconstructed original derive function ignores erasure status; the local replacement propagates status, association, and common-scope uncertainty.",
+      "status": "local_software_regression_verified",
+      "evidence": "results/source_state_regression.json and results/tests.log",
+      "limits": "Previously reported defect, not a new epigraphic discovery. Original archive not authenticated or rewritten."
+    },
+    {
+      "id": "LA17-C06",
+      "claim": "Three other objects assigned to Scribe3 provide no complete matching repeated-KI/KU-RO template in their retrieved transcriptions.",
+      "status": "bounded_source_screen",
+      "evidence": "results/same_hand_controls.json and S06–S08",
+      "limits": "Not corpus-wide absence, blind testing, or independent hand attribution."
+    },
+    {
+      "id": "LA17-C07",
+      "claim": "Permitting row-specific KI adjustments admits two alternative exact fits.",
+      "status": "computed_model_class_sensitivity",
+      "evidence": "results/ht118.json:heterogeneous_row_stress_test",
+      "limits": "No independent rationale for the row-specific exceptions has been found."
+    }
+  ],
+  "retained_baseline": [
+    "Qualified HT34 complementary relation under common scope",
+    "Probable QA-QA-RU name comparison remains inherited, not freshly re-audited",
+    "QI-TU-NE and counted KI-RO structures remain at their critical-review dispositions"
+  ],
+  "not_established": [
+    "A Linear A sentence with independently supported action and participant roles",
+    "KI = debt as a uniquely selected lexical meaning",
+    "RI-RU-MA as a person, place, or recipient",
+    "A new sign reading or a completed damaged number"
+  ],
+  "novelty": "This run adds a bounded comparison and explicit scope constraint to this project. No claim of first publication worldwide."
+}

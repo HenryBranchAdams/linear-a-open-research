@@ -1,0 +1,270 @@
+{
+  "review_scope": "software integrity, provenance retention, adversarial source features and reproduction",
+  "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "checks": [
+    {
+      "check": "working corpus byte-identical to inherited corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no alignment mismatch in any populated transliteration",
+      "passed": true,
+      "detail": [
+        "KNZg57b"
+      ]
+    },
+    {
+      "check": "all analysis-declared corpus hashes match the frozen input",
+      "passed": true,
+      "detail": [
+        [
+          "account_scope_22.json.corpus_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "account_scope_23.json.corpus_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "entity_cohorts_25.json.input_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "entity_identity_24.json.input_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "iteration28.json.corpus_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "iteration30.json.corpus_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "ritual_alternative.json.input_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "sara_inventory.json.summary.snapshot_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "ti_controls.json.input_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ],
+        [
+          "ti_distribution.json.input_sha256",
+          "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        ]
+      ]
+    },
+    {
+      "check": "unflagged encoded Aegean integers agree with editorial integers",
+      "passed": true,
+      "detail": {
+        "checked": 971,
+        "disagreements": []
+      }
+    },
+    {
+      "check": "every explicit tablet number is represented exactly once",
+      "passed": true,
+      "detail": {
+        "missing": [],
+        "duplicated": []
+      }
+    },
+    {
+      "check": "all quantity-event spans reproduce their source arrays",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "no quantity run combines amounts across a line or divider",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "unknown fraction and metrology cannot produce complete quantities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unknown-only fraction stays unknown rather than zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "lowercase sign identifiers do not discard their numerals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "newline-separated quantities stay separate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "damage stays flagged even when editorial amount is numeric",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rule and lacuna block a stranded accounting marker",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "reported repeated-label equalities reproduce source event values",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "null counts, moments and tails reconcile independently",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "cohort margins and pair overlaps reproduce stored incidence sets",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "damage filtering never adds a cohort label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PKZa27 full reconstructed groups cannot serve as strict independent replication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "complete short formula control actually lacks all four canonical later families",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "reported ritual precedence follows retained source positions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "source-aware VIN9 recovery is retained without rewriting the frozen token",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "the PH31 source qualification reduces strict TI-pair claims",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "HT95 shared-label vectors cross in both directions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "HT86/95 factor-two pattern is independent of label assignments",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "object-level null retains withheld-label and tail-count controls",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "basket exclusion survives omitting oil wine and livestock signs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "reported basket minimax error is attained and optimal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all ten iteration reports are present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clean-directory reproduction: account_scope.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    },
+    {
+      "check": "clean-directory reproduction: entity_identity.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    },
+    {
+      "check": "clean-directory reproduction: ti_morphology.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    },
+    {
+      "check": "clean-directory reproduction: quantitative_events.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    },
+    {
+      "check": "clean-directory reproduction: ritual_alternative.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    },
+    {
+      "check": "clean-directory reproduction: arithmetic_nulls.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    },
+    {
+      "check": "clean-directory reproduction: sara_baskets.py",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "different_outputs": [],
+        "stderr_tail": ""
+      }
+    }
+  ],
+  "observations": [
+    {
+      "finding": "strict source-damage sensitivity",
+      "discovery_hits": 1,
+      "hits_without_raw_label_or_quantity_damage": 0,
+      "meaning": "A valid arithmetic match does not make its underlying inscription complete."
+    }
+  ],
+  "passed": 35,
+  "failed": 0,
+  "language_decipherment_established": false,
+  "interpretation": "Passing these checks supports reproducible computation. It cannot certify readings, identify ancient referents, discriminate action meanings or establish a translated sentence."
+}

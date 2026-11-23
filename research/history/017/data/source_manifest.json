@@ -1,0 +1,167 @@
+{
+  "retrieved_on": "2026-10-06",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "INSCRIBE: Clay tablet HT 118",
+      "author": "INSCRIBE / Università di Bologna; museum object metadata",
+      "url": "https://www.inscribercproject.com/Clay_tablet_HT_118.php",
+      "access": "Metadata and standard transnumeration read using web retrieval. Interactive 3D model not examined.",
+      "supports": [
+        "Inventory 83734; Casa del Lebete room 9; no seal impressions",
+        "Published numerals and final break",
+        "Catalog assessment that the sum is miscalculated"
+      ],
+      "independence": "A separate editorial presentation of the SAME ancient object, not another ancient witness."
+    },
+    {
+      "id": "S02",
+      "title": "Writing images, reading syllables: script creation in Bronze Age Crete",
+      "author": "Ester Salgarella",
+      "date": "2021-10-20",
+      "url": "https://www.cambridge.org/core/blog/2021/10/20/writing-images-reading-syllables-script-creation-in-bronze-age-crete/",
+      "access": "Full relevant transliteration and caption read.",
+      "supports": [
+        "Five-line HT118 transliteration",
+        "SUS and unidentified *516",
+        "Published deficit/owed interpretation, not an independent proof of direction"
+      ],
+      "independence": "Derived from GORILA for the same tablet."
+    },
+    {
+      "id": "S02-D",
+      "title": "HT118 drawing accompanying S02",
+      "author": "Ester Salgarella, after GORILA",
+      "url": "https://cupblog.bluefusesystems.com/wp-content/uploads/2021/09/2.-Linear-A-Tablet_HT-118-1003x1240.jpg",
+      "access": "Displayed and visually inspected via web. Not an original photograph. No image redistributed.",
+      "supports": [
+        "Drawing presents the edited numerical pattern and broken lower-right edge"
+      ],
+      "independence": "Same source family as S02; not a fresh autopsy."
+    },
+    {
+      "id": "S03",
+      "title": "HT118 editorial commentary",
+      "author": "John G. Younger; retained by mwenge/lineara.xyz",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/commentary/HT118.html",
+      "access": "Full UTF-8 HTML retrieved through GitHub connector; source also read in parsed form.",
+      "repository_commit": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "connector_reported_git_blob_sha": "e2bb69f2180dd25579af6ce14e1c971a00295aa3",
+      "supports": [
+        "Four item rows, KU-RO 30 and KI 15[",
+        "Acknowledged 35 versus 30 mismatch",
+        "KI = KI-RO explicitly questioned"
+      ],
+      "independence": "Editorial commentary referring to GORILA and earlier scholarship, not an independent tablet."
+    },
+    {
+      "id": "S04",
+      "title": "HT118: Possible readings of tablet HT118 from Haghia Triada",
+      "author": "lineara.xyz",
+      "date": "2021-11-28",
+      "url": "https://medium.com/@mwenge/ht118-9a23fded4ca5",
+      "access": "Three alternative proposals read, including additive/subtractive 40-10 and hypothetical final KI16.",
+      "supports": [
+        "Priority attribution for the 40-10 proposal; not proof of that proposal"
+      ],
+      "independence": "Same object; exploratory author argument, not an edition or additional witness."
+    },
+    {
+      "id": "S05",
+      "title": "Le frazioni, gli errori di calcolo e le unità di misura nella documentazione in lineare A",
+      "author": "Barbara Montecchi",
+      "date": "2010",
+      "publication": "Annali dell’Istituto Italiano di Numismatica 55, 29–52",
+      "url": "https://cris.unibo.it/handle/11585/696859",
+      "access": "University repository bibliographic record and abstract retrieved via Exa; full article not obtained.",
+      "supports": [
+        "Abstract classifies HT118 among miscalculation cases"
+      ],
+      "independence": "Scholarly assessment, not independently checked full argument in this run."
+    },
+    {
+      "id": "S06",
+      "title": "HT26 editorial commentary",
+      "author": "John G. Younger; retained by mwenge/lineara.xyz",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/commentary/HT26.html",
+      "repository_commit": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "access": "Parsed commentary text retrieved via Exa; no photographs inspected.",
+      "supports": [
+        "Inherited HT Scribe 3 classification",
+        "Bounded comparable-template screen; see data/evidence.json"
+      ],
+      "independence": "Distinct object from HT118, but scribal classification inherited rather than independently recertified."
+    },
+    {
+      "id": "S07",
+      "title": "HT82 editorial commentary",
+      "author": "John G. Younger; retained by mwenge/lineara.xyz",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/commentary/HT82.html",
+      "repository_commit": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "access": "Parsed commentary text retrieved via Exa; no photographs inspected.",
+      "supports": [
+        "Inherited HT Scribe 3 classification",
+        "Bounded comparable-template screen; see data/evidence.json"
+      ],
+      "independence": "Distinct object from HT118, but scribal classification inherited rather than independently recertified."
+    },
+    {
+      "id": "S08",
+      "title": "HT103 editorial commentary",
+      "author": "John G. Younger; retained by mwenge/lineara.xyz",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/commentary/HT103.html",
+      "repository_commit": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "access": "Parsed commentary text retrieved via Exa; no photographs inspected.",
+      "supports": [
+        "Inherited HT Scribe 3 classification",
+        "Bounded comparable-template screen; see data/evidence.json"
+      ],
+      "independence": "Distinct object from HT118, but scribal classification inherited rather than independently recertified."
+    },
+    {
+      "id": "P01",
+      "title": "Critical review through iteration 16",
+      "author": "Henry Adams Linear A research project",
+      "url": "https://linear-a-open-research.madebyhenry.chatgpt.site/files/research/reports/review-through-16.md",
+      "access": "Retrieved text read through Exa; release ZIP could not be downloaded into the execution environment.",
+      "supports": [
+        "Historical context and mutation-regression comparison"
+      ],
+      "independence": "Project-generated research material; not independent ancient evidence."
+    },
+    {
+      "id": "P02",
+      "title": "Iteration 16 evidence JSON",
+      "author": "Henry Adams Linear A research project",
+      "url": "https://linear-a-open-research.madebyhenry.chatgpt.site/files/research/history/016/iterations/016/data/evidence.json",
+      "access": "Retrieved text read through Exa; release ZIP could not be downloaded into the execution environment.",
+      "supports": [
+        "Historical context and mutation-regression comparison"
+      ],
+      "independence": "Project-generated research material; not independent ancient evidence."
+    },
+    {
+      "id": "P03",
+      "title": "Iteration 16 historical verifier",
+      "author": "Henry Adams Linear A research project",
+      "url": "https://linear-a-open-research.madebyhenry.chatgpt.site/files/research/history/016/iterations/016/code/verify.py",
+      "access": "Retrieved text read through Exa; release ZIP could not be downloaded into the execution environment.",
+      "supports": [
+        "Historical context and mutation-regression comparison"
+      ],
+      "independence": "Project-generated research material; not independent ancient evidence."
+    }
+  ],
+  "source_integrity_note": "A connector-reported Git blob identifier is recorded as such. Original release ZIP SHA256 checks were NOT performed. Local MANIFEST.json authenticates only files created for this run.",
+  "access_limits": [
+    "Original GORILA photographs not obtained",
+    "Interactive INSCRIBE 3D viewer not inspected",
+    "No museum autopsy",
+    "No paid access, external contact, or publication"
+  ],
+  "unadmitted_lead": {
+    "form": "RI-RU-MA-TI",
+    "found_in": "A derivative relations/nodes.js graph label, reported group PH",
+    "disposition": "Not traced to a primary inscription or edition in this run. Not counted as an attestation, morphological parallel, or independent support."
+  }
+}

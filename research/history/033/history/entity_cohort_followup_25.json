@@ -1,0 +1,337 @@
+{
+  "QA_QE_identity_sensitivity": {
+    "hypothetical_merge_sixth_ratio": "1",
+    "strict": "QA-RA2-WA and QE-RA2-U are not merged",
+    "uniform_factor_two_survives_if_merged": false
+  },
+  "comparisons": [
+    {
+      "a": "HT95a",
+      "a_componentwise_le_b": false,
+      "b": "HT95b",
+      "b_componentwise_le_a": false,
+      "comparable_pairs": 15,
+      "differences_a_minus_b": {
+        "DA-ME": 0,
+        "DI-DE-RU": 0,
+        "KU-NI-SU": 0,
+        "MI-NU-TE": 0,
+        "QE-RA₂-U": -3,
+        "SA-RU": 10
+      },
+      "order_inversions": 2,
+      "ratios_a_over_b": {
+        "DA-ME": "1",
+        "DI-DE-RU": "1",
+        "KU-NI-SU": "1",
+        "MI-NU-TE": "1",
+        "QE-RA₂-U": "7/10",
+        "SA-RU": "2"
+      },
+      "shared_labels": [
+        "DA-ME",
+        "MI-NU-TE",
+        "SA-RU",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U"
+      ],
+      "unchanged_amounts_all_labels": false,
+      "uniform_multiplier_fits": false
+    },
+    {
+      "a": "HT86a",
+      "a_componentwise_le_b": false,
+      "b": "HT95b",
+      "b_componentwise_le_a": true,
+      "comparable_pairs": 10,
+      "differences_a_minus_b": {
+        "DA-ME": 10,
+        "DI-DE-RU": 10,
+        "KU-NI-SU": 10,
+        "MI-NU-TE": 10,
+        "SA-RU": 10
+      },
+      "order_inversions": 5,
+      "ratios_a_over_b": {
+        "DA-ME": "2",
+        "DI-DE-RU": "2",
+        "KU-NI-SU": "2",
+        "MI-NU-TE": "2",
+        "SA-RU": "2"
+      },
+      "shared_labels": [
+        "KU-NI-SU",
+        "SA-RU",
+        "DI-DE-RU",
+        "DA-ME",
+        "MI-NU-TE"
+      ],
+      "unchanged_amounts_all_labels": false,
+      "uniform_multiplier_fits": true
+    },
+    {
+      "a": "HT86a",
+      "a_componentwise_le_b": false,
+      "b": "HT95a",
+      "b_componentwise_le_a": true,
+      "comparable_pairs": 10,
+      "differences_a_minus_b": {
+        "DA-ME": 10,
+        "DI-DE-RU": 10,
+        "KU-NI-SU": 10,
+        "MI-NU-TE": 10,
+        "SA-RU": 0
+      },
+      "order_inversions": 7,
+      "ratios_a_over_b": {
+        "DA-ME": "2",
+        "DI-DE-RU": "2",
+        "KU-NI-SU": "2",
+        "MI-NU-TE": "2",
+        "SA-RU": "1"
+      },
+      "shared_labels": [
+        "KU-NI-SU",
+        "SA-RU",
+        "DI-DE-RU",
+        "DA-ME",
+        "MI-NU-TE"
+      ],
+      "unchanged_amounts_all_labels": false,
+      "uniform_multiplier_fits": false
+    }
+  ],
+  "counterfactual_label_permutation": {
+    "HT86a_vs_HT95b_shared_five": {
+      "factor_two_survives": 120,
+      "permutations": 120,
+      "reason": "All five shared HT86a amounts are 20 and all HT95b amounts 10; reassignment of labels cannot alter the ratio."
+    }
+  },
+  "primary_source_notes": {
+    "HT86a": "GORILA I p135: horizontal rule before A-DU; GRA compounds differ between two blocks; MI-NU-TE final sign has editorial note.",
+    "HT95": "GORILA I p155: line2 of faceb has a difficult unquantified sign with multiple proposed readings; facea includes writing over erasures. Raw-index flags do not capture these notes."
+  },
+  "role_identification": {
+    "compatible_families": [
+      "different commodity or class accounts",
+      "different accounting occasions",
+      "allocation quantities",
+      "contribution quantities"
+    ],
+    "externally_anchored_transaction_direction": false,
+    "rejected_numeric_models": [
+      "single uniform multiplier over all six HT95a/b members",
+      "unchanged amount for each member on both HT95 faces"
+    ],
+    "unknowns": [
+      "commodity scope on HT95b",
+      "chronological order of accounts",
+      "meaning of headings",
+      "real-world type of the six labels"
+    ]
+  },
+  "rows": {
+    "HT86a": [
+      {
+        "explicit_commodity": "GRA+K+L",
+        "label": "KU-NI-SU",
+        "quantity_tokens": [
+          "20"
+        ],
+        "raw_flag": false,
+        "token_index": 3
+      },
+      {
+        "explicit_commodity": null,
+        "label": "SA-RU",
+        "quantity_tokens": [
+          "20"
+        ],
+        "raw_flag": false,
+        "token_index": 7
+      },
+      {
+        "explicit_commodity": null,
+        "label": "DI-DE-RU",
+        "quantity_tokens": [
+          "20"
+        ],
+        "raw_flag": false,
+        "token_index": 10
+      },
+      {
+        "explicit_commodity": null,
+        "label": "QA-RA₂-WA",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 13
+      },
+      {
+        "explicit_commodity": "GRA+B",
+        "label": "DA-ME",
+        "quantity_tokens": [
+          "20"
+        ],
+        "raw_flag": false,
+        "token_index": 21
+      },
+      {
+        "explicit_commodity": null,
+        "label": "MI-NU-TE",
+        "quantity_tokens": [
+          "20"
+        ],
+        "raw_flag": false,
+        "token_index": 25
+      }
+    ],
+    "HT95a": [
+      {
+        "explicit_commodity": null,
+        "label": "DA-ME",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 4
+      },
+      {
+        "explicit_commodity": null,
+        "label": "MI-NU-TE",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 7
+      },
+      {
+        "explicit_commodity": null,
+        "label": "SA-RU",
+        "quantity_tokens": [
+          "20"
+        ],
+        "raw_flag": false,
+        "token_index": 10
+      },
+      {
+        "explicit_commodity": null,
+        "label": "KU-NI-SU",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 13
+      },
+      {
+        "explicit_commodity": null,
+        "label": "DI-DE-RU",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 16
+      },
+      {
+        "explicit_commodity": null,
+        "label": "QE-RA₂-U",
+        "quantity_tokens": [
+          "7"
+        ],
+        "raw_flag": false,
+        "token_index": 19
+      }
+    ],
+    "HT95b": [
+      {
+        "explicit_commodity": null,
+        "label": "SA-RU",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 3
+      },
+      {
+        "explicit_commodity": null,
+        "label": "DA-ME",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 10
+      },
+      {
+        "explicit_commodity": null,
+        "label": "MI-NU-TE",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 13
+      },
+      {
+        "explicit_commodity": null,
+        "label": "KU-NI-SU",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 16
+      },
+      {
+        "explicit_commodity": null,
+        "label": "DI-DE-RU",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 19
+      },
+      {
+        "explicit_commodity": null,
+        "label": "QE-RA₂-U",
+        "quantity_tokens": [
+          "10"
+        ],
+        "raw_flag": false,
+        "token_index": 22
+      }
+    ]
+  },
+  "selection": "Exploratory follow-up, selected by direct-label overlap; no confirmatory significance claim",
+  "vectors": {
+    "HT86a": {
+      "DA-ME": 20,
+      "DI-DE-RU": 20,
+      "KU-NI-SU": 20,
+      "MI-NU-TE": 20,
+      "QA-RA₂-WA": 10,
+      "SA-RU": 20
+    },
+    "HT95a": {
+      "DA-ME": 10,
+      "DI-DE-RU": 10,
+      "KU-NI-SU": 10,
+      "MI-NU-TE": 10,
+      "QE-RA₂-U": 7,
+      "SA-RU": 20
+    },
+    "HT95b": {
+      "DA-ME": 10,
+      "DI-DE-RU": 10,
+      "KU-NI-SU": 10,
+      "MI-NU-TE": 10,
+      "QE-RA₂-U": 10,
+      "SA-RU": 10
+    }
+  },
+  "visible_face_sums": {
+    "HT86a": 110,
+    "HT95a": 67,
+    "HT95b": 60
+  }
+}

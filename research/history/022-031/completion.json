@@ -1,0 +1,203 @@
+{
+  "completed_count": 10,
+  "execution": "Parallel branches with serial within-branch followups, plus cross-branch integration",
+  "integration_edges": [
+    {
+      "from": 31,
+      "reason": "HT114b SA / VIN9 source segmentation",
+      "to": 23
+    }
+  ],
+  "iterations": [
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/account_scope.py",
+      "depends_on": [
+        21
+      ],
+      "id": "R22",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 22,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "Source audit and new bounded scope/subset tests",
+      "outputs": [
+        "results/account_scope_22.json"
+      ],
+      "report": "iterations/022/REPORT.md",
+      "status": "completed",
+      "title": "KI-RO edition and scope audit"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/account_scope.py",
+      "depends_on": [
+        22
+      ],
+      "id": "R23",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 23,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "New constrained model comparison and boundary-aware follow-up",
+      "outputs": [
+        "results/account_scope_23.json"
+      ],
+      "report": "iterations/023/REPORT.md",
+      "status": "completed",
+      "title": "HT30 shared rates and third-quantity test"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/entity_identity.py",
+      "depends_on": [
+        21
+      ],
+      "id": "R24",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 24,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "Primary-argument audit plus targeted corpus census",
+      "outputs": [
+        "results/entity_identity_24.json"
+      ],
+      "report": "iterations/024/REPORT.md",
+      "status": "completed",
+      "title": "Independent entity-type anchors"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/entity_identity.py",
+      "depends_on": [
+        24
+      ],
+      "id": "R25",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 25,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "Prior lead reproduction plus object-collapsed null and permutation identifiability test",
+      "outputs": [
+        "results/entity_cohorts_25.json",
+        "results/entity_cohort_followup_25.json",
+        "results/entity_object_null_25.json"
+      ],
+      "report": "iterations/025/REPORT.md",
+      "status": "completed",
+      "title": "Cohort identity controls"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/ti_morphology.py",
+      "depends_on": [
+        21
+      ],
+      "id": "R26",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 26,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "New distribution audit and damaged-reading qualification",
+      "outputs": [
+        "results/ti_distribution.json"
+      ],
+      "report": "iterations/026/REPORT.md",
+      "status": "completed",
+      "title": "TI inventory and source qualification"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/ti_morphology.py",
+      "depends_on": [
+        26
+      ],
+      "id": "R27",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 27,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "New matched structural comparison; inherited HT104 ambiguity retained",
+      "outputs": [
+        "results/ti_controls.json",
+        "results/ti_validation.json"
+      ],
+      "report": "iterations/027/REPORT.md",
+      "status": "completed",
+      "title": "TI matched-opportunity controls"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/quantitative_events.py",
+      "depends_on": [
+        21
+      ],
+      "id": "R28",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 28,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "Parser coverage repair and numerical scope diagnostics",
+      "outputs": [
+        "results/iteration28.json",
+        "results/quantity_events.json"
+      ],
+      "report": "iterations/028/REPORT.md",
+      "status": "completed",
+      "title": "Numerical-event coverage and scope"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/ritual_alternative.py",
+      "depends_on": [
+        21
+      ],
+      "id": "R29",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 29,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "Source-based completeness control, restoration correction and corpus test",
+      "outputs": [
+        "results/ritual_alternative.json"
+      ],
+      "report": "iterations/029/REPORT.md",
+      "status": "completed",
+      "title": "Ritual order and complete omission"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/arithmetic_nulls.py",
+      "depends_on": [
+        28
+      ],
+      "id": "R30",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 30,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "New exploratory nulls and reading/filter sensitivity",
+      "outputs": [
+        "results/iteration30.json"
+      ],
+      "report": "iterations/030/REPORT.md",
+      "status": "completed",
+      "title": "Arithmetic discovery calibration"
+    },
+    {
+      "archive": "iterations/022-031/Linear_A_Research_Iterations_22_31.zip",
+      "code": "code/sara_baskets.py",
+      "depends_on": [
+        21
+      ],
+      "id": "R31",
+      "input": "data/discovery_snapshot.json",
+      "iteration": 31,
+      "limitations": "Source/reading/scope controls in report; no established action-and-role sentence.",
+      "novelty": "Primary-backed fixed-composition/nesting exclusions, no priority claim",
+      "outputs": [
+        "results/sara_basket_models.json",
+        "results/sara_inventory.json",
+        "results/sara_checks.json"
+      ],
+      "report": "iterations/031/REPORT.md",
+      "status": "completed",
+      "title": "SA-RA2 matched basket models"
+    }
+  ],
+  "range": [
+    22,
+    31
+  ]
+}

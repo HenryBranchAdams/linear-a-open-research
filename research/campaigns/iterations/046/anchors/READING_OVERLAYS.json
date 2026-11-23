@@ -1,0 +1,130 @@
+{
+  "principle": "Physical-line and entry structure separated; no source uncertainty silently repaired. Roman phonetic labels are conventional transferred readings, not proof of Linear A pronunciation.",
+  "occurrences": [
+    {
+      "object_id": "HT6a",
+      "inventory": "HM8",
+      "source": "GORILA_I",
+      "printed_pages": [
+        12,
+        13
+      ],
+      "support": "clay tablet",
+      "physical_line": "3, quantity continues in 4",
+      "local_sequence": "MA-*321 10",
+      "preceding_syllabograms": [
+        "MA"
+      ],
+      "preceding_word_boundary": "entry begins after preceding fraction",
+      "right_boundary": "numeral 10, across line break",
+      "word_end_observed": true,
+      "separate_commodity_after": null,
+      "A321_status": "accepted",
+      "picture": "Small open/tapering top, three horizontal levels with short ticks, stem and foot; facsimile more schematic than TY/ZA."
+    },
+    {
+      "object_id": "TY3a",
+      "inventory": "HM1373+1375",
+      "source": "GORILA_I",
+      "printed_pages": [
+        326,
+        327
+      ],
+      "support": "clay tablet",
+      "physical_line": "1",
+      "local_sequence": "]ZA-*321 OLE+KI 15 [fraction sign retained without needing numerical value]",
+      "preceding_syllabograms": [
+        "ZA"
+      ],
+      "preceding_word_boundary": "left broken",
+      "right_boundary": "separate oil-compound logogram",
+      "word_end_observed": true,
+      "separate_commodity_after": "OLE+KI",
+      "A321_status": "accepted",
+      "picture": "Arch/frame, two transverse bars, several short vertical ticks, lower stem and foot."
+    },
+    {
+      "object_id": "ZA18a",
+      "inventory": "Face a: HM1631+1634+1635+1643+1646+1647+14 fragments; face b separate HM1632+2 fragments",
+      "source": "GORILA_III",
+      "printed_pages": [
+        190,
+        191
+      ],
+      "support": "clay tablet",
+      "physical_line": "1",
+      "local_sequence": "KU-*321 · GRA+PA 2 [two fraction signs]",
+      "preceding_syllabograms": [
+        "KU"
+      ],
+      "preceding_word_boundary": "preceding lost text and divider retained separately",
+      "right_boundary": "word-divider then separate grain-compound logogram",
+      "word_end_observed": true,
+      "separate_commodity_after": "GRA+PA",
+      "A321_status": "accepted",
+      "picture": "Arch/frame, two transverse bars, internal short marks, long stem and foot; very close to sistrum structure."
+    },
+    {
+      "object_id": "IOZa7",
+      "inventory": "HM3784",
+      "source": "GORILA_V",
+      "printed_pages": [
+        28,
+        29
+      ],
+      "support": "fragmentary stone libation table",
+      "physical_line": "single extant line",
+      "local_sequence": "A-TA-I-*301-WA-JA · JA-TI-*321[",
+      "preceding_syllabograms": [
+        "JA",
+        "TI"
+      ],
+      "preceding_word_boundary": "divider after first formulaic group",
+      "right_boundary": "broken immediately after sign; end of word NOT preserved",
+      "word_end_observed": false,
+      "separate_commodity_after": null,
+      "A321_status": "accepted but damaged at right edge",
+      "picture": "Partly lost frame and bars near broken edge, stem/foot; standardized index form is not additional surviving ancient detail."
+    },
+    {
+      "object_id": "HT102",
+      "inventory": "HM1320",
+      "source": "GORILA_I",
+      "printed_pages": [
+        168,
+        169
+      ],
+      "support": "clay tablet",
+      "physical_line": "MA at end 3, disputed sign at start 4",
+      "local_sequence": "MA-ZỤ 3 [GORILA normalization] OR MA-*321̣ 3 [Montecchi 2024 proposal]",
+      "preceding_syllabograms": [
+        "MA"
+      ],
+      "preceding_word_boundary": "entry after preceding numeral 10",
+      "right_boundary": "numeral 3",
+      "word_end_observed": true,
+      "separate_commodity_after": null,
+      "A321_status": "disputed; optional fifth occurrence only",
+      "picture": "Round/arched top and bars visible; lower half substantially damaged. Possible A321 outline resembles other examples but is not a secure additional token."
+    }
+  ],
+  "corrections_to_discovery_metadata": [
+    "HT102 target is GORILA I168–169 and HM1320, not the discovery metadata I176–177/HM1333.",
+    "IOZa7 target is GORILA V28–29 and HM3784, not discovery metadata IV14/unknown museum number.",
+    "IOZa7 right-hand break and TY3a left-hand break must be retained although transliteratedWords omits them.",
+    "ZA18 two fraction signs are kept as signs; frozen label double mina is not treated as a proven unit.",
+    "HT102 doubtful A321 is alternative to ZU after MA, not the separate VIR-like entry earlier on the tablet."
+  ],
+  "primary_index": {
+    "source": "GORILA_V",
+    "printed_page": 298,
+    "A321_entries": [
+      "TY3a.1",
+      "IOZa7",
+      "HT6a.3",
+      "ZA18a.1"
+    ],
+    "HT102_in_A321_index": false
+  },
+  "corrigenda_scope": "GORILA V 73 corrects another HT102.4 word (I-KA); it does not settle the damaged MA-ZU/A321 reading."
+}

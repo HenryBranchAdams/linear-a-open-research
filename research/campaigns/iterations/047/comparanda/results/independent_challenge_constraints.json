@@ -1,0 +1,542 @@
+{
+  "HT3001_3002": {
+    "observed_stamps_each": 3,
+    "observed_fraction_HT3001": "J",
+    "observed_fraction_HT3002": null,
+    "assumed_fraction_for_example": "1/2",
+    "replacement_model_HT3001": "5/2",
+    "additive_model_HT3001": "7/2",
+    "unmodified_control_if_one_unit_per_stamp": 3,
+    "conclusion": "Even the direction of the quantity contrast reverses between published models.",
+    "symbolic_for_0_lt_J_lt_1": "2+J < 3 < 3+J"
+  },
+  "HT118_primary": {
+    "4": {
+      "observed_or_alternative_primary_values": [
+        15,
+        6,
+        4,
+        10
+      ],
+      "sum_all_four": 35,
+      "observed_KURO": 30,
+      "pure_subsets_summing_to_30": []
+    },
+    "5": {
+      "observed_or_alternative_primary_values": [
+        15,
+        6,
+        5,
+        10
+      ],
+      "sum_all_four": 36,
+      "observed_KURO": 30,
+      "pure_subsets_summing_to_30": [
+        [
+          "MA-DI",
+          "A-RI-SU",
+          "RI-RU-MA"
+        ]
+      ]
+    }
+  },
+  "HT118_secondary": {
+    "written_KI_values": [
+      10,
+      4,
+      1
+    ],
+    "unwritten_entire_KI_group_RI_RU_MA": null,
+    "visible_lower_KI_total": "15[",
+    "sum_written": 15,
+    "exact_total_15_all_four_included_same_units": {
+      "q": 0
+    },
+    "exact_total_15_fourth_outside_scope": {
+      "q": "unconstrained; may be inapplicable rather than an ancient quantity",
+      "numeric_counterexample_if_q_exists": 5,
+      "total": 15
+    },
+    "open_total_15_plus_k_all_four_included": {
+      "q": "k",
+      "constraint": "k>=0; no finite upper bound supplied by this script"
+    },
+    "illustrative_positive_open_total_witness": {
+      "q": 1,
+      "T": 16
+    },
+    "conclusion": "q=0 follows only after exact total, inclusive scope, common units, and existence of slot are assumed."
+  },
+  "MA5_diagnostic_not_restoration": [
+    {
+      "fraction_E_assumed": "1/4",
+      "operation_assumed": "4_times_E",
+      "quantity": "1",
+      "stamp_count_branch": 1,
+      "quantity_equals_count": true
+    },
+    {
+      "fraction_E_assumed": "1/4",
+      "operation_assumed": "4_times_E",
+      "quantity": "1",
+      "stamp_count_branch": 2,
+      "quantity_equals_count": false
+    },
+    {
+      "fraction_E_assumed": "1/4",
+      "operation_assumed": "4_plus_E",
+      "quantity": "17/4",
+      "stamp_count_branch": 1,
+      "quantity_equals_count": false
+    },
+    {
+      "fraction_E_assumed": "1/4",
+      "operation_assumed": "4_plus_E",
+      "quantity": "17/4",
+      "stamp_count_branch": 2,
+      "quantity_equals_count": false
+    },
+    {
+      "fraction_E_assumed": "1/2",
+      "operation_assumed": "4_times_E",
+      "quantity": "2",
+      "stamp_count_branch": 1,
+      "quantity_equals_count": false
+    },
+    {
+      "fraction_E_assumed": "1/2",
+      "operation_assumed": "4_times_E",
+      "quantity": "2",
+      "stamp_count_branch": 2,
+      "quantity_equals_count": true
+    },
+    {
+      "fraction_E_assumed": "1/2",
+      "operation_assumed": "4_plus_E",
+      "quantity": "9/2",
+      "stamp_count_branch": 1,
+      "quantity_equals_count": false
+    },
+    {
+      "fraction_E_assumed": "1/2",
+      "operation_assumed": "4_plus_E",
+      "quantity": "9/2",
+      "stamp_count_branch": 2,
+      "quantity_equals_count": false
+    }
+  ],
+  "HT3024_sequence": {
+    "observed_final_face_numeral": 6,
+    "source_reported_original_impressions": 7,
+    "source_reported_covered_impressions": 1,
+    "source_reported_final_visible_impressions": 6,
+    "necessary_partial_order": [
+      "seventh impression precedes its covering"
+    ],
+    "unknown_order": [
+      "incision of numeral6 versus covering"
+    ],
+    "unobserved": [
+      "earlier incised numeral7",
+      "change in actual sheep count",
+      "transaction direction"
+    ]
+  },
+  "HT89": {
+    "observed_upper_quantities": [
+      23,
+      22,
+      24,
+      13,
+      5
+    ],
+    "syllabic_group_only_registrations": [
+      "MA-I-MI",
+      "TA-RA"
+    ],
+    "numerical_omissions": [],
+    "total_reading": "87, with tens8 underdotted and units7 not underdotted in GORILA I141",
+    "model_assumptions": [
+      "KURO sums a subset of these five upper registrations",
+      "same numerical unit; ordinary unweighted addition",
+      "each selected registration enters at most once",
+      "no external terms, unrecorded adjustments, or scribal arithmetic error",
+      "seven unit strokes correctly read"
+    ],
+    "all_32_subsets": [
+      {
+        "mask": 0,
+        "included_labels": [],
+        "sum": 0,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 1,
+        "included_labels": [
+          "*305"
+        ],
+        "sum": 23,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 2,
+        "included_labels": [
+          "JU+*317-QE/*542"
+        ],
+        "sum": 22,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 3,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542"
+        ],
+        "sum": 45,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 4,
+        "included_labels": [
+          "MA-I-MI"
+        ],
+        "sum": 24,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 5,
+        "included_labels": [
+          "*305",
+          "MA-I-MI"
+        ],
+        "sum": 47,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 6,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "MA-I-MI"
+        ],
+        "sum": 46,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 7,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "MA-I-MI"
+        ],
+        "sum": 69,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 8,
+        "included_labels": [
+          "VIR+*313a/*570"
+        ],
+        "sum": 13,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 9,
+        "included_labels": [
+          "*305",
+          "VIR+*313a/*570"
+        ],
+        "sum": 36,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 10,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "VIR+*313a/*570"
+        ],
+        "sum": 35,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 11,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "VIR+*313a/*570"
+        ],
+        "sum": 58,
+        "includes_syllabic_only_registration": false
+      },
+      {
+        "mask": 12,
+        "included_labels": [
+          "MA-I-MI",
+          "VIR+*313a/*570"
+        ],
+        "sum": 37,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 13,
+        "included_labels": [
+          "*305",
+          "MA-I-MI",
+          "VIR+*313a/*570"
+        ],
+        "sum": 60,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 14,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "VIR+*313a/*570"
+        ],
+        "sum": 59,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 15,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "VIR+*313a/*570"
+        ],
+        "sum": 82,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 16,
+        "included_labels": [
+          "TA-RA"
+        ],
+        "sum": 5,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 17,
+        "included_labels": [
+          "*305",
+          "TA-RA"
+        ],
+        "sum": 28,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 18,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "TA-RA"
+        ],
+        "sum": 27,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 19,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "TA-RA"
+        ],
+        "sum": 50,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 20,
+        "included_labels": [
+          "MA-I-MI",
+          "TA-RA"
+        ],
+        "sum": 29,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 21,
+        "included_labels": [
+          "*305",
+          "MA-I-MI",
+          "TA-RA"
+        ],
+        "sum": 52,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 22,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "TA-RA"
+        ],
+        "sum": 51,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 23,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "TA-RA"
+        ],
+        "sum": 74,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 24,
+        "included_labels": [
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 18,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 25,
+        "included_labels": [
+          "*305",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 41,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 26,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 40,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 27,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 63,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 28,
+        "included_labels": [
+          "MA-I-MI",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 42,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 29,
+        "included_labels": [
+          "*305",
+          "MA-I-MI",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 65,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 30,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 64,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 31,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 87,
+        "includes_syllabic_only_registration": true
+      }
+    ],
+    "exact_87_solutions": [
+      {
+        "mask": 31,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 87,
+        "includes_syllabic_only_registration": true
+      }
+    ],
+    "units7_solutions": [
+      {
+        "mask": 5,
+        "included_labels": [
+          "*305",
+          "MA-I-MI"
+        ],
+        "sum": 47,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 12,
+        "included_labels": [
+          "MA-I-MI",
+          "VIR+*313a/*570"
+        ],
+        "sum": 37,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 18,
+        "included_labels": [
+          "JU+*317-QE/*542",
+          "TA-RA"
+        ],
+        "sum": 27,
+        "includes_syllabic_only_registration": true
+      },
+      {
+        "mask": 31,
+        "included_labels": [
+          "*305",
+          "JU+*317-QE/*542",
+          "MA-I-MI",
+          "VIR+*313a/*570",
+          "TA-RA"
+        ],
+        "sum": 87,
+        "includes_syllabic_only_registration": true
+      }
+    ],
+    "syllabic_only_both_excluded_sums": [
+      0,
+      13,
+      22,
+      23,
+      35,
+      36,
+      45,
+      58
+    ],
+    "error_sensitivity": {
+      "if_units_reading_is_8": "The classifier-only subtotal58 becomes possible.",
+      "if_scope_includes_an_external_29": "Classifier-only58 plus an external29 gives87, but no such29 is observed here."
+    },
+    "conclusion": "Under the stated model, at least one syllabic-only registration enters the total; exact87 requires both. No mandatory classifier slot or administrative status is inferred."
+  }
+}

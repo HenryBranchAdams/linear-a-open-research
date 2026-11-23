@@ -1,0 +1,73 @@
+{
+  "contradictions_depend_on_disputed_DU_314_RE_reading": false,
+  "experiment": "R33-BOUNDARY",
+  "iteration": 33,
+  "ko_conventional_word_count": 7,
+  "ko_sign_count": 27,
+  "numeral_correction_basis": "Original/revised edition divider notation and apparatus, not this count.",
+  "physical_boundaries": [
+    {
+      "conventional_word_boundary": true,
+      "left_region": "a",
+      "physical_boundary_after_global_index": 5,
+      "right_region": "b",
+      "split_words": []
+    },
+    {
+      "conventional_word_boundary": false,
+      "left_region": "b",
+      "physical_boundary_after_global_index": 13,
+      "right_region": "c",
+      "split_words": [
+        {
+          "form": "I-DA-A",
+          "left_portion": [
+            "I",
+            "DA"
+          ],
+          "right_portion": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "conventional_word_boundary": false,
+      "left_region": "c",
+      "physical_boundary_after_global_index": 20,
+      "right_region": "d",
+      "split_words": [
+        {
+          "form": "I-PI-NA-MA",
+          "left_portion": [
+            "I"
+          ],
+          "right_portion": [
+            "PI",
+            "NA",
+            "MA"
+          ]
+        }
+      ]
+    }
+  ],
+  "restricted_model": "Every external-face boundary is also a word/phrase boundary under the retained conventional segmentation.",
+  "restricted_model_contradiction_count": 2,
+  "restricted_model_disposition": "rejected_on_KO_control",
+  "semantic_scope": "No individual-word translation, sign-function resolution, action, or participant-role assignment is derived.",
+  "source_map_matches_inherited_sign_stream": true,
+  "source_observations_sha256": "585bb5424c72ff870b2053303361c2e3002efada44f437b16ebc873d50280ca3",
+  "sy2_critical_numeral_count": 0,
+  "sy2_raw_numeral_one_positions": [
+    3
+  ],
+  "sy2_scope": {
+    "actual_SY2_boundary_could_be_linguistic": "not excluded; needs inscription-specific evidence",
+    "b_to_d_grammatical_link": "unresolved",
+    "independent_sentence_or_inscription_END_available": false,
+    "other_inscribed_region": "d",
+    "region_b_endpoint_is_physical": true,
+    "region_types_match_KO_external_faces": false,
+    "terminal_phrase_equivalence_test": "gated_out_without_independent_comparable_scope"
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "schema": "C046-account-source-ledger-v1",
+  "date": "2026-11-11",
+  "status": "Selected primary-source controls for retrospective account-model comparison. Main corpus is frozen; overlays do not rewrite it.",
+  "sources": [
+    {
+      "id": "FROZEN",
+      "path": "/workspace/scratch/d054f73438ae/linear_a_canonical/Linear_A_Research_Current/corpus/discovery_snapshot.json",
+      "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+      "role": "Discovery only,1721 records; exact contexts preserved separately.",
+      "access": "local read-only"
+    },
+    {
+      "id": "GORILA_I",
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "title": "Recueil des inscriptions en lineaire A, volume I",
+      "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "path": "/workspace/scratch/d054f73438ae/phase045_agents/corpus/sources/GORILA-Vol1.pdf",
+      "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+      "bytes": 43784992,
+      "pages": 372,
+      "printed_page_to_zero_based_index": "p+35",
+      "role": "Primary edition, reproduced scan; selected source pixels control readings and arrangements.",
+      "decisive_printed_pages": [
+        22,
+        23,
+        35,
+        52,
+        53,
+        142,
+        143,
+        147,
+        172,
+        173
+      ],
+      "additional_viewed_context_pages": [
+        57,
+        163,
+        165,
+        167
+      ],
+      "source_judgment_notes": [
+        "HT11b apparatus SA-RA2 is not entirely impossible; no20 assigned in main structured transcription.",
+        "HT18 and HT90 GRA/NI integers verified.",
+        "HT28 source/corrigenda jointly control JA-*21F; alternate SA-RA2 scope explicit.",
+        "HT93a line4 quantity not used as decisive arithmetic.",
+        "HT105 human-sign shapes differ; no234-to235 operation inferred."
+      ]
+    },
+    {
+      "id": "GORILA_V",
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "title": "Recueil des inscriptions en lineaire A, volume V",
+      "url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+      "path": "/workspace/scratch/d054f73438ae/phase045_agents/corpus/sources/GORILA-Vol5.pdf",
+      "sha256": "fbddb2d2edf7ac11f94c72b7b0031132b394b5e04d63b6cf00488ff36e1bcb90",
+      "bytes": 43965666,
+      "pages": 385,
+      "printed_page_to_zero_based_index": "p+52",
+      "viewed_printed_pages": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "role": "Critical corrigenda for selected volume-I records."
+    },
+    {
+      "id": "CHOTALISHVILI",
+      "authors": [
+        "Lela Chotalishvili"
+      ],
+      "title": "Minoan sa-ra2 and Mycenaean Texts (One Instance of Linguistic Encounter)",
+      "journal": "Phasis13–14 (2010–2011),155–162",
+      "url": "https://phasis.tsu.ge/index.php/PJ/article/download/2070/pdf/1944",
+      "file": "sources/Minoan_sara2_Mycenaean_Texts.pdf",
+      "sha256": "c6d6ad43fe09bf74e56eac18159c18b4a1a3b37042d34e06ab34dc40f662a7c1",
+      "bytes": 775724,
+      "access": "Public official journal full PDF downloaded; text extracted and fig4/5 inspected.",
+      "role": "Prior model and prior heterogeneity observation; disputed HT11b premises not adopted as facts."
+    },
+    {
+      "id": "UCHITEL",
+      "authors": [
+        "Alexander Uchitel"
+      ],
+      "title": "River and Earth: Two provinces of the Minoan principality of Phaistos–Hagia Triada",
+      "journal": "Minos39 (2016),17–26",
+      "url": "https://revistas.usal.es/dos/index.php/0544-3733/article/download/16605/17238/57298",
+      "file": "sources/Uchitel_2016_River_Earth.pdf",
+      "sha256": "dc74f2ffad68e30a792fa3a40c222946b5338dd811db2382483f4f543d60c4d0",
+      "bytes": 123825,
+      "access": "Public official journal full PDF downloaded; complete extracted text available.",
+      "role": "Prior-art control for account-heading/entry contexts, especially pp21–23; broad regional/etymological conclusions not adopted."
+    },
+    {
+      "id": "MONTECCHI_ABSTRACT",
+      "authors": [
+        "Barbara Montecchi"
+      ],
+      "title": "Note d'analisi testuale delle tavolette in lineare A di Haghia Triada",
+      "journal": "ASAtene86 (annale2008,published2010),313–326",
+      "url": "https://cris.unibo.it/handle/11585/696876",
+      "alternate_metadata": "https://flore.unifi.it/handle/2158/559135",
+      "access": "Official abstract read; full PDF unavailable. Florence metadata explicitly closed access. No request to author or bypass attempted.",
+      "role": "Published rival preferring ordinary phonetic account labels over transactional-term status; no claim to have read full argument or its18-tablet list."
+    }
+  ],
+  "rendered_files": [
+    {
+      "file": "sources/Chotalishvili_p162.png",
+      "sha256": "fe5fcdea8d11b8a3d23cdb2342167bb57b36df6c48741a27f682892fc269e754",
+      "bytes": 58907,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p141_navigation.png",
+      "sha256": "15d0417ab311bdfdfd60561eb2f795d848e252be573b3ac64b616df3c88991d3",
+      "bytes": 54571,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p142.png",
+      "sha256": "078751a8a501bdfd3e1f8e79cbadbc15aa10ab271b32b567cbdda3990f36c0ef",
+      "bytes": 270868,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p143.png",
+      "sha256": "e74cfb2395c328ee2e5f40e48953c391a06287148e0c9172d6fd42911b870c9a",
+      "bytes": 133935,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p143_navigation.png",
+      "sha256": "f6d2863d6357c96a9fdc5501327fc058a23c9c500edb7baee7da8e745665f18a",
+      "bytes": 48905,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p145.png",
+      "sha256": "9226fc21eb4d7e87a7e2681fd56bf451ad6566aad704709626fc4f7567e46351",
+      "bytes": 224315,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p145_navigation.png",
+      "sha256": "7871a48eeac427607b0ff3dbcba60f5cebf9779d0504380d336c5d73d366b2b1",
+      "bytes": 79928,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p146.png",
+      "sha256": "1e7d1dd5af30678e7d77992b930466719f78c88135a3988bf29a88bc60a1976e",
+      "bytes": 568066,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p147.png",
+      "sha256": "e61093a019eacf4172f05e8ed2922312420eb812cfe366e002c57926e88744ff",
+      "bytes": 253740,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p147_line4_detail.png",
+      "sha256": "f58bda73636408c5a19c45cde5391af398e58aeab070fff284181b618ef315b7",
+      "bytes": 285861,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p147_navigation.png",
+      "sha256": "3cfe33013cf692332c8f86c6b2b8b18cab0dbd5547a15bd0cdf7a6825851bfb6",
+      "bytes": 90325,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p149_navigation.png",
+      "sha256": "60578520ab2eccd144ab566e1aa96367b315a291eada085887ba5bcfe9f0b0d8",
+      "bytes": 30940,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p151.png",
+      "sha256": "f847ea3ae9b9ab30fbba279ad068cffeec7840ae5cc9ee0fbb6525989bd20b44",
+      "bytes": 177068,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p151_navigation.png",
+      "sha256": "9809575eff11c17d25981d566e80e65508cd63459fb3b6911ec62d431a2aa6ce",
+      "bytes": 53599,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p157_navigation.png",
+      "sha256": "43fd6482deb45484473c7f66208fc34a755767f69b9f07be0e91cd5646fdf112",
+      "bytes": 106517,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p161_navigation.png",
+      "sha256": "855224d72d117c4a2c94095b493402f7eb03c11bdc2179e30c8047d4e07a35f6",
+      "bytes": 68536,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p163.png",
+      "sha256": "dbcae80d531aa7abc9448575b8aa71946edbf69548a31d1fa2fd00cd193468a0",
+      "bytes": 245895,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p163_navigation.png",
+      "sha256": "49274f2cc1d310b6bc3b781580d7b61eea92d2ea7f9a7efdcaf033c8a50968cb",
+      "bytes": 73291,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p165.png",
+      "sha256": "b603ccc6a710db668fb26d4cd0b813b065031209b31eeca9b8d1245c364cc577",
+      "bytes": 174431,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p165_navigation.png",
+      "sha256": "a7bf860c1a9f7e87e83720bc95420430201fa4cf177fd81665b4174d6b71b751",
+      "bytes": 52890,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p166.png",
+      "sha256": "c963511fed5effbd7d0d4ec050cbfe089778acb4e8d5106ba55a66d2ad83fb26",
+      "bytes": 379784,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p167.png",
+      "sha256": "c323fbeeb28c98671a00592a58d1936906d93d442969f2f5f544dcdc22672f39",
+      "bytes": 174377,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p167_navigation.png",
+      "sha256": "a1af8aca031cf1dc004fd6acf5cb5e08b5cbc881da897b30694ac8c63fe7def7",
+      "bytes": 62962,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p169.png",
+      "sha256": "300ade11e48e7246c84a4914563c5f53cce0271a8efc627b23687093ff3bd182",
+      "bytes": 185479,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p169_navigation.png",
+      "sha256": "0a01aca4a401b7fa52a93ebb47fbb22964ecded346c8ea958c61ce2ebce78867",
+      "bytes": 66796,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p172.png",
+      "sha256": "27821220ce1669431e222c29be5c2e405339bac4172d8903cd35a4e8eb51a5b1",
+      "bytes": 548246,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p173.png",
+      "sha256": "bed27dff7f60c7e492b15bf2cc7e67d234e45d25b995aaf90aa9b1f89c4d254c",
+      "bytes": 216431,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p173_navigation.png",
+      "sha256": "e569d3e641335520539d87bb23948fb30d1d051d8d4e71ee290311a0385f7466",
+      "bytes": 76153,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p191_navigation.png",
+      "sha256": "0294e19795de4f67d37ca01ea17006e849f2831620c2932b8966b97a6b3325e1",
+      "bytes": 55908,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p193.png",
+      "sha256": "b6615b0d84192cdfb49b254931b9849463dbfa95eaca7bfb0bc3dce0d7f3bee9",
+      "bytes": 246845,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p193_navigation.png",
+      "sha256": "80472c1745545a3c9dc2f725856cdf572297011824cfc00956796f296d9d41df",
+      "bytes": 87117,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p205.png",
+      "sha256": "eecac5e9b244cb1da64ff7cab70aca7181b4358ece837f906f95ed905413337a",
+      "bytes": 209872,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p207.png",
+      "sha256": "c270f3c4d46586700d7234f50d0335117c554aa0976efb2b2ff51d73093f4daa",
+      "bytes": 172347,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p207_navigation.png",
+      "sha256": "d9641c02ec73fd441179ac2cdbec580d628ad2280b4c491e27132b97ad21f6b8",
+      "bytes": 62316,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p209_navigation.png",
+      "sha256": "e925f2dd8ccdd95898edc1928ac0b86bd960972d83b8c48d1e2d2dc96d1be82d",
+      "bytes": 73871,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p215.png",
+      "sha256": "30a3859c6355300a98eafa705aa9db05d784b354e9f16ea4cd55c1f874475131",
+      "bytes": 190484,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p215_navigation.png",
+      "sha256": "057a0c9a566d4cc10c7fe36e25a3f2aba53464fcd87a8d586615304c9569904c",
+      "bytes": 68343,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p217_navigation.png",
+      "sha256": "aafb41797fdb5ee05c4926a2fd54c15b30ae72af3cb79da61deca3c2f1aacb5e",
+      "bytes": 88142,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p22.png",
+      "sha256": "d86bd9f1f3f4f242b0c981a6e309adb1d21aa9b18f40846f19f45f1e2eb53e10",
+      "bytes": 562422,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p225.png",
+      "sha256": "807c7fc5a716f3455cc64750a2db82e42adfb46674cef87f68a2bc7376e1b824",
+      "bytes": 167639,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p229_navigation.png",
+      "sha256": "d0937ff642352c26a641f6a5017461ec2ad1f2291fd1799d0353978522371dea",
+      "bytes": 52123,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p23.png",
+      "sha256": "bc663a72cbb7aa6d952e80542e68b7b3a6d75534a917a13afd764bda0631df30",
+      "bytes": 253107,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p231_navigation.png",
+      "sha256": "e185a8ec4ad89cee0358508a20e2c657cf1cffa3be64a7ea478195265700063c",
+      "bytes": 58271,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p23_apparatus.png",
+      "sha256": "c0de7a78d9dabbf66464289540106c1dfa972e3e1dabaa0a68d5b026e00fa16b",
+      "bytes": 76342,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p34.png",
+      "sha256": "1b77b643361ca75fcbbf44e9002f749e2e51438ef5f313da0c084c644ba9df15",
+      "bytes": 487827,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p35.png",
+      "sha256": "a1d1e8a60e2b96fb39e716b4a0f683e0daebc14d0c86697154252e41b9a057a1",
+      "bytes": 199888,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p35_navigation.png",
+      "sha256": "49ff3f9ea61f794ccc8d72b067e03d63c54fe3967f911352a7de4c7b208ea37d",
+      "bytes": 71348,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p52.png",
+      "sha256": "7645cba1bdfc040be4c420d62234198f2d22bfae57fd5a6ecdd4c0a90e14b2a5",
+      "bytes": 806905,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p53.png",
+      "sha256": "db2ea84fce3c76f35e0de9e1892fffa1e1dc8e277d268fafd5eeda75af635e01",
+      "bytes": 242948,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p53_navigation.png",
+      "sha256": "f6f4f560d1e451111b2010414713ce4a0336b599b177e63d37dbd5058783beb2",
+      "bytes": 86787,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p55_navigation.png",
+      "sha256": "2a03bd554d0b861f00bed8866234be01d75d7aa4f952dbcf381d15610ff5f541",
+      "bytes": 63994,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p57.png",
+      "sha256": "8f22ffeff93a1bbfa75f3e3eb806d023040f6caa74475b54cce24f9885af78db",
+      "bytes": 183256,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_I_p57_navigation.png",
+      "sha256": "5597ac011e01146a372e3113049afdc8637d1ea3e2ddeaf55968882f48dac487",
+      "bytes": 55430,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p61_navigation.png",
+      "sha256": "b1d0a7914be085bd5dd92f99cbf005f2db620855165c24e51c795f419cba1b1b",
+      "bytes": 56696,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p63_navigation.png",
+      "sha256": "c27013815688e8afa5c8ed138186b4bc48498744cbf158d9679a8eabde743d05",
+      "bytes": 46236,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_I_p65_navigation.png",
+      "sha256": "3c04c3f28dd36fe74c39daeeae26178ba8326426cdad5308f5da993f056cf027",
+      "bytes": 84713,
+      "status": "navigation_only"
+    },
+    {
+      "file": "sources/GORILA_V_p71.png",
+      "sha256": "1a010de8ce62cbc1ce11e5ba5babb3ddb9a1fb6f49d50f795143a3a713f7de4f",
+      "bytes": 328841,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_V_p72.png",
+      "sha256": "58ac85ddf5b2746622dd629c49a6efac8805245a0e8b08021d41e7602d8488b3",
+      "bytes": 397955,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_V_p73.png",
+      "sha256": "611144d899ae5c14f9027ed646b95fea6e45624f75c390a0a81e78d1efa9d923",
+      "bytes": 376548,
+      "status": "selected_render_or_detail"
+    },
+    {
+      "file": "sources/GORILA_V_p74.png",
+      "sha256": "b372100e9f92b7507db0f5132ccb90cee8c7d797712cc2f754cab495814299ee",
+      "bytes": 380880,
+      "status": "selected_render_or_detail"
+    }
+  ],
+  "relevant_prior_state": [
+    "context/CURRENT_STATE.md",
+    "context/RESEARCH_PROTOCOL.md",
+    "context/DO_NOT_REUSE.md",
+    "baseline/CLAIM_DISPOSITIONS.json:B-D03,B-E14",
+    "baseline/EXPOSURE_LEDGER.json",
+    "registry/historical_claims.json:LA-H001"
+  ],
+  "exposure": "All source-selected discriminators are retrospective within exposed corpus. No statistical independence or discovery priority asserted.",
+  "rights_note": "Full modern PDFs are research source copies; their acquisition does not assert permission for public republication. Parent controls final source persistence/publication."
+}

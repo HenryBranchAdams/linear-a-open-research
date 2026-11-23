@@ -1,0 +1,598 @@
+{
+  "iteration": 34,
+  "branch": "archive_context",
+  "retrospective": true,
+  "external_preregistration": false,
+  "observations": [
+    {
+      "id": "ARC34-O01",
+      "kind": "access_observation",
+      "statement": "The complete 445-page Montecchi 2019 PDF was recovered from CNR SOLAR.",
+      "objects": [],
+      "sources": [
+        {
+          "id": "ARC34-S01"
+        }
+      ],
+      "difference_from_iteration33": "Full text replaces extract-only access for this source.",
+      "limitation_or_strongest_rival": "Recovery does not make every proposal in the monograph an observed ancient fact."
+    },
+    {
+      "id": "ARC34-O02",
+      "kind": "scholarly_hand_attribution",
+      "statement": "Montecchi explicitly retains Hand 6 = HT 86, HT 120, HT 123, based on her examination of museum objects and Godart drawings.",
+      "objects": [
+        "HT86",
+        "HT120",
+        "HT123"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            66,
+            68
+          ],
+          "pdf_pages_one_based": [
+            77,
+            79
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Newly read author assessment independently supports the inherited GORILA grouping.",
+      "limitation_or_strongest_rival": "Hand recognition is partly subjective and does not establish a shared event."
+    },
+    {
+      "id": "ARC34-O03",
+      "kind": "bounded_negative",
+      "statement": "HT 95 receives no hand attribution in the revised list.",
+      "objects": [
+        "HT95"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            68
+          ],
+          "pdf_pages_one_based": [
+            79
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Full revised list read, rather than relying only on the abstract.",
+      "limitation_or_strongest_rival": "Absence of assignment is not a common unknown hand category."
+    },
+    {
+      "id": "ARC34-O04",
+      "kind": "edited_primary_diary_observation",
+      "statement": "Halbherr notebook VI records discovery of a Room 7 deposit on 14 March 1904, additional tablets/fragments on 15 March, and its location near the opening, bench and pithos a few centimetres above the floor in the 17 March account.",
+      "objects": [
+        "HT86",
+        "HT95"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            368,
+            369
+          ],
+          "pdf_pages_one_based": [
+            379,
+            380
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Exact notebook references and dates recovered.",
+      "limitation_or_strongest_rival": "No tablet-specific mapping to discovery day, layer, container or sublocation.",
+      "original_document": "Halbherr notebook VI, pp. 36, 38, 41; 14–17 March 1904",
+      "access_qualification": "Published transcription; original manuscript text not independently recovered."
+    },
+    {
+      "id": "ARC34-O05",
+      "kind": "author_editorial_summary",
+      "statement": "Montecchi’s editorial summary distinguishes a concentrated threshold deposit from other tablets/fragments not concentrated there.",
+      "objects": [
+        "HT86",
+        "HT95"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            369
+          ],
+          "pdf_pages_one_based": [
+            380
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Newly read editorial summary flags possible within-room heterogeneity.",
+      "limitation_or_strongest_rival": "This is Montecchi’s summary; it does not assign either target to a subgroup."
+    },
+    {
+      "id": "ARC34-O06",
+      "kind": "edited_primary_diary_hypotheses",
+      "statement": "Halbherr notebook XVII considers common deposition from upstairs or a wall cupboard but also expressly allows several groups around the house and dispersal during or before the fire.",
+      "objects": [
+        "HT86",
+        "HT95",
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            373,
+            374,
+            375
+          ],
+          "pdf_pages_one_based": [
+            384,
+            385,
+            386
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Original excavator’s alternatives recovered through transcription, beyond the prior abstract.",
+      "limitation_or_strongest_rival": "No named packet or common event follows.",
+      "original_document": "Halbherr notebook XVII, pp. 91–94; 20–25 May 1912",
+      "access_qualification": "Published transcription; reproduced plan inspected separately."
+    },
+    {
+      "id": "ARC34-O07",
+      "kind": "reproduced_primary_plan_observation",
+      "statement": "Figure 58 reproduces Halbherr notebook XVII p. 93, distinguishing the Room 7 and Room 9 find areas as A and C; named tablets are not mapped to the points.",
+      "objects": [
+        "HT86",
+        "HT95",
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            374
+          ],
+          "pdf_pages_one_based": [
+            385
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Notebook plan inspected visually.",
+      "limitation_or_strongest_rival": "Caption supplies modern room mapping; map does not establish a tablet-specific packet.",
+      "figure": 58,
+      "original_document": "Halbherr notebook XVII, p. 93",
+      "access_qualification": "Reproduced plan visually inspected in full-book PDF."
+    },
+    {
+      "id": "ARC34-O08",
+      "kind": "source_version_conflict",
+      "statement": "The 1977 report places Room 7 tablets 6–15 cm above the threshold; Stefani’s 1912 Room 9 record, as transcribed by Montecchi, places tablets 6–15 cm below the Room 7 threshold. Both descriptions include several layers and an area less than 1 square metre.",
+      "objects": [
+        "HT86",
+        "HT95",
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            48,
+            375
+          ],
+          "pdf_pages_one_based": [
+            59,
+            386
+          ]
+        },
+        {
+          "id": "ARC34-S02",
+          "printed_pages": [
+            258
+          ],
+          "web_reference": "turn61view0",
+          "lines": "1136–1143"
+        }
+      ],
+      "difference_from_iteration33": "Exact conflicting context/elevation formulations recovered and kept distinct.",
+      "limitation_or_strongest_rival": "Do not merge into one elevation or assign the measurements to an individual tablet.",
+      "original_document_below": "Stefani notebook 69, p. 23; 22 May 1912",
+      "access_qualification_below": "Published transcription, visually checked on printed p. 375; original notebook p. 23 not recovered."
+    },
+    {
+      "id": "ARC34-O09",
+      "kind": "author_reconstruction",
+      "statement": "Montecchi prefers a common fall from a higher shelf or upstairs for Room 7/9 over the older hypothesis of a preceding Room 9 accounting cycle.",
+      "objects": [
+        "HT86",
+        "HT95",
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            82,
+            83
+          ],
+          "pdf_pages_one_based": [
+            93,
+            94
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Full reasoning recovered.",
+      "limitation_or_strongest_rival": "It remains a reconstruction; approximately contemporary destruction is not transaction contemporaneity."
+    },
+    {
+      "id": "ARC34-O10",
+      "kind": "author_rejection_of_anchor",
+      "statement": "Montecchi says no evidence links the A-DU sequence to the Bastione granary.",
+      "objects": [
+        "HT86",
+        "HT95"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            85
+          ],
+          "pdf_pages_one_based": [
+            96
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Explicit limitation in full text recovered.",
+      "limitation_or_strongest_rival": "A-DU cannot be used here as an independently fixed destination or granary label."
+    },
+    {
+      "id": "ARC34-O11",
+      "kind": "primary_edition_observation",
+      "statement": "GORILA I p. 205 tabular entry .1–2 places DA-ME before GRA+K+L and numeral 74 on HT 120.",
+      "objects": [
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S03",
+          "printed_pages": [
+            204,
+            205
+          ],
+          "cefael_scans": [
+            240,
+            241
+          ]
+        }
+      ],
+      "difference_from_iteration33": "New third-witness original-page check requested by parent.",
+      "limitation_or_strongest_rival": "Conventional graphic transliteration; no botanical or processing-stage meaning established.",
+      "entry": ".1–2",
+      "label": "DA-ME",
+      "compound": "GRA+K+L",
+      "quantity": 74,
+      "museum_inventory": "HM1363",
+      "dimensions_cm": [
+        5.3,
+        8.3,
+        0.9
+      ]
+    },
+    {
+      "id": "ARC34-O12",
+      "kind": "author_interpretive_alternatives",
+      "statement": "Montecchi allows both predetermined allocations and regular fiscal collection for HT 86/95, preferring the latter by comparison; the expected explicit deficit notation for a putative shortfall is absent.",
+      "objects": [
+        "HT86",
+        "HT95"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            120,
+            121
+          ],
+          "pdf_pages_one_based": [
+            131,
+            132
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Full interpretive argument and its counterevidence recovered.",
+      "limitation_or_strongest_rival": "Regular figures and comparison with another tablet do not identify the present action or roles."
+    },
+    {
+      "id": "ARC34-O13",
+      "kind": "classification_limit",
+      "statement": "The classification forms pairs using content, format, findspot and usually hand; the conclusion reports no secure larger homogeneous sequences or sets.",
+      "objects": [
+        "HT86",
+        "HT95"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            104,
+            209
+          ],
+          "pdf_pages_one_based": [
+            115,
+            220
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Full set-definition and limit recovered.",
+      "limitation_or_strongest_rival": "A modern pair classification is not an independent ancient physical packet."
+    },
+    {
+      "id": "ARC34-O14",
+      "kind": "bounded_negative",
+      "statement": "No explicit HT 120 cross-compound conversion equation was found in the targeted reading of pp. 119–122, 173, 328–331.",
+      "objects": [
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            119,
+            120,
+            121,
+            122,
+            173,
+            328,
+            329,
+            330,
+            331
+          ],
+          "pdf_pages_one_based": [
+            130,
+            131,
+            132,
+            133,
+            184,
+            339,
+            340,
+            341,
+            342
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Targeted requested conversion check completed.",
+      "limitation_or_strongest_rival": "This is a bounded reading result, not a claim about all publications or all book pages."
+    },
+    {
+      "id": "ARC34-O15",
+      "kind": "reading_uncertainty",
+      "statement": "Montecchi retains uncertainty in the final PA-I-NA/TO sequence of HT 120 after autopsy; role/place inference is correspondingly uncertain.",
+      "objects": [
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            173,
+            328,
+            329
+          ],
+          "pdf_pages_one_based": [
+            184,
+            339,
+            340
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Autopsy-based argument read in full.",
+      "limitation_or_strongest_rival": "Cannot use PA-I-TO as a secure destination."
+    },
+    {
+      "id": "ARC34-O16",
+      "kind": "source_printed_values_unadjudicated",
+      "statement": "The rendered p. 120 table prints HT 95a SA-RU 20 and HT 86a QA-RA2-WA 10.",
+      "objects": [
+        "HT86a",
+        "HT95a"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            120
+          ],
+          "pdf_pages_one_based": [
+            131
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Source values visually checked and sent to parent for primary-edition comparison.",
+      "limitation_or_strongest_rival": "No corpus correction adopted; source-to-source comparison remains parent-owned.",
+      "visual_check": true,
+      "disposition": "Reported; no numerical edit in this branch."
+    },
+    {
+      "id": "ARC34-O17",
+      "kind": "inherited_version_guardrail",
+      "statement": "The 2010 versus 2019 HT 122 Room 7/Room 9 conflict is retained; this branch follows the 2019 assignments without merging versions.",
+      "objects": [
+        "HT122"
+      ],
+      "sources": [],
+      "difference_from_iteration33": "No new claim; preserves prior audit.",
+      "limitation_or_strongest_rival": "Source versions must not be collapsed.",
+      "inherited_reference": "iteration33/agents/accounts/ACCOUNTS_AUDIT.md"
+    },
+    {
+      "id": "ARC34-O18",
+      "kind": "inherited_QA_guardrail",
+      "statement": "The alleged Muhly–Olivier sign-number discrepancy was withdrawn in Iteration 33; the relevant pages agree.",
+      "objects": [],
+      "sources": [],
+      "difference_from_iteration33": "No new claim; preserves correction.",
+      "limitation_or_strongest_rival": "Do not revive the investigator’s inspection error.",
+      "inherited_reference": "iteration33/context/CURRENT_STATE.md"
+    },
+    {
+      "id": "ARC34-O19",
+      "kind": "primary_edition_label_match",
+      "statement": "The four graphic signs conventionally transliterated KI-RE-TA-NA match between HT 108.1 and HT 120.4–5.",
+      "objects": [
+        "HT108",
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S06",
+          "printed_pages": [
+            174,
+            175
+          ],
+          "cefael_scans": [
+            210,
+            211
+          ]
+        },
+        {
+          "id": "ARC34-S03",
+          "printed_pages": [
+            204,
+            205
+          ],
+          "cefael_scans": [
+            240,
+            241
+          ]
+        }
+      ],
+      "frozen_raw_label": "𐘸𐘙𐘳𐘅",
+      "conventional_sign_ids": [
+        "AB067",
+        "AB027",
+        "AB059",
+        "AB006"
+      ],
+      "difference_from_iteration33": "New source check of second label witness pair.",
+      "limitation_or_strongest_rival": "Same sign string is not necessarily the same individual, role, or semantic class."
+    },
+    {
+      "id": "ARC34-O20",
+      "kind": "primary_edition_component_observation",
+      "statement": "HT 108.1 has an anthropomorphic A100/102-family sign followed by 1 directly after KI-RE-TA-NA; the normalized and tabular edition do not visibly mark the target sign as questioned or lost.",
+      "objects": [
+        "HT108"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S06",
+          "printed_pages": [
+            174,
+            175
+          ],
+          "cefael_scans": [
+            210,
+            211
+          ]
+        }
+      ],
+      "index_alias_retained": "VIR+[?]",
+      "frozen_raw_category": "𐙇",
+      "unicode_name": "LINEAR A SIGN A100-102",
+      "broad_graphic_family": "A100/102",
+      "base_graphic_category_checked": true,
+      "detailed_adjunct_or_variant_resolved": false,
+      "sex_or_gender_established": false,
+      "difference_from_iteration33": "Broad graphic category checked independently of the index qualifier.",
+      "limitation_or_strongest_rival": "Meaning and intended provenance of index [+?] unresolved; no new adjunct decomposition or semantic translation."
+    },
+    {
+      "id": "ARC34-O21",
+      "kind": "primary_edition_layout_observation",
+      "statement": "The HT 108 upper section contains KI-RE-TA-NA, A100/102-family sign, 1, GRA+H, 70, then a horizontal divider; GORILA assigns both entries to physical line 1.",
+      "objects": [
+        "HT108"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S06",
+          "printed_pages": [
+            174,
+            175
+          ],
+          "cefael_scans": [
+            210,
+            211
+          ]
+        }
+      ],
+      "sequence": [
+        "KI-RE-TA-NA",
+        "A100/102",
+        "1",
+        "GRA+H",
+        "70",
+        "horizontal divider"
+      ],
+      "physical_line": "1",
+      "difference_from_iteration33": "Original upper-section arrangement verified.",
+      "limitation_or_strongest_rival": "Indexed newline is not an ancient physical-line boundary; heading relation is not a participant-role determination."
+    },
+    {
+      "id": "ARC34-O22",
+      "kind": "primary_edition_component_observation",
+      "statement": "HT 120.4–5 places KI-RE-TA-NA before GRA+B and 60 without a visible source qualification at the target label/category.",
+      "objects": [
+        "HT120"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S03",
+          "printed_pages": [
+            204,
+            205
+          ],
+          "cefael_scans": [
+            240,
+            241
+          ]
+        }
+      ],
+      "entry": ".4–5",
+      "frozen_raw_category": "𐛳",
+      "conventional_category": "GRA+B",
+      "conventional_sign_id": "A580",
+      "quantity": 60,
+      "difference_from_iteration33": "Second HT 120 exact-label entry checked in primary edition.",
+      "limitation_or_strongest_rival": "No carryover to following GRA+PA 48; no same-event, identity, or role claim."
+    },
+    {
+      "id": "ARC34-O23",
+      "kind": "author_component_semantics_limit",
+      "statement": "Montecchi groups human-form variants under *100/*102, discusses unresolved semantic/sex distinctions, and identifies the HT 108 entry as *100/*102 without a specified adjunct.",
+      "objects": [
+        "HT108"
+      ],
+      "sources": [
+        {
+          "id": "ARC34-S01",
+          "printed_pages": [
+            158,
+            159,
+            173
+          ],
+          "pdf_pages_one_based": [
+            169,
+            170,
+            184
+          ]
+        }
+      ],
+      "difference_from_iteration33": "Full discussion of component-level uncertainty now read.",
+      "limitation_or_strongest_rival": "This does not identify the provenance or exact intended referent of the frozen [+?] qualifier."
+    }
+  ]
+}

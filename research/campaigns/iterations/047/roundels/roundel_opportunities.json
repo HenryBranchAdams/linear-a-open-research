@@ -1,0 +1,1121 @@
+{
+  "schema_version": "1.0",
+  "scope": "Curated primary-source opportunity comparisons selected from broad index screen; not corpus-wide prevalence.",
+  "independence": "Different elements on one object are dependent; multiple editions/photos do not add witnesses.",
+  "rows": [
+    {
+      "opportunity_id": "C047-R001",
+      "object_id": "HTWc3001",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "rim",
+      "expected_element": "fractional qualification of a rim impression",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "The other member of the PA-SE-JA pair has the same face group, assigned hand107, seal type and three impressions.",
+      "omission_classification": "written_control",
+      "observed_values": {
+        "fraction_sign": "J/A707",
+        "seal_impressions": 3,
+        "seal_type": "Levi31",
+        "face_numeral": null
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "3001 almost complete: part of impression3 lost at left; J is on impression1; three stamps remain countable.",
+      "available_space": "Perna notes free rim space on3001; fraction nevertheless cut over one seal impression.",
+      "traces": "3001 fraction is superimposed on a stamp;3002 has no corresponding fraction in the catalogue.",
+      "surrounding_text": "PA-SE-JA (source AB28 reading differs from later phonetic SE convention)",
+      "hand": "GORILA107; Perna agrees",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3001",
+        "HTWc3002"
+      ],
+      "relationship_evidence": "Same written group, assigned hand, seal and stamp count; not proof of one event.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp103–104,109,112–115,pl2; GORILAII p72",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-132.png"
+      ],
+      "rivals": [
+        "One stamped unit replaced by fractionJ",
+        "FractionJ added to three stamped units",
+        "Fraction qualifies a different measure or component"
+      ],
+      "next_discriminating_observation": "An independently linked explicit total or unequivocal account specifying whether a marked stamp contributesJ or1+J.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R002",
+      "object_id": "HTWc3002",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "rim",
+      "expected_element": "fractional qualification of a rim impression",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "The other member of the PA-SE-JA pair has the same face group, assigned hand107, seal type and three impressions.",
+      "omission_classification": "intact_unwritten_optional_modifier",
+      "observed_values": {
+        "fraction_sign": null,
+        "seal_impressions": 3,
+        "seal_type": "Levi31",
+        "face_numeral": null
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "3002 completely preserved in Perna; three clearly recognizable stamps; unmarked comparison is intact.",
+      "available_space": "Perna notes free rim space on3001; fraction nevertheless cut over one seal impression.",
+      "traces": "3001 fraction is superimposed on a stamp;3002 has no corresponding fraction in the catalogue.",
+      "surrounding_text": "PA-SE-JA (source AB28 reading differs from later phonetic SE convention)",
+      "hand": "GORILA107; Perna agrees",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3001",
+        "HTWc3002"
+      ],
+      "relationship_evidence": "Same written group, assigned hand, seal and stamp count; not proof of one event.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp103–104,109,112–115,pl2; GORILAII p72",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-132.png"
+      ],
+      "rivals": [
+        "One stamped unit replaced by fractionJ",
+        "FractionJ added to three stamped units",
+        "Fraction qualifies a different measure or component"
+      ],
+      "next_discriminating_observation": "An independently linked explicit total or unequivocal account specifying whether a marked stamp contributesJ or1+J.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R003",
+      "object_id": "HTWc3004",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "rim",
+      "expected_element": "fractional qualification of a rim impression",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Matching TA-NI-KA / SE inscriptions;3004 has a fraction over a stamp and3005 does not.",
+      "omission_classification": "written_control",
+      "observed_values": {
+        "fraction_sign": "A713",
+        "seal_impressions": 5,
+        "seal_type": "Levi31",
+        "face_numeral": null
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Both substantially preserved;3004 has five stamps,3005 two.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "TA-NI-KA / SE",
+      "hand": "GORILA108 attribution disputed by Perna; do not control for common hand.",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3004",
+        "HTWc3005"
+      ],
+      "relationship_evidence": "Same two face groups and seal; stamp count differs.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp103–104,109–110,117–120,pl3; GORILAII p73",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-133.png"
+      ],
+      "rivals": [
+        "Fractional amount modifier",
+        "Unit convention varies",
+        "Additional account component"
+      ],
+      "next_discriminating_observation": "Independent numerical statement for A713 in the same resource/unit construction.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R004",
+      "object_id": "HTWc3005",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "rim",
+      "expected_element": "fractional qualification of a rim impression",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Matching TA-NI-KA / SE inscriptions;3004 has a fraction over a stamp and3005 does not.",
+      "omission_classification": "intact_unwritten_optional_modifier",
+      "observed_values": {
+        "fraction_sign": null,
+        "seal_impressions": 2,
+        "seal_type": "Levi31",
+        "face_numeral": null
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Both substantially preserved;3004 has five stamps,3005 two.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "TA-NI-KA / SE",
+      "hand": "GORILA108 attribution disputed by Perna; do not control for common hand.",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3004",
+        "HTWc3005"
+      ],
+      "relationship_evidence": "Same two face groups and seal; stamp count differs.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp103–104,109–110,117–120,pl3; GORILAII p73",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-133.png"
+      ],
+      "rivals": [
+        "Fractional amount modifier",
+        "Unit convention varies",
+        "Additional account component"
+      ],
+      "next_discriminating_observation": "Independent numerical statement for A713 in the same resource/unit construction.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R005",
+      "object_id": "HTWc3007",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "reverse",
+      "expected_element": "additional reverse designation",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Matched WA-DI-NI obverse and assigned hand109; one reverse has an additional group.",
+      "omission_classification": "intact_unwritten_optional_designation",
+      "observed_values": {
+        "reverse_designation": null,
+        "seal_impressions": 4,
+        "face_numeral": null,
+        "seal_type": "Levi31"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "3007 almost complete with uninscribed reverse;3008 complete, stamps slightly damaged but count three.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "WA-DI-NI",
+      "hand": "GORILA109; Perna comparison",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3007",
+        "HTWc3008"
+      ],
+      "relationship_evidence": "Same obverse, assigned hand and seal; count and object size differ.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp121–123; GORILAII p74",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-134.png"
+      ],
+      "rivals": [
+        "Optional participant or destination",
+        "Resource subtype",
+        "Administrative stage",
+        "Information known without writing"
+      ],
+      "next_discriminating_observation": "Further complete WA-DI-NI objects with independently identified reverse referent or linked transaction.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R006",
+      "object_id": "HTWc3008",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "reverse",
+      "expected_element": "additional reverse designation",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Matched WA-DI-NI obverse and assigned hand109; one reverse has an additional group.",
+      "omission_classification": "written_control",
+      "observed_values": {
+        "reverse_designation": "RU-JA-TA-DI",
+        "seal_impressions": 3,
+        "face_numeral": null,
+        "seal_type": "Levi31"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "3007 almost complete with uninscribed reverse;3008 complete, stamps slightly damaged but count three.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "WA-DI-NI",
+      "hand": "GORILA109; Perna comparison",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3007",
+        "HTWc3008"
+      ],
+      "relationship_evidence": "Same obverse, assigned hand and seal; count and object size differ.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp121–123; GORILAII p74",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-134.png"
+      ],
+      "rivals": [
+        "Optional participant or destination",
+        "Resource subtype",
+        "Administrative stage",
+        "Information known without writing"
+      ],
+      "next_discriminating_observation": "Further complete WA-DI-NI objects with independently identified reverse referent or linked transaction.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R007",
+      "object_id": "HTWc3011",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "reverse",
+      "expected_element": "additional reverse designation",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Same ZU-DI-RA, assigned hand110, seal and two remaining impressions.",
+      "omission_classification": "intact_unwritten_optional_designation",
+      "observed_values": {
+        "reverse_designation": null,
+        "seal_impressions": 2,
+        "possible_covered_impressions": null,
+        "face_numeral": null,
+        "seal_type": "Levi31"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "3011 reverse blank apart from a small crack;3012 clay patch possibly covers third stamp. The latter is qualified in catalogue wording.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "ZU-DI-RA",
+      "hand": "GORILA110; Perna agrees",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3011",
+        "HTWc3012"
+      ],
+      "relationship_evidence": "Matched inscription/hand/seal/current count; original count and correction differ or remain uncertain.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp126–127,pl12; GORILAII p75",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-135.png"
+      ],
+      "rivals": [
+        "Optional second referent",
+        "Correction annotation",
+        "Different documentary scope"
+      ],
+      "next_discriminating_observation": "Physical superposition ordering RE-RO relative to the clay addition, plus an independent occurrence identifying its function.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R008",
+      "object_id": "HTWc3012",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "reverse",
+      "expected_element": "additional reverse designation",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Same ZU-DI-RA, assigned hand110, seal and two remaining impressions.",
+      "omission_classification": "written_control",
+      "observed_values": {
+        "reverse_designation": "RE-RO",
+        "seal_impressions": 2,
+        "possible_covered_impressions": 1,
+        "face_numeral": null,
+        "seal_type": "Levi31"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "3011 reverse blank apart from a small crack;3012 clay patch possibly covers third stamp. The latter is qualified in catalogue wording.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "ZU-DI-RA",
+      "hand": "GORILA110; Perna agrees",
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3011",
+        "HTWc3012"
+      ],
+      "relationship_evidence": "Matched inscription/hand/seal/current count; original count and correction differ or remain uncertain.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp126–127,pl12; GORILAII p75",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-135.png"
+      ],
+      "rivals": [
+        "Optional second referent",
+        "Correction annotation",
+        "Different documentary scope"
+      ],
+      "next_discriminating_observation": "Physical superposition ordering RE-RO relative to the clay addition, plus an independent occurrence identifying its function.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R009",
+      "object_id": "HTWc3015",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "reverse face",
+      "expected_element": "numeral associated with a face resource sign",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Both have KA-KU-PA on obverse, but reverse resource expression and seal differ; a number after each is not obligatory.",
+      "omission_classification": "no_independently_required_numeral_slot",
+      "observed_values": {
+        "face_numeral": null,
+        "disputed_strokes": null,
+        "seal_impressions": 3,
+        "resource_sign": "A303"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Both complete in catalogue.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "KA-KU-PA",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3015",
+        "HTWc3016"
+      ],
+      "relationship_evidence": "Shared obverse only; no common resource or event established.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp130–134; GORILAII pp76–77; Anastasiadou2026 p37",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-136.png",
+        "GORILA_II-137.png"
+      ],
+      "rivals": [
+        "No numerical slot in this construction",
+        "Quantity represented by stamp count",
+        "3016 strokes numeral2",
+        "3016 strokes nonnumerical"
+      ],
+      "next_discriminating_observation": "Microscopic/3D comparison of3016 strokes with deliberate numerals and stylus damage, without using stamp count to decide reading.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R010",
+      "object_id": "HTWc3016",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "reverse face",
+      "expected_element": "numeral associated with a face resource sign",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Both have KA-KU-PA on obverse, but reverse resource expression and seal differ; a number after each is not obligatory.",
+      "omission_classification": "unresolved_possible_numeral",
+      "observed_values": {
+        "face_numeral": null,
+        "disputed_strokes": "2 / stylus test / damage",
+        "seal_impressions": 2,
+        "resource_sign": "A630 composite"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Both complete in catalogue.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "KA-KU-PA",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [
+        "HTWc3015",
+        "HTWc3016"
+      ],
+      "relationship_evidence": "Shared obverse only; no common resource or event established.",
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp130–134; GORILAII pp76–77; Anastasiadou2026 p37",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-136.png",
+        "GORILA_II-137.png"
+      ],
+      "rivals": [
+        "No numerical slot in this construction",
+        "Quantity represented by stamp count",
+        "3016 strokes numeral2",
+        "3016 strokes nonnumerical"
+      ],
+      "next_discriminating_observation": "Microscopic/3D comparison of3016 strokes with deliberate numerals and stylus damage, without using stamp count to decide reading.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R011",
+      "object_id": "HTWc3019",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "rim",
+      "expected_element": "fractional qualification of a rim impression",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Independent fraction-on-stamp witness, not a face-numeral control.",
+      "omission_classification": "written_control",
+      "observed_values": {
+        "fraction_sign": "E/A704",
+        "seal_impressions": 3,
+        "face_numeral": null,
+        "seal_type": "Levi132"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Complete.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "E incised deeply over stamp3, damaging its image.",
+      "surrounding_text": "WA/AB54 on face; reverse blank",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp136–137,pl4; GORILAII p78",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-138.png"
+      ],
+      "rivals": [
+        "Replacement:2+E",
+        "Addition:3+E",
+        "Other unit qualification"
+      ],
+      "next_discriminating_observation": "Independent aggregate or explicit quantity tied to the same event and unit.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R012",
+      "object_id": "HTWc3024",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "recto line2",
+      "expected_element": "face quantity following OVISf",
+      "expectedness": "written_element",
+      "expectation_basis": "Commodity+numeral actually survives; six strokes are visible in the edition drawing and photograph. Frozen index dropped6 and misidentified animal sign.",
+      "omission_classification": "modern_index_omission_corrected_to_written",
+      "observed_values": {
+        "face_integer": 6,
+        "commodity": "OVISf/AB21f",
+        "seal_impressions": 6,
+        "covered_impressions": 1
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Fully preserved object; minor surface damage affects glyph details, not the six-stroke reading.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "A-RA-TU-ME / OVISf6",
+      "hand": "Unidentified",
+      "archaeological_context": "Surface find1987 at Haghia Triada; not a sealed context proving an event link.",
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S06",
+        "C047-S08"
+      ],
+      "source_locator": "Hallager,Godart,Olivier1989 pp431–437 figs1–6; Perna1994 p141; Anastasiadou2026 figs1.2,1.4",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_1.png",
+        "sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_3.png"
+      ],
+      "rivals": [
+        "Written quantity duplicates current stamp count",
+        "Six written to clarify a corrected stamp count"
+      ],
+      "next_discriminating_observation": "Material sequence relating incised numeral6 to the patch; independent account connecting the object to a transaction.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R013",
+      "object_id": "HTWc3024",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "rim",
+      "expected_element": "seal impression intentionally removed from visible count",
+      "expectedness": "material_correction",
+      "expectation_basis": "Published autopsy describes added clay and smoothing over one impression; this is removal rather than original omission.",
+      "omission_classification": "covered_impression_not_unwritten_numeral",
+      "observed_values": {
+        "original_stamp_count": 7,
+        "visible_stamp_count": 6,
+        "face_integer": 6
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Patch and smoothing striations reported by original investigators; reviewed photograph is low contrast.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "Smoothing striations continue from added clay to original surface; fingerprint holding evidence reported in1989 n25.",
+      "surrounding_text": "A-RA-TU-ME / OVISf6",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S06"
+      ],
+      "source_locator": "Hallager,Godart,Olivier1989 pp434,436–437 fig6,n25",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "sources/bch_0007-4217_1989_num_113_2_T1_0433_0000_4.png"
+      ],
+      "rivals": [
+        "Correction of an erroneous seventh stamp",
+        "Change to the represented count after an administrative change"
+      ],
+      "next_discriminating_observation": "Independent prior state showing seven real units or a linked account; no earlier written7 is known.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R014",
+      "object_id": "GOWc1",
+      "document_type": "roundel",
+      "site": "GO",
+      "region": "verso",
+      "expected_element": "face numeral following BOSm",
+      "expectedness": "written_element",
+      "expectation_basis": "Explicit five adjacent to bovine sign, independently reported five rim impressions.",
+      "omission_classification": "written_control",
+      "observed_values": {
+        "face_integer": 5,
+        "commodity": "BOSm",
+        "seal_impressions": 5
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "See source observations; no autopsy performed.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "A-SA-SU-MA-I-SE / BOSm5",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S07",
+        "C047-S08"
+      ],
+      "source_locator": "GORILAII p2; Younger2015, Great Islands pp67–70; Anastasiadou2026 pp37–40,figs1.2,1.4",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-064.png"
+      ],
+      "rivals": [
+        "Count duplicates quantity",
+        "Count concerns bundles matching numeral here"
+      ],
+      "next_discriminating_observation": "A comparable unnumbered bovine roundel tied to an explicit independent count.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R015",
+      "object_id": "GOWc3",
+      "document_type": "roundel",
+      "site": "GO",
+      "region": "recto",
+      "expected_element": "face numeral after a logogram",
+      "expectedness": "written_element",
+      "expectation_basis": "Primary edition explicitly records2 and discusses additional20; frozen raw token contains comma-packed numeric signs.",
+      "omission_classification": "parser_mixed_token_omission_corrected_to_written",
+      "observed_values": {
+        "face_numerals": [
+          "2",
+          "(20)"
+        ],
+        "commodity": "unidentified circle with two dots",
+        "seal_impressions": 2,
+        "rim_countermarks": [
+          "1?",
+          "1?"
+        ]
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Badly burned and deeply cracked; full original photograph, drawing, and description inspected.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "Unidentified logogram; no syllabic designation; verso vacat.",
+      "hand": null,
+      "archaeological_context": "Palace room16, LMIB context, excavation inventory12.183",
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S09"
+      ],
+      "source_locator": "Younger in Watrous etal2015 pp446–448 fig33 (PDF52)",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GO3_primary-52.png"
+      ],
+      "rivals": [
+        "Two counted items",
+        "Twenty items in two batches",
+        "Different interpretation of extra horizontal marks"
+      ],
+      "next_discriminating_observation": "A second legible instance of the new logogram with independently constrained units and number; do not sum2+20 silently.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R016",
+      "object_id": "GOWc3",
+      "document_type": "roundel",
+      "site": "GO",
+      "region": "both faces",
+      "expected_element": "syllabic designation on a face-numeral roundel",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "GO1,HT3024,MA5 and a ZA2 reading have A-initial groups; GO3 has the same carrier and face numbers but no such group.",
+      "omission_classification": "no_independently_required_designation_slot",
+      "observed_values": {
+        "syllabic_designation": null,
+        "face_numeral_present": true
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "As preceding record; published verso is blank.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "Unidentified logogram2(20)",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S09",
+        "C047-S08"
+      ],
+      "source_locator": "Younger2015 fig33 and pp446–448; Anastasiadou2026 pp37–41",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GO3_primary-52.png"
+      ],
+      "rivals": [
+        "No lexical designation needed for this function",
+        "Designation implicit in seal/context",
+        "Different status requiring no designation"
+      ],
+      "next_discriminating_observation": "Matched resource and account function with an independently typed designation contrast. A-prefix alone cannot type absent text.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R017",
+      "object_id": "MAWc5",
+      "document_type": "roundel",
+      "site": "MA",
+      "region": "verso",
+      "expected_element": "face quantity with fractional unit",
+      "expectedness": "written_element",
+      "expectation_basis": "Published old photograph/transcription gives a numeral; the count of stamps differs between original report and reconstruction.",
+      "omission_classification": "written_control_lost_object",
+      "observed_values": {
+        "face_integer": 4,
+        "fractional_sign": "E/A704 immediately after GRA",
+        "seal_impressions_alternatives": [
+          1,
+          2
+        ]
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Object lost; no new autopsy possible in accessible record.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "A-SA-DA-KA / GRA E4",
+      "hand": null,
+      "archaeological_context": "Malia attribution; exact context not secured here.",
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S08",
+        "C047-S10"
+      ],
+      "source_locator": "Anastasiadou2026 pp37–40; Perna1994 Zakro pp35–37",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [],
+      "rivals": [
+        "4 fractional units",
+        "4 whole plusfraction",
+        "Stamp counts containers/batches"
+      ],
+      "next_discriminating_observation": "Recovery of object or complete rim documentation and independently calibrated fractional unit; no fitting E solely to stamp count.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R018",
+      "object_id": "ZAWc2",
+      "document_type": "roundel",
+      "site": "ZA",
+      "region": "recto line2 end",
+      "expected_element": "terminal face numeral",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Two autopsy-based studies favor2; GORILA and qualified Hallager branch allowMI;2026 chapter contradicts itself on stamp count.",
+      "omission_classification": "unresolved_numeral_vs_sign_and_crack",
+      "observed_values": {
+        "terminal_readings": [
+          "2",
+          "MI / erasedMI"
+        ],
+        "seal_impressions_alternatives": [
+          2,
+          4
+        ]
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Terminal fissure causes reading disagreement; do not treat as an intact blank.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "A-TI-KA-A-DU-KO; segmentation disputed",
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S08",
+        "C047-S10"
+      ],
+      "source_locator": "GORILAII p98; Perna1994 Zakro pp29–37; Anastasiadou2026 pp37–40 figs1.2–1.4",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-158.png"
+      ],
+      "rivals": [
+        "2 quantifies KO or a longer group",
+        "MI is a syllabogram",
+        "No distinct commodity or quantity slot"
+      ],
+      "next_discriminating_observation": "Full rim inventory and microscopic/3D image of terminal strokes, decided independently of numerical matching.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R019",
+      "object_id": "PHWc41",
+      "document_type": "roundel",
+      "site": "PH",
+      "region": "recto",
+      "expected_element": "face quantity following VIN",
+      "expectedness": "written_element",
+      "expectation_basis": "Numeral and fraction explicit; Protopalatial example tests unrestricted carrier rules but is excluded from Neopalatial comparison.",
+      "omission_classification": "written_control_different_period",
+      "observed_values": {
+        "face_quantity": "1 J",
+        "seal_impressions_alternatives": [
+          "2 in corrected autopsy",
+          "1 in older source"
+        ]
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "See source observations; no autopsy performed.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": "VIN1J",
+      "hand": null,
+      "archaeological_context": "Protopalatial Phaistos",
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S10",
+        "C047-S08"
+      ],
+      "source_locator": "GORILAII p95; Perna1994 Zakro pp35–37; Anastasiadou2026 p37",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-155.png"
+      ],
+      "rivals": [
+        "Stamp counts containers rather than whole written units",
+        "Different metrological convention",
+        "Older stamp count wrong"
+      ],
+      "next_discriminating_observation": "Independent unit/container mapping; chronology must not be silently pooled.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R020",
+      "object_id": "HTWc3023",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "both faces",
+      "expected_element": "face inscription",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Same seal type as many inscribed HT roundels; does not by itself establish that any particular words or number were due.",
+      "omission_classification": "intact_uninscribed_carrier_no_obligatory_text_slot",
+      "observed_values": {
+        "face_inscription": null,
+        "seal_impressions": 1,
+        "seal_type": "Levi31"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Almost completely preserved; minor edge crack, fingerprints both faces, no inscription in Perna catalogue.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": null,
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 p140,pl1",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [],
+      "rivals": [
+        "Resource/context understood",
+        "Different document function",
+        "Unfinished document"
+      ],
+      "next_discriminating_observation": "Independent find-context/object association or writing-stage evidence demonstrating the intended content.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R021",
+      "object_id": "HTWc3006",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "object",
+      "expected_element": "face numeral",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Preserved in the denominator audit as an exclusion; no eligible absence counted.",
+      "omission_classification": "excluded_preservation_or_object_class",
+      "observed_values": {
+        "seal_impressions_visible": 2,
+        "possible_lost_impressions": 1
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Lost edge/object or disputed carrier category; exact reason in observations.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": null,
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp120–121; GORILAII p73",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-133.png"
+      ],
+      "rivals": [],
+      "next_discriminating_observation": "Resolve physical completeness or carrier classification before numerical comparison.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R022",
+      "object_id": "HTWc3018",
+      "document_type": "roundel",
+      "site": "HT",
+      "region": "object",
+      "expected_element": "face numeral",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Preserved in the denominator audit as an exclusion; no eligible absence counted.",
+      "omission_classification": "excluded_preservation_or_object_class",
+      "observed_values": {
+        "seal_impressions_alternatives": [
+          2,
+          3
+        ]
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Lost edge/object or disputed carrier category; exact reason in observations.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": null,
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S05"
+      ],
+      "source_locator": "Perna1994 pp135–136; GORILAII p77",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-137.png"
+      ],
+      "rivals": [],
+      "next_discriminating_observation": "Resolve physical completeness or carrier classification before numerical comparison.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R023",
+      "object_id": "HTWc3020",
+      "document_type": "disputed roundel or nodulus",
+      "site": "HT",
+      "region": "object",
+      "expected_element": "face numeral",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Preserved in the denominator audit as an exclusion; no eligible absence counted.",
+      "omission_classification": "excluded_preservation_or_object_class",
+      "observed_values": {
+        "seal_impressions": 1,
+        "class_alternatives": [
+          "roundel",
+          "nodulus"
+        ]
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Lost edge/object or disputed carrier category; exact reason in observations.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": null,
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S05",
+        "C047-S15"
+      ],
+      "source_locator": "Perna1994 pp138–139; Hallager1990 p121; GORILAII p78",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-138.png"
+      ],
+      "rivals": [],
+      "next_discriminating_observation": "Resolve physical completeness or carrier classification before numerical comparison.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    },
+    {
+      "opportunity_id": "C047-R024",
+      "object_id": "HTWc3021",
+      "document_type": "direct sealing in published reclassification",
+      "site": "HT",
+      "region": "object",
+      "expected_element": "face numeral",
+      "expectedness": "conditional_comparison",
+      "expectation_basis": "Preserved in the denominator audit as an exclusion; no eligible absence counted.",
+      "omission_classification": "excluded_preservation_or_object_class",
+      "observed_values": {
+        "classification": "direct sealing, not roundel"
+      },
+      "inferred_values": null,
+      "assumptions": [],
+      "preservation": "Lost edge/object or disputed carrier category; exact reason in observations.",
+      "available_space": "No ruled or reserved numerical column.",
+      "traces": "No unrecorded trace asserted.",
+      "surrounding_text": null,
+      "hand": null,
+      "archaeological_context": null,
+      "layout": "Face and rim are separate information channels.",
+      "related_objects": [],
+      "relationship_evidence": null,
+      "event_identity": "No independently linked administrative event or sequence across objects.",
+      "source_ids": [
+        "C047-S04",
+        "C047-S17"
+      ],
+      "source_locator": "Hallager1995 p87; GORILAII p78",
+      "inspection_status": "Published catalogue text read; source photographs/facsimiles inspected where specified.",
+      "image_paths": [
+        "GORILA_II-138.png"
+      ],
+      "rivals": [],
+      "next_discriminating_observation": "Resolve physical completeness or carrier classification before numerical comparison.",
+      "eligible_for_status_test": false,
+      "reason_not_eligible": "The comparative slot is not independently established as obligatory or status-bearing."
+    }
+  ]
+}

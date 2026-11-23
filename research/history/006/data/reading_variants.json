@@ -1,0 +1,33 @@
+[
+  {
+    "id": "old_nagy_roundel",
+    "source": "S04",
+    "source_identifier": "Cr IV 5a",
+    "reading_a": [
+      "KU",
+      "MI",
+      "NA"
+    ],
+    "reading_b": [
+      "QE",
+      "L67"
+    ],
+    "reading_b_function": "countermark in Nagy interpretation",
+    "modern_identifier_hypothesis": "HTWc3014",
+    "identifier_equivalence_verified": false,
+    "note": "Do not turn old and modern versions into two independent objects. Do not treat the older segmentation as physical proof of a word boundary."
+  },
+  {
+    "id": "modern_wc3014",
+    "source": "S03",
+    "source_identifier": "HTWc3014",
+    "joined_reading": [
+      "KU",
+      "MI",
+      "NA",
+      "QE"
+    ],
+    "following_logogram": "CAP",
+    "join_is_new_analysis": false
+  }
+]

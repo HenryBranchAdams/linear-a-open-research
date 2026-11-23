@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-11-13T06:26:19.969301+00:00",
+  "relocation_layout": "isolated temporary directory/iterations/047/source",
+  "run_cwd": "parent of relocated iterations tree",
+  "files_copied": 38,
+  "output_byte_identity": {
+    "omission_source_ledger.json": true,
+    "omission_source_ledger.csv": true,
+    "source_constraint_results.json": true,
+    "source_manifest.json": true,
+    "younger_screen_coverage.json": true,
+    "younger_ht_reproducible_screen.json": true,
+    "younger_misc_reproducible_screen.json": true
+  },
+  "package_relative_source_paths": true,
+  "source_byte_hashes_verified": true,
+  "image_paths_exist": true,
+  "dependencies": {
+    "build_source_ledger.py": "Python standard library",
+    "screen_younger_tables.py": "lxml==6.1.1"
+  },
+  "status": "passed"
+}

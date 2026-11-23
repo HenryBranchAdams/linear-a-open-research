@@ -1,0 +1,36 @@
+{
+  "campaign": [
+    36,
+    37
+  ],
+  "decision": "pause_semantic_fitting_on_investigated_branches",
+  "reason": "Neither bounded investigation produced an independent semantic discriminator or a linguistic prediction for unused evidence.",
+  "outcomes": [
+    {
+      "iteration": 36,
+      "class": "B",
+      "meaning": "source_object_improvement",
+      "status": "parked",
+      "semantic_experiment_admitted": false
+    },
+    {
+      "iteration": 37,
+      "class": "A",
+      "meaning": "access_unresolved",
+      "status": "parked",
+      "semantic_experiment_admitted": false
+    }
+  ],
+  "new_independent_semantic_relationships": 0,
+  "serious_semantic_rivals_falsified": 0,
+  "new_unused_witness_linguistic_predictions": 0,
+  "established_action_participant_constructions": 0,
+  "next_semantic_run_automatically_authorized_by_checkpoint": false,
+  "scope": "Current investigated branches and inspected evidence; not a verdict that Linear A is insoluble.",
+  "reopening_brief": "EVIDENCE_PREREQUISITES.md",
+  "registry_counts_for_continuity_only": {
+    "claims": 80,
+    "experiments": 28,
+    "source_access_records": 92
+  }
+}

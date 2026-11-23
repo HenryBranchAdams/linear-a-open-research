@@ -1,27 +1,99 @@
-# Current research state through iteration 044
+# Current research through Campaign 048
 
-**Continuation completed 26 October 2026 UTC · D2026-10-26**  
-**Scientific authority:** B2026-10-18 plus the scoped findings of C038, C039, C040, C041, C042, C043 and C044.
+The HT 89 sensitivity model accepts the upper six tens strokes in the facsimile and normalized copy, brackets the lower two, and accepts the seven units. Across totals 67, 77 and 87, only the complete set of five entries lies within one unit of a candidate total. This positional reading strengthens the result for both MA-I-MI 24 and TA-RA 5. A closed additive account and common units are essential. The report records the source qualifications, alternatives, and independent comparisons. The administrative roles of these labels remain open.
 
-## 1. The central finding
+[Campaign 048 report](../iterations/048/REPORT.md)
 
-The project now retains a graded local preference for HT31’s first vessel sign as a bronze-cauldron class, based on independent archaeological morphology and challenge by an exact ceramic rival. Exclusive bronze denotation remains unconfirmed. The project has not established a construction whose action and relevant participant roles are independently supported. The earlier C038–C042 results remain reading, structural and physical controls; C044 adds a scoped category preference without a syllabic translation or linguistic replication. [Baseline](../baseline/Linear_A_Research_Baseline_2026-10-18.md); [041 decision](../iterations/041/STATE_DELTA.json).
+## Historical record through Campaign 047
 
-The immediate objective is narrower: connect a stable written element to an independently established category or administrative relationship strongly enough to distinguish serious alternatives. A locally supported intermediate result can advance the project without solving the full construction at once. A named historical person and an arbitrary minimum sample size are not prerequisites for a finite test. [Research protocol](RESEARCH_PROTOCOL.md).
+# Current state — controlling through Campaign 047
 
-C043 and C044 and the continuation after C042 are complete. There are zero active candidates and zero active semantic experiments. C045 has not been created. The [latest phase report](../phases/2026-10-25/PHASE_REPORT.md) preserves the comparisons, failed routes and independent stopping review. The earlier [C042 phase report](../phases/2026-10-24/PHASE_REPORT.md) remains unchanged.
+**13 November 2026 UTC · D2026-11-13.** The current authority is B2026-10-18 plus C038–C047. The eventual independently supported action-and-participant construction remains unachieved.
 
-## Latest changes: C043 and C044
+## C047 controlling change
 
-**C044: graded vessel-class preference.** HT31.1/A410VAS shows a curved basin, upright loop handles and three long supports. The inspected sign photograph and Malia, Quartier Mu inventory3068 bronze photograph support a close combined-form comparison. The actual kiln waster, Puglisi2011 catalogue5.3/c.29a1, preserves a cylindrical wall and half a horizontal handle, with no legs available. Duhoux already considered ceramic tripods; their generic existence does not refute his more specific argument. [C044 report](../iterations/044/REPORT.md)
+The sustained omission investigation establishes **no independently identifiable administrative status encoded by omission**. It retains a level 2 analogue of optional rim qualification and conditional numerical/referential constraints. No single construction passes omission levels 1–3 without an expectedness, reading, scope or unit qualification. No level 4 status or level 5 operation-and-role construction is admitted.
 
-The preference is local and graded. A material-neutral conventional vessel category remains a grounded rival; no exact cross-material use of A410 was recovered. The two-versus-three handle difference and the limits of incised line width are preserved. An exclusively ceramic kiln consignment is disfavored only if the first entry’s referents were bronze. Broader inventory, acquisition, allocation and issue remain possible. PU-KO’s scope and meaning are unresolved. No event or participant is identified. [Independent review](../iterations/044/review/FINAL_REVIEW.md); [adjudication](../iterations/044/ADJUDICATION.md)
+HT89's five upper quantities23, 22, 24, 13, 5 allow only 27, 37, 47, 87 among subsets ending7. Every one includes at least one of the two registrations without a separate classifier; exact87 includes both. This rejects exclusion of all such registrations under a closed same-unit ordinary subset aggregate. The existence of obligatory classifier slots is unproved.
 
-Original Vandenabeele sign/object pixels and the Duhoux/Militello source chain were inspected. Puglisi’s exact catalogue was read through web-extracted author text; its original target figures remain unavailable. The direct ceramic discussion cited as Duhoux2000 §4.1.2 resolves to the 2003 Briciaka chapter, still uninspected. It is the highest-value outstanding source target, conditional on a supplied copy or changed legitimate route. An exact feature-matched ceramic counterpart could alter the preference. [C044 continuation](../iterations/044/CONTINUATION.md)
+HT3001/3002 control face group, assigned hand, seal and3 stamps; J on one only. Published replacement and addition alternatives give2+f versus3+f against3, reversing amount order. Optional notation is real; an obligation state, resource unit and direction are unidentified.
 
-**C043: source/object control and admission failure.** The physical selection of five nodules yields only HMs557/HT Wa1018 SI-KA as readable, in the labeling class. No readable securing-class counterpart survives the exact join. Catalogue no-signs fields on fragments and missing fields are not universal absence evidence. Securing cord ends at the nodule does not identify a container or transaction. No SI-KA meaning was confirmed or rejected. [C043 report](../iterations/043/REPORT.md)
+HT118 lacks a wholeKI group, not a numeral after written KI; q=T−15 requires an exact exhaustive secondary scope and secureT. HT3024's covered impression precedes its cover, but a clerical mistake and changed represented quantity produce the same surviving state. GO3 narrows the unrestricted A-initial/numerical-face pattern because it has numerical groups with no syllabic designation.
 
-No genuinely unused validation was available. The source chain is not three independent ancient witnesses, and a fresh reviewer does not erase exposure. The remaining reconnaissance—including Kalo Chorafi stages, HT24 source access and MA10 secondary deposition—does not justify a third deep campaign within this packet. [Candidate comparison](../phases/2026-10-25/CANDIDATE_COMPARISON.md)
+The pipeline restoresHT3024's6 and animalcode in a working overlay, recognizesGO3's separated groups without adding22, separatesHT3004's rim fraction, flagsHT86b erasure, qualifiesPH31, and stops numeral links at section rules. The frozen corpus is unchanged. Three blank Younger HTML cells are actually written controls in the editions and already correct in the corpus.
+
+C046's scientific numerical results reproduce unchanged. Its SA-RA2 fixed-basket and enclosing-total exclusions still use positive written amounts and do not identify a zero convention or direction. Prior graded reference/sign results remain at their earlier strengths.
+
+## Current deliverables and recovery
+
+* [C047 report](../iterations/047/REPORT.md), [ledger](../iterations/047/OMISSION_EVIDENCE_LEDGER.json), [source index](../iterations/047/SOURCE_INDEX.json).
+* [Independent challenge](../iterations/047/comparanda/INDEPENDENT_CHALLENGE.md), [adjudication](../iterations/047/ADJUDICATION.md), [reproduction](../iterations/047/REPRODUCE.md).
+* [Continuation](../iterations/047/CONTINUATION.md): linked fractional aggregate, second classifier aggregate, ordered reverse annotation, KI scope and livestock segmentation.
+
+The phase is complete. No experiment is running; next number 048 is not opened. Registers contain110 claims / 53 experiment-access / 188 source-access records and 1,721 frozen index records. The curated ledger contains90 rows / 36 objects; these are heterogeneous controls/opportunities/exclusions, not independent omission trials. Original source figures are inspected at publication resolution, with no artifact autopsy.
+
+## Historical through046 synthesis retained below
+
+The following text is the exact prior current-state document, retained for history. Its present-tense counts and next-campaign instructions are superseded by the controlling047 section above. Its scientific findings remain in force except where a later scoped adjudication explicitly changes them.
+
+---
+
+## Current research state through iteration 046
+
+**11 November 2026 UTC · D2026-11-11**  
+**Scientific authority:** B2026-10-18 plus the scoped findings of C038–C046.
+
+## Current result and mission
+
+C046 completed sustained account, reference, root-sign and archaeological-sign investigations. The positive results are **SA-RA₂'s resource-account function, a graded hoop-sistrum prototype and favored phonetic function for A321, and Phaistos as a conditional working interpretation of PA-I-TO**. Specific numerical models fail, while the root and comb proposals retain explicit unresolved links. No construction with independently supported action and relevant participant roles is established.
+
+The run is complete, with zero active candidates and zero active experiments. Next available substantive iteration:047, not created. [Controlling report](../iterations/046/REPORT.md); [adjudication](../iterations/046/ADJUDICATION.md).
+
+## C046 findings and their exact strength
+
+| Target | Retained result | Boundary |
+| --- | --- | --- |
+| SA-RA₂ account function | Labels resource entries/blocks and can occupy a peer slot under an outer designation | Abstract category versus named/person/place/institutional account remains unresolved; no lexical action or direction |
+| Fixed-basket test | GRA/NI10/10,20/10,20/2 are nonproportional | Conditional on proposed multiresource scope and common per-resource units; three pairwise comparisons are not independent experiments |
+| HT28b enclosing total | NI2 cannot enclose laterNI6; VIN4 cannot enclose laterVIN6 or9 | Reject the specified closed scope/bound only; peer accounts and different scopes survive |
+| PA-I-TO | Phaistos is the lead, specifically motivated working interpretation; local amounts6 and3+D under accepted readings | Geographic versus unrelated personal reference in A remains unresolved; neither amount has a repeated local resource sign |
+| A321 | Hoop-sistrum prototype favored pictorially; four accepted group contexts favor phonetic use | No sound or lexeme; HT102 optional; IOZa7 right-broken; mixed use remains possible |
+| A646 | HT33 quantified item100, with plausible B*157 graphic comparison | Root meaning, continuity and acrophonic PI remain conditional; A537 also has100; Un267 sign uncertainty differs between editions |
+| A74 | Toothed textile-implement candidate | Plucking, fibre preparation, weaving and classification remain unseparated |
+
+The final PA-I-TO challenge **qualifies the stronger preference wording in the original track report**. B geographic derivatives and Egyptian geographic format identify their own referents, not independently the A referent. A known local counterpart motivates a working priority. The bounded homophone check found no independently attested personal pa-i-to in the consulted sources, but this supplies neither universal absence nor a likelihood ratio. No equal likelihood is asserted. A place-related institution/person needs its own connection, not automatic relabeling. [Final challenge](../iterations/046/semantics/PAITO_FINAL_CHALLENGE.md); [homophone check](../iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md).
+
+Keep the original reading branches: finalTO doubtful on HT97a; I/TO doubtful on HT120. Either accepted witness alone retains a candidate relation; requiring every component to be unqualified leaves zero complete PA-I-TO witnesses in this packet. D remains a symbol. HT102's nominal1070 is a conditional sum with incomplete total and possible fractional tail, not proof of all-place classification. [Critical overlay](../iterations/046/semantics/CRITICAL_OVERLAY.json).
+
+The SA-RA₂ control is JA-*21F across the two HT28 faces, not an assumed personal name. Both repeated labels change resource sets. HT11b's apparatus admits SA-RA₂ as an uncertain alternative; the main RU-RA₂ reading assigns no20. The tax-unit ratio remains conditional. [Account report](../iterations/046/accounts/ACCOUNT_CATEGORY_REPORT.md).
+
+A321 is a picture-to-object preference and a separate written-function inference. HT6a's two signs are both on line3; its10 begins line4. A646's wi-ri-za comparison passes through LANA rather than an explicit *157 gloss; Mazow does not identify *157. Un267's *157 is underdotted in the2025 paper but not in LiBER. [A321/A74 report](../iterations/046/anchors/REPORT.md); [A646 report](../iterations/046/rootsign/ROOT_SIGN_REPORT.md).
+
+All four audits reproduce exactly into temporary outputs. This verifies computation and data handling. Human source judgments, semantic bridges and qualitative rankings are not validated by passing code. The studies remain retrospective; no new blind validation or preregistered semantic experiment is claimed. [Reproduction](../iterations/046/REPRODUCE.md); [receipt](../iterations/046/REPRODUCTION_CHECK.json).
+
+## C045: effective findings and boundaries
+
+| Track | Finding retained | Boundary |
+| --- | --- | --- |
+| Fractions | HT34.3's H–K order conditionally requires H > K. Preferred H = 1/16, K = 1/10 fails. Exact enumeration with the other eleven proposed values fixed retains H = 1/7 and H = 1/9. | A restricted reconstruction of printed constraints, not the original full solver/ranking, a unique fraction value or a word translation. Credit Bourdeau's prior H–K observation. |
+| Erasures | The stated broad rework rule gives5/6 versus2/8, nominal Fisher p = .102564, replacing the reported5/6 versus0/8, p = .002997. | A positive descriptive contrast remains. Selected face records are not independent objects; no complete before/after stale-total chain is recovered. |
+| TE-associated account scope | HT19 later amounts total48 + 2J > 30 for any positiveJ. | Reject only a closed common-unit enclosing-total/stock model. Independent entries, multiple scopes and direction alternatives survive. |
+| Petras physical sequence | PEZb7/P89/533/SM12069: b certainly before firing; a apparently after firing in Hallager2012. | One person at two stages remains possible. Marking time does not fix production, contents, ownership, transfer or participants. |
+| Petras source repair | JA-WA-PI1 is not secure in the inspected PEZb7 edition; PEZg6 is a terracotta rod with an edited I-NA-[unknown]-TE group. | Preserve disputed signs, terminal mark and source conflicts; do not silently rewrite the frozen corpus. |
+| Vessel comparison | Knossos MMIIA no.532 is a positive ceramic rounded-tripod partial match; Pefka534/PAI616 supplies catalogue-level vertical-handle evidence. | Bronze remains the closest inspected combined configuration, with material extension unconfirmed. Do not fuse two ceramic objects into one complete rival. |
+| Index dependence | Three A410 rows in a derivative represent HT31 plus one Knossos ring with duplicated unread placeholders. | Raw rows are not three independent edited witnesses. No new PU-KO distribution follows. |
+
+The HT9a/b circular-order extension conflicts only if both doubtful reverse groups are accepted. Removing either gives a compatible three-label test. Historical round3 evidence was recovered to preserve that uncertainty; this is not a new robust refutation. [Structural audit](../iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md).
+
+The full Petras volume supplies qualified group context: Tsipopoulou p.55 associates36 North Magazines pithoi, including two inscribed examples, with probable oil storage; Warren p.358 gives about20,000L collectively. Neither is an individual contents/sample/capacity join for SM12069 or SM11906. Exact inventory and OCR-variant searches followed by chapter inspection recovered no such join in that volume. This does not establish global absence. [Volume audit](../iterations/045/anchors/VOLUME_JOIN_AUDIT.json).
+
+Two independent fraction reviews checked the conditional reasoning and feasible witnesses. An independent temporary-copy run reproduced all four main computations; path metadata alone was normalized where necessary. These are computational and source-argument checks, not unused ancient validation. [Receipt](../iterations/045/REPRODUCTION_CHECK.json).
+
+## C043/C044 findings retained with C045 qualification
+
+C044's conditional bronze-cauldron prototype preference is retained with a narrower diagnostic basis: rounded basin shape and tripod support alone do not distinguish material. The first exact ceramic kiln waster was a weak full-form comparator; C045 inspected the closer Knossos bowl. Duhoux2003 §4.1.2 and exact Pefka Fig.71 remain uninspected. An exact material/use counterpart is more decisive than generic vessel resemblance. [C045 vessel comparison](../iterations/045/vessel/VESSEL_COMPARISON.md); [original C044 report](../iterations/044/REPORT.md).
+
+C043's fixed five-carrier cord packet still has only one readable labeling-class carrier, HMs557/HTWa1018 SI-KA, and no readable securing-class counterpart. It neither confirms nor refutes SI-KA's meaning. [C043 report](../iterations/043/REPORT.md).
 
 ## Retained C042 change: quantity, capacity and scope
 
@@ -60,7 +132,7 @@ Sources: [038](../iterations/038/REPORT.md), [039](../iterations/039/REPORT.md),
 
 ## 4. The Akrotiri pair: current evidence and missing link
 
-This is the most developed recent packet. It is distinct from the older Akrotiri analytical-nodule lead.
+This is a retained developed physical-evidence packet. It is distinct from the older Akrotiri analytical-nodule lead.
 
 | Field | Vessel 9384 | Vessel 9730 |
 | --- | --- | --- |
@@ -101,18 +173,15 @@ The pair conditionally contradicts one very narrow model: a single fixed promine
 
 The full controls remain in [DO_NOT_REUSE](DO_NOT_REUSE.md), the [baseline dispositions](../baseline/CLAIM_DISPOSITIONS.json) and the [historical audit](../reviews/2026-10-23/historical_research_audit.md). HT13, the tablet, is separate from iteration 13; the historical circular-order calculation supplies no empirical p-value. The ZA4/15 result rejects only a strict closed-settlement model under its assumptions.
 
-## 6. Readiness for future work
 
-The current [queue](../registry/research_queue.json) replaces the frozen baseline queue for operational selection. It identifies conditions, not a rotation schedule. The first question is whether an actual new source or relationship changes a named blocker. If none does, a finite discovery pass may examine a genuinely different primary packet. The [next brief](../NEXT.md) and [iteration template](../templates/ITERATION_BRIEF.md) specify the record to produce.
+## Readiness and current record
 
-The current documentation separates access, reading/object control, structural/physical constraints, semantic discrimination, linguistic replication and the full mission. New work should report which level actually changed.
+The highest-value new routes are an independently typed A geographic/personal slot contrast for PA-I-TO; a referential or qualification relation distinguishing SA-RA₂ category and named account; a phonetic/lexical bridge for A321; a discriminating resource comparison for A646; and an operation-specific contrast for A74. Physical evidence is one useful route, not a universal gate. [NEXT](../NEXT.md); [current queue](../registry/research_queue.json).
 
-## 7. Record and review scope
+C045 and earlier conditional opportunities remain available at their documented scope. The user's sustained-work instruction permits coordinated independent tracks without another permission request. No global source-exhaustion claim is made.
 
-The record contains **89 claim entries, 39 experiment/access-feasibility records, 129 source/access records and 1,721 raw discovery records**. The experiments register includes historical computations and access investigations; it is not a list of 39 admitted semantic experiments. The raw discovery index is not a complete globally corrected critical edition.
+The registers contain **102 claims,47 experiment/access records,168 source/access records and1,721 unchanged raw discovery records**. C046 adds6/4/24 records. The new studies are retrospective comparisons, not new unused-evidence tests. A321 adds a graded pictorial preference; PA-I-TO adds an explicit working-reference refinement with A entity class unresolved. These distinctions are recorded separately from the established-binding counter, which remains zero for recent new claims.
 
-This continuation recovered and verified the completed through042 package once, selectively checked exposure/correction history, and completed the C043/C044 sources and reviews. It did not re-examine every historical source, repeat museum autopsies or assays, or obtain unused ancient validation. See the [current review](../reviews/2026-10-26/REVIEW_THROUGH_044.md).
+All96/43/144 pre-C046 scientific objects remain exact byte prefixes. The complete126-file C045 tree and earlier protected trees/archives are unchanged. The new [through045 preservation pin](../registry/PRESERVATION_THROUGH_045.json) adds to the existing hard-coded anchors. Pre-C046 front documents and registers are retained under iterations/046/inherited_state. [Verification expectations](../registry/verification_expectations.json).
 
-The inherited 87 claim objects, 37 experiment/access objects and 121 source objects remain unchanged prefixes. C043/C044 append two scoped claims, two investigation records and eight source/access records. One is a completed qualitative category comparison with a graded preference; no exclusive material binding, action or role is counted as established. The frozen baseline/corpus, C038–C042 evidence and exact archives remain unchanged. Original through041 and through042 verifiers are pinned in their snapshots; current expectations deliberately check through044. Software integrity does not establish ancient meaning.
-
-The public site metadata observed on23 October reported version 3, last updated 20 October 2026. Its metadata was not rechecked and its rendered content was not inspected in this phase, and it is not used as the current research authority. The earlier 18 October publication note is a historical observation. See [publication status](DOCUMENTATION_MAP.md#publication-status).
+The public repository was last identified/read during C045 at commit62064db9a1e07916959930ac7a8bec97434e2cdb. C046 did not commit, push, deploy or send correspondence. The public site is not certified as synchronized with this checkpoint. [Publication status](DOCUMENTATION_MAP.md#publication-status).

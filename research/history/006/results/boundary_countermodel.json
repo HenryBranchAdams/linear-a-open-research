@@ -1,0 +1,20 @@
+{
+  "full_form": "JA-SA-SA-RA-ME",
+  "face_a": "JA-SA-SA-RA",
+  "face_b": "ME",
+  "source": "S09",
+  "inferred_deletion_required": false,
+  "warning": "A face boundary is not a word boundary. Joining the preserved text does not restore any missing sign.",
+  "synthetic_null": {
+    "genuine_complete_forms": [
+      "A-SA-SA-RA-ME",
+      "JA-SA-SA-RA-ME"
+    ],
+    "fragment_views": [
+      "A-SA-SA-RA",
+      "JA-SA-SA-RA"
+    ],
+    "yields_apparent_prefix_x_ME_grid": true,
+    "caveat": "An illustrative data-generating countermodel, not a claim about the lost end of PK Za 4."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "observations": [
+    "za10_tanate",
+    "za10_atanate",
+    "ht7_tanati",
+    "ht10_tanati",
+    "ht98_tanati"
+  ],
+  "occurrence_table": {
+    "HT": {
+      "TI": 3
+    },
+    "ZA": {
+      "TE": 2
+    }
+  },
+  "independent_tablets": [
+    "HT10",
+    "HT7",
+    "HT98",
+    "ZA10"
+  ],
+  "within_site_final_sign_contrast": false,
+  "warning": "Counts are descriptive. Repeated word tokens and same-tablet entries are not independent experiments.",
+  "role_variable_observed": false
+}

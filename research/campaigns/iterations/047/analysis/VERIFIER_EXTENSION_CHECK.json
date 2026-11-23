@@ -1,0 +1,69 @@
+{
+  "compilation_passed": true,
+  "all_prior_nested_gate_names_retained": true,
+  "prior_gate_bodies_AST_identical": [
+    "require",
+    "guarded",
+    "path_exists",
+    "through044_preservation_check",
+    "through045_preservation_check",
+    "analysis_artifact_check",
+    "frozen_hashes_check",
+    "reproducible_outputs_check",
+    "links_check",
+    "manifest_check"
+  ],
+  "positive_preservation_check": {
+    "errors": [],
+    "exception": null,
+    "checks": {
+      "through046_preservation": {
+        "pin_path": "registry/PRESERVATION_THROUGH_046.json",
+        "pin_sha256": "c0034b2c98d048b3419a52615e52aeb085814d691115581b942c3acad8cc533d",
+        "scientific_prefix_counts_unchanged": {
+          "claims": 102,
+          "experiments": 47,
+          "sources": 168
+        },
+        "raw_registry_captures_checked": 13,
+        "frozen_evidence_files_checked": 213
+      }
+    }
+  },
+  "negative_mutation_checks": [
+    {
+      "mutation": "Whitespace changed inside one inherited claim object; JSON values identical.",
+      "rejected": true,
+      "errors": [
+        "through046 scientific object bytes changed: claims"
+      ],
+      "exception": null
+    },
+    {
+      "mutation": "Trailing whitespace appended to captured original status registry.",
+      "rejected": true,
+      "errors": [
+        "pre-C047 raw registry capture bytes changed: iterations/047/inherited_state/registry/current_status.json"
+      ],
+      "exception": null
+    },
+    {
+      "mutation": "One newline appended to virtual copy of iterations/046/ADJUDICATION.md.",
+      "rejected": true,
+      "errors": [
+        "through046 frozen evidence bytes changed: iterations/046/ADJUDICATION.md"
+      ],
+      "exception": null
+    },
+    {
+      "mutation": "Whitespace appended to preservation pin.",
+      "rejected": true,
+      "errors": [],
+      "exception": "ValueError: through046 preservation pin differs from the hard-coded anchor"
+    }
+  ],
+  "pin_sha256": "c0034b2c98d048b3419a52615e52aeb085814d691115581b942c3acad8cc533d",
+  "verifier_sha256": "3fa242817299c097cb7ef698b966798638f8422ac8d2c2fb431b6ed7be61a527",
+  "frozen_verifier_sha256": "0ad93d046d4b33698c92c8e4f0bd64ec65fafa3e3ca23622d6f844ffefe6aeb8",
+  "scope": "Compiled and executed actual new nested preservation function in isolation with real working-root paths. Negative mutations used temporary virtual file substitutions; neither working historical files nor frozen sources were edited. Full canonical verifier intentionally not run before integration."
+}

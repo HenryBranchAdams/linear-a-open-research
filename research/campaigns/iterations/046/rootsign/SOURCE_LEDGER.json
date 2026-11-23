@@ -1,0 +1,77 @@
+{
+  "schema": "C046-root-source-ledger-v1",
+  "date": "2026-11-11",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Salgarella, Bellinato and Ferrara 2025, On Aegean spices",
+      "url": "https://cris.unibo.it/handle/11585/1029252",
+      "inspection": "Full PDF read; actual figures31,35,36 and qualified transcription39 inspected. DOI10.1515/kadmos-2025-0002. CC BY4.",
+      "file": "sources/Salgarella_Bellinato_Ferrara_2025_Spices.pdf",
+      "sha256": "44c0f0b5ef997c1427e67214c57b1276f01d2e5481d009a0bd1c223db6d6c1f7",
+      "bytes": 314488
+    },
+    {
+      "id": "S2",
+      "title": "Godart and Olivier1976, GORILA I, HT33 pp62–63",
+      "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "inspection": "Inherited full source; actual original photograph/drawing/transcription inspected. No autopsy."
+    },
+    {
+      "id": "S3",
+      "title": "LiBER PY Un249",
+      "url": "https://liber.cnr.it/tablet/view/5378",
+      "inspection": "Edition, apparatus and credited archaeological photograph inspected.",
+      "file": "sources/PY_Un249.html",
+      "sha256": "3d83cd5cbdd13e513e48e1537feb0f7d6b8e7341d75b3ef2c2447512efebb4d0",
+      "bytes": 43189
+    },
+    {
+      "id": "S4",
+      "title": "LiBER PY Un267",
+      "url": "https://liber.cnr.it/tablet/view/5379",
+      "inspection": "Edition, apparatus and photograph inspected. *157 unqualified here but underdotted in2025 paper p39; numeral1 doubtful in both.",
+      "file": "sources/PY_Un267.html",
+      "sha256": "852c7fddde48372dcd1717372dc84c1efdf9919c4135235a3a7f23c2e5709a6a",
+      "bytes": 49191
+    },
+    {
+      "id": "S5",
+      "title": "LiBER PY Un616",
+      "url": "https://liber.cnr.it/tablet/view/5384",
+      "inspection": "Edition, apparatus and photograph inspected; NI uncertain, ka-po supplement possible not necessary.",
+      "file": "sources/PY_Un616.html",
+      "sha256": "b11727e3ef850b3de0c58426bb79938467d8470bc5d0efdf60c9585ce13de9e3",
+      "bytes": 55022
+    },
+    {
+      "id": "S6",
+      "title": "Mazow2014, The Root of the Problem",
+      "url": "https://www.researchgate.net/publication/276914109_The_Root_of_the_Problem_On_the_Relationship_between_Wool_Processing_and_Lanolin_Production",
+      "inspection": "Author public full-text rendering read, especially pp35–42. No PDF or figure inspection; technical scholarly argument, not experiment or *157 identification."
+    },
+    {
+      "id": "B1",
+      "title": "Meaningful Practices, FUP2025",
+      "url": "https://books.fupress.com/catalogue/meaningful-practices/15898",
+      "inspection": "Full open-access source acquired; selected chapters inspected by anchors track. CC BY4. Source capture, not whole-book critical reading.",
+      "sha256": "1867a904933ca6ff0d323d949d5f7b5c1b784e36a5b1c68a3adf4a123c32975a",
+      "bytes": 32461984,
+      "acquisition_relative_path": "sources/Meaningful_Practices_2025.pdf",
+      "current_capture_reference": "../SOURCE_CAPTURE_REFERENCES.json",
+      "included_in_compact_packet": false
+    },
+    {
+      "id": "B2",
+      "title": "Writing from Invention to Decipherment, OUP2024",
+      "url": "https://cris.unibo.it/retrieve/ace556f3-9a7d-4db0-8d30-5b37fdd7ab1e/OUP_writing.pdf",
+      "inspection": "Full open-access source acquired; selected Montecchi chapter inspected by anchors track. CC BY-NC-ND4. Source capture, not whole-book critical reading.",
+      "sha256": "98d8d017a827cc623c979b6141434d85aa4330760142a9cebe939eb1eb9e3140",
+      "bytes": 7649831,
+      "acquisition_relative_path": "sources/OUP_Writing_2024.pdf",
+      "current_capture_reference": "../SOURCE_CAPTURE_REFERENCES.json",
+      "included_in_compact_packet": false
+    }
+  ],
+  "inspection_limit": "Accessed editions and reproductions; no physical autopsy, assay, unpublished material or independent ancient witness acquired."
+}

@@ -1,0 +1,6898 @@
+{
+  "iteration": 29,
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "record_count": 1721,
+  "unscannable_missing_transliteration": [
+    "HTWc3023",
+    "MOZb2?",
+    "MOZb3?",
+    "PETSWc",
+    "ZAZb39",
+    "KNsceau",
+    "KE6",
+    "ZOZa1",
+    "KNZg57b"
+  ],
+  "support_counts": {
+    "Tablet": 435,
+    "Nodule": 890,
+    "Sealing": 12,
+    "Roundel": 151,
+    "Clay vessel": 77,
+    "Graffito": 3,
+    "Metal object": 23,
+    "Stone object": 19,
+    "Stone vessel": 60,
+    "Lames (short thin tablet)": 18,
+    "Inked inscription": 9,
+    "Architecture": 6,
+    "3-sided bar": 5,
+    "4-sided bar": 5,
+    "Label": 1,
+    "Loom weight": 1,
+    "Triton": 1,
+    "clay vessel": 2,
+    "ivory object": 3
+  },
+  "families_are_graphical_comparison_sets_not_proven_lexemes": {
+    "A": [
+      "A-TA-I-*301-WA-JA",
+      "A-TA-I-*301-WA-E",
+      "JA-TA-I-*301-U-JA"
+    ],
+    "J": [
+      "JA-SA-SA-RA-ME",
+      "A-SA-SA-RA-ME",
+      "JA-SA-SA-RA-MA-NA"
+    ],
+    "U": [
+      "U-NA-KA-NA-SI",
+      "U-NA-RU-KA-NA-SI",
+      "U-NA-RU-KA-NA-TI",
+      "U-NA-RU-KA-JA-SI"
+    ],
+    "I": [
+      "I-PI-NA-MA",
+      "I-PI-NA-MI-NA"
+    ],
+    "S": [
+      "SI-RU-TE"
+    ]
+  },
+  "damage_marker": {
+    "codepoint": "U+1076B",
+    "note": "Raw absence does not certify completeness or reading certainty."
+  },
+  "source_corrections": [
+    {
+      "record": "PKZa27",
+      "token": "JA-SA-SA-RA-ME",
+      "reason": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78."
+    },
+    {
+      "record": "PKZa27",
+      "token": "U-NA-KA-NA-SI",
+      "reason": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79."
+    }
+  ],
+  "modes": {
+    "normalized_exact": {
+      "record_count": 25,
+      "occurrence_count": 43,
+      "family_counts": {
+        "A": 13,
+        "J": 8,
+        "U": 7,
+        "I": 8,
+        "S": 7
+      },
+      "family_supports": {
+        "A": {
+          "Stone vessel": 13
+        },
+        "J": {
+          "Stone vessel": 6,
+          "Clay vessel": 1,
+          "Metal object": 1
+        },
+        "U": {
+          "Stone vessel": 7
+        },
+        "I": {
+          "Stone vessel": 8
+        },
+        "S": {
+          "Stone vessel": 7
+        }
+      },
+      "family_sites": {
+        "A": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "SYZ",
+          "TLZ"
+        ],
+        "J": [
+          "IOZ",
+          "PKZ",
+          "PLZ",
+          "PSZ",
+          "TLZ"
+        ],
+        "U": [
+          "IOZ",
+          "KOZ",
+          "PKZ"
+        ],
+        "I": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "TLZ",
+          "VRYZ"
+        ],
+        "S": [
+          "IOZ",
+          "KOZ",
+          "SYZ",
+          "TLZ",
+          "VRYZ"
+        ]
+      },
+      "pairs": {
+        "A->J": {
+          "forward_records": [
+            "IOZa2",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->U": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11",
+            "PKZa12"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->I": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "SYZa3",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->U": {
+          "forward_records": [
+            "IOZa2",
+            "IOZa9",
+            "PKZa27"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "IOZa2",
+            "IOZa9",
+            "PKZa27"
+          ]
+        },
+        "J->I": {
+          "forward_records": [
+            "IOZa2",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->S": {
+          "forward_records": [
+            "IOZa2",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "U->I": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11"
+          ]
+        },
+        "U->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "I->S": {
+          "forward_records": [
+            "IOZa2",
+            "IOZa15",
+            "KOZa1",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "IOZa2",
+            "IOZa15",
+            "KOZa1",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        }
+      },
+      "records": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-DI-KI-TU",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE",
+            "TA-NA-RA-TE-U-TI-NU",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐝫𐘋",
+              "position": 4,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 3,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐝫𐘤𐝫",
+              "position": 6,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 4,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐝫𐘚𐘢𐘅𐙁",
+              "position": 8,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "AU"
+          ],
+          "hits": [
+            {
+              "record": "IOZa3",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 1,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NA-I-*301-U-TI-NU",
+            "I-NA-TA-I-ZU-DI-SI-KA",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZa6",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 4,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-TI-*321"
+          ],
+          "hits": [
+            {
+              "record": "IOZa7",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa9",
+          "support": "Stone vessel",
+          "sequence": [
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa9",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐝫𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa9",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 1,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐝫𐘅𐘤",
+              "position": 3,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZb10",
+          "support": "Clay vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "A-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZb10",
+              "support": "Clay vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-SA-SA-RA-ME",
+              "raw": "𐝫𐘇𐘞𐘞𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa14",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "SI-RU-TE",
+            "I-DI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa14",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "S",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐝫𐘘𐘃",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa15",
+          "support": "Stone vessel",
+          "sequence": [
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "IOZa15",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐝫𐘚𐘢𐘅𐙁",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa15",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐝫𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "sequence": [
+            "U"
+          ],
+          "tokens": [
+            "AROM",
+            "JA-SA-SA-RA",
+            "ME",
+            "U-NA-RU-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa16",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 3,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-SI",
+              "raw": "𐘉𐘅𐘘𐘾𐝫𐘅𐘤",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "I-DA-A",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 5,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁",
+              "position": 12,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 6,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 14,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "SI",
+            "I-PI-NA-MI-NA",
+            "SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa10",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U",
+            "I"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-E",
+            "A-DI-KI-TE-TE",
+            "RE",
+            "PI-TE-RI",
+            "A-KO-A-NE",
+            "A",
+            "SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-TI",
+            "I-PI-NA-MI-NA",
+            "SI-RU",
+            "𐝫",
+            "I-NA-JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-E",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 7,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-TI",
+              "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+              "position": 16,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 8,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅𐝫",
+              "position": 19,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "A-DI-KI-TE",
+            "SI",
+            "RA-ME",
+            "A-NE",
+            "U-NA-RU-KA-JA-SI",
+            "A-PA-DU-PA",
+            "JA",
+            "JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 5,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-JA-SI",
+              "raw": "𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA",
+            "WI-TE-JA-MU",
+            "U-QE-TI",
+            "JA-SA-SA-RA-ME",
+            "TA-NU-NI-KI-NA",
+            "NI-NU-NI",
+            "𐝫",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "PLZf1",
+              "support": "Metal object",
+              "site": "PLZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "RE-I-KE",
+            "TA-NA-I-*301-TI",
+            "𐄌-JA-TI",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "PSZa2",
+              "support": "Stone vessel",
+              "site": "PSZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "I-DA-MI",
+            "JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa1",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-SU-MA-TU-OLIV",
+            "1",
+            "U-NA-KA-NA-SI-OLE",
+            "A-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "SE-KA-NA-SI",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐝫𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 2,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-I-NWA-ZA",
+            "PA₃-NI-WI"
+          ],
+          "hits": [
+            {
+              "record": "SYZa4",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa8",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa8",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "O-SU-QA-RE",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 5,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 4,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐝫𐘅𐙁",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐝫𐘃",
+              "position": 10,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 0,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐝫𐘚𐘢𐘅𐙁",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "JA-TA-I-*301-U-JA"
+          ],
+          "hits": [
+            {
+              "record": "APZa1",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-TA-I-*301-U-JA",
+              "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "NA-SI",
+            "I-PI-NA-MA",
+            "I-KU-PA₃-NA-TU-NA-TE",
+            "PI-MI-NA-TE",
+            "I-NA-JA-RE-TA",
+            "QA"
+          ],
+          "hits": [
+            {
+              "record": "APZa2",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁𐝫",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "sequence": [
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa27",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78.",
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa27",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79.",
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐝫𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 3,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐝫𐘤𐝫",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 4,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐝫𐘚𐘢𐘅𐙁",
+          "position": 8,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 1,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa9",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐝫𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa9",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 1,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐝫𐘅𐘤",
+          "position": 3,
+          "operation": "original"
+        },
+        {
+          "record": "IOZb10",
+          "support": "Clay vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-SA-SA-RA-ME",
+          "raw": "𐝫𐘇𐘞𐘞𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa14",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "S",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐝫𐘘𐘃",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa15",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐝫𐘚𐘢𐘅𐙁",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa15",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐝫𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 3,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-SI",
+          "raw": "𐘉𐘅𐘘𐘾𐝫𐘅𐘤",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 5,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁",
+          "position": 12,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 6,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 14,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-E",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 7,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-TI",
+          "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+          "position": 16,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 8,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅𐝫",
+          "position": 19,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 5,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-JA-SI",
+          "raw": "𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "site": "PLZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "site": "PSZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa1",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐝫𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 2,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa8",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 5,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 4,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐝫𐘅𐙁",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐝫𐘃",
+          "position": 10,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 0,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐝫𐘚𐘢𐘅𐙁",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-TA-I-*301-U-JA",
+          "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "APZa2",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁𐝫",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78.",
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79.",
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 2,
+          "operation": "original"
+        }
+      ]
+    },
+    "raw_unflagged_exact": {
+      "record_count": 17,
+      "occurrence_count": 24,
+      "family_counts": {
+        "A": 10,
+        "J": 5,
+        "U": 3,
+        "I": 2,
+        "S": 4
+      },
+      "family_supports": {
+        "A": {
+          "Stone vessel": 10
+        },
+        "J": {
+          "Stone vessel": 4,
+          "Metal object": 1
+        },
+        "U": {
+          "Stone vessel": 3
+        },
+        "I": {
+          "Stone vessel": 2
+        },
+        "S": {
+          "Stone vessel": 4
+        }
+      },
+      "family_sites": {
+        "A": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "SYZ",
+          "TLZ"
+        ],
+        "J": [
+          "IOZ",
+          "PKZ",
+          "PLZ",
+          "PSZ",
+          "TLZ"
+        ],
+        "U": [
+          "KOZ",
+          "PKZ"
+        ],
+        "I": [
+          "KOZ",
+          "PKZ"
+        ],
+        "S": [
+          "IOZ",
+          "KOZ",
+          "SYZ",
+          "VRYZ"
+        ]
+      },
+      "pairs": {
+        "A->J": {
+          "forward_records": [
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->U": {
+          "forward_records": [
+            "KOZa1",
+            "PKZa11"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->I": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->U": {
+          "forward_records": [
+            "PKZa27"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "PKZa27"
+          ]
+        },
+        "J->I": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->S": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "U->I": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "KOZa1"
+          ]
+        },
+        "U->S": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "I->S": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "KOZa1"
+          ]
+        }
+      },
+      "records": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-DI-KI-TU",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE",
+            "TA-NA-RA-TE-U-TI-NU",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "AU"
+          ],
+          "hits": [
+            {
+              "record": "IOZa3",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 1,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NA-I-*301-U-TI-NU",
+            "I-NA-TA-I-ZU-DI-SI-KA",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZa6",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 4,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-TI-*321"
+          ],
+          "hits": [
+            {
+              "record": "IOZa7",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "I-DA-A",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 5,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁",
+              "position": 12,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 6,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 14,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "SI",
+            "I-PI-NA-MI-NA",
+            "SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa10",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-E",
+            "A-DI-KI-TE-TE",
+            "RE",
+            "PI-TE-RI",
+            "A-KO-A-NE",
+            "A",
+            "SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-TI",
+            "I-PI-NA-MI-NA",
+            "SI-RU",
+            "𐝫",
+            "I-NA-JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-E",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 7,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-TI",
+              "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+              "position": 16,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "A-DI-KI-TE",
+            "SI",
+            "RA-ME",
+            "A-NE",
+            "U-NA-RU-KA-JA-SI",
+            "A-PA-DU-PA",
+            "JA",
+            "JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA",
+            "WI-TE-JA-MU",
+            "U-QE-TI",
+            "JA-SA-SA-RA-ME",
+            "TA-NU-NI-KI-NA",
+            "NI-NU-NI",
+            "𐝫",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "PLZf1",
+              "support": "Metal object",
+              "site": "PLZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "RE-I-KE",
+            "TA-NA-I-*301-TI",
+            "𐄌-JA-TI",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "PSZa2",
+              "support": "Stone vessel",
+              "site": "PSZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-SU-MA-TU-OLIV",
+            "1",
+            "U-NA-KA-NA-SI-OLE",
+            "A-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "SE-KA-NA-SI",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 2,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-I-NWA-ZA",
+            "PA₃-NI-WI"
+          ],
+          "hits": [
+            {
+              "record": "SYZa4",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "O-SU-QA-RE",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 5,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "JA-TA-I-*301-U-JA"
+          ],
+          "hits": [
+            {
+              "record": "APZa1",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-TA-I-*301-U-JA",
+              "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "sequence": [
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa27",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78.",
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa27",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79.",
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 1,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 5,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁",
+          "position": 12,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 6,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 14,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-E",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 7,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-TI",
+          "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+          "position": 16,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "site": "PLZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "site": "PSZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 2,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 5,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-TA-I-*301-U-JA",
+          "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78.",
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79.",
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 2,
+          "operation": "original"
+        }
+      ]
+    },
+    "source_corrected_exact": {
+      "record_count": 16,
+      "occurrence_count": 22,
+      "family_counts": {
+        "A": 10,
+        "J": 4,
+        "U": 2,
+        "I": 2,
+        "S": 4
+      },
+      "family_supports": {
+        "A": {
+          "Stone vessel": 10
+        },
+        "J": {
+          "Stone vessel": 3,
+          "Metal object": 1
+        },
+        "U": {
+          "Stone vessel": 2
+        },
+        "I": {
+          "Stone vessel": 2
+        },
+        "S": {
+          "Stone vessel": 4
+        }
+      },
+      "family_sites": {
+        "A": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "SYZ",
+          "TLZ"
+        ],
+        "J": [
+          "IOZ",
+          "PLZ",
+          "PSZ",
+          "TLZ"
+        ],
+        "U": [
+          "KOZ",
+          "PKZ"
+        ],
+        "I": [
+          "KOZ",
+          "PKZ"
+        ],
+        "S": [
+          "IOZ",
+          "KOZ",
+          "SYZ",
+          "VRYZ"
+        ]
+      },
+      "pairs": {
+        "A->J": {
+          "forward_records": [
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->U": {
+          "forward_records": [
+            "KOZa1",
+            "PKZa11"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->I": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->U": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->I": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->S": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "U->I": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "KOZa1"
+          ]
+        },
+        "U->S": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "I->S": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "KOZa1"
+          ]
+        }
+      },
+      "records": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-DI-KI-TU",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE",
+            "TA-NA-RA-TE-U-TI-NU",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "AU"
+          ],
+          "hits": [
+            {
+              "record": "IOZa3",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 1,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NA-I-*301-U-TI-NU",
+            "I-NA-TA-I-ZU-DI-SI-KA",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZa6",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 4,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-TI-*321"
+          ],
+          "hits": [
+            {
+              "record": "IOZa7",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "I-DA-A",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 5,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁",
+              "position": 12,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 6,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 14,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "SI",
+            "I-PI-NA-MI-NA",
+            "SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa10",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-E",
+            "A-DI-KI-TE-TE",
+            "RE",
+            "PI-TE-RI",
+            "A-KO-A-NE",
+            "A",
+            "SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-TI",
+            "I-PI-NA-MI-NA",
+            "SI-RU",
+            "𐝫",
+            "I-NA-JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-E",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 7,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-TI",
+              "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+              "position": 16,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "A-DI-KI-TE",
+            "SI",
+            "RA-ME",
+            "A-NE",
+            "U-NA-RU-KA-JA-SI",
+            "A-PA-DU-PA",
+            "JA",
+            "JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA",
+            "WI-TE-JA-MU",
+            "U-QE-TI",
+            "JA-SA-SA-RA-ME",
+            "TA-NU-NI-KI-NA",
+            "NI-NU-NI",
+            "𐝫",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "PLZf1",
+              "support": "Metal object",
+              "site": "PLZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "RE-I-KE",
+            "TA-NA-I-*301-TI",
+            "𐄌-JA-TI",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "PSZa2",
+              "support": "Stone vessel",
+              "site": "PSZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-SU-MA-TU-OLIV",
+            "1",
+            "U-NA-KA-NA-SI-OLE",
+            "A-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "SE-KA-NA-SI",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 2,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-I-NWA-ZA",
+            "PA₃-NI-WI"
+          ],
+          "hits": [
+            {
+              "record": "SYZa4",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "O-SU-QA-RE",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 5,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "JA-TA-I-*301-U-JA"
+          ],
+          "hits": [
+            {
+              "record": "APZa1",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-TA-I-*301-U-JA",
+              "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 1,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 5,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁",
+          "position": 12,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 6,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 14,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-E",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 7,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-TI",
+          "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+          "position": 16,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "site": "PLZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "site": "PSZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 2,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 5,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-TA-I-*301-U-JA",
+          "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+          "position": 0,
+          "operation": "original"
+        }
+      ]
+    },
+    "expanded_boundary_branch": {
+      "record_count": 27,
+      "occurrence_count": 48,
+      "family_counts": {
+        "A": 13,
+        "J": 12,
+        "U": 8,
+        "I": 8,
+        "S": 7
+      },
+      "family_supports": {
+        "A": {
+          "Stone vessel": 13
+        },
+        "J": {
+          "Stone vessel": 10,
+          "Clay vessel": 1,
+          "Metal object": 1
+        },
+        "U": {
+          "Stone vessel": 8
+        },
+        "I": {
+          "Stone vessel": 8
+        },
+        "S": {
+          "Stone vessel": 7
+        }
+      },
+      "family_sites": {
+        "A": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "SYZ",
+          "TLZ"
+        ],
+        "J": [
+          "IOZ",
+          "KNZ",
+          "PKZ",
+          "PLZ",
+          "PSZ",
+          "TLZ"
+        ],
+        "U": [
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "SYZ"
+        ],
+        "I": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "TLZ",
+          "VRYZ"
+        ],
+        "S": [
+          "IOZ",
+          "KOZ",
+          "SYZ",
+          "TLZ",
+          "VRYZ"
+        ]
+      },
+      "pairs": {
+        "A->J": {
+          "forward_records": [
+            "IOZa2",
+            "PKZa11",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->U": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11",
+            "PKZa12",
+            "SYZa2"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->I": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "SYZa3",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->U": {
+          "forward_records": [
+            "IOZa2",
+            "IOZa9",
+            "IOZa16",
+            "PKZa11",
+            "PKZa27"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "IOZa2",
+            "IOZa9",
+            "IOZa16",
+            "PKZa11",
+            "PKZa27"
+          ]
+        },
+        "J->I": {
+          "forward_records": [
+            "IOZa2",
+            "PKZa11",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->S": {
+          "forward_records": [
+            "IOZa2",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "U->I": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "IOZa2",
+            "KOZa1",
+            "PKZa11"
+          ]
+        },
+        "U->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "I->S": {
+          "forward_records": [
+            "IOZa2",
+            "IOZa15",
+            "KOZa1",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "IOZa2",
+            "IOZa15",
+            "KOZa1",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        }
+      },
+      "records": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-DI-KI-TU",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE",
+            "TA-NA-RA-TE-U-TI-NU",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐝫𐘋",
+              "position": 4,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 3,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐝫𐘤𐝫",
+              "position": 6,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 4,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐝫𐘚𐘢𐘅𐙁",
+              "position": 8,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "AU"
+          ],
+          "hits": [
+            {
+              "record": "IOZa3",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 1,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NA-I-*301-U-TI-NU",
+            "I-NA-TA-I-ZU-DI-SI-KA",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZa6",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 4,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-TI-*321"
+          ],
+          "hits": [
+            {
+              "record": "IOZa7",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa9",
+          "support": "Stone vessel",
+          "sequence": [
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa9",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐝫𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa9",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 1,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐝫𐘅𐘤",
+              "position": 3,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZb10",
+          "support": "Clay vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "A-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZb10",
+              "support": "Clay vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-SA-SA-RA-ME",
+              "raw": "𐝫𐘇𐘞𐘞𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "I-TI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa12",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 2,
+              "operation": "joined across linebreak without word divider"
+            }
+          ]
+        },
+        {
+          "record": "IOZa14",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "SI-RU-TE",
+            "I-DI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa14",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "S",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐝫𐘘𐘃",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa15",
+          "support": "Stone vessel",
+          "sequence": [
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "IOZa15",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐝫𐘚𐘢𐘅𐙁",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa15",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐝫𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "sequence": [
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "AROM",
+            "JA-SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa16",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 1,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 2,
+              "operation": "joined across linebreak without word divider"
+            },
+            {
+              "record": "IOZa16",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-SI",
+              "raw": "𐘉𐘅𐘘𐘾𐝫𐘅𐘤",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "KNZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NU-MU-TI",
+            "JA-SA-SA-RA-MA-NA",
+            "DA-WA",
+            "DU-WA-TO",
+            "I-JA"
+          ],
+          "hits": [
+            {
+              "record": "KNZa10",
+              "support": "Stone vessel",
+              "site": "KNZ",
+              "lexical_index": 1,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-MA-NA",
+              "raw": "𐘱𐘞𐘞𐘴𐙁𐘅",
+              "position": 2,
+              "operation": "joined across linebreak without word divider"
+            }
+          ]
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "I-DA-A",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 5,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁",
+              "position": 12,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 6,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 14,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "SI",
+            "I-PI-NA-MI-NA",
+            "SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa10",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J",
+            "U",
+            "I"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-E",
+            "A-DI-KI-TE-TE",
+            "RE",
+            "PI-TE-RI",
+            "A-KO-A-NE",
+            "A-SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-TI",
+            "I-PI-NA-MI-NA",
+            "SI-RU",
+            "𐝫",
+            "I-NA-JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-E",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 5,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-SA-SA-RA-ME",
+              "raw": "𐘇𐘞𐘞𐘴𐘋",
+              "position": 12,
+              "operation": "joined across linebreak without word divider"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 6,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-TI",
+              "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+              "position": 16,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 7,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅𐝫",
+              "position": 19,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "A-DI-KI-TE",
+            "SI",
+            "RA-ME",
+            "A-NE",
+            "U-NA-RU-KA-JA-SI",
+            "A-PA-DU-PA",
+            "JA",
+            "JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 5,
+              "family": "U",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-JA-SI",
+              "raw": "𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA",
+            "WI-TE-JA-MU",
+            "U-QE-TI",
+            "JA-SA-SA-RA-ME",
+            "TA-NU-NI-KI-NA",
+            "NI-NU-NI",
+            "𐝫",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "PLZf1",
+              "support": "Metal object",
+              "site": "PLZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "RE-I-KE",
+            "TA-NA-I-*301-TI",
+            "𐄌-JA-TI",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "PSZa2",
+              "support": "Stone vessel",
+              "site": "PSZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "I-DA-MI",
+            "JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa1",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-SU-MA-TU",
+            "OLIV",
+            "1",
+            "U-NA-KA-NA-SI",
+            "OLE",
+            "A-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 5,
+              "operation": "split attached logogram"
+            }
+          ]
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "SE-KA-NA-SI",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐝫𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 2,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-I-NWA-ZA",
+            "PA₃-NI-WI"
+          ],
+          "hits": [
+            {
+              "record": "SYZa4",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa8",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa8",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "O-SU-QA-RE",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 5,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 4,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐝫𐘅𐙁",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐝫𐘃",
+              "position": 10,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 0,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐝫𐘚𐘢𐘅𐙁",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "JA-TA-I-*301-U-JA"
+          ],
+          "hits": [
+            {
+              "record": "APZa1",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-TA-I-*301-U-JA",
+              "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "NA-SI",
+            "I-PI-NA-MA",
+            "I-KU-PA₃-NA-TU-NA-TE",
+            "PI-MI-NA-TE",
+            "I-NA-JA-RE-TA",
+            "QA"
+          ],
+          "hits": [
+            {
+              "record": "APZa2",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": true,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁𐝫",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "sequence": [
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa27",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78.",
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa27",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79.",
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐝫𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 3,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐝫𐘤𐝫",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 4,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐝫𐘚𐘢𐘅𐙁",
+          "position": 8,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 1,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa9",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐝫𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa9",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 1,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐝫𐘅𐘤",
+          "position": 3,
+          "operation": "original"
+        },
+        {
+          "record": "IOZb10",
+          "support": "Clay vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-SA-SA-RA-ME",
+          "raw": "𐝫𐘇𐘞𐘞𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa12",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 2,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "IOZa14",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "S",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐝫𐘘𐘃",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa15",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐝫𐘚𐘢𐘅𐙁",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa15",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐝫𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 1,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 2,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-SI",
+          "raw": "𐘉𐘅𐘘𐘾𐝫𐘅𐘤",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "KNZa10",
+          "support": "Stone vessel",
+          "site": "KNZ",
+          "lexical_index": 1,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-MA-NA",
+          "raw": "𐘱𐘞𐘞𐘴𐙁𐘅",
+          "position": 2,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 5,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁",
+          "position": 12,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 6,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 14,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-E",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 5,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-SA-SA-RA-ME",
+          "raw": "𐘇𐘞𐘞𐘴𐘋",
+          "position": 12,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 6,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-TI",
+          "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+          "position": 16,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 7,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅𐝫",
+          "position": 19,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 5,
+          "family": "U",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-JA-SI",
+          "raw": "𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "site": "PLZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "site": "PSZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa1",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 5,
+          "operation": "split attached logogram"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐝫𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 2,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa8",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 5,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 4,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐝫𐘅𐙁",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐝫𐘃",
+          "position": 10,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 0,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐝫𐘚𐘢𐘅𐙁",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-TA-I-*301-U-JA",
+          "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "APZa2",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": true,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁𐝫",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": "Two SA signs depend partly on formula-conditioned restoration; 2017 pp.75,77-78.",
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa27",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": "Source has U(dot)-NA-KA-[ or U(dot)-NA-KA-NA(dot)[; U/DE reading debated; final NA-SI not preserved. 2017 pp.76-79.",
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 2,
+          "operation": "original"
+        }
+      ]
+    },
+    "expanded_source_corrected": {
+      "record_count": 19,
+      "occurrence_count": 27,
+      "family_counts": {
+        "A": 10,
+        "J": 8,
+        "U": 3,
+        "I": 2,
+        "S": 4
+      },
+      "family_supports": {
+        "A": {
+          "Stone vessel": 10
+        },
+        "J": {
+          "Stone vessel": 7,
+          "Metal object": 1
+        },
+        "U": {
+          "Stone vessel": 3
+        },
+        "I": {
+          "Stone vessel": 2
+        },
+        "S": {
+          "Stone vessel": 4
+        }
+      },
+      "family_sites": {
+        "A": [
+          "APZ",
+          "IOZ",
+          "KOZ",
+          "PKZ",
+          "SYZ",
+          "TLZ"
+        ],
+        "J": [
+          "IOZ",
+          "KNZ",
+          "PKZ",
+          "PLZ",
+          "PSZ",
+          "TLZ"
+        ],
+        "U": [
+          "KOZ",
+          "PKZ",
+          "SYZ"
+        ],
+        "I": [
+          "KOZ",
+          "PKZ"
+        ],
+        "S": [
+          "IOZ",
+          "KOZ",
+          "SYZ",
+          "VRYZ"
+        ]
+      },
+      "pairs": {
+        "A->J": {
+          "forward_records": [
+            "PKZa11",
+            "TLZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->U": {
+          "forward_records": [
+            "KOZa1",
+            "PKZa11",
+            "SYZa2"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->I": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "A->S": {
+          "forward_records": [
+            "IOZa2",
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->U": {
+          "forward_records": [
+            "PKZa11"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "PKZa11"
+          ]
+        },
+        "J->I": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "J->S": {
+          "forward_records": [],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "U->I": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "KOZa1"
+          ]
+        },
+        "U->S": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": []
+        },
+        "I->S": {
+          "forward_records": [
+            "KOZa1"
+          ],
+          "reverse_records": [],
+          "adjacent_forward_records": [
+            "KOZa1"
+          ]
+        }
+      },
+      "records": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-DI-KI-TU",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE",
+            "TA-NA-RA-TE-U-TI-NU",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "IOZa2",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 5,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 11,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "AU"
+          ],
+          "hits": [
+            {
+              "record": "IOZa3",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 1,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NA-I-*301-U-TI-NU",
+            "I-NA-TA-I-ZU-DI-SI-KA",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "IOZa6",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 4,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-TI-*321"
+          ],
+          "hits": [
+            {
+              "record": "IOZa7",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "IOZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "JA-SA-SA-RA-ME",
+            "I-TI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa12",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 0,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 2,
+              "operation": "joined across linebreak without word divider"
+            }
+          ]
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "AROM",
+            "JA-SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-SI"
+          ],
+          "hits": [
+            {
+              "record": "IOZa16",
+              "support": "Stone vessel",
+              "site": "IOZ",
+              "lexical_index": 1,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 2,
+              "operation": "joined across linebreak without word divider"
+            }
+          ]
+        },
+        {
+          "record": "KNZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA-NU-MU-TI",
+            "JA-SA-SA-RA-MA-NA",
+            "DA-WA",
+            "DU-WA-TO",
+            "I-JA"
+          ],
+          "hits": [
+            {
+              "record": "KNZa10",
+              "support": "Stone vessel",
+              "site": "KNZ",
+              "lexical_index": 1,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-MA-NA",
+              "raw": "𐘱𐘞𐘞𐘴𐙁𐘅",
+              "position": 2,
+              "operation": "joined across linebreak without word divider"
+            }
+          ]
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U",
+            "I",
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "I-DA-A",
+            "U-NA-KA-NA-SI",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 9,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 5,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MA",
+              "raw": "𐘚𐘢𐘅𐙁",
+              "position": 12,
+              "operation": "original"
+            },
+            {
+              "record": "KOZa1",
+              "support": "Stone vessel",
+              "site": "KOZ",
+              "lexical_index": 6,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 14,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "sequence": [
+            "I"
+          ],
+          "tokens": [
+            "SI",
+            "I-PI-NA-MI-NA",
+            "SI"
+          ],
+          "hits": [
+            {
+              "record": "PKZa10",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 1,
+              "family": "I",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "I-PI-NA-MI-NA",
+              "raw": "𐘚𐘢𐘅𐘻𐘅",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-E",
+            "A-DI-KI-TE-TE",
+            "RE",
+            "PI-TE-RI",
+            "A-KO-A-NE",
+            "A-SA-SA-RA-ME",
+            "U-NA-RU-KA-NA-TI",
+            "I-PI-NA-MI-NA",
+            "SI-RU",
+            "𐝫",
+            "I-NA-JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-E",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 5,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-SA-SA-RA-ME",
+              "raw": "𐘇𐘞𐘞𐘴𐘋",
+              "position": 12,
+              "operation": "joined across linebreak without word divider"
+            },
+            {
+              "record": "PKZa11",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 6,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-RU-KA-NA-TI",
+              "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+              "position": 16,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "A-DI-KI-TE",
+            "SI",
+            "RA-ME",
+            "A-NE",
+            "U-NA-RU-KA-JA-SI",
+            "A-PA-DU-PA",
+            "JA",
+            "JA-PA-QA"
+          ],
+          "hits": [
+            {
+              "record": "PKZa12",
+              "support": "Stone vessel",
+              "site": "PKZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "TA",
+            "WI-TE-JA-MU",
+            "U-QE-TI",
+            "JA-SA-SA-RA-ME",
+            "TA-NU-NI-KI-NA",
+            "NI-NU-NI",
+            "𐝫",
+            "I"
+          ],
+          "hits": [
+            {
+              "record": "PLZf1",
+              "support": "Metal object",
+              "site": "PLZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "J"
+          ],
+          "tokens": [
+            "RE-I-KE",
+            "TA-NA-I-*301-TI",
+            "𐄌-JA-TI",
+            "JA-SA-SA-RA-ME"
+          ],
+          "hits": [
+            {
+              "record": "PSZa2",
+              "support": "Stone vessel",
+              "site": "PSZ",
+              "lexical_index": 3,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 6,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "U"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-SU-MA-TU",
+            "OLIV",
+            "1",
+            "U-NA-KA-NA-SI",
+            "OLE",
+            "A-JA"
+          ],
+          "hits": [
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "SYZa2",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 4,
+              "family": "U",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "U-NA-KA-NA-SI",
+              "raw": "𐘉𐘅𐘾𐘅𐘤",
+              "position": 5,
+              "operation": "split attached logogram"
+            }
+          ]
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "SE-KA-NA-SI",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "SYZa3",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 2,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "JA-I-NWA-ZA",
+            "PA₃-NI-WI"
+          ],
+          "hits": [
+            {
+              "record": "SYZa4",
+              "support": "Stone vessel",
+              "site": "SYZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A",
+            "J"
+          ],
+          "tokens": [
+            "A-TA-I-*301-WA-JA",
+            "O-SU-QA-RE",
+            "JA-SA-SA-RA-ME",
+            "U-NA-KA-NA",
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "A-TA-I-*301-WA-JA",
+              "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+              "position": 0,
+              "operation": "original"
+            },
+            {
+              "record": "TLZa1",
+              "support": "Stone vessel",
+              "site": "TLZ",
+              "lexical_index": 2,
+              "family": "J",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-SA-SA-RA-ME",
+              "raw": "𐘱𐘞𐘞𐘴𐘋",
+              "position": 5,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "S"
+          ],
+          "tokens": [
+            "I-PI-NA-MA",
+            "SI-RU-TE"
+          ],
+          "hits": [
+            {
+              "record": "VRYZa1",
+              "support": "Stone vessel",
+              "site": "VRYZ",
+              "lexical_index": 1,
+              "family": "S",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "SI-RU-TE",
+              "raw": "𐘤𐘘𐘃",
+              "position": 2,
+              "operation": "original"
+            }
+          ]
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "sequence": [
+            "A"
+          ],
+          "tokens": [
+            "JA-TA-I-*301-U-JA"
+          ],
+          "hits": [
+            {
+              "record": "APZa1",
+              "support": "Stone vessel",
+              "site": "APZ",
+              "lexical_index": 0,
+              "family": "A",
+              "raw_damage": false,
+              "source_flag": null,
+              "token": "JA-TA-I-*301-U-JA",
+              "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+              "position": 0,
+              "operation": "original"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa2",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 5,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 11,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa3",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 1,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa6",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 4,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa7",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "IOZa12",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 0,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 2,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "IOZa16",
+          "support": "Stone vessel",
+          "site": "IOZ",
+          "lexical_index": 1,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 2,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "KNZa10",
+          "support": "Stone vessel",
+          "site": "KNZ",
+          "lexical_index": 1,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-MA-NA",
+          "raw": "𐘱𐘞𐘞𐘴𐙁𐘅",
+          "position": 2,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 9,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 5,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MA",
+          "raw": "𐘚𐘢𐘅𐙁",
+          "position": 12,
+          "operation": "original"
+        },
+        {
+          "record": "KOZa1",
+          "support": "Stone vessel",
+          "site": "KOZ",
+          "lexical_index": 6,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 14,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa10",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 1,
+          "family": "I",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "I-PI-NA-MI-NA",
+          "raw": "𐘚𐘢𐘅𐘻𐘅",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-E",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘡",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 5,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-SA-SA-RA-ME",
+          "raw": "𐘇𐘞𐘞𐘴𐘋",
+          "position": 12,
+          "operation": "joined across linebreak without word divider"
+        },
+        {
+          "record": "PKZa11",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 6,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-RU-KA-NA-TI",
+          "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+          "position": 16,
+          "operation": "original"
+        },
+        {
+          "record": "PKZa12",
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "PLZf1",
+          "support": "Metal object",
+          "site": "PLZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "PSZa2",
+          "support": "Stone vessel",
+          "site": "PSZ",
+          "lexical_index": 3,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 6,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa2",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 4,
+          "family": "U",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "U-NA-KA-NA-SI",
+          "raw": "𐘉𐘅𐘾𐘅𐘤",
+          "position": 5,
+          "operation": "split attached logogram"
+        },
+        {
+          "record": "SYZa3",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 2,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "SYZa4",
+          "support": "Stone vessel",
+          "site": "SYZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "A-TA-I-*301-WA-JA",
+          "raw": "𐘇𐘳𐘚𐙕𐘮𐘱",
+          "position": 0,
+          "operation": "original"
+        },
+        {
+          "record": "TLZa1",
+          "support": "Stone vessel",
+          "site": "TLZ",
+          "lexical_index": 2,
+          "family": "J",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-SA-SA-RA-ME",
+          "raw": "𐘱𐘞𐘞𐘴𐘋",
+          "position": 5,
+          "operation": "original"
+        },
+        {
+          "record": "VRYZa1",
+          "support": "Stone vessel",
+          "site": "VRYZ",
+          "lexical_index": 1,
+          "family": "S",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "SI-RU-TE",
+          "raw": "𐘤𐘘𐘃",
+          "position": 2,
+          "operation": "original"
+        },
+        {
+          "record": "APZa1",
+          "support": "Stone vessel",
+          "site": "APZ",
+          "lexical_index": 0,
+          "family": "A",
+          "raw_damage": false,
+          "source_flag": null,
+          "token": "JA-TA-I-*301-U-JA",
+          "raw": "𐘱𐘳𐘚𐙕𐘉𐘱",
+          "position": 0,
+          "operation": "original"
+        }
+      ]
+    }
+  },
+  "candidate_participant_labels_exact_corpus_occurrences": {
+    "JA-I-NWA-ZA": [
+      {
+        "record": "SYZa4",
+        "support": "Stone vessel",
+        "raw_damage": false
+      }
+    ],
+    "PA₃-NI-WI": [
+      {
+        "record": "SYZa4",
+        "support": "Stone vessel",
+        "raw_damage": false
+      }
+    ],
+    "TU-RU-SA": [
+      {
+        "record": "KOZa1",
+        "support": "Stone vessel",
+        "raw_damage": false
+      }
+    ],
+    "I-DA-A": [
+      {
+        "record": "KOZa1",
+        "support": "Stone vessel",
+        "raw_damage": false
+      }
+    ],
+    "O-SU-QA-RE": [
+      {
+        "record": "TLZa1",
+        "support": "Stone vessel",
+        "raw_damage": false
+      }
+    ],
+    "JA-DI-KI-TU": [
+      {
+        "record": "IOZa2",
+        "support": "Stone vessel",
+        "raw_damage": false
+      }
+    ],
+    "A-DI-KI-TE": [
+      {
+        "record": "PKZa12",
+        "support": "Stone vessel",
+        "raw_damage": true
+      }
+    ],
+    "A-DI-KI-TE-TE": [
+      {
+        "record": "PKZa11",
+        "support": "Stone vessel",
+        "raw_damage": true
+      }
+    ]
+  },
+  "spatial_order_caution": {
+    "IOZa9": "Published text is diverging; serialized token order is not secure linguistic precedence. All its target tokens fail the marker-filtered branch anyway."
+  },
+  "complete_inscription_control": {
+    "record": "SYZa4",
+    "source": "Olivier, The development of Cypriot syllabaries, 2013, pp.8-9, fig.1.1; cites Muhly and Olivier 2008 pp.207-208",
+    "tokens": [
+      "A-TA-I-*301-WA-JA",
+      "𐄁",
+      "JA-I-NWA-ZA",
+      "𐄁",
+      "PA₃-NI-WI"
+    ],
+    "interpretation": "Canonical J/U/I/S strings are absent in a published complete inscription beginning with A. No inference that semantic roles or a clausal verb are absent."
+  },
+  "checks": [
+    {
+      "check": "source has 1721 records",
+      "passed": true
+    },
+    {
+      "check": "parallel raw/transliterated lengths for all records with transliteration",
+      "passed": true
+    },
+    {
+      "check": "PK27 corrected excludes J and U exact full tokens",
+      "passed": true
+    },
+    {
+      "check": "SY4 contains exactly A family",
+      "passed": true
+    },
+    {
+      "check": "metal pin J retained in strict corrected mode",
+      "passed": true
+    },
+    {
+      "check": "strict correction cannot increase incidence",
+      "passed": true
+    },
+    {
+      "check": "normalization branch recovers attached U in SY2",
+      "passed": true
+    },
+    {
+      "check": "baseline remains unchanged",
+      "passed": true
+    }
+  ],
+  "statistical_scope": "Descriptive counts only. Formula families chosen after inspection and literature; no significance test or decipherment probability."
+}

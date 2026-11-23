@@ -1,0 +1,231 @@
+{
+  "iteration": 34,
+  "branch": "archive_context",
+  "retrieved_at_utc": "2026-10-16T22:38:20.662451+00:00",
+  "sources": [
+    {
+      "id": "ARC34-S01",
+      "author": "Barbara Montecchi",
+      "year": 2019,
+      "title": "Contare a Haghia Triada. Le tavolette in lineare A, i documenti sigillati e il sistema economico-amministrativo nel TM IB",
+      "publisher": "CNR Edizioni, Incunabula Graeca 107",
+      "url": "http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf",
+      "landing_url": "http://eprints.bice.rm.cnr.it/23866/",
+      "access": "Complete open repository PDF downloaded over HTTP; HTTPS returned 502. No restricted institutional attachment used.",
+      "page_count": 445,
+      "pdf_encrypted": false,
+      "printed_to_pdf_page_offset": 11,
+      "page_index_convention": "One-based PDF page = printed page + 11 for the cited numbered sections.",
+      "read_printed_pages": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        65,
+        66,
+        67,
+        68,
+        69,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        94,
+        104,
+        105,
+        106,
+        107,
+        119,
+        120,
+        121,
+        122,
+        158,
+        159,
+        160,
+        161,
+        162,
+        170,
+        173,
+        208,
+        209,
+        210,
+        211,
+        212,
+        328,
+        329,
+        330,
+        331,
+        347,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376
+      ],
+      "visually_checked_printed_pages": [
+        120,
+        374,
+        375
+      ],
+      "source_type": "Original monograph with new museum examination and edited primary diary transcriptions",
+      "notes": [
+        "Full text newly recovered in Iteration 34; Iteration 33 had only a 16-page extract.",
+        "Diary passages are accessed through the author’s published transcription unless a reproduced facsimile is specified.",
+        "PDF creation metadata is 2019-06-26; modification metadata is 2025-11-01. No historical revision claim follows from these file dates.",
+        "Repository ISBN and print ISBN differ; no claim of changed scientific text is based on that difference."
+      ],
+      "raw_path": "raw/Montecchi2019_CNR_full.pdf",
+      "bytes": 19763781,
+      "sha256": "9377d0dcca5742aa078aed6a0f5a3345d369eaecdd922a6f8858e2fc14ca5762"
+    },
+    {
+      "id": "ARC34-S02",
+      "author": "Federico Halbherr, Enrico Stefani, Luisa Banti",
+      "year": 1977,
+      "publication_year": 1980,
+      "title": "Haghia Triada nel periodo tardo palaziale",
+      "journal": "Annuario della Scuola Archeologica di Atene 55",
+      "url": "https://www.academia.edu/39270295/Annuario_della_Scuola_Archeologica_di_Atene_e_delle_Missioni_Italiane_in_Oriente_vol_55_1977_1980_",
+      "official_linking_page": "https://www.scuoladiatene.it/el/apo-to-1971-eos-to-1980/1977.html",
+      "access": "Official Scuola link to institutional Academia upload; original indexed OCR read through search service. Full PDF download prompts sign-up and was not acquired. Directly fetched HTML exposes a shorter page representation than search-service text.",
+      "pages_read": [
+        258
+      ],
+      "web_reference": "turn61view0",
+      "web_lines_for_target": "1136–1143",
+      "evidence_location": "raw/HSB1977_web_source_excerpt.json",
+      "source_type": "Original excavation synthesis, later compiled from excavation notebooks",
+      "caution": "The 6–15 cm above-threshold passage was checked in OCR and against Montecchi p. 48 n. 224; original PDF page image not inspected.",
+      "raw_files": [
+        {
+          "raw_path": "raw/Halbherr_Stefani_Banti1977_Academia.html",
+          "bytes": 193366,
+          "sha256": "ec04580704b6425809bea72ff541fb557dfca05833ccde010b6e6c5b6b88d761"
+        },
+        {
+          "raw_path": "raw/HSB1977_web_source_excerpt.json",
+          "bytes": 21678,
+          "sha256": "6131ba383c1ed73387408210da502498e29e3c894342a953c7d1db6a8871ecc0"
+        }
+      ]
+    },
+    {
+      "id": "ARC34-S03",
+      "author": "Louis Godart and Jean-Pierre Olivier",
+      "year": 1976,
+      "title": "Recueil des inscriptions en linéaire A, volume I",
+      "publisher": "École française d’Athènes, Études crétoises 21.1",
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=240&volume_number=21",
+      "access": "Original public CEFAEL page images downloaded and visually inspected.",
+      "printed_pages": [
+        204,
+        205
+      ],
+      "cefael_scan_indices": [
+        240,
+        241
+      ],
+      "source_type": "Primary epigraphic edition: photo, hand-copy, normalized and tabular transcription",
+      "raw_files": [
+        {
+          "raw_path": "raw/GORILA_I_scan240_HT120.jpg",
+          "bytes": 116083,
+          "sha256": "a72986779e9a2cc31009c528784602d5269604730e05fb4bffa64497d403903a"
+        },
+        {
+          "raw_path": "raw/GORILA_I_scan241_HT120.jpg",
+          "bytes": 54094,
+          "sha256": "8bb9a1474613e131f04fd0d413cfa6ecde59a170c0312e89d25ffffa6fdb8c05"
+        }
+      ],
+      "web_reference": "turn55view0"
+    },
+    {
+      "id": "ARC34-S04",
+      "author": "Pietro Maria Militello",
+      "year": 2011,
+      "title": "Ayia Triada tablets, findspots and scribes. A reappraisal",
+      "journal": "Pasiphae 5",
+      "printed_pages": [
+        59,
+        70
+      ],
+      "url": "https://www.iris.unict.it/handle/20.500.11769/31902",
+      "author_profile": "https://unict.academia.edu/MilitelloPietroMaria",
+      "author_entry_urls": [
+        "https://www.academia.edu/87751000/Ayia_Triada_Tablets_Findspots_and_Scribes_a_Reappraisal",
+        "https://www.academia.edu/113282544/Ayia_Triada_Tablets_Findspots_and_Scribes_a_Reappraisal"
+      ],
+      "access": "Full text not recovered. Institutional abstract and restricted status known from Iteration 33. Both author-linked entries explicitly state that the paper has not been uploaded. No request was sent.",
+      "source_type": "Original article, but only public metadata/abstract available directly",
+      "raw_files": [
+        {
+          "raw_path": "raw/Militello2011_Academia87751000.html",
+          "bytes": 38680,
+          "sha256": "1c6aaf0ed769738ddf9eeca012de0659f3d29f1cc1088ad019f92fa6bf998abe"
+        },
+        {
+          "raw_path": "raw/Militello2011_Academia113282544.html",
+          "bytes": 38601,
+          "sha256": "4aaebaa26a2910f27e68e8bc39e950f2a2fa282dd3a9c05dc6a34b5000a49bc0"
+        }
+      ],
+      "use_limit": "No full-paper pages treated as read. Claims attributed to Militello by Montecchi are reported as Montecchi’s account, not direct access."
+    },
+    {
+      "id": "ARC34-S05",
+      "author": "Ester Salgarella and Simon Castellan",
+      "title": "SigLA, HT 120",
+      "url": "https://sigla.phis.me/document/HT%20120/",
+      "access": "Public tablet page read; used as locator to original GORILA scans.",
+      "source_type": "Institutional scholarly digital database",
+      "web_reference": "turn54view1",
+      "raw_path": "raw/SigLA_HT120.html",
+      "bytes": 24218,
+      "sha256": "7f31bb1a269a83542a7ecba84910a687081f9726521737ffc5bb0cb34e45cc41"
+    },
+    {
+      "id": "ARC34-S06",
+      "author": "Louis Godart and Jean-Pierre Olivier",
+      "year": 1976,
+      "title": "Recueil des inscriptions en linéaire A, volume I: HT 108",
+      "publisher": "École française d’Athènes, Études crétoises 21.1",
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=210&volume_number=21",
+      "locator_url": "https://sigla.phis.me/document/HT%20108/",
+      "access": "Original public CEFAEL page images downloaded and visually inspected, including enlarged target crop.",
+      "printed_pages": [
+        174,
+        175
+      ],
+      "cefael_scan_indices": [
+        210,
+        211
+      ],
+      "source_type": "Primary epigraphic edition: photo, hand-copy, normalized and tabular transcription",
+      "raw_files": [
+        {
+          "raw_path": "raw/GORILA_I_scan210_HT108.jpg",
+          "bytes": 81427,
+          "sha256": "01ed660f5f9748d119d1f91151d0deed1b33618ddd38dcba895b46d094793e4d"
+        },
+        {
+          "raw_path": "raw/GORILA_I_scan211_HT108.jpg",
+          "bytes": 57663,
+          "sha256": "3cb9efcbadc3b55976423dfb89372fe1634daaa684c1409911cb2eda0a9cc9c9"
+        }
+      ],
+      "web_reference": "turn64view0",
+      "locator_correction": "HT 108 is pp. 174–175, not the provisional pp. 180–181."
+    }
+  ]
+}

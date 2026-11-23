@@ -1,0 +1,152 @@
+{
+  "artifact": "Linear A Round 6",
+  "date": "2026-09-06",
+  "file_count_excluding_manifest": 29,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3291,
+      "sha256": "0df41ee5c16c50a69cc3509814662970c2d2dd9e59a832e18fbebfecae25e6c2"
+    },
+    {
+      "path": "code/analyze.py",
+      "bytes": 10583,
+      "sha256": "77497083414f7e79e4af7380a681a2fbe569faccb80d9e9b46bd652784fd1158"
+    },
+    {
+      "path": "code/build_data.py",
+      "bytes": 9397,
+      "sha256": "13f3785749cf473fed937403933610b8bf0ba05f23251ea227a14aa8f354bbdf"
+    },
+    {
+      "path": "code/build_report.py",
+      "bytes": 6465,
+      "sha256": "666b823bef28fed2976cbaa42210db354250adf05b1fc33b63f267f22e93d9bd"
+    },
+    {
+      "path": "code/reproduce.py",
+      "bytes": 670,
+      "sha256": "c8f24455f21d517f76a4f57dfe53baebaec24fd0ef2fc6956b02eeafd6ed0b5e"
+    },
+    {
+      "path": "data/grid_boundary_audit.json",
+      "bytes": 536,
+      "sha256": "277279fee62699f0fa4fb29ab4542702c1f86cda37254d0c648fa4084bb28ce6"
+    },
+    {
+      "path": "data/index_provenance.json",
+      "bytes": 509,
+      "sha256": "b6f018aeb486b199ad1959d6761392139b40bad820e7fdfab24df3221c400e22"
+    },
+    {
+      "path": "data/observations.json",
+      "bytes": 18389,
+      "sha256": "bd9da8017349bdc09d77ff0467f4dbddb703e17041c0313f09bc23b0525bd035"
+    },
+    {
+      "path": "data/reading_variants.json",
+      "bytes": 761,
+      "sha256": "645f5069de6de7eb0b32ab8527852ad4edd26ace82250c399a09b1c97cd8f821"
+    },
+    {
+      "path": "data/screening_index.csv",
+      "bytes": 19707,
+      "sha256": "9722d073a30d134f333c1f3771e140bc3412f666f6d285545e838feb74bf34f6"
+    },
+    {
+      "path": "data/sources.json",
+      "bytes": 10231,
+      "sha256": "0e8015cf669c11fd67a389bbb970dd36155f35099951bf4d5ad6a17ee79b77b6"
+    },
+    {
+      "path": "research/REPORT.md",
+      "bytes": 27046,
+      "sha256": "12d8c1483727074cb30675b9b4891db143644e2f1396bafa05ce6522c8abc83c"
+    },
+    {
+      "path": "research/REPORT.template.md",
+      "bytes": 18570,
+      "sha256": "6489e1ddc8a3ce0e2f5c0764c5a9af3fb8b4b017e03c0cecedb800b25eee2812"
+    },
+    {
+      "path": "research/layout_notes.md",
+      "bytes": 1170,
+      "sha256": "9361c3f723c2fc4199e3b1ce478a60c2f580a5ab8888386c011c476eafad14d7"
+    },
+    {
+      "path": "research/report.html",
+      "bytes": 40036,
+      "sha256": "dfd7a26f565b27105a2be325b6fb90826d3421c3126be8fb82f61dcdc24dfa96"
+    },
+    {
+      "path": "results/boundary_countermodel.json",
+      "bytes": 591,
+      "sha256": "8a94affb45999aec26a5a885f9becd8b0c0dbf2f709ee5fcbfd86a997164660a"
+    },
+    {
+      "path": "results/claim_ledger.csv",
+      "bytes": 2486,
+      "sha256": "40290d3b611f0c25d5b5cc208d1f112ff8d4291f6b8fdd24d19fc00c607673d0"
+    },
+    {
+      "path": "results/html_qa.json",
+      "bytes": 475,
+      "sha256": "d190e583549a53e831f0a78f9f9cb947805241dcbec1ea4bf2d1f6b827e37c7a"
+    },
+    {
+      "path": "results/kumina_completion_test.json",
+      "bytes": 1314,
+      "sha256": "310ab20f34b35bf01769e617a5d99a731e6092a84b2d79c739f3cba8c36f612f"
+    },
+    {
+      "path": "results/rectangle_audit.json",
+      "bytes": 1873,
+      "sha256": "ee715ba237fdf18431a8e479ce5984a7d0ef7bd40e2ac08789e6581c22b9d3f6"
+    },
+    {
+      "path": "results/rectangle_sensitivity.json",
+      "bytes": 1281,
+      "sha256": "fadd2b3429e839dc1b635e378fa1d11bc33e964a7d7862fa8b9fe26192c6f1a8"
+    },
+    {
+      "path": "results/reproduction_log.txt",
+      "bytes": 906,
+      "sha256": "e4760fbde864e685c9ecb0675e645a8cb928e793fd30b669cdfee7d6614f179d"
+    },
+    {
+      "path": "results/same_tablet_controls.json",
+      "bytes": 441,
+      "sha256": "4bb394fde9fbf41d3f82bb3ed79564e2b671db09cfaf93d48b4f03e4b1065be2"
+    },
+    {
+      "path": "results/suffix_audit.csv",
+      "bytes": 764,
+      "sha256": "ee6e0b853a7665da065a7ce680b99ab008fb4227713c4f5e330807d9b1c987d6"
+    },
+    {
+      "path": "results/suffix_audit.json",
+      "bytes": 2722,
+      "sha256": "a8d1cb25ff83a9d3df2dd63d7e31db54fba629b34d7a8dc25f40c75a41700508"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 906,
+      "sha256": "e4760fbde864e685c9ecb0675e645a8cb928e793fd30b669cdfee7d6614f179d"
+    },
+    {
+      "path": "results/tests.txt",
+      "bytes": 2299,
+      "sha256": "a4b9200651f0e673ea478eef6a120da5d52f8a23cc34432f8ac24aff874ed20f"
+    },
+    {
+      "path": "sources/access_notes.md",
+      "bytes": 2011,
+      "sha256": "c1ed8663b9078fa21ef42ef35fa5df31f48f0f6c14cc56df8f1a064e5218118d"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "bytes": 3848,
+      "sha256": "83e04071009f81f1ad7b87919f14eb849520bfb55861a0ad6a686cdc882a8fe9"
+    }
+  ]
+}

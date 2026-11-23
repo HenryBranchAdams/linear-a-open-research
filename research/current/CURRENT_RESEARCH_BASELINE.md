@@ -1,66 +1,53 @@
-# Current research synthesis through C044
+# Where the Linear A research stands
 
-Research documentation: 26 October 2026, D2026-10-26. Site and repository synchronization: 27 October 2026, America/Chicago.
+**Research through Campaign 048 · 18 November 2026. Public synchronization: 22 November 2026.**
 
-Authority is the frozen B2026-10-18 baseline plus C038–C044. This page brings the completed research record into the public site. It adds no archaeological observation or research campaign. The [research team's complete current state](../campaigns/context/CURRENT_STATE.md), [review through C044](../campaigns/reviews/2026-10-26/REVIEW_THROUGH_044.md) and [frozen baseline](../campaigns/baseline/Linear_A_Research_Baseline_2026-10-18.md) supply the detailed evidence and corrections.
+The project is trying to establish one construction whose action and relevant participant roles have independent support. That goal remains unmet. The most recent phase asks whether the deliberate absence of expected writing marks a recognizable administrative state. No investigated absence has yet been independently identified as paid, exempt, unavailable or another such state.
 
-## Latest retained result: HT31 vessel class
+The work has produced useful constraints. It has corrected source readings, separated genuine written differences from modern transcription gaps, and shown which accounting explanations can and cannot fit selected records. Recovering what must count under a model is distinct from knowing what the ancient account meant.
 
-C044 supports a graded local preference for HT31.1/A410VAS as a bronze-cauldron class. The inspected sign has a curved basin, upright loop handles and three long supports. Its combined form more closely matches the independently excavated bronze vessel from Malia, Quartier Mu inventory 3068 than the particular ceramic kiln fragment proposed as a rival.
+## The latest result: two unclassified entries still count
 
-The exact ceramic waster, Puglisi 2011 catalogue 5.3/c.29a1, preserves a cylindrical wall and half a horizontal handle; no supports are available. The sign/bronze comparison also retains a two-versus-three handle difference and the limits of incised line width. The published argument already acknowledged ceramic tripods: their generic existence does not overturn the more specific comparison.
+HT 89 has five upper quantities: **23, 22, 24, 13 and 5**. MA-I-MI 24 and TA-RA 5 have no separate graphic classifier. The edition prints a qualified 87. C048's principal reading test accepts six upper tens strokes, brackets two lower strokes and retains seven units, giving candidate totals 67, 77 and 87.
 
-This result is a local category preference, not an exclusive material rule. A material-neutral conventional vessel category remains a grounded rival; no target-specific cross-material use of A410 was recovered. An exclusively ceramic kiln list is disfavored only if the first entry actually denotes bronze referents. Inventory, acquisition, allocation, receipt and issue remain possible. No PU-KO gloss, administrative action, transfer direction or participant role is established.
+There are 32 possible subsets of the five entries. If each contributes at most once, every amount uses the same unit, the account has no hidden quantity or deduction, and the permitted discrepancy is at most one unit, **only all five entries fit**. Excluding TA-RA first becomes possible with a discrepancy of two; excluding MA-I-MI requires four; excluding both requires nine.
 
-The original sign and bronze-comparator images were inspected during the campaign. The exact ceramic catalogue was read through extracted author text; its original target figures remain unavailable. Duhoux's ceramic comparison, cited as Duhoux 2000 §4.1.2 and resolved to the 2003 Briciaka chapter, remains uninspected. Multiple dependent publications do not create multiple independent ancient witnesses. No genuinely unused linguistic validation was available.
+This strengthens C047's units-only test, with an explicit failure boundary: if only five tens are accepted, 57 sits one unit below 23 + 22 + 13 = 58, excluding both entries. A mandatory classifier slot is unproved. Some groups may be identified with words while others use pictorial signs. The finding is conditional membership on one object, not a status convention. [C048 report](../campaigns/iterations/048/REPORT.md) · [Calculations](../campaigns/iterations/048/analysis/check.py) · [Results](../campaigns/iterations/048/analysis/results.json)
 
-Records: [report](../campaigns/iterations/044/REPORT.md), [independent review](../campaigns/iterations/044/review/FINAL_REVIEW.md), [adjudication](../campaigns/iterations/044/ADJUDICATION.md), [material rival](../campaigns/iterations/044/evidence/MATERIAL_RIVAL.md), [continuation](../campaigns/iterations/044/CONTINUATION.md).
+## What the other omission tests established
 
-## C043: a comparison that could not be admitted
+| Evidence | Retained result | What remains open |
+|---|---|---|
+| ZA 4 and ZA 15 | The 50 attached to E-*82 on ZA 4 cannot be the sole hidden contribution to ZA 15's combined 95 under the common-unit, whole-row additive model. Including 57 overshoots; excluding it leaves less than 89 even with a proper fraction. | No independent same-event link proves the 50 was required in the second account. Changed scope, changed amounts or different operations remain possible. |
+| ZA 15's 78 and 17 | Twelve whole-row assignments fit the integer reading; six remain if KA-DI's plain wine sign must go with 78. The 57 must belong to the larger group. | Row contiguity and exact sign matching do not jointly determine membership. A positive fractional reading defeats exact exhaustive partition unless the fraction is dropped. |
+| HT 118 | The damaged KI summary is conditionally bounded by 15–19. If four primary entries share one exhaustive KI account, the fourth contribution is 0–4. | A whole KI group is absent, not a numeral in an allocated empty slot. Applicability to the fourth entry and the type of account remain unresolved. Zero is a possible completion, not an observed fact. |
+| HT Wc 3001/3002 | Comparable roundels have the same face group, assigned hand, seal type and three impressions, with a fraction on one only. | Replacement gives 2 + f below 3; addition gives 3 + f above 3. The models reverse amount ordering. Optional qualification does not identify fulfillment or partial payment. |
+| HT Wc 3024 | A seal impression was covered by clay. | A clerical correction and a changed represented quantity can leave the same result. Physical sequence alone does not select the economic event. |
+| HT 85b and ME-ZA | With HT 85 withheld, the other surviving ME-ZA occurrence permits twelve positions in the published circular sequence. | Other records do not uniquely predict the corrected slot. Twelve compatible positions is not a probability. |
+| HT 10a | Final U-*325-ZA values are 4 and 10, not the frozen index's 4 and 14. Four units were erased from the second figure. | Conservation of 14 is compatible with redistribution, but chronology and economic operation are not independently established. |
 
-The five-carrier cord-function packet supplied only one readable inscription: HMs 557/HT Wa1018, SI-KA, in the labeling class. No readable securing-class counterpart survived the exact object join. Catalogue no-signs fields on fragments and missing fields are not universal absence evidence. Securing cord ends at a nodule does not identify a container, transaction or written referent.
+The full records preserve reading branches, countermodels and source locators. C047's [90-row ledger](../campaigns/iterations/047/OMISSION_EVIDENCE_LEDGER.json) covers 36 objects and mixes observations, controls, exclusions and opportunities. It cannot supply a corpus-wide omission rate. [C047 report](../campaigns/iterations/047/REPORT.md) · [Independent challenge](../campaigns/iterations/047/comparanda/INDEPENDENT_CHALLENGE.md) · [Adjudication](../campaigns/iterations/047/ADJUDICATION.md)
 
-The missing counterpart prevented the proposed cross-function semantic comparison. SI-KA's meaning was neither confirmed nor refuted. [Report](../campaigns/iterations/043/REPORT.md), [exact join](../campaigns/iterations/043/evidence/JOIN_FINAL.json), [review](../campaigns/iterations/043/review/FINAL_REVIEW.md).
+## Earlier work that still matters
 
-## C042: quantity, capacity and scope
+**Account structure.** C046 established SA-RA₂'s formal use as a resource-account designation in the inspected entries and blocks. Fixed proportional resource baskets fail under the declared shared-unit assumptions. A proposed enclosing total fails because later individual amounts exceed it. A category, person, place and institutional account remain unseparated. These positive written-amount results supply neither a zero convention nor transaction direction. [Account report](../campaigns/iterations/046/accounts/ACCOUNT_CATEGORY_REPORT.md)
 
-KN Zb27/HM 5194's source-preferred numeral is 107. Del Freo 2017 reports a 2012 autopsy correcting 117. The inherited 17 and the 117 reading remain documented historical branches; the raw corpus is unchanged. ZA Zb3 retains the preferred 32 and historical 21/22 sensitivities.
+**References and sign functions.** Phaistos is the lead working interpretation of PA-I-TO under qualified readings and partial A/B phonetic continuity. The Linear A referent is not independently classified as a place. A hoop sistrum is a favored pictorial prototype for A321; four accepted group contexts favor phonetic use, without a recovered sound or word meaning. A646's root-sign and A74's toothed-tool proposals retain their unresolved bridges. [C046 adjudication](../campaigns/iterations/046/ADJUDICATION.md)
 
-At the inspected nominal capacities (KN approximately 34 L; ZA 556 L ±11%, a geometric estimate), one common positive volume unit cannot make both preferred numerals state their own carriers' full capacities. The implied full-carrier units are approximately 0.318 L and 17.375 L. The mismatch survives the historical numeral branches and an explicitly conditional, post hoc outer-envelope check. Equal fill fractions fail under the same ratio condition.
+**Fractions and corrections.** C045 showed that HT 34's H–K ordering conditionally requires H greater than K. With eleven proposed values fixed, the restricted audit retains H = 1/7 and 1/9, rather than preferred H = 1/16 against K = 1/10. It does not reconstruct the original complete optimization or establish a unique value. A broad erasure rule yielded 5/6 versus 2/8, correcting an external 5/6 versus 0/8 comparison; selection, paired faces and reading uncertainty prevent treating the nominal statistical result as causal validation. [C045 report](../campaigns/iterations/045/REPORT.md) · [Adjudication](../campaigns/iterations/045/ADJUDICATION.md)
 
-Different or local units, unequal partial filling, non-volume quantities and wider accounting scope survive. No inspected source fixes the common denomination, actual fill, transaction boundary or participants. The result is a physical constraint on a specified model, not a translation or a uniquely collective-label conclusion. Earlier scholarship already noticed the size/number anomaly.
+**Material objects.** C042's preferred KN Zb 27 numeral is 107. A shared positive volume unit cannot make KN Zb 27 and ZA Zb 3 both state their own full capacities at the inspected values. Different units, unequal filling and wider scope survive. C043 lacked a readable securing-class counterpart for its cord-function comparison. C044's bronze-cauldron prototype preference was narrowed by C045's closer ceramic comparison; pictured form and counted material remain distinct. [C042](../campaigns/iterations/042/REPORT.md) · [C043](../campaigns/iterations/043/REPORT.md) · [C044](../campaigns/iterations/044/REPORT.md)
 
-The complete Notti 2025 measurement discussion and an HM 5194 interior-profile/restoration dossier remain useful physical-input dependencies. Better geometry alone cannot select a semantic scope. [Report](../campaigns/iterations/042/REPORT.md), [reading overlay](../campaigns/iterations/042/evidence/READING_AND_OBJECT_OVERLAY.json), [analysis](../campaigns/iterations/042/analysis/C042_ANALYSIS.md), [adjudication](../campaigns/iterations/042/ADJUDICATION.md).
+The Akrotiri 9384/9730 comparison has exact catalogue identities and production observations, but no recovered bridge from these vessels to analytical specimens and diagnostic use evidence. Site-wide residues or neighboring objects do not supply that link. [C041](../campaigns/iterations/041/REPORT.md)
 
-## C038–C041: stronger source and object control
+## Corrections that govern the archive
 
-| Campaign | Retained advance | Limit |
-| --- | --- | --- |
-| C038 | KH Wc2123 needs group-erasure and uncertain-first-mark qualifications over the flattened index row. | PI-KA's referent and role, and continuity into stamped use, remain unresolved. |
-| C039 | SI Zg1 / L2615's complete published AB118 argument was evaluated, retaining AB01/numeral11 and direction alternatives. | Granting a weighing function does not independently bind the written component's meaning. |
-| C040 | Akrotiri 9384/9730 gained exact inventory/photo links, technical differences, a single reported capacity and better production-stage control. | Manufacture, use, contents and participant roles remain separate questions. |
-| C041 | Original catalogue/plate and analytical-concordance inspection established catalogue 1121=9384 and1122=9730. | No exact target-to-sampled-sherd/laboratory-code/use join was recovered. |
+Earlier reports remain readable as history. Their strongest formulations are not automatically current conclusions. HT 34 does not securely translate KI-RO as a residual or deficit; HT 118 does not independently establish QA-QA-RU's deficit of four; recurring ritual forms do not establish a case system or translated predicate. A numeral reconstruction derived from an assumed meaning cannot prove that meaning. Damage and erasure cannot be silently treated as zero.
 
-Only 9384 has a source-reported measured capacity, approximately 7.95 L. Similar rims do not establish equal whole-vessel capacity. Finer and coarser fabrics do not identify workshops or contents. Blank concordance fields and code gaps do not establish that the jars were never sampled. Neighboring soot and general Akrotiri residues cannot be assigned to these targets.
+The [frozen baseline](../campaigns/baseline/Linear_A_Research_Baseline_2026-10-18.md), [claim dispositions](../campaigns/baseline/CLAIM_DISPOSITIONS.json), [do-not-reuse record](../campaigns/context/DO_NOT_REUSE.md) and [current claim registry](../campaigns/registry/claims.json) preserve these controls.
 
-Records: [C038](../campaigns/iterations/038/REPORT.md), [C039](../campaigns/iterations/039/REPORT.md), [C040](../campaigns/iterations/040/REPORT.md), [C041](../campaigns/iterations/041/REPORT.md), [C041 join decision](../campaigns/iterations/041/analysis/JOIN_DECISION.md).
+## What would move the research forward
 
-## Earlier findings and corrections remain in force
+The strongest next evidence would independently identify a role, class, unit or event: a bounded account linked to a fraction-marked roundel; a second mixed-classifier account with known categories; a complete parallel establishing KI applicability; or an inscription tied to an exact material or operation. Repeating calculations on the same quantities cannot supply the missing premises. [Research brief](CURRENT_RESEARCH_BRIEF.md)
 
-The [frozen 18 October baseline](../campaigns/baseline/Linear_A_Research_Baseline_2026-10-18.md) and [claim dispositions](../campaigns/baseline/CLAIM_DISPOSITIONS.json) retain the detailed correction chains through investigations 36–37. HT34's 30[[7]]/37 alternatives and account scope remain explicit. HT118's name comparison and damaged summary do not identify a deficit of four. HT9 and HT103 do not establish the earlier fulfillment/remainder meanings. HT100's 4/6 alternatives do not settle lexical polarity.
-
-HT89's missing 13 correction, conditional accounting-model exclusions, QI-TU-NE's positions, recurring labels, SY Za2's divider and ritual face crossings remain useful at their stated scope. THE Zb13's prefiring evidence does not identify a maker or recipient. Earlier claims of mission completion and genuinely unused validation remain retired. A new reviewer, mirror or post-exposure split cannot erase outcome exposure.
-
-## Current status and next evidence
-
-The full action-and-participant construction remains unestablished. C043/C044 and their finite continuation are complete. There are no active candidates or semantic experiments. C045 is available and uncreated; this publication does not start it.
-
-The highest-value immediate source target is the complete Duhoux 2003 chapter, especially the exact ceramic comparison. A securely identified ceramic counterpart combining the relevant basin, handle and support features could weaken the local material preference; target-specific material use could test the category's extension. The prepared [evidence request](../campaigns/iterations/044/CONTINUATION_EVIDENCE_REQUEST.md) remains unsent. No purchase, correspondence or recurring search is initiated here.
-
-The [current queue](../campaigns/registry/research_queue.json) preserves the inherited unit/scope, Akrotiri, Flouda and other exact reopening conditions. A finite investigation may examine a materially different obtainable primary packet. It need not already know that the source contains a discriminator, but a semantic test needs grounded rivals and an observation that distinguishes them.
-
-## What this publication verifies
-
-The public projection carries original authored records, structured evidence, review and scripts through C044, with per-file hashes. Its omission list distinguishes nested historical archives, interrupted-transfer files and private organization metadata. Restricted scholarly publications and plates are not redistributed. The original complete-snapshot verifier is retained for provenance and requires that complete package; use `python3 scripts/verify-public-research.py` for the public checkout.
-
-The 89 claim entries, 39 experiment/access records, 129 source/access records and 1,721 discovery rows are continuity counts, not decipherment scores. Reproducing their outputs or passing software checks does not establish an ancient meaning. See [publication scope](../campaigns/PUBLIC_RELEASE.md), [manifest](../campaigns/PUBLISHED_FILES.json) and [source guide](SOURCE_GUIDE.md).
+All campaigns through C048 are complete. No semantic experiment is active; C049 is unopened. The registers contain 119 claims, 62 experiment/access records and 200 source/access records alongside the 1,721-record frozen index. These are record counts, including corrections and unsuccessful work. Passing code does not establish an ancient meaning or confer external expert certification. [Status](../campaigns/registry/current_status.json)

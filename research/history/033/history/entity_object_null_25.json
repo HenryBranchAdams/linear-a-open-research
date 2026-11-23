@@ -1,0 +1,129 @@
+{
+  "accepted_swaps": 3485749,
+  "attempted_swaps": 3636000,
+  "global_tail_count": 1,
+  "incidences": 360,
+  "interpretation": "Distinctive administrative packet under this null; not probability that proposed translation or historical identity is correct",
+  "limitations": [
+    "Literature-selected target; exploratory diagnostic only",
+    "No verified convergence or mixing proof",
+    "All objects are one archive; administrative subgroups not exchangeable",
+    "Counts do not establish labels as people or source/recipient roles",
+    "Critical-edition uncertainty not fully represented by raw index"
+  ],
+  "margins_preserved": true,
+  "max_overlap_any_pair_null_histogram": {
+    "1": 55,
+    "2": 857,
+    "3": 84,
+    "4": 3,
+    "5": 1
+  },
+  "object_collapsing": "Terminal lowercase face letter removed; joined-number labels otherwise unchanged",
+  "objects": 96,
+  "observed_global_max": 5,
+  "post_recovery_delta": "Degree-preserving, commodity-aware, Q-held-out, physical-object-collapsed overlap diagnostic; known packet reproduced, not discovered",
+  "samples": 1000,
+  "seed": 25008695,
+  "sensitivity_excluding_MI_NU_TE": {
+    "accepted_swaps": 3457251,
+    "attempted_swaps": 3605700,
+    "global_tail_count": 4,
+    "incidences": 357,
+    "interpretation": "Distinctive administrative packet under this null; not probability that proposed translation or historical identity is correct",
+    "limitations": [
+      "Literature-selected target; exploratory diagnostic only",
+      "No verified convergence or mixing proof",
+      "All objects are one archive; administrative subgroups not exchangeable",
+      "Counts do not establish labels as people or source/recipient roles",
+      "Critical-edition uncertainty not fully represented by raw index"
+    ],
+    "margins_preserved": true,
+    "max_overlap_any_pair_null_histogram": {
+      "1": 61,
+      "2": 819,
+      "3": 116,
+      "4": 4
+    },
+    "object_collapsing": "Terminal lowercase face letter removed; joined-number labels otherwise unchanged",
+    "objects": 95,
+    "observed_global_max": 4,
+    "post_recovery_delta": "Degree-preserving, commodity-aware, Q-held-out, physical-object-collapsed overlap diagnostic; known packet reproduced, not discovered",
+    "samples": 1000,
+    "seed": 25008695,
+    "tail_fractions_plus_one": {
+      "global_max": 0.004995004995004995,
+      "target": 0.000999000999000999
+    },
+    "target_common": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "SA-RU"
+    ],
+    "target_null_histogram": {
+      "0": 972,
+      "1": 28
+    },
+    "target_object_sets": {
+      "HT86": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "HT95": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ]
+    },
+    "target_overlap": 4,
+    "target_tail_count": 0,
+    "unique_labels": 285,
+    "withheld_labels": [
+      "MI-NU-TE",
+      "QA-RA₂-WA",
+      "QE-RA₂-U"
+    ]
+  },
+  "tail_fractions_plus_one": {
+    "global_max": 0.001998001998001998,
+    "target": 0.000999000999000999
+  },
+  "target_common": [
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "SA-RU"
+  ],
+  "target_null_histogram": {
+    "0": 950,
+    "1": 50
+  },
+  "target_object_sets": {
+    "HT86": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "MI-NU-TE",
+      "SA-RU"
+    ],
+    "HT95": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "MI-NU-TE",
+      "SA-RU"
+    ]
+  },
+  "target_overlap": 5,
+  "target_tail_count": 0,
+  "unique_labels": 286,
+  "withheld_labels": [
+    "QA-RA₂-WA",
+    "QE-RA₂-U"
+  ]
+}

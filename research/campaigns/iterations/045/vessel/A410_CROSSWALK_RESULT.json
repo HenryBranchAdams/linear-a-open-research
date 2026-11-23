@@ -1,0 +1,126 @@
+{
+  "input_provenance": {
+    "frozen": {
+      "path": "/workspace/scratch/d054f73438ae/linear-a-open-research/research/campaigns/corpus/discovery_snapshot.json",
+      "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+    },
+    "newer": {
+      "path": "/workspace/scratch/d054f73438ae/phase045_agents/vessel/navarre-corpus/linear_a/data/corpus.json",
+      "sha256": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8",
+      "repository": "https://github.com/Navarre-AI/linear-a",
+      "commit": "e4cb48bce98ba9f0979511774b5fa4338e64be35"
+    }
+  },
+  "target": {
+    "unicode": "U+106AA",
+    "glyph": "𐚪",
+    "frozen_literal": "*410-VS"
+  },
+  "frozen_literal_matches": [
+    "HT31"
+  ],
+  "frozen_unicode_matches": [
+    {
+      "id": "HT31",
+      "transliteratedWords": [
+        "𐄁",
+        "TI-SA",
+        "𐄁",
+        "PU-KO",
+        "𐄁",
+        "*410-VS",
+        "𐝫",
+        "\n",
+        "5",
+        "\n",
+        "*815-QA-PA₃",
+        "10",
+        "\n",
+        "*415-VS-SU-PU",
+        "10",
+        "\n",
+        "*416-VS-KA-RO-PA₃",
+        "10",
+        "\n",
+        "SA-JA-MA",
+        "30",
+        "\n",
+        "10",
+        "\n",
+        "KI-DE-MA-*323-NA",
+        "\n",
+        "*815",
+        "400",
+        "\n",
+        "*815-SU-PA₃-RA",
+        "300",
+        "\n",
+        "*815-PA-TA-QE",
+        "3000"
+      ]
+    },
+    {
+      "id": "KNZg57a",
+      "transliteratedWords": [
+        "*401+RU",
+        "*652",
+        "*653",
+        "*401+RU",
+        "*418+L2",
+        "𐝫",
+        "𐝫",
+        "𐝫",
+        "𐝫",
+        "NI",
+        "𐝫",
+        "𐝫",
+        "𐝫",
+        "𐝫",
+        "VAS",
+        "𐝫",
+        "𐝫"
+      ]
+    }
+  ],
+  "newer_unicode_matches": [
+    {
+      "id": "HT 31",
+      "parent_object": "HT 31",
+      "unicode_text": "𐝫𐄁𐝫𐘠𐘞𐄁𐘫𐘺𐄁𐚪𐝫\n𐝫𐄋\n𐚢𐘌𐘰𐄐\n𐚯𐘲𐘫𐄐\n𐝫𐚰𐘾𐘁𐘰𐄐\n𐘞𐘱𐙁𐄒𐝫\n𐝫𐄐\n𐘸𐘦𐙁𐙯𐘅\n𐚢𐄜\n𐚢𐘲𐘰𐘴𐄛\n𐚢𐘂𐘳𐘿𐄤",
+      "has_typed_A410": true,
+      "unpublished": false,
+      "rila_note": null
+    },
+    {
+      "id": "KN Zg 57a",
+      "parent_object": "KN Zg 57",
+      "unicode_text": "𐜪𐜪𐜫𐜩𐜶𐝫𐝫𐝫𐝫𐘝𐝫𐝫𐝫𐝫𐚪𐝫𐝫",
+      "has_typed_A410": false,
+      "unpublished": true,
+      "rila_note": "KN Zg 57a and KN Zg 57b hold identical placeholder-only glyph layers for one unpublished text. The content must stay marked as unread."
+    },
+    {
+      "id": "KN Zg 57b",
+      "parent_object": "KN Zg 57",
+      "unicode_text": "𐜪𐜪𐜫𐜩𐜶𐝫𐝫𐝫𐝫𐘝𐝫𐝫𐝫𐝫𐚪𐝫𐝫",
+      "has_typed_A410": false,
+      "unpublished": true,
+      "rila_note": "KN Zg 57a and KN Zg 57b hold identical placeholder-only glyph layers for one unpublished text. The content must stay marked as unread."
+    }
+  ],
+  "newer_raw_record_count": 3,
+  "newer_unique_parent_ids": [
+    "HT 31",
+    "KN Zg 57"
+  ],
+  "ring_placeholders_identical": true,
+  "puko_exact_word_matches": {
+    "frozen": [
+      "HT31"
+    ],
+    "newer": [
+      "HT 31"
+    ]
+  },
+  "interpretation_limit": "A literal transliteration query and a Unicode query have different scopes. The newer three-row index contains two identical explicitly unread ring placeholders for one carrier. These are not three independent edited A410 attestations. Neither corpus establishes the material of counted objects or PU-KO scope. The primary ring overview must be consulted separately."
+}

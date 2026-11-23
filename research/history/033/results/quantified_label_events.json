@@ -1,0 +1,5730 @@
+{
+  "HT1": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "70"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "ZU-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT1",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "52"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-DI-ZA-KE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT1",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "109"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT1",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "105"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "A-RA-NA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT1",
+      "token_index": 15
+    }
+  ],
+  "HT100": [],
+  "HT101": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "40"
+      ],
+      "explicit_commodity": "GRA+QE",
+      "following_unparsed_token": "\n",
+      "label": "ZU-*22F-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT101",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 25,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": "OLE+U",
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT101",
+      "token_index": 23
+    }
+  ],
+  "HT102": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "33"
+      ],
+      "explicit_commodity": "GRA+PA",
+      "following_unparsed_token": "\n",
+      "label": "PA₃-NI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT102",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-RI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT102",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-ZU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT102",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-KA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT102",
+      "token_index": 23
+    }
+  ],
+  "HT103": [
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "6",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-KU-SE-NE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT103",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-KU-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT103",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-KU-SE-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT103",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "5",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KI-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT103",
+      "token_index": 20
+    }
+  ],
+  "HT104": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "45",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-KU-SE-NE-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT104",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "20",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-DU-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT104",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "29"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-DA-SU-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT104",
+      "token_index": 13
+    }
+  ],
+  "HT105": [],
+  "HT106": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": "CYP",
+      "following_unparsed_token": "\n",
+      "label": "MI-NU-TE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT106",
+      "token_index": 0
+    }
+  ],
+  "HT107": [],
+  "HT108": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": "VIR+[?]",
+      "following_unparsed_token": "\n",
+      "label": "KI-RE-TA-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT108",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-NA-RO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT108",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-SU-NI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT108",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RA₂-TI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT108",
+      "token_index": 16
+    }
+  ],
+  "HT109": [
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "123"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "A-RA-JU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT109",
+      "token_index": 13
+    }
+  ],
+  "HT10a": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "16",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-*325-ZA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 22,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "14"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-*325-ZA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 20
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "2",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*305-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 23
+    },
+    {
+      "amount_end_index_exclusive": 29,
+      "amount_start_index": 28,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RI-DA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 27
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 31,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "ME-ZA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10a",
+      "token_index": 30
+    }
+  ],
+  "HT10b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10b",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "15"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-RI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10b",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "6",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*312-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10b",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10b",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "9",
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "TA-NA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT10b",
+      "token_index": 16
+    }
+  ],
+  "HT110a": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "CYP+E",
+      "following_unparsed_token": "\n",
+      "label": "SI-DU-*34-KU-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT110a",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT110a",
+      "token_index": 4
+    }
+  ],
+  "HT110b": [],
+  "HT111a": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-KA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT111a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-RU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT111a",
+      "token_index": 9
+    }
+  ],
+  "HT111b": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-DI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT111b",
+      "token_index": 4
+    }
+  ],
+  "HT112a": [],
+  "HT112b": [],
+  "HT113": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "30"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "O",
+      "label": "WI-SA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT113",
+      "token_index": 2
+    }
+  ],
+  "HT113ter": [],
+  "HT114a": [],
+  "HT114b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "9"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "SA-VIN",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT114b",
+      "token_index": 0
+    }
+  ],
+  "HT115a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RI-TA-MA-NU-WI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115a",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "NA-*21F-NE-MI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115a",
+      "token_index": 11
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SE-KU-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115a",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-RA-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115a",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-PO-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115a",
+      "token_index": 23
+    }
+  ],
+  "HT115b": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-RA-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115b",
+      "token_index": 2
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "NU-WI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115b",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-PA₃-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115b",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 22,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*306-TU-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT115b",
+      "token_index": 20
+    },
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-I",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT115b",
+      "token_index": 23
+    }
+  ],
+  "HT116a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "16"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "KU-PA-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT116a",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "40"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "PU-RA₂",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT116a",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 33,
+      "amount_start_index": 32,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "PI-*34-TE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT116a",
+      "token_index": 30
+    },
+    {
+      "amount_end_index_exclusive": 46,
+      "amount_start_index": 45,
+      "amount_tokens": [
+        "12"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "SI-KI-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT116a",
+      "token_index": 43
+    },
+    {
+      "amount_end_index_exclusive": 53,
+      "amount_start_index": 52,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "QA-NU-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT116a",
+      "token_index": 50
+    }
+  ],
+  "HT116b": [],
+  "HT117a": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MI-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-RA-MU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TU-JU-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 27,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-DI-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 25
+    },
+    {
+      "amount_end_index_exclusive": 30,
+      "amount_start_index": 29,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MI-RU-TA-RA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 28
+    },
+    {
+      "amount_end_index_exclusive": 33,
+      "amount_start_index": 32,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-JA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 31
+    },
+    {
+      "amount_end_index_exclusive": 36,
+      "amount_start_index": 35,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "NA-DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 34
+    },
+    {
+      "amount_end_index_exclusive": 47,
+      "amount_start_index": 46,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-KU-DA-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 45
+    },
+    {
+      "amount_end_index_exclusive": 50,
+      "amount_start_index": 49,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KO-SA-I-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 48
+    },
+    {
+      "amount_end_index_exclusive": 53,
+      "amount_start_index": 52,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-MI-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 51
+    },
+    {
+      "amount_end_index_exclusive": 56,
+      "amount_start_index": 55,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-NE-KU-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 54
+    },
+    {
+      "amount_end_index_exclusive": 59,
+      "amount_start_index": 58,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KI-DA-RO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117a",
+      "token_index": 57
+    }
+  ],
+  "HT117b": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-RE-JU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "DI-KI-SE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT117b",
+      "token_index": 6
+    }
+  ],
+  "HT118": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "15"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT118",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-QA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT118",
+      "token_index": 11
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RI-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT118",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RI-RU-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT118",
+      "token_index": 23
+    }
+  ],
+  "HT119": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "13"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RI-MI-SI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT119",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KO-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT119",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "7"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NA-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT119",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "JA-*345",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT119",
+      "token_index": 18
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*306-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT119",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 25,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*327-JU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT119",
+      "token_index": 24
+    }
+  ],
+  "HT11a": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RU-RA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT11a",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-RO-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT11a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*322-RI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT11a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-SU-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT11a",
+      "token_index": 13
+    }
+  ],
+  "HT11b": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "40"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*86-KA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT11b",
+      "token_index": 4
+    }
+  ],
+  "HT12": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": "OLE+DI",
+      "following_unparsed_token": "\n",
+      "label": "QA-TI-DA-TE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT12",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 31,
+      "amount_tokens": [
+        "50"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "DA-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT12",
+      "token_index": 30
+    }
+  ],
+  "HT120": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "74"
+      ],
+      "explicit_commodity": "GRA+K+L",
+      "following_unparsed_token": "\n",
+      "label": "DA-ME",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT120",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "60"
+      ],
+      "explicit_commodity": "GRA+B",
+      "following_unparsed_token": "\n",
+      "label": "KI-RE-TA-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT120",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "3",
+        "¹⁄₅"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "PA-I-TO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT120",
+      "token_index": 23
+    }
+  ],
+  "HT121": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": "OLE+QE+DI",
+      "following_unparsed_token": "\n",
+      "label": "KI-RI-TA₂",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT121",
+      "token_index": 0
+    }
+  ],
+  "HT122a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-DE-ZA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 2
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-SI-*118",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-KI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-*310-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "JA-MI-DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 27,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 25
+    },
+    {
+      "amount_end_index_exclusive": 30,
+      "amount_start_index": 29,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*324-DI-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 28
+    },
+    {
+      "amount_end_index_exclusive": 33,
+      "amount_start_index": 32,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-DE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 31
+    },
+    {
+      "amount_end_index_exclusive": 36,
+      "amount_start_index": 35,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 34
+    },
+    {
+      "amount_end_index_exclusive": 39,
+      "amount_start_index": 38,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-TA-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 37
+    },
+    {
+      "amount_end_index_exclusive": 42,
+      "amount_start_index": 41,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*306-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 40
+    },
+    {
+      "amount_end_index_exclusive": 48,
+      "amount_start_index": 47,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 46
+    },
+    {
+      "amount_end_index_exclusive": 51,
+      "amount_start_index": 50,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RI-DA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 49
+    },
+    {
+      "amount_end_index_exclusive": 57,
+      "amount_start_index": 56,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KU-DA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122a",
+      "token_index": 55
+    }
+  ],
+  "HT122b": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "7"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*306-KI-TA₂",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT122b",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RA-JU-U-DE-ZA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT122b",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-QA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122b",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT122b",
+      "token_index": 18
+    }
+  ],
+  "HT123+124a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "31"
+      ],
+      "explicit_commodity": "OLIV",
+      "following_unparsed_token": "\n",
+      "label": "KI-TA-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124a",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "31",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": "OLIV",
+      "following_unparsed_token": "\n",
+      "label": "PU-VIN",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 28,
+      "amount_start_index": 27,
+      "amount_tokens": [
+        "16"
+      ],
+      "explicit_commodity": "OLIV",
+      "following_unparsed_token": "\n",
+      "label": "SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124a",
+      "token_index": 25
+    },
+    {
+      "amount_end_index_exclusive": 39,
+      "amount_start_index": 38,
+      "amount_tokens": [
+        "15"
+      ],
+      "explicit_commodity": "OLIV",
+      "following_unparsed_token": "\n",
+      "label": "DA-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124a",
+      "token_index": 36
+    }
+  ],
+  "HT123+124b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "11"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*188-*308",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124b",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PI-SA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124b",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*188-DU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT123+124b",
+      "token_index": 16
+    }
+  ],
+  "HT125a": [],
+  "HT125b": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "GRA+PA",
+      "following_unparsed_token": "\n",
+      "label": "RE-TA₂",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT125b",
+      "token_index": 6
+    }
+  ],
+  "HT126a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-NA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT126a",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-DI-JA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT126a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-*49",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT126a",
+      "token_index": 16
+    }
+  ],
+  "HT126b": [],
+  "HT127a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-NE-MI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT127a",
+      "token_index": 2
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "DA-*47-KU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT127a",
+      "token_index": 6
+    }
+  ],
+  "HT127b": [],
+  "HT128a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "TU-RU-NU-SE-ME",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT128a",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "12"
+      ],
+      "explicit_commodity": "GRA+KU",
+      "following_unparsed_token": "\n",
+      "label": "WA-TU-MA-RE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT128a",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": "GRA+PA",
+      "following_unparsed_token": "\n",
+      "label": "MI-TA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT128a",
+      "token_index": 13
+    }
+  ],
+  "HT128b": [],
+  "HT129": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "33"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "𐝆𐝁",
+      "label": "KI-RE-TA₂",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT129",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "40",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "TU-*21F-RI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT129",
+      "token_index": 11
+    }
+  ],
+  "HT13": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "5",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RE-ZA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT13",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "56"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT13",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "27",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-KI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT13",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "18"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-ZU-NI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT13",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 22,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "19"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-SI-*118",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT13",
+      "token_index": 20
+    },
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-DU-NE-SI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT13",
+      "token_index": 23
+    }
+  ],
+  "HT130": [
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-CYP",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT130",
+      "token_index": 16
+    }
+  ],
+  "HT131a": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "58"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "I-QA-*118",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT131a",
+      "token_index": 9
+    }
+  ],
+  "HT131b": [],
+  "HT132": [],
+  "HT133": [],
+  "HT135a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "NE-MI-NA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT135a",
+      "token_index": 2
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MI-KA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT135a",
+      "token_index": 8
+    }
+  ],
+  "HT135b": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "TA-NE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT135b",
+      "token_index": 3
+    }
+  ],
+  "HT136a": [],
+  "HT136b": [],
+  "HT137": [],
+  "HT139": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "PU-MA-KU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT139",
+      "token_index": 0
+    }
+  ],
+  "HT14": [
+    {
+      "amount_end_index_exclusive": 22,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "45"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "A-PU₂-NA-DU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT14",
+      "token_index": 19
+    }
+  ],
+  "HT140": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*86-SI-NI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT140",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": "OLE+KI",
+      "following_unparsed_token": "\n",
+      "label": "JE-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT140",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*86-SI-*118-KA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT140",
+      "token_index": 18
+    },
+    {
+      "amount_end_index_exclusive": 46,
+      "amount_start_index": 45,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-PA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT140",
+      "token_index": 44
+    }
+  ],
+  "HT141": [],
+  "HT142": [],
+  "HT144": [],
+  "HT146": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "30"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RI-*305",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT146",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "30"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "RI-KA-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT146",
+      "token_index": 11
+    }
+  ],
+  "HT147": [],
+  "HT15": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "684"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-AROM-A",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT15",
+      "token_index": 3
+    }
+  ],
+  "HT154.": [],
+  "HT154a": [],
+  "HT154b": [],
+  "HT154c": [],
+  "HT154e": [],
+  "HT154g": [],
+  "HT154ja": [],
+  "HT154jb": [],
+  "HT154k": [],
+  "HT154l": [],
+  "HT154m": [],
+  "HT154n": [],
+  "HT16": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "¹⁄₈"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-NA-U",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT16",
+      "token_index": 3
+    }
+  ],
+  "HT17": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT17",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "SI-DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT17",
+      "token_index": 10
+    }
+  ],
+  "HT18": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "GRA+QE",
+      "following_unparsed_token": "\n",
+      "label": "PA-SE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT18",
+      "token_index": 0
+    }
+  ],
+  "HT19": [
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "5",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT19",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "43",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "DU-ME-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT19",
+      "token_index": 11
+    }
+  ],
+  "HT2": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "OLE+U",
+      "following_unparsed_token": "\n",
+      "label": "A-KA-RU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT2",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "54"
+      ],
+      "explicit_commodity": "OLE+U",
+      "following_unparsed_token": "\n",
+      "label": "KI-RE-TA-NA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT2",
+      "token_index": 11
+    }
+  ],
+  "HT20": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-MA-JU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT20",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "¹⁄₈"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RE-JU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT20",
+      "token_index": 14
+    }
+  ],
+  "HT21": [],
+  "HT22": [],
+  "HT23a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "¹⁄₃"
+      ],
+      "explicit_commodity": "CYP",
+      "following_unparsed_token": "\n",
+      "label": "KA-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT23a",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 43,
+      "amount_start_index": 42,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KO-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT23a",
+      "token_index": 41
+    }
+  ],
+  "HT23b": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "¹⁄₃"
+      ],
+      "explicit_commodity": "CYP",
+      "following_unparsed_token": "\n",
+      "label": "NI-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT23b",
+      "token_index": 0
+    }
+  ],
+  "HT24a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KI-MA-RU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT24a",
+      "token_index": 1
+    },
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-RU-ME",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT24a",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-RU-ME",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT24a",
+      "token_index": 11
+    }
+  ],
+  "HT24b": [
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "*539-*118",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT24b",
+      "token_index": 8
+    }
+  ],
+  "HT25a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RU-NI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT25a",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-RE-WI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT25a",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-NA-U",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT25a",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RI-NI-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT25a",
+      "token_index": 15
+    },
+    {
+      "amount_end_index_exclusive": 22,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "ZU-JU-PU₂",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT25a",
+      "token_index": 20
+    },
+    {
+      "amount_end_index_exclusive": 27,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-KI-RA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT25a",
+      "token_index": 25
+    }
+  ],
+  "HT25b": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "28"
+      ],
+      "explicit_commodity": "VIR+[?]",
+      "following_unparsed_token": "\n",
+      "label": "I-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT25b",
+      "token_index": 9
+    }
+  ],
+  "HT26a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "21"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT26a",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "15"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MI-KI-SE-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT26a",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-NU-*21F",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT26a",
+      "token_index": 12
+    }
+  ],
+  "HT26b": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RO-NI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT26b",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-U-ZU-NI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT26b",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-*308",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT26b",
+      "token_index": 15
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "7"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*188-*86",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT26b",
+      "token_index": 18
+    }
+  ],
+  "HT27a": [
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "43"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-MI-SA-RA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT27a",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 30,
+      "amount_start_index": 29,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RA-DI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT27a",
+      "token_index": 28
+    }
+  ],
+  "HT27b": [],
+  "HT28a": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": "GRA+QE",
+      "following_unparsed_token": "\n",
+      "label": "JA-*21F",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT28a",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 36,
+      "amount_start_index": 35,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "A-RU-DA-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT28a",
+      "token_index": 33
+    },
+    {
+      "amount_end_index_exclusive": 46,
+      "amount_start_index": 45,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": "OLE+DI",
+      "following_unparsed_token": null,
+      "label": "I-TA-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT28a",
+      "token_index": 43
+    }
+  ],
+  "HT28b": [
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": "VIN",
+      "following_unparsed_token": "\n",
+      "label": "JA-*21F",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT28b",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 29,
+      "amount_start_index": 28,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": "OLE+DI",
+      "following_unparsed_token": "\n",
+      "label": "WI-DI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT28b",
+      "token_index": 26
+    }
+  ],
+  "HT29": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RU-MA-TA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-JA-RE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-JA-I",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-*323-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KI-TA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RE-DA-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KA-DU-MA-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT29",
+      "token_index": 22
+    }
+  ],
+  "HT3": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-NA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT3",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-RA₂-JA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT3",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MU-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT3",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-TU-RA₂-RE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT3",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 28,
+      "amount_start_index": 27,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT3",
+      "token_index": 26
+    },
+    {
+      "amount_end_index_exclusive": 31,
+      "amount_start_index": 30,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-DI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT3",
+      "token_index": 29
+    }
+  ],
+  "HT30": [
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 24,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RA-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT30",
+      "token_index": 23
+    }
+  ],
+  "HT31": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*815-QA-PA₃",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT31",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*415-VS-SU-PU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT31",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*416-VS-KA-RO-PA₃",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT31",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "30"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-JA-MA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT31",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 31,
+      "amount_start_index": 30,
+      "amount_tokens": [
+        "300"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*815-SU-PA₃-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT31",
+      "token_index": 29
+    },
+    {
+      "amount_end_index_exclusive": 34,
+      "amount_start_index": 33,
+      "amount_tokens": [
+        "3000"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "*815-PA-TA-QE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT31",
+      "token_index": 32
+    }
+  ],
+  "HT32": [
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "108"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SU-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT32",
+      "token_index": 20
+    }
+  ],
+  "HT33": [],
+  "HT34": [],
+  "HT35": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": "CYP",
+      "following_unparsed_token": "\n",
+      "label": "I-KU-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT35",
+      "token_index": 5
+    }
+  ],
+  "HT36": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "7",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-ZU-WA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT36",
+      "token_index": 6
+    }
+  ],
+  "HT37": [
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KI-*310-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT37",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "11"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-KI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT37",
+      "token_index": 22
+    }
+  ],
+  "HT38": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*403-VS",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT38",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*554-*118",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT38",
+      "token_index": 14
+    }
+  ],
+  "HT39": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-I-AROM",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT39",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-RE-JU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT39",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-MA-TI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT39",
+      "token_index": 8
+    }
+  ],
+  "HT4": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-RI-TE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT4",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "TA-PI-SI-DI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT4",
+      "token_index": 9
+    }
+  ],
+  "HT40": [
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "134"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "KI-DA-TA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT40",
+      "token_index": 7
+    }
+  ],
+  "HT41a": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-TU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT41a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "double mina",
+      "label": "PA-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT41a",
+      "token_index": 19
+    }
+  ],
+  "HT41b": [],
+  "HT42+59": [
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": "OLE+KI",
+      "following_unparsed_token": "\n",
+      "label": "SA-RO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT42+59",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 34,
+      "amount_start_index": 33,
+      "amount_tokens": [
+        "³⁄₄"
+      ],
+      "explicit_commodity": "OLE+KI",
+      "following_unparsed_token": "\n",
+      "label": "RE-TU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT42+59",
+      "token_index": 31
+    }
+  ],
+  "HT43": [],
+  "HT44a": [],
+  "HT44b": [],
+  "HT45a": [],
+  "HT45b": [],
+  "HT46a": [
+    {
+      "amount_end_index_exclusive": 4,
+      "amount_start_index": 3,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MU-RU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT46a",
+      "token_index": 2
+    }
+  ],
+  "HT46b": [],
+  "HT47a": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NA-TU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT47a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KI-DA-RO",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT47a",
+      "token_index": 15
+    }
+  ],
+  "HT47b": [],
+  "HT49a": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-NA-TI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT49a",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TI-DU-NI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT49a",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 25,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-RA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT49a",
+      "token_index": 24
+    },
+    {
+      "amount_end_index_exclusive": 29,
+      "amount_start_index": 28,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT49a",
+      "token_index": 27
+    },
+    {
+      "amount_end_index_exclusive": 38,
+      "amount_start_index": 37,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT49a",
+      "token_index": 36
+    },
+    {
+      "amount_end_index_exclusive": 41,
+      "amount_start_index": 40,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TU-SU-PU₂",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT49a",
+      "token_index": 39
+    }
+  ],
+  "HT49b": [],
+  "HT5": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "30"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-SI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT5",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "WI-DU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT5",
+      "token_index": 7
+    }
+  ],
+  "HT50a": [],
+  "HT50b": [],
+  "HT51a": [],
+  "HT51b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "12"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-ME-TA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT51b",
+      "token_index": 0
+    }
+  ],
+  "HT52a": [],
+  "HT52b": [],
+  "HT53a": [],
+  "HT53b": [],
+  "HT54a": [],
+  "HT54b": [],
+  "HT55a": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-RE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT55a",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT55a",
+      "token_index": 9
+    }
+  ],
+  "HT55b": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RI-JA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT55b",
+      "token_index": 5
+    }
+  ],
+  "HT56a": [],
+  "HT56b": [],
+  "HT57a": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-QE-RA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT57a",
+      "token_index": 0
+    }
+  ],
+  "HT57b": [],
+  "HT58": [],
+  "HT60": [],
+  "HT61": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": "GRA+KU",
+      "following_unparsed_token": null,
+      "label": "MI-TI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT61",
+      "token_index": 2
+    }
+  ],
+  "HT62+73": [
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-KU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT62+73",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*28B-TI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT62+73",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 48,
+      "amount_start_index": 47,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-I-KI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT62+73",
+      "token_index": 45
+    },
+    {
+      "amount_end_index_exclusive": 52,
+      "amount_start_index": 51,
+      "amount_tokens": [
+        "28"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RO-QE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT62+73",
+      "token_index": 49
+    }
+  ],
+  "HT63": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT63",
+      "token_index": 5
+    }
+  ],
+  "HT64": [
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RU-MA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT64",
+      "token_index": 7
+    }
+  ],
+  "HT65": [],
+  "HT66": [],
+  "HT67": [],
+  "HT68": [],
+  "HT69": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-DI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT69",
+      "token_index": 7
+    }
+  ],
+  "HT6a": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "24"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PI-TA-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-*321",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6a",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "O-RA₂-DI-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6a",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 25,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "5",
+        "³⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-PA-QE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6a",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 30,
+      "amount_tokens": [
+        "22",
+        "³⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-PI-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6a",
+      "token_index": 29
+    }
+  ],
+  "HT6b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "≈ ¹⁄₆",
+      "label": "WA-DU-NI-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RA-TI-SE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-RI-RE-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "66"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-DA-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "3",
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-KI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "35"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "17",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "PA₃-NI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT6b",
+      "token_index": 20
+    }
+  ],
+  "HT70": [
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "2",
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-*118-SA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT70",
+      "token_index": 5
+    }
+  ],
+  "HT72": [],
+  "HT74": [],
+  "HT75": [],
+  "HT78": [],
+  "HT79+83": [
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TU-PA-RI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT79+83",
+      "token_index": 9
+    }
+  ],
+  "HT7a": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "I-RU-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DU-JA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-NA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "TE-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7a",
+      "token_index": 16
+    }
+  ],
+  "HT7b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*21F-TU-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7b",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "DA-RU-*329",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT7b",
+      "token_index": 3
+    }
+  ],
+  "HT80": [],
+  "HT81": [],
+  "HT82": [],
+  "HT84": [],
+  "HT85a": [
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "12"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RI-DA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "12"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA₃-NI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "U-*325-ZA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "24"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-SI-*118",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-ZU-NI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-KE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 27,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85a",
+      "token_index": 25
+    }
+  ],
+  "HT85b": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KI-RE-TA₂",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-KA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-TU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "ME-ZA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 25,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RE-DI-SE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 24
+    },
+    {
+      "amount_end_index_exclusive": 29,
+      "amount_start_index": 28,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "WA-DU-NI-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 27
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 31,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 30
+    },
+    {
+      "amount_end_index_exclusive": 35,
+      "amount_start_index": 34,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "QA-*310-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT85b",
+      "token_index": 33
+    }
+  ],
+  "HT86a": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "GRA+K+L",
+      "following_unparsed_token": "\n",
+      "label": "KU-NI-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86a",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-DE-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-RA₂-WA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "GRA+B",
+      "following_unparsed_token": "\n",
+      "label": "DA-ME",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86a",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 27,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "MI-NU-TE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86a",
+      "token_index": 25
+    }
+  ],
+  "HT86b": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "GRA+K+L",
+      "following_unparsed_token": "\n",
+      "label": "KU-NI-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT86b",
+      "token_index": 7
+    }
+  ],
+  "HT87": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PI-TA-KE-SI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT87",
+      "token_index": 5
+    },
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "JA-RE-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT87",
+      "token_index": 8
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-KI-SE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT87",
+      "token_index": 11
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-SU-PU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT87",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-RU-KU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT87",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "A-TU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT87",
+      "token_index": 22
+    }
+  ],
+  "HT88": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": "VIR+KA",
+      "following_unparsed_token": "\n",
+      "label": "A-DU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RE-ZA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "7"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KI-KI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-PA₃",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 15
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-JU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 18
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-PA₃-NU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 26,
+      "amount_start_index": 25,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-JA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 24
+    },
+    {
+      "amount_end_index_exclusive": 29,
+      "amount_start_index": 28,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-MA-RO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 27
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 31,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-TA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT88",
+      "token_index": 30
+    }
+  ],
+  "HT89": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "24"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-I-MI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT89",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT89",
+      "token_index": 16
+    }
+  ],
+  "HT8a": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": "OLE+KI",
+      "following_unparsed_token": "\n",
+      "label": "JE-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8a",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "1",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA₃-KA-RA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-*301",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8a",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "³⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QA-*310-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8a",
+      "token_index": 15
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SI-KI-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8a",
+      "token_index": 18
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KI-RE-TA-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8a",
+      "token_index": 21
+    }
+  ],
+  "HT8b": [
+    {
+      "amount_end_index_exclusive": 2,
+      "amount_start_index": 1,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SU-PU₂-*188",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8b",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA₃-*188",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8b",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "³⁄₈",
+      "label": "QA-*310-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8b",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-PA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8b",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "1",
+        "¹⁄₈"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-JA-RE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT8b",
+      "token_index": 17
+    }
+  ],
+  "HT90": [
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "SI-RU-MA-RI-TA₂",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT90",
+      "token_index": 12
+    }
+  ],
+  "HT91": [],
+  "HT92": [
+    {
+      "amount_end_index_exclusive": 7,
+      "amount_start_index": 6,
+      "amount_tokens": [
+        "680"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "A-DU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT92",
+      "token_index": 3
+    }
+  ],
+  "HT93a": [
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "𐝆𐝅",
+      "label": "KI-DI-NI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT93a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 37,
+      "amount_start_index": 35,
+      "amount_tokens": [
+        "1",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DE-JU-KU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT93a",
+      "token_index": 34
+    },
+    {
+      "amount_end_index_exclusive": 41,
+      "amount_start_index": 40,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "O-TI",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT93a",
+      "token_index": 38
+    },
+    {
+      "amount_end_index_exclusive": 45,
+      "amount_start_index": 44,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*406-VS",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT93a",
+      "token_index": 43
+    },
+    {
+      "amount_end_index_exclusive": 53,
+      "amount_start_index": 52,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-SE-JA",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT93a",
+      "token_index": 51
+    }
+  ],
+  "HT93b": [],
+  "HT94a": [
+    {
+      "amount_end_index_exclusive": 3,
+      "amount_start_index": 2,
+      "amount_tokens": [
+        "62"
+      ],
+      "explicit_commodity": "VIR+[?]",
+      "following_unparsed_token": "\n",
+      "label": "KA-PA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94a",
+      "token_index": 0
+    },
+    {
+      "amount_end_index_exclusive": 31,
+      "amount_start_index": 30,
+      "amount_tokens": [
+        "11"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*318-*306",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94a",
+      "token_index": 29
+    }
+  ],
+  "HT94b": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TU-MA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-TA-NE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DE-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 9
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KE-KI-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 15
+    },
+    {
+      "amount_end_index_exclusive": 28,
+      "amount_start_index": 27,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DE-ME-TE",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 26
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 31,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "*21F-TU",
+      "raw_flag": true,
+      "raw_span_available": true,
+      "record": "HT94b",
+      "token_index": 29
+    }
+  ],
+  "HT95a": [
+    {
+      "amount_end_index_exclusive": 6,
+      "amount_start_index": 5,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-ME",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95a",
+      "token_index": 4
+    },
+    {
+      "amount_end_index_exclusive": 9,
+      "amount_start_index": 8,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MI-NU-TE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-NI-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-DE-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95a",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "7"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "QE-RA₂-U",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95a",
+      "token_index": 19
+    }
+  ],
+  "HT95b": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "SA-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-ME",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95b",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MI-NU-TE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95b",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KU-NI-SU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95b",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-DE-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95b",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "QE-RA₂-U",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT95b",
+      "token_index": 22
+    }
+  ],
+  "HT96a": [
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": "GRA",
+      "following_unparsed_token": "\n",
+      "label": "SI-MI-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT96a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RU-SA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT96a",
+      "token_index": 11
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*323-*317",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT96a",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PI-TA-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT96a",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 23,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*323-*344",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT96a",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 31,
+      "amount_start_index": 30,
+      "amount_tokens": [
+        "20"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-NI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT96a",
+      "token_index": 29
+    }
+  ],
+  "HT96b": [],
+  "HT97a": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "25"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "KA-NU-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT97a",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "6"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-I-TO",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT97a",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "NA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT97a",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "5"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "MA-DI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT97a",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 36,
+      "amount_start_index": 35,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT97a",
+      "token_index": 34
+    }
+  ],
+  "HT97b": [],
+  "HT98a": [
+    {
+      "amount_end_index_exclusive": 10,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "³⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-NA-TI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT98a",
+      "token_index": 8
+    },
+    {
+      "amount_end_index_exclusive": 13,
+      "amount_start_index": 12,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-RE-DI-NA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT98a",
+      "token_index": 11
+    },
+    {
+      "amount_end_index_exclusive": 16,
+      "amount_start_index": 15,
+      "amount_tokens": [
+        "³⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TE-*301",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT98a",
+      "token_index": 14
+    },
+    {
+      "amount_end_index_exclusive": 19,
+      "amount_start_index": 18,
+      "amount_tokens": [
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "RO-KE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT98a",
+      "token_index": 17
+    },
+    {
+      "amount_end_index_exclusive": 22,
+      "amount_start_index": 21,
+      "amount_tokens": [
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "KA-RI-*310-I",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT98a",
+      "token_index": 20
+    }
+  ],
+  "HT98b": [],
+  "HT99a": [],
+  "HT99b": [
+    {
+      "amount_end_index_exclusive": 5,
+      "amount_start_index": 4,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DA-SI-*118",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT99b",
+      "token_index": 3
+    },
+    {
+      "amount_end_index_exclusive": 8,
+      "amount_start_index": 7,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "ZU-DU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT99b",
+      "token_index": 6
+    },
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 10,
+      "amount_tokens": [
+        "1"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": null,
+      "label": "RU-MA-TA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT99b",
+      "token_index": 9
+    }
+  ],
+  "HT9a": [
+    {
+      "amount_end_index_exclusive": 11,
+      "amount_start_index": 9,
+      "amount_tokens": [
+        "5",
+        "³⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-DE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 7
+    },
+    {
+      "amount_end_index_exclusive": 14,
+      "amount_start_index": 13,
+      "amount_tokens": [
+        "10"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*306-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 12
+    },
+    {
+      "amount_end_index_exclusive": 17,
+      "amount_start_index": 16,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-NA-U",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 15
+    },
+    {
+      "amount_end_index_exclusive": 20,
+      "amount_start_index": 19,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-PU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 18
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 22,
+      "amount_tokens": [
+        "2",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*324-DI-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 21
+    },
+    {
+      "amount_end_index_exclusive": 28,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "2",
+        "¹⁄₂"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-I-AROM",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 25
+    },
+    {
+      "amount_end_index_exclusive": 32,
+      "amount_start_index": 30,
+      "amount_tokens": [
+        "4",
+        "¹⁄₄"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-RU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9a",
+      "token_index": 29
+    }
+  ],
+  "HT9b": [
+    {
+      "amount_end_index_exclusive": 12,
+      "amount_start_index": 11,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "PA-DE",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 10
+    },
+    {
+      "amount_end_index_exclusive": 15,
+      "amount_start_index": 14,
+      "amount_tokens": [
+        "3"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "A-SI",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 13
+    },
+    {
+      "amount_end_index_exclusive": 18,
+      "amount_start_index": 17,
+      "amount_tokens": [
+        "8"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*306-TU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 16
+    },
+    {
+      "amount_end_index_exclusive": 21,
+      "amount_start_index": 20,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "*324-DI-RA",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 19
+    },
+    {
+      "amount_end_index_exclusive": 24,
+      "amount_start_index": 23,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "QE-PU",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 22
+    },
+    {
+      "amount_end_index_exclusive": 27,
+      "amount_start_index": 26,
+      "amount_tokens": [
+        "2"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "TA-I-AROM",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 25
+    },
+    {
+      "amount_end_index_exclusive": 30,
+      "amount_start_index": 29,
+      "amount_tokens": [
+        "4"
+      ],
+      "explicit_commodity": null,
+      "following_unparsed_token": "\n",
+      "label": "DI-NA-U",
+      "raw_flag": false,
+      "raw_span_available": true,
+      "record": "HT9b",
+      "token_index": 28
+    }
+  ],
+  "HTW231a": [],
+  "HTW231b": [],
+  "HTW231c": [],
+  "HTW231d": [],
+  "HTW231e": [],
+  "HTW231f": []
+}

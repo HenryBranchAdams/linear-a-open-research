@@ -1,0 +1,976 @@
+{
+  "status": "passed",
+  "checks_count": 193,
+  "checks": [
+    {
+      "name": "immutable_corpus_hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen_hash_matches_retained_previous_report",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_HT_raw_and_transliterated_arrays_parallel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "retained_extractor_matches_digest_of_original_archive_entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_HT_selected_rows_equal_archived_commodity_aware_rule",
+      "passed": true,
+      "detail": {
+        "records_compared": 205,
+        "rows": 384,
+        "differing_records": []
+      }
+    },
+    {
+      "name": "source_range_Room7_85_through_113_complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_range_Room9_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:source_ids_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:mapped_records_not_duplicated_across_objects",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:source_ids_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:mapped_records_not_duplicated_across_objects",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:source_ids_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:mapped_records_not_duplicated_across_objects",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:source_ids_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:mapped_records_not_duplicated_across_objects",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "production_rows_equal_rederived_rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_pools_and_three_sensitivities_each",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:seed330001:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:seed330001:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:seed330001:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:seed330002:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:seed330002:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:baseline:seed330002:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:seed330011:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:seed330011:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:seed330011:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:seed330012:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:seed330012:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_MI_NU_TE:seed330012:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:seed330021:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:seed330021:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:seed330021:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:seed330022:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:seed330022:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_certain:exclude_raw_flagged_spans:seed330022:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:seed330101:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:seed330101:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:seed330101:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:seed330102:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:seed330102:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:baseline:seed330102:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:seed330111:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:seed330111:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:seed330111:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:seed330112:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:seed330112:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_MI_NU_TE:seed330112:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:seed330121:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:seed330121:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:seed330121:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:seed330122:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:seed330122:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "room7_with_hypothetical:exclude_raw_flagged_spans:seed330122:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:seed330201:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:seed330201:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:seed330201:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:seed330202:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:seed330202:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:baseline:seed330202:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:seed330211:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:seed330211:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:seed330211:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:seed330212:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:seed330212:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_MI_NU_TE:seed330212:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:seed330221:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:seed330221:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:seed330221:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:seed330222:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:seed330222:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_certain:exclude_raw_flagged_spans:seed330222:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:seed330301:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:seed330301:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:seed330301:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:seed330302:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:seed330302:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:baseline:seed330302:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:seed330311:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:seed330311:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:seed330311:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:seed330312:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:seed330312:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_MI_NU_TE:seed330312:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:object_sets_match_independent_reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:coverage_matches_independent_catalogue_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:label_frequencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:every_pair_present_once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:all_pair_statistics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:target_and_rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:two_distinct_seed_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:seed330321:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:seed330321:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:seed330321:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:seed330322:histogram_mass_and_support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:seed330322:tail_recalculation_and_max_dominance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both_rooms_with_uncertain:exclude_raw_flagged_spans:seed330322:attempts_acceptance_margins_plus_one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scribe_metadata_target_missingness_retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "KO_full_physical_sign_stream_matches_corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "KO_declared_word_forms_equal_actual_corpus_segmentation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "KO_crossings_rederived_from_sign_ownership",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "KO_production_boundary_result_matches_independent_derivation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "boundary_source_metadata_hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SY_source_endpoint_unknownness_retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SY_raw_one_and_overlay_count_distinct",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Independent reconstruction of extractor, memberships, sets, all pairs, ranks, frequencies, result arithmetic and physical/word crossings; static sampler review. No independent rerun or proof of Markov-chain mixing."
+}

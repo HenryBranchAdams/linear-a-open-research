@@ -1,0 +1,125 @@
+{
+  "schema": "participant37.observations.v1",
+  "run": 37,
+  "outcome_class": "A",
+  "status": "parked",
+  "semantic_experiment_admitted": false,
+  "new_semantic_relationship": false,
+  "new_testable_linguistic_prediction": false,
+  "target_packets": [
+    {
+      "object_ids": [
+        "PH Wa52",
+        "HMs689"
+      ],
+      "device_id": "CMS II.5 no.300",
+      "written_component": "Probable AB131a, inherited only",
+      "selected_role": null,
+      "semantic_action": null,
+      "event_direction": null,
+      "scope": "Packet not expanded in Run37"
+    },
+    {
+      "object_ids": [
+        "HMΣ-Τ789θ"
+      ],
+      "device_id": "CMS II.5 no.205",
+      "written_component": null,
+      "component_uncertainty": "No stable written component established in inspected baseline; unread full article may contain additional evidence",
+      "selected_role": null,
+      "semantic_action": null,
+      "event_direction": null,
+      "scope": "Full article not obtained"
+    }
+  ],
+  "prospective_rivals": [
+    {
+      "id": "R1",
+      "label": "Responsible participant",
+      "referent": "Person or institution accountable for contents or closure/release",
+      "status": "Unselected; exact writing prerequisite unmet for proposed administrator"
+    },
+    {
+      "id": "R2",
+      "label": "Named counterpart",
+      "referent": "Intended recipient or transaction counterpart, possibly named before closure",
+      "status": "Unselected; survives role reversal"
+    },
+    {
+      "id": "R3",
+      "label": "Account/category",
+      "referent": "Account, contents category or operation rather than a participant",
+      "status": "Unselected; survives current evidence"
+    }
+  ],
+  "observations": [
+    {
+      "id": "P37-O01",
+      "claim": "The inspected DOI resolver supplies Casalini Torrossa and Libraweb content-route labels, with no separately surfaced institutional or author full-copy endpoint.",
+      "source_ids": [
+        "P37-S02"
+      ],
+      "locators": [
+        "turn192view0 lines16–21"
+      ],
+      "kind": "source_access",
+      "new_to_project": "Access-record inspection only",
+      "new_to_scholarship": false,
+      "semantic_gain": false,
+      "uncertainty": "Claim limited to the extracted resolver inspected; not proof of global absence of public copies",
+      "inference": "The known destination route families do not satisfy the newly locatable full-copy gate."
+    },
+    {
+      "id": "P37-O02",
+      "claim": "The other two discovery results yielded an ORCID bibliographic listing/JavaScript shell and a bibliography search extraction, not inspected Flouda article pages.",
+      "source_ids": [
+        "P37-S03",
+        "P37-S04"
+      ],
+      "locators": [
+        "turn190search0",
+        "turn190search2",
+        "turn192view1 line0"
+      ],
+      "kind": "source_access",
+      "new_to_project": "Discovery-record inspection only",
+      "new_to_scholarship": false,
+      "semantic_gain": false,
+      "uncertainty": "No claim about content beyond the inspected access scope."
+    },
+    {
+      "id": "P37-O03",
+      "claim": "No eligible new public full-copy endpoint was located in the one authorized exact-title/DOI discovery pass; the full article remains uninspected.",
+      "source_ids": [
+        "P37-S01",
+        "P37-S02",
+        "P37-S03",
+        "P37-S04"
+      ],
+      "kind": "bounded_acquisition_outcome",
+      "new_to_project": "Negative outcome of this finite access pass",
+      "new_to_scholarship": false,
+      "semantic_gain": false,
+      "uncertainty": "This is access unresolved, not a negative finding about the article's argument.",
+      "selected_role": null,
+      "semantic_action": null,
+      "event_direction": null
+    },
+    {
+      "id": "P37-O04",
+      "claim": "The semantic gate was not reached. No observed relation from Run37 changes the comparison between responsibility, counterpart and account/category interpretations.",
+      "source_ids": [
+        "P37-S01"
+      ],
+      "kind": "inference_from_access_scope",
+      "new_to_project": false,
+      "new_to_scholarship": false,
+      "semantic_gain": false,
+      "uncertainty": "Stable writing and independent role linkage remain unestablished in inspected evidence; absence on the physical object is not asserted.",
+      "selected_role": null,
+      "semantic_action": null,
+      "event_direction": null
+    }
+  ],
+  "reopening_condition": "A newly available legitimate full copy of Flouda2024pp117–131, or an explicitly identified original object dossier containing a writing-to-role contrast. Full access triggers evaluation, not automatic semantic promotion."
+}

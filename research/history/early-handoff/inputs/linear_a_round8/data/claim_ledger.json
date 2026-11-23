@@ -1,0 +1,66 @@
+[
+  {
+    "id": "C1",
+    "claim": "TA-NA-TI occurs under a human logogram on HT7.",
+    "status": "Observed in the consulted edition",
+    "inference_limit": "The heading scope gives a personnel context, not a grammatical subject or transfer direction.",
+    "sources": "HT7",
+    "novelty": "Published observation rechecked"
+  },
+  {
+    "id": "C2",
+    "claim": "TA-NA-TI has a published comparison with Linear B personal name ta-na-to.",
+    "status": "Published comparison; not a demonstrated identity",
+    "inference_limit": "Final-vowel correspondence and transfer of name classification remain assumptions.",
+    "sources": "DAVIS_VALERIO2020",
+    "novelty": "Existing scholarship brought into this iteration"
+  },
+  {
+    "id": "C3",
+    "claim": "Under a final-vowel-tolerant matching rule, both TA-NA-TE and TA-NA-TI match ta-na-to.",
+    "status": "Exact result under an explicitly selected rule",
+    "inference_limit": "Not an estimate of historical likelihood, sound laws, or lexical identity.",
+    "sources": "ZA10;HT7;DAVIS_VALERIO2020",
+    "novelty": "Analysis performed here; publication priority not claimed"
+  },
+  {
+    "id": "C4",
+    "claim": "The published ZA9 facsimile provides a confirmed TI reading.",
+    "status": "Not established",
+    "inference_limit": "A displayed drawing is not a successful new reading; TE remains only a tentative editorial candidate.",
+    "sources": "ZA9;ZA9_DRAWING",
+    "novelty": "Access improvement, not epigraphic discovery"
+  },
+  {
+    "id": "C5",
+    "claim": "A-TA-NA-*46 independently translates *46 as FROM.",
+    "status": "Not established",
+    "inference_limit": "Physical import history does not identify the function or referent of the written label.",
+    "sources": "KARNAVA2016",
+    "novelty": "Published hypothesis reassessed"
+  },
+  {
+    "id": "C6",
+    "claim": "The available TE/TI occurrences distinguish a grammatical ending from a site-sensitive spelling rule.",
+    "status": "No separation in this selected sample",
+    "inference_limit": "The endings are completely confounded with site; no p-value is computed from repeated tokens.",
+    "sources": "ZA10;HT7;HT10;HT98",
+    "novelty": "Recomputed inherited constraint"
+  },
+  {
+    "id": "C7",
+    "claim": "A complete 2x2 spelling pattern would by itself identify giver/recipient case.",
+    "status": "False inference",
+    "inference_limit": "A pattern of names, compounds, or spelling variants can generate the same forms. Independent referents and semantic contexts are still required.",
+    "sources": "",
+    "novelty": "Logical limitation, not a discovery about the ancient language"
+  },
+  {
+    "id": "C8",
+    "claim": "One Linear A sentence with independently supported action and participant roles has been established.",
+    "status": "No",
+    "inference_limit": "No investigated action or source/recipient role has independently been identified.",
+    "sources": "",
+    "novelty": "Current project verdict"
+  }
+]

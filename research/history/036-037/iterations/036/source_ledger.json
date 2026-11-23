@@ -1,0 +1,148 @@
+{
+  "run": "vessel36",
+  "access_date_utc": "2026-10-17",
+  "sources": [
+    {
+      "id": "V36-S01",
+      "authors": [
+        "Louis Godart",
+        "Jean-Pierre Olivier"
+      ],
+      "year": 1982,
+      "title": "Recueil des inscriptions en linéaire A, volumeIV: Autres documents (GORILA IV)",
+      "publisher": "École française d’Athènes, Études crétoisesXXI.4",
+      "pages_inspected": [
+        "XIX",
+        "XXXII",
+        "XXXIII",
+        "79"
+      ],
+      "url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&sp=121&max_image_size=1",
+      "access": "Original edition page images downloaded from public corpus HTML image links and visually inspected. Web text renderer failed; no access challenge or bypass. Wrong-selector navigation pages were not used as target evidence.",
+      "local_images": [
+        "sources/GORILA_IV_p79.jpg",
+        "sources/GORILA_IV_selector19.jpg",
+        "sources/GORILA_IV_selector32.jpg",
+        "sources/GORILA_IV_selector33.jpg"
+      ],
+      "source_type": "original critical edition",
+      "supports": [
+        "Published object and sign image",
+        "Edition history",
+        "Original catalogue findplace and1880citation"
+      ],
+      "limits": [
+        "No object autopsy",
+        "No independent contents or participant binding",
+        "Conventional wine identification not an independently observed residue",
+        "ThirdMagazine entry is later qualified by Firth"
+      ],
+      "hashes_in": "acquisition_log.json",
+      "new_to_this_run": true,
+      "new_scholarly_observation": false
+    },
+    {
+      "id": "V36-S02",
+      "author": "Richard J. Firth",
+      "issue_year": 2016,
+      "online_publication_date": "2017-06-01",
+      "title": "Re-considering the department concerned with aromatics, spices, honey and offerings at Knossos",
+      "venue": "Minos39,pp229–247",
+      "url": "https://revistas.usal.es/dos/index.php/0544-3733/en/article/download/16612/17245/57312",
+      "download_url": "https://gredos.usal.es/bitstream/handle/10366/133937/Re-considering_the_department_concerned_.pdf?sequence=1",
+      "access": "Complete19-page institutional PDF downloaded; relevant printedpp235,246–247 read as extracted text. No object autopsy.",
+      "local_path": "sources/Firth2016.pdf",
+      "sha256": "823ebc1332ebe33a44633ad3eb51ad95b7dfba249ebf40863703d6cfe3fdc24d",
+      "bytes": 169466,
+      "web_refs": [
+        "turn183view0",
+        "turn184view1"
+      ],
+      "source_type": "Original scholarly reanalysis; excavation details are inherited published evidence",
+      "supports": [
+        "Explicit uncertain exactfindplace forKNZb34",
+        "TableA1 with WestMagazineIII(?)",
+        "Intended-use argument and its dependence on conventional logograms"
+      ],
+      "limits": [
+        "Does not supply an independent use/fill event forNM1160",
+        "Do not import other Knossian pithoi identities or later dates into KNZb34"
+      ],
+      "new_to_this_run": true,
+      "new_scholarly_observation": false
+    },
+    {
+      "id": "V36-S03",
+      "authors": [
+        "Ester Salgarella",
+        "Simon Castellan"
+      ],
+      "title": "SigLA:KN Zb34",
+      "url": "https://sigla.phis.me/document/KN%20Zb%2034/",
+      "access": "Public scholarly database page and drawing link inspected with web tool",
+      "web_refs": [
+        "turn180view1",
+        "turn181view3"
+      ],
+      "source_type": "Scholarly database",
+      "supports": [
+        "One sign / zero words field",
+        "Pithos andLMIA metadata",
+        "Original corpus locator route"
+      ],
+      "limits": [
+        "Not an independent ancient witness",
+        "LMIA field not independently date-adjudicated here",
+        "Current corpus link uses unusable selector2121; valid original page is selector121"
+      ],
+      "new_to_this_run": true,
+      "new_scholarly_observation": false
+    },
+    {
+      "id": "V36-S04",
+      "author": "Anton Boskamp",
+      "year": 1996,
+      "title": "Minoan storage capacities(1):graffiti on pithoi in the Palace Magazines at Knossos",
+      "venue": "Annual of the British School at Athens91,pp101–112",
+      "doi": "10.1017/S0068245400016415",
+      "url": "https://www.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/abs/minoan-storage-capacities-1-graffiti-on-pithoi-in-the-palace-magazines-at-knossos1/661E6553C998A21E570D567DB49D6653",
+      "access": "Publisher abstract and reference/footnote text only; no complete body or figures acquired. JSTORpage had no usable article text.",
+      "web_refs": [
+        "turn181view1",
+        "turn187view0"
+      ],
+      "source_type": "Original scholarly field re-examination, but only partial access here",
+      "supports": [
+        "Bounded access ledger only; note9 qualifies prior publication history"
+      ],
+      "limits": [
+        "Do not promote reportedEM6435A registration as a verified exact-object alias without its main-text linkage",
+        "No full-source material-context claims made",
+        "2013online platformdate is not original1996publicationyear"
+      ],
+      "new_to_this_run": true,
+      "new_scholarly_observation": false
+    },
+    {
+      "id": "V36-I01",
+      "source": "Inherited Iteration35 critical overlay",
+      "path": "baseline/checkpoint35/Linear_A_Iteration_35/agents/review/THE_Zb13_CRITICAL_OVERLAY.json",
+      "original_source": "Karnava and Nikolakopoulou2005,SMEA47,pp213–225; inheritedREV35-S04",
+      "access": "Read inherited overlay; original2005edition already inspected in prioriteration, not re-acquired as a new result",
+      "source_type": "Project inherited source assessment",
+      "new_to_this_run": false,
+      "new_scholarly_observation": false
+    }
+  ],
+  "uninspected_cited_source": {
+    "title": "BCH4(1880),pp124–127, cited byGORILAIVnotes69–70",
+    "status": "Original not acquired within boundedrun; corpus citation and later Boskamp qualification are recorded, not silently promoted to independentgraffito/findplace proof."
+  },
+  "excluded_discovery_hits": [
+    "lineara.eu derivative aggregation",
+    "Pannous GitHub derivative text",
+    "Unverified translation claims on Academia/ResearchGate",
+    "Unrelated search noise"
+  ],
+  "copyright_note": "Downloaded sources and full extracted text are research intermediates. Root should exclude full publications and page images from a portable/public report unless independently permitted; retain locators and hashes."
+}

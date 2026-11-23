@@ -4664,5 +4664,985 @@
       "iterations/044/evidence/MATERIAL_RIVAL_ACCESS_LEDGER.json"
     ],
     "retrieval_date": "2026-10-26"
+  },
+  {
+    "id": "C045-S01",
+    "iteration": 45,
+    "title": "GORILA I: critical edition and selected original pages",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Primary edition; full source saved separately, selected pages inspected.",
+    "authored_record": "iterations/045/corpus/sources_ledger.json",
+    "evidence_paths": [
+      "iterations/045/fractions/FRACTION_REPORT.md",
+      "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+      "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S02",
+    "iteration": 45,
+    "title": "GORILA V: corrigenda pp70–74",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Primary critical corrigenda; actual page images inspected.",
+    "authored_record": "iterations/045/corpus/sources_ledger.json",
+    "evidence_paths": [
+      "iterations/045/corpus/sources/gorila5_p72.png",
+      "iterations/045/corpus/sources/gorila5_p71.png"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S03",
+    "iteration": 45,
+    "title": "Corazza et al.2021, Mathematical values of fraction signs, JAS125 105214",
+    "source_url": "https://doi.org/10.1016/j.jas.2020.105214",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Full Version of Record acquired; printed constraints/domain reconstructed, original solver not replicated.",
+    "authored_record": "iterations/045/fractions/FRACTION_REPORT.md",
+    "evidence_paths": [
+      "iterations/045/fractions/sources/Corazza_et_al_2021.pdf"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S04",
+    "iteration": 45,
+    "title": "Corazza2023 doctoral thesis, chapter4",
+    "source_url": "https://amsdottorato.unibo.it/id/eprint/10975/1/Tesi.pdf",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Full thesis acquired; later dependent account, not independent ancient evidence.",
+    "authored_record": "iterations/045/fractions/FRACTION_REPORT.md",
+    "evidence_paths": [
+      "iterations/045/fractions/sources/Corazza_thesis_2023.pdf"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S05",
+    "iteration": 45,
+    "title": "Bourdeau2026, Linear A: how far the tablets can be read, section04",
+    "source_url": "https://ciphers.jic.io/en/lineara.html",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Explicitly labelled unchanged mirror; prior H–K counterexample credited, semantic claims not adopted.",
+    "authored_record": "iterations/045/fractions/FRACTION_REPORT.md",
+    "evidence_paths": [],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S06",
+    "iteration": 45,
+    "title": "Gurdzhi2026, Erasures not errors, draftv0.2",
+    "source_url": "https://github.com/deemkeen/linear-a-arithmetic/blob/main/MANUSKRIPT_DRAFT_EN.md",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Unreviewed external proposal and source coding audited; not an ancient-reading authority.",
+    "authored_record": "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+    "evidence_paths": [
+      "iterations/045/corpus/external_deemkeen/MANUSKRIPT_DRAFT_EN.md",
+      "iterations/045/corpus/external_deemkeen/data/gorila_apparatus.json"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S07",
+    "iteration": 45,
+    "title": "Hallager2012, Literacy at Petras, in Petras25years, pp265–275; contextual chapters",
+    "source_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Complete official370-page volume acquired and searched; exact target figures and text inspected.",
+    "authored_record": "iterations/045/anchors/RESEARCH_NOTES.md",
+    "evidence_paths": [
+      "iterations/045/anchors/EVIDENCE_OVERLAY.json",
+      "iterations/045/anchors/VOLUME_JOIN_AUDIT.json",
+      "iterations/045/anchors/SOURCE_LEDGER.json"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S08",
+    "iteration": 45,
+    "title": "Montecchi2023, Rebus compositions in Linear A?, Kadmos61,97–106",
+    "source_url": "https://doi.org/10.1515/kadmos-2022-0004",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Institutional abstract/author summary only; full article unacquired, rebus not adjudicated.",
+    "authored_record": "iterations/045/anchors/SOURCE_LEDGER.json",
+    "evidence_paths": [],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S09",
+    "iteration": 45,
+    "title": "Knappett2025 Fig9a, reproducing Macdonald and Knappett2007 Fig3.32 no532",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662597/",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Actual image pixels inspected; exact ceramic shallow tripod bowl.",
+    "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+    "evidence_paths": [
+      "iterations/045/vessel/Knappett2025_Fig9_PMC.jpg",
+      "iterations/045/vessel/SOURCE_LEDGER.json"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S10",
+    "iteration": 45,
+    "title": "Alatzomouri Pefka2020, pottery cataloguep73 no534 PAI616 Fig71",
+    "source_url": "https://repository.cyi.ac.cy/bitstream/CyI/1134/1/AlatzomouriPefka_9781623034252.pdf",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Catalogue text inspected; exact Fig71 unacquired. Author excerpt obtained but does not contain target figure.",
+    "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+    "evidence_paths": [
+      "iterations/045/vessel/SOURCE_LEDGER.json",
+      "iterations/045/vessel/Pefka_Palaima2020.pdf"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S11",
+    "iteration": 45,
+    "title": "Navarre-AI Linear A derivative corpus, commit e4cb48bce98ba9f0979511774b5fa4338e64be35",
+    "source_url": "https://github.com/Navarre-AI/linear-a",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Discovery guide audited against frozen source and primary overview; duplicate unread ring placeholders.",
+    "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+    "evidence_paths": [
+      "iterations/045/vessel/A410_CROSSWALK_RESULT.json",
+      "iterations/045/vessel/navarre-corpus/linear_a/data/corpus.json"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S12",
+    "iteration": 45,
+    "title": "Kanta et al.2024 Anetaki overview, AriadneSuppl5 pp27–43",
+    "source_url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1841/1751/3474",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Full primary overview reinspected; previously known C042 source, not a new witness.",
+    "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+    "evidence_paths": [
+      "iterations/045/vessel/KantaEtAl2024_Anetaki.pdf"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S13",
+    "iteration": 45,
+    "title": "Vandenabeele1974, BCH98.1, original HT31 and Malia3068 figures",
+    "source_url": "https://www.persee.fr/doc/bch_0007-4217_1974_num_98_1_2094",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Original page previews reacquired, hashes match C044; same objects, independent review only.",
+    "authored_record": "iterations/045/vessel/SOURCE_LEDGER.json",
+    "evidence_paths": [
+      "iterations/045/vessel/Vandenabeele1974_p18.jpg",
+      "iterations/045/vessel/Vandenabeele1974_p21.jpg"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S14",
+    "iteration": 45,
+    "title": "Watrous et al.2015, Excavations at Gournia2010–2012, pp446–448",
+    "source_url": "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Original report source text inspected for GO Wc3; no fresh autopsy or device-to-person identification.",
+    "authored_record": "iterations/045/anchors/RESEARCH_NOTES.md",
+    "evidence_paths": [
+      "iterations/045/anchors/SOURCE_LEDGER.json"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+    "id": "C045-S15",
+    "iteration": 45,
+    "title": "Davis and Valério2020, Names and designations of people in Linear A, pp27–29",
+    "source_url": "https://doi.org/10.2307/j.ctv1q26kwq.9",
+    "retrieval_date": "2026-11-11",
+    "access_and_scope": "Published selected19-word circular-order proposal; prior project round3 recovered and preserved; no discovery-priority claim.",
+    "authored_record": "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md",
+    "evidence_paths": [
+      "iterations/045/fractions/historical_round3_control/evidence.json",
+      "iterations/045/corpus/structure_audit_results.json"
+    ],
+    "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+  },
+  {
+  "id": "C046-S01",
+  "iteration": 46,
+  "title": "Godart and Olivier1976, GORILA I: selected account, PA-I-TO, A321 and HT33 originals",
+  "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Inherited full volume; named photographs, drawings, normalized transcriptions and apparatus inspected. No autopsy.",
+  "authored_record": "iterations/046/rootsign/ROOT_REVIEW.md",
+  "evidence_paths": [
+    "iterations/046/accounts/SOURCE_LEDGER.json",
+    "iterations/046/semantics/SOURCE_LEDGER.json",
+    "iterations/046/anchors/SOURCE_LEDGER.json",
+    "iterations/046/rootsign/sources/GORILA_I_p63_HT33.png"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S02",
+  "iteration": 46,
+  "title": "Godart and Olivier1985, GORILA V: corrigenda, IOZa7 and A321 index",
+  "source_url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Inherited full volume; actual selected pages28–29,71–74,298 inspected. Qualifiers and breaks retained.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/figures/GORILA_V_p29.png",
+    "iterations/046/anchors/figures/GORILA_V_p298.png",
+    "iterations/046/accounts/sources/GORILA_V_p71.png",
+    "iterations/046/semantics/sources/gorila5_p74.png"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S03",
+  "iteration": 46,
+  "title": "Godart and Olivier1976, GORILA III: ZA18 pp190–191",
+  "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full volume acquired; target photograph/facsimile/normalized page inspected. Full source stored separately; selected figures included.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/figures/GORILA_III_p190.png",
+    "iterations/046/anchors/figures/GORILA_III_p191.png",
+    "iterations/046/SOURCE_CAPTURE_REFERENCES.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S04",
+  "iteration": 46,
+  "title": "Jiménez Delgado, Mycenaean names in -to,2024 volume/online2025",
+  "source_url": "https://ejournals.lib.uoc.gr/Ariadne/article/view/1866",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full primary PDF read for geographic and personal-name inventories and source-qualified A readings; 2024 volume imprint distinguished from online2025 publication.",
+  "authored_record": "iterations/046/semantics/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/semantics/sources/Jimenez_Delgado_2025.pdf",
+    "iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S05",
+  "iteration": 46,
+  "title": "Greco and Flouda2018, The Linear B pa-i-to Epigraphic Project",
+  "source_url": "https://iris.uniroma1.it/retrieve/e3835321-5d00-15e8-e053-a505fe0a3de9/Greco_%20Linear-B_2018.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Selected primary PDF text available through web retrieval; local full-PDF download unsuccessful. 57 exact toponyms,10 ethnics,4 incomplete references are not94 exact independent witnesses.",
+  "authored_record": "iterations/046/semantics/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/semantics/SEMANTIC_ANCHOR_REPORT.md",
+    "iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S06",
+  "iteration": 46,
+  "title": "Cline and Stannish2011, Sailing the Great Green Sea: Amenhotep III and the Aegean",
+  "source_url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Cline2011-SailingGreatGreenSea.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full scholarly reproduction acquired; relevant text and actual monument photograph inspected. Geographic enclosure and recutting history distinguished from cross-name identification.",
+  "authored_record": "iterations/046/semantics/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/semantics/sources/Cline_Stannish_2011.pdf",
+    "iterations/046/semantics/sources/Cline2011_pdf3.png"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S07",
+  "iteration": 46,
+  "title": "Uchitel2016, River and Earth: Two provinces of the Minoan principality of Phaistos–Hagia Triada",
+  "source_url": "https://revistas.usal.es/dos/index.php/0544-3733/article/download/16605/17238/57298",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full official paper acquired; HT120 argument and SA-RA2 prior-art contexts examined. Broad etymological/geographic conclusions not adopted.",
+  "authored_record": "iterations/046/accounts/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/accounts/sources/Uchitel_2016_River_Earth.pdf",
+    "iterations/046/semantics/SEMANTIC_ANCHOR_REPORT.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S08",
+  "iteration": 46,
+  "title": "Uchitel2002–2003, HT94",
+  "source_url": "https://gredos.usal.es/bitstream/handle/10366/133929/HT_94.pdf?sequence=1",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full scholarly PDF acquired; HT102 omission/summation discussion examined against original source qualifications.",
+  "authored_record": "iterations/046/semantics/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/semantics/sources/Uchitel_HT94.pdf",
+    "iterations/046/semantics/CRITICAL_OVERLAY.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S09",
+  "iteration": 46,
+  "title": "Chotalishvili2010–2011, Minoan sa-ra2 and Mycenaean Texts",
+  "source_url": "https://phasis.tsu.ge/index.php/PJ/article/download/2070/pdf/1944",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full official PDF acquired; tax-unit proposal, earlier heterogeneous-basket observation and figures examined. HT11b alternative readings and HT105 identification checked.",
+  "authored_record": "iterations/046/accounts/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/accounts/sources/Minoan_sara2_Mycenaean_Texts.pdf",
+    "iterations/046/accounts/sources/GORILA_I_p23_apparatus.png"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S10",
+  "iteration": 46,
+  "title": "Montecchi2010, Note d’analisi testuale delle tavolette in lineare A di Haghia Triada, ASAtene86",
+  "source_url": "https://cris.unibo.it/handle/11585/696876",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Official abstract only. Florence full text is closed access. No claim to have read full18-tablet analysis; sender/recipient-name hypothesis remains attributed.",
+  "authored_record": "iterations/046/accounts/ACCOUNT_CATEGORY_REPORT.md",
+  "evidence_paths": [
+    "iterations/046/accounts/SOURCE_LEDGER.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S11",
+  "iteration": 46,
+  "title": "Salgarella, Bellinato and Ferrara2025, On Aegean spices, Kadmos64:29–44",
+  "source_url": "https://cris.unibo.it/handle/11585/1029252",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Complete open-access primary PDF read; actual decisive figures and p39 qualifiers inspected. Published root/acrophony proposal evaluated, not assumed.",
+  "authored_record": "iterations/046/rootsign/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/rootsign/sources/Salgarella_Bellinato_Ferrara_2025_Spices.pdf",
+    "iterations/046/semantics/review_sources/Spices2025_p39.png",
+    "iterations/046/rootsign/ROOT_SIGN_REPORT.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S12",
+  "iteration": 46,
+  "title": "LiBER PY Un249 edition, apparatus and photograph",
+  "source_url": "https://liber.cnr.it/tablet/view/5378",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Normal public HTML and image acquired and visually inspected; wi-ri-za/LANA relation distinguished from *157 gloss.",
+  "authored_record": "iterations/046/rootsign/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/rootsign/sources/PY_Un249.html",
+    "iterations/046/rootsign/sources/PY_Un249.jpg"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S13",
+  "iteration": 46,
+  "title": "LiBER PY Un267 edition, apparatus and photograph",
+  "source_url": "https://liber.cnr.it/tablet/view/5379",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Normal public HTML and image acquired and visually inspected; explicit production context, damage and edition difference over *157 retained.",
+  "authored_record": "iterations/046/rootsign/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/rootsign/sources/PY_Un267.html",
+    "iterations/046/rootsign/sources/PY_Un267.jpg",
+    "iterations/046/semantics/ROOT_SIGN_REVIEW.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S14",
+  "iteration": 46,
+  "title": "LiBER PY Un616 edition, apparatus and photograph",
+  "source_url": "https://liber.cnr.it/tablet/view/5384",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Normal public HTML and image acquired and visually inspected; uncertain NI and optional ka-po completion retained as branches.",
+  "authored_record": "iterations/046/rootsign/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/rootsign/sources/PY_Un616.html",
+    "iterations/046/rootsign/sources/PY_Un616.jpg"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S15",
+  "iteration": 46,
+  "title": "Mazow2014, The Root of the Problem: wool processing and lanolin production",
+  "source_url": "https://www.researchgate.net/publication/276914109_The_Root_of_the_Problem_On_the_Relationship_between_Wool_Processing_and_Lanolin_Production",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Author public full-text rendering read for technical/lexical argument, especially35–42. PDF unavailable; figures unused. Concerns LANA, does not identify *157 or report a new experiment.",
+  "authored_record": "iterations/046/rootsign/ROOT_SIGN_REPORT.md",
+  "evidence_paths": [
+    "iterations/046/rootsign/SOURCE_LEDGER.json",
+    "iterations/046/semantics/ROOT_SIGN_REVIEW.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S16",
+  "iteration": 46,
+  "title": "Montecchi2024, Design and Origins of Linear A Picture-Based Signs,171–188",
+  "source_url": "https://cris.unibo.it/retrieve/ace556f3-9a7d-4db0-8d30-5b37fdd7ab1e/OUP_writing.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Complete open-access edited volume acquired; selected chapter text186–188 and actual fig9.12 inspected and checked against original GORILA forms. Not a whole-volume critical reading.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/figures/Montecchi2024_PDF206.png",
+    "iterations/046/anchors/REPORT.md",
+    "iterations/046/SOURCE_CAPTURE_REFERENCES.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S17",
+  "iteration": 46,
+  "title": "Phillips2008, Aegyptiaca on the Island of Crete,II catalogue no53 pp35–36",
+  "source_url": "https://www.austriaca.at/0xc1aa5572%200x001bd0f0.pdf",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Public catalogue part acquired; actual no53 text and pages inspected. Archanes crossbars restored; catalogue author explicitly did not handle original.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/sources/Phillips2008_Catalogue_Part1.pdf",
+    "iterations/046/anchors/OBJECT_LEDGER.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S18",
+  "iteration": 46,
+  "title": "Ferrence and Giumlia-Mair2014, Bronze Age Metal Objects from East Crete",
+  "source_url": "https://www.jstage.jst.go.jp/article/isijinternational/54/5/54_1139/_pdf/-char/en",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full official PDF acquired; relevant sistrum component analysis and actual1145 page inspected. Repeats2011 analytical family; target inventory absent from analytical paragraph.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/sources/Ferrence_GiumliaMair2014.pdf",
+    "iterations/046/anchors/OBJECT_LEDGER.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S19",
+  "iteration": 46,
+  "title": "Weingarten2025, Letting the Cretan-hieroglyphic cat out of the bag, in Meaningful Practices",
+  "source_url": "https://books.fupress.com/catalogue/meaningful-practices/15898",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Full open-access book acquired; selected319–324 text and figures13–14 inspected. A74/B*235 distinguished from ZE; wool-transport reconstruction not adopted as direct observation.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/figures/Weingarten2025_p323.png",
+    "iterations/046/anchors/figures/Weingarten2025_p324.png",
+    "iterations/046/SOURCE_CAPTURE_REFERENCES.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S20",
+  "iteration": 46,
+  "title": "Nosch and Ulanowska2021, The materiality of the Cretan Hieroglyphic script",
+  "source_url": "https://www.researchgate.net/publication/361351692_The_materiality_of_the_Cretan_Hieroglyphic_script_textile_production-related_referents_to_hieroglyphic_signs_on_seals_and_sealings_from_Middle_Bronze_Age_Crete",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Author public full text, relevant87–88,97 and methodological cautions read. PDF unavailable; fig5.5 not independently inspected. Multifunctional comb imagery is an operational comparator, not direct A74 identification.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/REPORT.md",
+    "iterations/046/anchors/OBJECT_LEDGER.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S21",
+  "iteration": 46,
+  "title": "Del Freo2024, Rapport2016–2021 sur les textes, Ariadne Supplement5:87–124",
+  "source_url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1843/1753/3478",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Complete38-page report acquired; selected new-inscription leads screened, including unresolved Zominthos script classification. No new stable semantic anchor claimed from screening.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/sources/DelFreo2024.pdf",
+    "iterations/046/anchors/REPORT.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S22",
+  "iteration": 46,
+  "title": "Mochlos Archaeological Project, Rare Finds: The Bronze Sistrum",
+  "source_url": "https://www.mochlosarchaeologicalproject.org/copy-of-mochlos-the-town-10",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Official excavation-project web text inspected; image retrieval failed. Object pixels inspected in Montecchi fig9.12. Corroboration, not an independent inscribed object.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/OBJECT_LEDGER.json"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S23",
+  "iteration": 46,
+  "title": "Melena1987, On the Linear B Ideogrammatic Syllabogram ZE, Minos20–22",
+  "source_url": "https://revistas.usal.es/dos/index.php/0544-3733/en/issue/archive",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Bibliographic access only; original paper not acquired or read after bounded search and official-archive check. Weingarten reproduction is the inspected comparison.",
+  "authored_record": "iterations/046/anchors/SOURCE_LEDGER.json",
+  "evidence_paths": [
+    "iterations/046/anchors/REPORT.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+  "id": "C046-S24",
+  "iteration": 46,
+  "title": "Pa-i-to Epigraphic Project, KN Da1164+ edition and commentary",
+  "source_url": "https://www.paitoproject.it/en/da-1164-2/",
+  "retrieval_date": "2026-11-11",
+  "access_and_scope": "Published record-level commentary checked: pa-i-to distinguished from the shepherd and collector personal names. No new tablet autopsy or exhaustive homophone census.",
+  "authored_record": "iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md",
+  "evidence_paths": [
+    "iterations/046/accounts/PAITO_HOMOPHONE_CHECK.md"
+  ],
+  "source_independence": "An access/reinspection record, not a count of unique new sources or ancient witnesses. Critical-edition, reprint, object and inferential dependencies are explicit in the track ledgers."
+},
+  {
+    "id": "C047-S01",
+    "iteration": 47,
+    "title": "Linear A, in A History of Ancient Greek",
+    "source_url": "https://www.researchgate.net/publication/327728135_Linear_A_dans_A-F_CHRISTIDIS_ed_A_History_of_Ancient_Greek_From_the_Beginnings_to_Late_Antiquity_Cambridge_Cambridge_University_Press_2007_pp_229-234_364",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Author-uploaded chapter narrative and selected texts read in full web extraction; no separate bibliography inspection. Numerical inventory and absence of a recognized zero sign do not establish an omission convention.",
+    "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S02",
+    "iteration": 47,
+    "title": "The mathematical values of fraction signs in the Linear A script",
+    "source_url": "https://cris.unibo.it/retrieve/e1dcb336-9b0e-7715-e053-1705fe0a6cc9/Montecchi_JAS_125_2021.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full paper read. Attestation-count zeros distinguished from written values; mathematical/typological assumptions kept explicit. Prior C045 fraction conclusions preserved.",
+    "authored_record": "iterations/047/analysis/corazza_audit_note.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S03",
+    "iteration": 47,
+    "title": "Missing Numerals: A Neglected Phenomenon in the Linear B Documents",
+    "source_url": "https://www.academia.edu/85422677/Missing_Numerals_A_Neglected_Phenomenon_in_the_Linear_B_Documents",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full author-uploaded extracted text, appendix, notes and bibliography read. Separate PDF unavailable. Edition-mediated cases, not artifact autopsies. Retrospective ablation of Ma 123; earlier scholarly interpretation credited.",
+    "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/comparanda/sources/weilhartner_figure_2.jpg"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S04",
+    "iteration": 47,
+    "title": "Recueil des inscriptions en linéaire A, volume 2 (GORILA II)",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full scan obtained for navigation; listed photographs, facsimiles and editions inspected. Selected plates retained; no autopsy or claim to inspect all objects in the volume.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/roundels/GORILA_II-064.png",
+      "iterations/047/roundels/GORILA_II-132.png",
+      "iterations/047/roundels/GORILA_II-133.png",
+      "iterations/047/roundels/GORILA_II-134.png",
+      "iterations/047/roundels/GORILA_II-135.png",
+      "iterations/047/roundels/GORILA_II-136.png",
+      "iterations/047/roundels/GORILA_II-137.png",
+      "iterations/047/roundels/GORILA_II-138.png",
+      "iterations/047/roundels/GORILA_II-155.png",
+      "iterations/047/roundels/GORILA_II-158.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S05",
+    "iteration": 47,
+    "title": "The Roundels of Haghia Triada",
+    "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full author-uploaded text read. Published autopsy descriptions provide rim and preservation information; selected GORILA images independently inspected. Replacement/addition alternatives, matched groups, patches and disputed numeral readings tracked separately.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S06",
+    "iteration": 47,
+    "title": "La rondelle en linéaire A d'Haghia Triada Wc 3024 (HM 1110)",
+    "source_url": "https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "All seven page texts and images accessed through Persée after direct PDF failure. Selected face and patch illustrations inspected and retained. The seven-to-six stamp reconstruction is published; the relative order of written 6 and the patch remains unknown.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/roundels/sources/HTWc3024_pageurls.json",
+      "iterations/047/roundels/sources/HTWc3024_pages_manifest.json",
+      "iterations/047/roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_1.png",
+      "iterations/047/roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_3.png",
+      "iterations/047/roundels/sources/bch_0007-4217_1989_num_113_2_T1_0433_0000_4.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S07",
+    "iteration": 47,
+    "title": "The Myrtos–Pyrgos and Gournia Roundels Inscribed in Linear A: Suffixes, Prefixes, and a Journey to Syme",
+    "source_url": "https://kuscholarworks.ku.edu/bitstreams/6cf62483-41ba-4ce8-8f57-d2c682aab777/download",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Institutional full text read via cached web extraction; direct re-fetch intermittently returned HTTP 403. GO 1 and PYR 4 observations separated from speculative direction, morphology and journey. A working-note date of 1997 was corrected to 2015 during release bibliography checking.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S08",
+    "iteration": 47,
+    "title": "Names on Roundels? The ‘Special’ Case of Neopalatial Roundels with Incised Numerals on the Faces",
+    "source_url": "https://nepub.lib.uoa.gr/index.php/aura/article/view/2642/",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full chapter and figures read from publisher PDF and author upload. The publisher lists online release on 9 January 2026; the volume title-page date of 2025 is retained as a bibliographic variation. The face-numeral/A-initial claim is expanded with GO 3; the ZA 2 terminal reading and contradictory two/four stamp statements remain explicit.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/comparanda/sources/Anastasiadou_page_36.png",
+      "iterations/047/comparanda/sources/Anastasiadou_page_37.png",
+      "iterations/047/comparanda/sources/Anastasiadou_page_38.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S09",
+    "iteration": 47,
+    "title": "Excavations at Gournia, 2010–2012",
+    "source_url": "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Author-uploaded full PDF obtained. GO 3 photograph, drawing and description inspected. Separate face numerical groups retained; no scalar 22 or A-initial word supplied. A footnote's region description of HT 3019 does not override the original rim catalogue.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/roundels/GO3_primary-52.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S10",
+    "iteration": 47,
+    "title": "The Roundel in Linear A from Zakro Wc 2 (HM 84)",
+    "source_url": "https://www.academia.edu/2077118/The_Roundel_in_Linear_A_from_Zakro_Wc_2_HM_84_",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full author-uploaded text read, including the published autopsy-based numeral 2 reading. The challenger independently rechecked the PH 41 two-impression correction. Segmentation into words and commodity, and the ration model, remain hypotheses.",
+    "authored_record": "iterations/047/ADJUDICATION.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S11",
+    "iteration": 47,
+    "title": "Recueil des inscriptions en linéaire A. Volume 1: Tablettes éditées avant 1970",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. No artifact autopsy and no claim that all pages were inspected.",
+    "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/source/sources/GORILA-Vol1.pdf",
+      "iterations/047/source/GORILA1_bibliography_5.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S12",
+    "iteration": 47,
+    "title": "Recueil des inscriptions en linéaire A. Volume 3: Tablettes, nodules et rondelles édités en 1975 et 1976",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. KH Wc 2113 inspection covers its face, not a rim montage. No artifact autopsy and no claim that all pages were inspected.",
+    "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/source/sources/GORILA-Vol3.pdf",
+      "iterations/047/source/GORILA3_bibliography_6.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S13",
+    "iteration": 47,
+    "title": "Archived Linear A web editions: Hagia Triada and Other Texts",
+    "source_url": "https://web.archive.org/web/20240109172638/http://people.ku.edu/~jyounger/LinearA/HTtexts.html",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Frozen HTML screened in full for the specified table structure; selected entries and commentary read. Modern missing fields, alternative reconstructions and multiple representations remain separate from ancient opportunities. The PH 31 modifier suggestion is Younger's, following Fontán-Tejeiro's 2010 corrections.",
+    "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/source/younger_ht.html",
+      "iterations/047/source/younger_misc.html"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S14",
+    "iteration": 47,
+    "title": "When One Equals One: The Minoan Roundel",
+    "source_url": "https://www.academia.edu/115162799/Non_scribal_Communication_Media_in_the_Bronze_Age_Aegean_and_Surrounding_Areas",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Chapter read in downloaded full volume. Explicit alternative fractional rules and proposed incoming-production interpretation examined. These are published hypotheses, not independent proof of direction.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S15",
+    "iteration": 47,
+    "title": "Roundels among Sealings in Minoan Administration: A Comprehensive Analysis of Function",
+    "source_url": "https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%205%20%281990%29.%20Aegean%20Seals%2C%20Sealings%20and%20Administration/Hallager.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full text accessible through web extraction, including p. 127; direct download failed and no valid local full PDF was claimed. The rim addition sequence remains publication-mediated because the inspected GORILA plate shows only the face.",
+    "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S16",
+    "iteration": 47,
+    "title": "Reading Between the Lines: The Worlds of Linear B, in Codebreakers and Groundbreakers",
+    "source_url": "https://fitz-cms-images.s3.eu-west-2.amazonaws.com/codebreakers.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full PDF obtained for source inspection; the Ma 123 photograph was visually checked at publication resolution. Selected page/figure images retained; full publication linked rather than redistributed.",
+    "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/comparanda/sources/codebreakers_page_51.png",
+      "iterations/047/comparanda/sources/codebreakers_p37_image_0.png",
+      "iterations/047/comparanda/sources/codebreakers_p37_image_1.png"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S17",
+    "iteration": 47,
+    "title": "1995 catalogue discussion of the roundel corpus and exclusion of HT Wc 3021",
+    "source_url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/373/530/81115",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Full tool open was blocked. Indexed text used only as a limited classification lead; GORILA/catalogue evidence and exclusion remain explicit. No new quantity or sequence inferred from inaccessible text.",
+    "authored_record": "iterations/047/roundels/ROUNDEL_DOSSIER.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S18",
+    "iteration": 47,
+    "title": "SigLA: HT 118 sign-level and layout record",
+    "source_url": "https://sigla.phis.me/",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Record markup and image inspected as supplementary layout access. GORILA original edition controls preservation and reading. No new independent object or event supplied.",
+    "authored_record": "iterations/047/source/SOURCE_INSPECTION.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json",
+      "iterations/047/source/HT118_sigla.html",
+      "iterations/047/source/HT118_sigla.png",
+      "iterations/047/source/HT118_facsimile.jpg",
+      "iterations/047/source/HT118_photo.jpg"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S19",
+    "iteration": 47,
+    "title": "The Palace of Nestor IV: The Inscribed Documents",
+    "source_url": "https://www.lockwoodpressonline.com/index.php/ebooks/catalog/book/94",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Two primary-edition PDFs located; web size rejection and a direct Cloudflare HTTP 403 response prevented inspection. No new verified reading derived from this access record.",
+    "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C047-S20",
+    "iteration": 47,
+    "title": "The Tablet-Makers of Pylos: An Experimental Investigation into the Production of Linear B Tablets",
+    "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/51DD3CD1D244D71072115EE4DD0D2FC6/S0068245423000059a.pdf/the-tablet-makers-of-pylos-an-experimental-investigation-into-the-production-of-linear-b-tablets.pdf",
+    "retrieval_date": "2026-11-13",
+    "access_and_scope": "Relevant introduction and source discussion read; no omission interpretation derived from its verso photograph. Supplementary method reference.",
+    "authored_record": "iterations/047/comparanda/COMPARANDA_AND_METHOD.md",
+    "evidence_paths": [
+      "iterations/047/SOURCE_INDEX.json"
+    ],
+    "source_independence": "Access/reinspection record, not an independent ancient witness. Editions, photographs, facsimiles and normalized transcriptions of one object remain dependent."
+  },
+  {
+    "id": "C048-S01",
+    "iteration": 48,
+    "title": "GORILA I: HT 89, HT 94, HT 13, HT 85, HT 10, HT 100 and HT 118",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S02",
+    "iteration": 48,
+    "title": "GORILA V: normalized readings, corrections and scribal attributions",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S03",
+    "iteration": 48,
+    "title": "Montecchi, Planning a Feast in Neopalatial Crete",
+    "source_url": "https://www.academia.edu/3442747/Planning_a_Feast_in_Neopalatial_Crete_a_Look_at_the_Linear_A_Evidence",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S04",
+    "iteration": 48,
+    "title": "GORILA III: Zakros and Khania tablet editions",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S05",
+    "iteration": 48,
+    "title": "Facchetti, Comparable Name-Lists in Linear A",
+    "source_url": "https://www.academia.edu/1239973/Comparable_Name_Lists_in_Linear_A_Giulio_Facchetti_",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S06",
+    "iteration": 48,
+    "title": "Davis and Valério, circular list and Hagia Triada lexical-order evidence",
+    "source_url": "https://www.researchgate.net/publication/352343395_Names_and_designations_of_people_in_Linear_A_A_contextual_study_of_tablets_HT_85_and_117",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S07",
+    "iteration": 48,
+    "title": "Perna, The Roundels of Haghia Triada",
+    "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/notes/ROUND_TESTS.md",
+    "evidence_paths": [
+      "iterations/048/notes/ROUND_TESTS.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S08",
+    "iteration": 48,
+    "title": "Palaima, Seal-Users and Script-Users",
+    "source_url": "https://sites.utexas.edu/scripts/files/2020/05/1994-TGP-SealUserandScriptUsers.pdf",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/notes/ROUND_TESTS.md",
+    "evidence_paths": [
+      "iterations/048/notes/ROUND_TESTS.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S09",
+    "iteration": 48,
+    "title": "GORILA II: roundel and sealing plates",
+    "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/notes/ROUND_TESTS.md",
+    "evidence_paths": [
+      "iterations/048/notes/ROUND_TESTS.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S10",
+    "iteration": 48,
+    "title": "INSCRIBE: HT 118 digital record and geometry",
+    "source_url": "https://www.inscribercproject.com/Clay_tablet_HT_118.php",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/REPORT.md",
+    "evidence_paths": [
+      "iterations/048/REPORT.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S11",
+    "iteration": 48,
+    "title": "Schrijver, Talking Neolithic: proposed PH and KH livestock interpretation",
+    "source_url": "https://dspace.library.uu.nl/bitstream/handle/1874/385335/Talking_Neolithic_11_publ_Peter_Schrijver.pdf",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/notes/PH31_KH6.md",
+    "evidence_paths": [
+      "iterations/048/notes/PH31_KH6.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
+  },
+  {
+    "id": "C048-S12",
+    "iteration": 48,
+    "title": "INSCRIBE: KH 6 text and object record",
+    "source_url": "https://www.inscribercproject.com/Clay_tablet_KH_6.php",
+    "retrieval_date": "2026-11-18",
+    "authored_record": "iterations/048/notes/PH31_KH6.md",
+    "evidence_paths": [
+      "iterations/048/notes/PH31_KH6.md"
+    ],
+    "source_independence": "Campaign-specific access record. Multiple media or editions of one object constitute one witness."
   }
 ]

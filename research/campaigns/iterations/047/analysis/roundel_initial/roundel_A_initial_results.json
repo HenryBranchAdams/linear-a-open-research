@@ -1,0 +1,156 @@
+{
+  "corpus_sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+  "index_roundel_records": 151,
+  "index_roundel_provisional_objects": 150,
+  "A_initial_objects_in_frozen_or_working_index": [
+    "HTWc3024",
+    "MAWc<5>",
+    "ZAWc2",
+    "GOWc1"
+  ],
+  "A_initial_object_count": 4,
+  "initialA_objects_with_source_confirmed_face_numeral": [
+    "GOWc1",
+    "HTWc3024",
+    "MAWc<5>"
+  ],
+  "initialA_object_with_disputed_face_numeral": [
+    "ZAWc2"
+  ],
+  "restricted_2026_publication_cohort": [
+    "GOWc1",
+    "HTWc3024",
+    "MAWc<5>",
+    "ZAWc2"
+  ],
+  "primary_defined_expanded_face_numeral_cohort_branches": [
+    {
+      "accept_ZA2_numeral": false,
+      "accept_HT3016_numeral": false,
+      "face_numeral_objects": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "GOWc3"
+      ],
+      "face_numeral_object_count": 4,
+      "with_designation": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>"
+      ],
+      "with_designation_count": 3,
+      "A_initial_designation_count": 3,
+      "observed_non_A_designations": [],
+      "no_syllabic_designation": [
+        "GOWc3"
+      ],
+      "all_face_numeral_objects_have_A_designation": false,
+      "all_observed_designations_start_A": true,
+      "initial_status_for_GOWc3": null
+    },
+    {
+      "accept_ZA2_numeral": false,
+      "accept_HT3016_numeral": true,
+      "face_numeral_objects": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "GOWc3",
+        "HTWc3016"
+      ],
+      "face_numeral_object_count": 5,
+      "with_designation": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "HTWc3016"
+      ],
+      "with_designation_count": 4,
+      "A_initial_designation_count": 3,
+      "observed_non_A_designations": [
+        "HTWc3016"
+      ],
+      "no_syllabic_designation": [
+        "GOWc3"
+      ],
+      "all_face_numeral_objects_have_A_designation": false,
+      "all_observed_designations_start_A": false,
+      "initial_status_for_GOWc3": null
+    },
+    {
+      "accept_ZA2_numeral": true,
+      "accept_HT3016_numeral": false,
+      "face_numeral_objects": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "GOWc3",
+        "ZAWc2"
+      ],
+      "face_numeral_object_count": 5,
+      "with_designation": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "ZAWc2"
+      ],
+      "with_designation_count": 4,
+      "A_initial_designation_count": 4,
+      "observed_non_A_designations": [],
+      "no_syllabic_designation": [
+        "GOWc3"
+      ],
+      "all_face_numeral_objects_have_A_designation": false,
+      "all_observed_designations_start_A": true,
+      "initial_status_for_GOWc3": null
+    },
+    {
+      "accept_ZA2_numeral": true,
+      "accept_HT3016_numeral": true,
+      "face_numeral_objects": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "GOWc3",
+        "ZAWc2",
+        "HTWc3016"
+      ],
+      "face_numeral_object_count": 6,
+      "with_designation": [
+        "GOWc1",
+        "HTWc3024",
+        "MAWc<5>",
+        "ZAWc2",
+        "HTWc3016"
+      ],
+      "with_designation_count": 5,
+      "A_initial_designation_count": 4,
+      "observed_non_A_designations": [
+        "HTWc3016"
+      ],
+      "no_syllabic_designation": [
+        "GOWc3"
+      ],
+      "all_face_numeral_objects_have_A_designation": false,
+      "all_observed_designations_start_A": false,
+      "initial_status_for_GOWc3": null
+    }
+  ],
+  "coverage_exclusions": [
+    "PHWc41 excluded from Neopalatial association because source dates it Protopalatial, not because it lacks A.",
+    "KEWc2 excluded from chronology-specific association pending physical/chronological verification; raw numerical presence retained.",
+    "Supra-sigillum-only marks excluded from face-numeral association; they remain numerical information elsewhere on objects.",
+    "The remaining146 index objects without an A-initial token are not146 source-certified opportunities where A or a numeral was omitted.",
+    "GOWc3 remains one object, despite face numerical groups, two impressions and two countermarks."
+  ],
+  "method": "Retrospective enumeration and source-confronted counterexample search. No significance test; a source-selected four-object cohort is not a random sample or independent holdout.",
+  "conclusion": "The restricted A-initial pattern among the three secure syllabic-bearing numerical roundels, plus the ZA2 branch, is reproduced. GO3 has face numerals but no syllabic designation; it defeats a blanket claim that every face-numeral roundel carries an A-initial group, while leaving the conditional statement about observed word initials intact. HT3016 would add an observed non-A designation if its strokes are accepted as numerals.",
+  "administrative_status_identified": false,
+  "surviving_explanations": [
+    "a word/name category correlated with explicit numerical notation",
+    "different information requirements for identified versus purely logographic records",
+    "small selected sample with no independent category meaning",
+    "a status convention still possible but without an independently directed semantic bridge"
+  ]
+}

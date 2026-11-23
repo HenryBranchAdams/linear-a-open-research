@@ -1,0 +1,175 @@
+{
+  "files": [
+    {
+      "path": "ACCESS_LOG.json",
+      "bytes": 3050,
+      "sha256": "5f040ec0f9aa286165e8939e06734453626e049d1e4a2060a48c5c13f9eec7c5"
+    },
+    {
+      "path": "AUDIT_OUTPUT.json",
+      "bytes": 3225,
+      "sha256": "b9ef819c7bcfd3f3b1b01b1bf5e40e5a5ed36f7fb32867dac6afc9f0aa6f25c5"
+    },
+    {
+      "path": "FROZEN_OCCURRENCES.json",
+      "bytes": 5972,
+      "sha256": "bda11429c065c981ee831415698fecf55d20115b9065fb9767199c83a2c4f371"
+    },
+    {
+      "path": "MODEL_COMPARISON.json",
+      "bytes": 2180,
+      "sha256": "b2a91b5bd34fe7ede57c9359553b41ecffe78b4d4d3b599139e3132727ddecea"
+    },
+    {
+      "path": "OBJECT_LEDGER.json",
+      "bytes": 6952,
+      "sha256": "745340fc4c307c24456beb97d20d335e4f2701b6479f47070bd2986a29a0fcc5"
+    },
+    {
+      "path": "READING_OVERLAYS.json",
+      "bytes": 5010,
+      "sha256": "b5e220c84a0b656dce27084f35a06c64143249753fdb030fd90a445d3b598e0f"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 14726,
+      "sha256": "36775548ccddb3d1289814b92314d565bc103395b2f00c0d0d2fba786ab49d4d"
+    },
+    {
+      "path": "SOURCE_LEDGER.json",
+      "bytes": 10371,
+      "sha256": "91276693fd4d855d0b007186f97b71adef10d90bac07185b7d9bfd8d298ce343"
+    },
+    {
+      "path": "audit_packet.py",
+      "bytes": 5602,
+      "sha256": "529b586aaddd25d8ed6773ea12932b67f75eb0db931764e4948e5b012832d8e3"
+    },
+    {
+      "path": "build_packet.py",
+      "bytes": 19631,
+      "sha256": "bcf267935b45614272ada8e8f315e08b035717abf5fb91dc912445f8b527d9b1"
+    },
+    {
+      "path": "figures/FerrenceGiumliaMair2014_PDF7.png",
+      "bytes": 403948,
+      "sha256": "93e00737e45a861a2df32031b92cff49626b2d49f60b9aa4eabdd87261ef6119"
+    },
+    {
+      "path": "figures/GORILA_III_p190.png",
+      "bytes": 709905,
+      "sha256": "015f8ae6a8d1a40012cd7393ac7f43509e160fbb5fe5b17d2effbc1766a0add3"
+    },
+    {
+      "path": "figures/GORILA_III_p191.png",
+      "bytes": 192848,
+      "sha256": "c9e3deb9df805c6092f62d8a9b165788764c463f9315df4d295b58a670c5aa58"
+    },
+    {
+      "path": "figures/GORILA_I_p12.png",
+      "bytes": 942894,
+      "sha256": "5d653a24aa01adda67ea7fd827f4284e719bdfccd96091267d36ecc8bc91227b"
+    },
+    {
+      "path": "figures/GORILA_I_p13.png",
+      "bytes": 418406,
+      "sha256": "6900736fa20ddfbdfcb9a3b9573147dd624fa21490e0b13c394ed900fa10d663"
+    },
+    {
+      "path": "figures/GORILA_I_p168.png",
+      "bytes": 509162,
+      "sha256": "89c7871e355696d3c247a85103bedc2d2e87332db56876e51b43fad1ab5789a2"
+    },
+    {
+      "path": "figures/GORILA_I_p169.png",
+      "bytes": 222383,
+      "sha256": "5ebb3943942044105a2a9801bd26b8b4a8bff739c0900d654619de164d553b42"
+    },
+    {
+      "path": "figures/GORILA_I_p326.png",
+      "bytes": 1004491,
+      "sha256": "ff142f25f60167a885226b8cc8d576cc2d811edb07ea48c760f5f586959bab38"
+    },
+    {
+      "path": "figures/GORILA_I_p327.png",
+      "bytes": 357409,
+      "sha256": "838e42224f83d547936246f279ed516674ea822c783c5a101444a6e2bfa65d03"
+    },
+    {
+      "path": "figures/GORILA_V_p28.png",
+      "bytes": 358608,
+      "sha256": "9ee3d63e2a6214664d2f1aac7516782eb9ad56fb9d1e9f932368f88b13bd0e78"
+    },
+    {
+      "path": "figures/GORILA_V_p29.png",
+      "bytes": 123160,
+      "sha256": "0eab5e44c4f574ab97ac9dfd9350ffdeb636f19ce09832c55a1d5b854e7d233e"
+    },
+    {
+      "path": "figures/GORILA_V_p298.png",
+      "bytes": 124175,
+      "sha256": "c1345e999810fd6e14909bcb453d2d9d72cae8b614dec210955261023a69e40a"
+    },
+    {
+      "path": "figures/GORILA_V_p73.png",
+      "bytes": 238096,
+      "sha256": "57a9470fbeaac6ab4ed29bfd41c00e06a740c38156b146c7d0d0e5769cde7a19"
+    },
+    {
+      "path": "figures/GORILA_V_p74.png",
+      "bytes": 239274,
+      "sha256": "cc9b61c4a0680b68254f71f90a26c8c55b56e4dd19f926b701c549bc9ef25a77"
+    },
+    {
+      "path": "figures/Montecchi2024_PDF205.png",
+      "bytes": 251523,
+      "sha256": "b17bd510d0b626f7c90df01a906d6edb781fdab51860bd20eb4f120835070f4a"
+    },
+    {
+      "path": "figures/Montecchi2024_PDF206.png",
+      "bytes": 241689,
+      "sha256": "bd3213b7fd787eb1894ca038ba7f16666c825198e8a88fd09d5f9bd45e982031"
+    },
+    {
+      "path": "figures/Phillips2008_p35.png",
+      "bytes": 332839,
+      "sha256": "0019c40ef520124095b57345ac582ecca89bda4e4909e51af7c7b3ef140b6ad5"
+    },
+    {
+      "path": "figures/Phillips2008_p36.png",
+      "bytes": 315270,
+      "sha256": "ad1bf1add8a0e2936b4dd3c2126eeb0cfd4c7eb1e92d304f96e5a31587cfc553"
+    },
+    {
+      "path": "figures/Weingarten2025_p323.png",
+      "bytes": 188884,
+      "sha256": "b774aa97a6696753868c8883f18e590e9897a102b9a99915b58fb4f8e4b5cfc0"
+    },
+    {
+      "path": "figures/Weingarten2025_p324.png",
+      "bytes": 200359,
+      "sha256": "0314bdfff697d3ad78eb6765a7443daaddc37d8a1b525229fad7089a3481acf5"
+    },
+    {
+      "path": "sources/DelFreo2024.pdf",
+      "bytes": 869596,
+      "sha256": "404862427dd9faa01855ff6520b6c29da175a236a5dce2878ae7be2ca517deba"
+    },
+    {
+      "path": "sources/Ferrence_GiumliaMair2014.pdf",
+      "bytes": 560454,
+      "sha256": "93cc7ffca3457ee3fe474c4384efd51db7bae22bfc90b4e6af37179a2dcb9c5b"
+    },
+    {
+      "path": "sources/GORILA-Vol3.pdf",
+      "bytes": 27125845,
+      "sha256": "b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae"
+    },
+    {
+      "path": "sources/Phillips2008_Catalogue_Part1.pdf",
+      "bytes": 1597590,
+      "sha256": "b469346b447e679a88888812f43f6d04e606bda46d11d83361abf7988d7c1575"
+    }
+  ],
+  "note": "Full source PDFs/page figures are private research references. Shared root/source files are independently listed with checksums in SOURCE_LEDGER.json."
+}

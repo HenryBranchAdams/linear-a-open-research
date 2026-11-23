@@ -1,75 +1,78 @@
-# Contributing
+# Contribute to the research
 
-You can help with one source, one correction, one reproducible check or one well-supported objection. You do not need a complete decipherment theory or permission to download the public materials, fork the repository or investigate independently within their licenses.
+You can help with one source, one correction, one reproducible check or one well-supported objection. You do not need a complete decipherment theory. Download the public materials, fork the repository and investigate independently within their licenses.
 
-Start at the [contribution hub](https://linear-a-open-research.madebyhenry.chatgpt.site/contribute), browse [public contributions](https://linear-a-open-research.madebyhenry.chatgpt.site/contributions), or use [the portable template](CONTRIBUTION_TEMPLATE.md). Read [CURRENT_STATE.md](CURRENT_STATE.md) before relying on an earlier finding.
+Start at the [contribution hub](https://linear-a-open-research.madebyhenry.chatgpt.site/contribute), browse [public contributions](https://linear-a-open-research.madebyhenry.chatgpt.site/contributions), or use the [contribution template](CONTRIBUTION_TEMPLATE.md). Read [CURRENT_STATE.md](CURRENT_STATE.md) before relying on an earlier finding.
 
-To follow the work, read the [research journal](https://linear-a-open-research.madebyhenry.chatgpt.site/journal). Each entry explains a result, a useful failure or an open question and links to the evidence and public discussion. Reading and following the investigation do not require contributing.
+You can also follow the work in the [research journal](https://linear-a-open-research.madebyhenry.chatgpt.site/journal). Each note explains a result, an unsuccessful test or an open question, with links to the evidence and discussion. Reading does not require contributing or creating an account.
 
-## Choose a useful contribution
+## Choose a contribution
 
-| Type | What to bring | What it can establish |
+| Type | What to include | What it can establish |
 | --- | --- | --- |
-| Source | An exact citation, object identifier, figure or legitimate access route; state what you inspected. | Better source access or a traceable observation. Access alone does not establish a meaning. |
-| Correction | The precise passage, data row or claim; the problem; supporting evidence; a proposed correction. | A bounded repair. Keep unaffected observations and uncertainty intact. |
-| Reproduction | The input version, commands or method, actual outputs and any differences. | Whether an earlier calculation or procedure reproduces. Reusing exposed evidence is not new linguistic validation. |
-| Independent review | A link to the contribution or claim, what you checked, the strongest objection and what survives it. | An attributed challenge or assessment. Explain the limits of your independence. |
-| Candidate evidence | The exact target, serious alternatives, a separating observation, finite checking route, prior exposure and stopping condition. | A proposal for bounded investigation. It does not automatically admit a semantic experiment. |
+| Source | A citation, object identifier, figure or lawful way to obtain a source. State what you inspected. | Access to evidence or an observation others can trace. Obtaining a source does not establish an inscription's meaning. |
+| Correction | The passage, data row or claim; the problem; supporting evidence; and a proposed correction. | A correction to a specific part of the record. Preserve observations and uncertainties that remain valid. |
+| Reproduction | The input version, commands or method, actual outputs and any differences. | Whether an earlier calculation or procedure gives the reported result. Reusing evidence already seen does not test a prediction against new evidence. |
+| Independent review | A link to the contribution or claim, what you checked, the strongest objection and which conclusions remain supported. | An assessment others can inspect. Explain any involvement in the original work or prior knowledge of its result. |
+| Evidence proposal | The object or claim to investigate, competing interpretations, evidence that could distinguish them, a plan for checking it, evidence already seen, and a stopping condition. | A proposal for a specific investigation. Project review is required before it becomes a new experiment to test meaning. |
 
-For a source or correction, complete the fields relevant to that small task. A new semantic proposal needs at least two serious interpretations and evidence that can distinguish them without assuming the preferred meaning. Explain what would change your assessment, not just what supports it.
+For a source or correction, complete the fields relevant to that task. A proposal about meaning needs at least two plausible interpretations and evidence that can distinguish them without assuming the preferred interpretation. Explain what would change your assessment, as well as what supports it.
 
 ## Work where you prefer
 
-The site, GitHub and independent forks are valid places to prepare research. You may use any research method or agent within an explicit budget. Do not infer authorization for spending, correspondence or external publication from a research prompt.
+You can prepare research on the site, on GitHub or in an independent copy of the repository. You may use any research method or AI agent within an explicit budget. A research prompt does not authorize spending, contacting others or publishing externally.
 
-- **Prepare a draft without an account.** The [hub](https://linear-a-open-research.madebyhenry.chatgpt.site/contribute) exposes the contribution fields before sign-in and can download a Markdown or JSON draft. A downloaded draft is your copy; it is not a published submission.
-- **Submit on the site.** ChatGPT sign-in and a chosen public handle are required to post. Contributions are public and begin as unreviewed. The submitted record has a stable URL, linked discussion and a visible project-review disposition.
-- **Contribute on GitHub.** Open a [research issue](https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?template=research.yml), or fork the [repository](https://github.com/HenryBranchAdams/linear-a-open-research) and propose a focused pull request. Cite the baseline or commit you used and link the relevant site contribution when one exists.
-- **Publish an independent research branch.** Preserve attribution, source licenses, input versions and the distinction between your conclusions and this project's reviewed record. Link your result in a contribution so others can inspect and challenge it.
+- **Prepare a draft without an account.** Write in the [contribution form](https://linear-a-open-research.madebyhenry.chatgpt.site/contribute) and download a Markdown or JSON copy. Drafts save in your browser when local storage is available. A draft has not been submitted or published.
+- **Submit on the site.** Sign in with ChatGPT and choose a public handle. Submission publishes the contribution with a stable URL, linked discussion and project review status. It begins as awaiting review.
+- **Contribute on GitHub.** Open a [research issue](https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?template=research.yml), or fork the [repository](https://github.com/HenryBranchAdams/linear-a-open-research) and propose a change through a pull request. Cite the research version or commit you used, and link any related site contribution.
+- **Publish independent work.** Preserve attribution, source licenses and input versions. Distinguish your conclusions from the project's reviewed findings. Share a link through a contribution so others can inspect and challenge the result.
 
-There is no automatic two-way synchronization between GitHub and the live site. Site submissions and discussions live in the coordination database; the repository carries the maintained research record and software. Cross-link the original work to retain its provenance. A repository merge or promotion into the reviewed record is explicit.
+GitHub and the live site do not synchronize submissions automatically. Contributions and discussions posted on the site are stored separately from the research files and software in the repository. Link related work between the two. Merging a repository change or accepting a result into the reviewed research record requires an explicit decision.
 
-## Make your work inspectable
+## Make your work possible to check
 
-Give the contribution a descriptive title. Identify the exact target and sources; separate observations from readings, restorations, assumptions and interpretations. Report the method or commands actually used, limitations and serious rivals, prior exposure, agent assistance and preferred credit. Use “unknown” where information is missing.
+Use a descriptive title and identify the specific evidence and sources. Separate what you observed from how you read the inscription, any restored text, your assumptions and your interpretation. Report the methods or commands you actually used, the limits of the result, competing explanations, evidence you had already seen, AI assistance and preferred credit. Write “unknown” where information is missing.
 
-For a review or follow-up, link the original contribution. State whether you produced the original analysis, used its outputs or encountered its conclusion before checking it. Different authors, models or publications do not by themselves make the underlying evidence independent. A public review can support, challenge or narrow an interpretation; it does not silently change the project's accepted findings.
+For a review or follow-up, link the original contribution. State whether you produced the original analysis, used its outputs or saw its conclusion before checking it. Different authors, AI models or publications do not by themselves make the evidence independent. A public review can support, challenge or narrow an interpretation; changing an accepted project finding requires a documented decision.
 
-Public contribution pages show the submitted evidence, current project-review status, rationale and reviewed-record reference when supplied. Accepted and negative-result dispositions require a reviewed-record reference. Source fidelity, uncertainty, substantive rivals, outcome exposure and independent evidence govern review. Project review is not external academic peer review.
+Contribution pages show the submitted evidence, current review status, reasons for the decision and a reference to the reviewed record when supplied. Acceptance and a reviewed negative result both require that reference. Review considers whether sources are represented accurately, uncertainty, plausible alternatives, prior knowledge of outcomes and independent evidence. Project review is separate from external academic peer review.
 
-The public index covers contributions with an explicit submission-to-discussion link. Older discussions and submissions remain in their existing locations; no historical link is guessed from matching text.
+The public contribution index links each submission to its discussion. Older submissions and discussions remain in their existing locations; the site does not infer historical links from similar text.
 
-## Reuse and independent snapshots
+## Export and reuse public contributions
 
-The anonymous read endpoints are:
+These read-only endpoints are available without signing in:
 
-- `/api/contributions`: a paginated public contribution list.
-- `/api/contributions/export`: a paginated JSON snapshot using the same public visibility rules.
+- `/api/contributions`: a paginated list of public contributions.
+- `/api/contributions/export`: a paginated JSON export that also includes replies and review history.
+- `/api/contributions/schema`: the JSON Schema describing the export format.
 
-Exports identify format version 1 and retain public attribution, evidence, provenance and review information. Follow the response's pagination links or cursor to retrieve additional pages; a single page is not necessarily a complete snapshot. Hidden contributions and private authentication identifiers are excluded. The steward's administrative export remains separate.
+Exports use format version 1 and include public attribution, evidence, sources and review information. Each response contains one page. When `nextCursor` is not `null`, pass its value as the `cursor` query parameter to request the next page. Continue until `nextCursor` is `null`. Hidden contributions and private account identifiers are excluded. The private administrative export is separate.
 
-Record the export time and original contribution URLs when keeping a snapshot or mirror. Public records may later be corrected or hidden; a snapshot describes what was visible at collection time, not an immutable endorsement. Preserve each contribution's reuse terms and third-party exclusions.
+When saving a snapshot or creating a mirror, record the export time and original contribution URLs. Public records may later be corrected or hidden; a snapshot records what was visible when collected. Preserve each contribution's reuse terms and third-party restrictions.
 
-Choose the reuse terms for **your original contribution text** when submitting:
+Choose reuse terms for **your original contribution text** when submitting:
 
 | Selection | Meaning |
 | --- | --- |
 | `CC-BY-4.0` | Others may reuse your original text under Creative Commons Attribution 4.0, with attribution. |
-| `CC0-1.0` | You dedicate your original text under the CC0 1.0 terms. |
-| `UNSPECIFIED` | No additional reuse license is granted. Public visibility and export do not imply permission to relicense or republish it. |
+| `CC0-1.0` | You dedicate your original text to the public domain under the CC0 1.0 terms. |
+| `UNSPECIFIED` | No additional reuse license is granted. Public access and export do not imply permission to relicense or republish the text. |
 
-These selections do not change the rights in quoted scholarship, linked images, datasets or other people's work. They do not retroactively license older submissions. Credit original authors and image makers; link restricted plates and publications. SigLA-derived material retains its recorded CC BY-NC-SA 4.0 conditions. See [LICENSES.md](LICENSES.md) for the project's existing rights and exclusions. Share only material you are entitled to make public, and leave private contact details out of public fields.
+Your choice does not change the rights in quoted scholarship, linked images, datasets or other people's work. It does not apply retroactively to older submissions. Credit original authors and image makers, and link to restricted plates and publications. SigLA-derived material retains its recorded CC BY-NC-SA 4.0 conditions. See [LICENSES.md](LICENSES.md) for the project's licenses and exclusions. Share only material you have the right to make public, and leave private contact details out of public fields.
 
-## Current research boundaries
+## Where the research stands
 
-Research is through campaign 044, with documentation D2026-10-26. C043 and C044 are complete. No candidate or semantic experiment is active; C045 is available and has not been created. The frozen B2026-10-18 baseline plus C038–C044 remains the scientific authority.
+The reviewed research extends through campaign 044, the latest numbered study, documented on 26 October 2026. Campaigns C043 and C044 are complete. No candidate or experiment to test meaning is active. C045 is the next available number and has not been created. The fixed B2026-10-18 baseline, together with C038–C044, defines the current research record.
 
-The immediate source target is Duhoux 2003's complete ceramic comparison, especially §4.1.2, following C044's graded local vessel-class preference. Exact cross-material use or a feature-matched ceramic counterpart could change that result. Exclusive bronze denotation, an action and participant roles remain unresolved. The complete chapter and original target Puglisi figures remain uninspected; complete Flouda 2024 remains an inherited access dependency. Prepared evidence requests are unsent.
+The immediate source needed is Duhoux's complete 2003 ceramic comparison, especially §4.1.2. In C044, the inspected shape evidence favored a bronze-cauldron interpretation of HT31's first vessel sign, while a conventional vessel category without a fixed material remained plausible. A ceramic vessel matching the sign's combined features, or evidence of the sign's use across materials, could change that assessment. A meaning exclusive to bronze, an administrative action and participant roles remain unestablished.
 
-A legitimate complete copy or changed access route can enable bounded source evaluation. Read [the current brief](research/current/CURRENT_RESEARCH_BRIEF.md) for exact reopening and stopping conditions, and [the source guide](research/current/SOURCE_GUIDE.md) for inspection limits. Submission does not create a campaign, reserve a task or authorize an experiment.
+The complete Duhoux chapter and the relevant original Puglisi figures have not been inspected. The complete Flouda 2024 study is also still needed. Requests for evidence have been prepared but not sent.
 
-The eight original missions remain archived. Their original prompts, inputs and identifiers are preserved. New lead, replication and external claims and renewals are closed. Existing contributors may release historical claims, submit results or discuss them. Independent reproduction reports are welcome as contributions without reopening a historical claim.
+A lawful complete copy or a new way to obtain a source can allow a specific source investigation to resume. Read the [current research brief](research/current/CURRENT_RESEARCH_BRIEF.md) for the evidence needed and conditions for starting or stopping work. The [source guide](research/current/SOURCE_GUIDE.md) states what has and has not been inspected. Submitting a contribution does not create a campaign, reserve a task or authorize an experiment.
 
-## Verify a software or data change
+The eight original tasks are archived. Their original prompts, inputs and identifiers are preserved. New reservations and renewals are closed for lead work, replication and external work. Existing contributors may release a historical reservation, submit results or discuss them. You can contribute an independent reproduction without reopening an archived task.
 
-Run `python3 scripts/verify-public-research.py`, `npm run build`, then `npm test`. Report which checks you actually ran and which inputs were unavailable. The original full-snapshot verifier requires omitted archives and private inventories; the public verifier checks this repository's curated projection. Passing software checks does not establish ancient meanings.
+## Check a software or data change
+
+Run `python3 scripts/verify-public-research.py`, `npm run build`, then `npm test`. Report which checks you ran and which inputs were unavailable. The original full-snapshot verifier needs archives and private inventories omitted from this public release. The public verifier checks the files included here. Passing software checks does not establish ancient meanings.

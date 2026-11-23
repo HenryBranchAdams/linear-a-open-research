@@ -1,0 +1,568 @@
+{
+  "scope": {
+    "selected_occurrences": 23,
+    "complete_preserved_occurrences": 21,
+    "distinct_complete_groups": 17,
+    "excluded": [
+      {
+        "id": "HT 9:b.4:TA-I-*123",
+        "reason": "Non-preserved reading"
+      },
+      {
+        "id": "KH53:.1:partial-A-ME-*123",
+        "reason": "Non-preserved reading"
+      }
+    ],
+    "full_corpus_run": false
+  },
+  "fragment": {
+    "attested_multisign_completions": [
+      {
+        "candidate": [
+          "TA",
+          "I",
+          "*123"
+        ],
+        "lost_prefix": [
+          "TA",
+          "I"
+        ],
+        "lost_suffix": [],
+        "physical_fit_verified": false,
+        "occurrences": [
+          "HT 9:a.4–5:TA-I-*123",
+          "HT 39:.1:TA-I-*123"
+        ]
+      },
+      {
+        "candidate": [
+          "TE",
+          "*123"
+        ],
+        "lost_prefix": [
+          "TE"
+        ],
+        "lost_suffix": [],
+        "physical_fit_verified": false,
+        "occurrences": [
+          "ZA20:.3:TE-*123"
+        ]
+      }
+    ],
+    "standalone_is_separate_control": true,
+    "max_missing_prefix_capacity": {
+      "0": [
+        "*123"
+      ],
+      "1": [
+        "*123",
+        "TE-*123"
+      ],
+      "2": [
+        "*123",
+        "TE-*123",
+        "TA-I-*123"
+      ]
+    },
+    "witnessed_left_divider_survivors": [
+      "*123"
+    ],
+    "unknown_capacity_actual": true,
+    "novel_reading_established": false
+  },
+  "aliases": [
+    {
+      "display": "TA-I-AROM",
+      "neutral": [
+        "TA",
+        "I",
+        "*123"
+      ],
+      "semantic_gloss_added": false
+    },
+    {
+      "display": "TE-AROM",
+      "neutral": [
+        "TE",
+        "*123"
+      ],
+      "semantic_gloss_added": false
+    },
+    {
+      "display": "A-AROM-TE",
+      "neutral": [
+        "A",
+        "*123",
+        "TE"
+      ],
+      "semantic_gloss_added": false
+    },
+    {
+      "display": "DU-AROM-A",
+      "neutral": [
+        "DU",
+        "*123",
+        "A"
+      ],
+      "semantic_gloss_added": false
+    }
+  ],
+  "order_audit": {
+    "enumeration": [
+      {
+        "k": 1,
+        "accepted_permutations": 1,
+        "all_permutations": 1,
+        "accepted_fraction": "1",
+        "order_information_bits": -0.0,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 2,
+        "accepted_permutations": 2,
+        "all_permutations": 2,
+        "accepted_fraction": "1",
+        "order_information_bits": -0.0,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 3,
+        "accepted_permutations": 6,
+        "all_permutations": 6,
+        "accepted_fraction": "1",
+        "order_information_bits": -0.0,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 4,
+        "accepted_permutations": 8,
+        "all_permutations": 24,
+        "accepted_fraction": "1/3",
+        "order_information_bits": 1.5849625007211563,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 5,
+        "accepted_permutations": 10,
+        "all_permutations": 120,
+        "accepted_fraction": "1/12",
+        "order_information_bits": 3.584962500721156,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 6,
+        "accepted_permutations": 12,
+        "all_permutations": 720,
+        "accepted_fraction": "1/60",
+        "order_information_bits": 5.906890595608519,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 7,
+        "accepted_permutations": 14,
+        "all_permutations": 5040,
+        "accepted_fraction": "1/360",
+        "order_information_bits": 8.491853096329674,
+        "is_empirical_p_value": false
+      },
+      {
+        "k": 8,
+        "accepted_permutations": 16,
+        "all_permutations": 40320,
+        "accepted_fraction": "1/2520",
+        "order_information_bits": 11.29920801838728,
+        "is_empirical_p_value": false
+      }
+    ],
+    "published_reduced_rows": [
+      {
+        "tablet": "HT85a",
+        "phase": "construction",
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "distinct_labels": 7,
+        "directions": [
+          1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/360",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT7",
+        "phase": "construction",
+        "labels": [
+          7,
+          8
+        ],
+        "distinct_labels": 2,
+        "directions": [
+          1,
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT85b",
+        "phase": "construction",
+        "labels": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "distinct_labels": 6,
+        "directions": [
+          1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/60",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT122a",
+        "phase": "construction",
+        "labels": [
+          3,
+          4,
+          6,
+          13,
+          14,
+          15,
+          19,
+          1
+        ],
+        "distinct_labels": 8,
+        "directions": [
+          1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/2520",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT9a",
+        "phase": "construction",
+        "labels": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "distinct_labels": 5,
+        "directions": [
+          1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/12",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT49",
+        "phase": "construction",
+        "labels": [
+          18,
+          19
+        ],
+        "distinct_labels": 2,
+        "directions": [
+          1,
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT93",
+        "phase": "additional",
+        "labels": [
+          2,
+          1,
+          2
+        ],
+        "distinct_labels": 2,
+        "directions": [
+          1,
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": "Simple A-B-A closure adds no ordering restriction in this model."
+      },
+      {
+        "tablet": "HT122b",
+        "phase": "additional",
+        "labels": [
+          3,
+          7
+        ],
+        "distinct_labels": 2,
+        "directions": [
+          1,
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT13",
+        "phase": "additional",
+        "labels": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "distinct_labels": 4,
+        "directions": [
+          -1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/3",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT10a",
+        "phase": "additional",
+        "labels": [
+          7,
+          3,
+          1,
+          9
+        ],
+        "distinct_labels": 4,
+        "directions": [
+          -1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/3",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT6b",
+        "phase": "additional",
+        "labels": [
+          11,
+          10,
+          2
+        ],
+        "distinct_labels": 3,
+        "directions": [
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": null
+      },
+      {
+        "tablet": "PH(?)31",
+        "phase": "additional",
+        "labels": [
+          12,
+          19
+        ],
+        "distinct_labels": 2,
+        "directions": [
+          1,
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": null
+      },
+      {
+        "tablet": "HT3",
+        "phase": "additional",
+        "labels": [
+          12,
+          19,
+          12
+        ],
+        "distinct_labels": 2,
+        "directions": [
+          1,
+          -1
+        ],
+        "order_discriminating_under_model": false,
+        "accepted_fraction_for_distinct_labels": "1",
+        "repeat_note": "Simple A-B-A closure adds no ordering restriction in this model."
+      },
+      {
+        "tablet": "HT9b",
+        "phase": "additional",
+        "labels": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "distinct_labels": 4,
+        "directions": [
+          1
+        ],
+        "order_discriminating_under_model": true,
+        "accepted_fraction_for_distinct_labels": "1/3",
+        "repeat_note": null
+      }
+    ],
+    "additional_rows_discriminating": 3,
+    "additional_rows_total": 8,
+    "HT9b_full_preservation_sensitivity": {
+      "retained_selected_groups": [],
+      "discrimination_survives": false,
+      "interpretation": "Conservative sensitivity analysis, NOT a verdict that the published readings are wrong."
+    },
+    "is_blind_test": false,
+    "no_combined_significance_claim": true
+  },
+  "accounts": {
+    "shared_pairs": [
+      {
+        "label": "QE-SI-ZU-E",
+        "ZA4": "4",
+        "ZA15": "57",
+        "label_preserved_both": true,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ],
+        "difference_ZA15_minus_ZA4": "53",
+        "ZA15_no_more_than_ZA4": false,
+        "ZA4_no_more_than_ZA15": true
+      },
+      {
+        "label": "Ib-NU-MA-RE",
+        "ZA4": "13",
+        "ZA15": "6",
+        "label_preserved_both": true,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ],
+        "note": "Ib is retained as the edition’s variant designation, not interpreted as a suffix.",
+        "difference_ZA15_minus_ZA4": "-7",
+        "ZA15_no_more_than_ZA4": true,
+        "ZA4_no_more_than_ZA15": false
+      },
+      {
+        "label": "SI-PI-KI",
+        "ZA4": "5",
+        "ZA15": "5/2",
+        "label_preserved_both": false,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ],
+        "note": "PI doubtful on ZA15. Quantity 2 J uses conditional J=1/2; excluded from strict name-pair test.",
+        "difference_ZA15_minus_ZA4": "-5/2",
+        "ZA15_no_more_than_ZA4": true,
+        "ZA4_no_more_than_ZA15": false
+      },
+      {
+        "label": "KA-DI",
+        "ZA4": "3",
+        "ZA15": "3",
+        "label_preserved_both": true,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ],
+        "difference_ZA15_minus_ZA4": "0",
+        "ZA15_no_more_than_ZA4": true,
+        "ZA4_no_more_than_ZA15": true
+      }
+    ],
+    "strict_pairs": 3,
+    "simple_settlement_ZA15_against_ZA4_survives": false,
+    "simple_settlement_ZA4_against_ZA15_survives": false,
+    "ZA15_first_five_sum": "157/2",
+    "ZA15_last_four_sum": "17",
+    "ZA15_all_entries_sum": "191/2",
+    "ZA15_closing_sum": "95",
+    "ZA15_residual": "1/2",
+    "quantities_not_repaired": true,
+    "direction_symmetry": {
+      "hypothetical_forward_edges": [
+        {
+          "record": "ZA15:QE-SI-ZU-E",
+          "source_entity": "QE-SI-ZU-E",
+          "recipient_entity": "UNSPECIFIED_ACCOUNT_CENTRE",
+          "commodity": "conventionally-VIN",
+          "quantity": "57"
+        },
+        {
+          "record": "ZA15:Ib-NU-MA-RE",
+          "source_entity": "Ib-NU-MA-RE",
+          "recipient_entity": "UNSPECIFIED_ACCOUNT_CENTRE",
+          "commodity": "conventionally-VIN",
+          "quantity": "6"
+        },
+        {
+          "record": "ZA15:KA-DI",
+          "source_entity": "KA-DI",
+          "recipient_entity": "UNSPECIFIED_ACCOUNT_CENTRE",
+          "commodity": "conventionally-VIN",
+          "quantity": "3"
+        }
+      ],
+      "hypothetical_reverse_edges": [
+        {
+          "record": "ZA15:QE-SI-ZU-E",
+          "source_entity": "UNSPECIFIED_ACCOUNT_CENTRE",
+          "recipient_entity": "QE-SI-ZU-E",
+          "commodity": "conventionally-VIN",
+          "quantity": "57"
+        },
+        {
+          "record": "ZA15:Ib-NU-MA-RE",
+          "source_entity": "UNSPECIFIED_ACCOUNT_CENTRE",
+          "recipient_entity": "Ib-NU-MA-RE",
+          "commodity": "conventionally-VIN",
+          "quantity": "6"
+        },
+        {
+          "record": "ZA15:KA-DI",
+          "source_entity": "UNSPECIFIED_ACCOUNT_CENTRE",
+          "recipient_entity": "KA-DI",
+          "commodity": "conventionally-VIN",
+          "quantity": "3"
+        }
+      ],
+      "observations_identical_when_direction_unobserved": true,
+      "entire_corpus_impossibility_theorem": false
+    }
+  },
+  "roundels": {
+    "written_group_to_distinct_seal_designs": {
+      "KA-KU-PA": [
+        "CMS II.6 11 / AT125",
+        "CMS II.6 21 / AT112"
+      ]
+    },
+    "one_written_group_one_seal_design_model_survives": false,
+    "personal_name_ruled_out": false,
+    "museum_impressions_match_written_quantity": true,
+    "written_name_of_seal_owner_identified": false,
+    "source_or_recipient_lexically_identified": false
+  },
+  "verdict": {
+    "TA_I_123_unique_completion": false,
+    "new_English_sentence_deciphered": false,
+    "new_testable_constraints": true,
+    "publication_priority_established": false
+  }
+}

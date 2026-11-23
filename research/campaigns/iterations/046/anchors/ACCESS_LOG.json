@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-11",
+  "normal_retrievals": [
+    {
+      "source": "GORILA III",
+      "route": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+      "outcome": "complete primary edition acquired"
+    },
+    {
+      "source": "Phillips2008",
+      "route": "https://www.austriaca.at/0xc1aa5572%200x001bd0f0.pdf",
+      "outcome": "catalogue part acquired"
+    },
+    {
+      "source": "Ferrence/Giumlia-Mair2014",
+      "route": "https://www.jstage.jst.go.jp/article/isijinternational/54/5/54_1139/_pdf/-char/en",
+      "outcome": "complete paper acquired"
+    },
+    {
+      "source": "Del Freo2024",
+      "route": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1843/1753/3478",
+      "outcome": "complete paper acquired"
+    },
+    {
+      "source": "OUP2024/FUP2025",
+      "route": "Shared root-agent downloads; source ledger gives original institutional/publisher URLs",
+      "outcome": "complete PDFs acquired by parent using ordinary browser download; selected pages inspected here"
+    }
+  ],
+  "bounded_access_gaps": [
+    {
+      "source": "Melena1987",
+      "routes": "Both search engines; Minos official issue archive; prior local holdings and parent Library search",
+      "outcome": "Bibliography only; Minos20–22 absent from official archive. Not read."
+    },
+    {
+      "source": "Brandon2025, Honeybee Ontologies in the Aegean Bronze Age",
+      "metadata_url": "https://research.manchester.ac.uk/en/studentTheses/honeybee-ontologies-in-the-aegean-bronze-age/",
+      "pdf_url": "https://research.manchester.ac.uk/files/1656022853/FULL_TEXT.PDF",
+      "outcome": "Official metadata read; full PDF403 in web and normal HTTP. No source-specific residue claim made."
+    },
+    {
+      "source": "Nosch/Ulanowska2021",
+      "url": "https://www.researchgate.net/publication/361351692_The_materiality_of_the_Cretan_Hieroglyphic_script_textile_production-related_referents_to_hieroglyphic_signs_on_seals_and_sealings_from_Middle_Bronze_Age_Crete",
+      "outcome": "Author-uploaded web full text accessible; cited comb pages read. Download-link404 and corrected direct link unavailable. No figure-pixel inspection claimed."
+    }
+  ],
+  "FUP_screening_scope": [
+    {
+      "author": "Ilse Schoep",
+      "chapter": "Some reflections on seal use and seal users in Late Minoan I Crete (ca1600–1450 BC)",
+      "read_printed_pages": "199–211 substantive discussion",
+      "outcome": "No new exact written element–referent join; previously exposed roundels/noduli remain exposed."
+    },
+    {
+      "author": "Enrico De Benedictis",
+      "chapter": "Communication breakdown: marks on weights and their role in metrological identification",
+      "read_printed_pages": "221–233",
+      "outcome": "Cypriot comparators and useful cautions; no direct Linear A join established. Later chapter pages not claimed read."
+    }
+  ],
+  "scope_note": "No bypass of source restrictions, no private contacts, no purchases. Changed acquisition routes used openly accessible institutional, publisher or author resources."
+}

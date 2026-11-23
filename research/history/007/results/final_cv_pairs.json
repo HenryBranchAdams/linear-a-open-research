@@ -1,0 +1,188 @@
+[
+  {
+    "stable_signs": [
+      "A",
+      "DA"
+    ],
+    "last_sign_consonant_label": "R",
+    "forms": [
+      "A-DA-RA",
+      "A-DA-RO"
+    ],
+    "endings": [
+      "RA",
+      "RO"
+    ],
+    "audit": {
+      "forms": [
+        "A-DA-RA",
+        "A-DA-RO"
+      ],
+      "status": "index_only",
+      "ids": []
+    }
+  },
+  {
+    "stable_signs": [
+      "DA",
+      "TA"
+    ],
+    "last_sign_consonant_label": "R",
+    "forms": [
+      "DA-TA-RA",
+      "DA-TA-RE"
+    ],
+    "endings": [
+      "RA",
+      "RE"
+    ],
+    "audit": {
+      "forms": [
+        "DA-TA-RA",
+        "DA-TA-RE"
+      ],
+      "status": "complete_written_comparison",
+      "ids": [
+        "ht6_datara",
+        "ht88_datare"
+      ],
+      "caveat": "Different contexts do not establish same referent or morphology."
+    }
+  },
+  {
+    "stable_signs": [
+      "JA",
+      "SA",
+      "SA",
+      "RA"
+    ],
+    "last_sign_consonant_label": "M",
+    "forms": [
+      "JA-SA-SA-RA-MA",
+      "JA-SA-SA-RA-ME"
+    ],
+    "endings": [
+      "MA",
+      "ME"
+    ],
+    "audit": {
+      "forms": [
+        "JA-SA-SA-RA-MA",
+        "JA-SA-SA-RA-ME"
+      ],
+      "status": "boundary_problem",
+      "ids": [
+        "kn10_face_a",
+        "kn10_joined",
+        "io6_jasasara"
+      ],
+      "caveat": "Audited MA is a face segment continuing -NA; not an independent complete word."
+    }
+  },
+  {
+    "stable_signs": [
+      "KU",
+      "*79"
+    ],
+    "last_sign_consonant_label": "N",
+    "forms": [
+      "KU-*79-NA",
+      "KU-*79-NI"
+    ],
+    "endings": [
+      "NA",
+      "NI"
+    ],
+    "audit": {
+      "forms": [
+        "KU-*79-NA",
+        "KU-*79-NI"
+      ],
+      "status": "index_only",
+      "ids": []
+    }
+  },
+  {
+    "stable_signs": [
+      "SI",
+      "DA"
+    ],
+    "last_sign_consonant_label": "R",
+    "forms": [
+      "SI-DA-RE",
+      "SI-DA-RO"
+    ],
+    "endings": [
+      "RE",
+      "RO"
+    ],
+    "audit": {
+      "forms": [
+        "SI-DA-RE",
+        "SI-DA-RO"
+      ],
+      "status": "partial_source_audit",
+      "ids": [
+        "ht17_sidare"
+      ],
+      "caveat": "GO2 retrieval failed; SI-DA-RO not reverified."
+    }
+  },
+  {
+    "stable_signs": [
+      "TA",
+      "NA"
+    ],
+    "last_sign_consonant_label": "T",
+    "forms": [
+      "TA-NA-TE",
+      "TA-NA-TI"
+    ],
+    "endings": [
+      "TE",
+      "TI"
+    ],
+    "audit": {
+      "forms": [
+        "TA-NA-TE",
+        "TA-NA-TI"
+      ],
+      "status": "complete_written_comparison",
+      "ids": [
+        "za10_tanate",
+        "ht7_tanati",
+        "ht10_tanati",
+        "ht98_tanati"
+      ],
+      "caveat": "TE/TI difference is perfectly confounded with site in these audited records."
+    }
+  },
+  {
+    "stable_signs": [
+      "U",
+      "TA",
+      "I"
+    ],
+    "last_sign_consonant_label": "S",
+    "forms": [
+      "U-TA-I-SE",
+      "U-TA-I-SI"
+    ],
+    "endings": [
+      "SE",
+      "SI"
+    ],
+    "audit": {
+      "forms": [
+        "U-TA-I-SE",
+        "U-TA-I-SI"
+      ],
+      "status": "boundary_problem",
+      "ids": [
+        "kh7_utaise",
+        "kh16_utaisi"
+      ],
+      "caveat": "SI-form has missing left boundary; shared *303+D context is observed but not a directional anchor."
+    }
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "min_stable_signs": 1,
+    "max_prefix_signs": 1,
+    "vowels": "EI",
+    "grids": 6,
+    "distinct_observed_form_sets": 6,
+    "grids_after_one_boundary_label_mask": 6
+  },
+  {
+    "min_stable_signs": 1,
+    "max_prefix_signs": 1,
+    "vowels": "AEIOU",
+    "grids": 68,
+    "distinct_observed_form_sets": 68,
+    "grids_after_one_boundary_label_mask": 66
+  },
+  {
+    "min_stable_signs": 1,
+    "max_prefix_signs": 2,
+    "vowels": "EI",
+    "grids": 14,
+    "distinct_observed_form_sets": 13,
+    "grids_after_one_boundary_label_mask": 14
+  },
+  {
+    "min_stable_signs": 1,
+    "max_prefix_signs": 2,
+    "vowels": "AEIOU",
+    "grids": 114,
+    "distinct_observed_form_sets": 111,
+    "grids_after_one_boundary_label_mask": 109
+  },
+  {
+    "min_stable_signs": 2,
+    "max_prefix_signs": 1,
+    "vowels": "EI",
+    "grids": 1,
+    "distinct_observed_form_sets": 1,
+    "grids_after_one_boundary_label_mask": 1
+  },
+  {
+    "min_stable_signs": 2,
+    "max_prefix_signs": 1,
+    "vowels": "AEIOU",
+    "grids": 3,
+    "distinct_observed_form_sets": 3,
+    "grids_after_one_boundary_label_mask": 1
+  },
+  {
+    "min_stable_signs": 2,
+    "max_prefix_signs": 2,
+    "vowels": "EI",
+    "grids": 1,
+    "distinct_observed_form_sets": 1,
+    "grids_after_one_boundary_label_mask": 1
+  },
+  {
+    "min_stable_signs": 2,
+    "max_prefix_signs": 2,
+    "vowels": "AEIOU",
+    "grids": 6,
+    "distinct_observed_form_sets": 4,
+    "grids_after_one_boundary_label_mask": 1
+  },
+  {
+    "min_stable_signs": 3,
+    "max_prefix_signs": 1,
+    "vowels": "EI",
+    "grids": 0,
+    "distinct_observed_form_sets": 0,
+    "grids_after_one_boundary_label_mask": 0
+  },
+  {
+    "min_stable_signs": 3,
+    "max_prefix_signs": 1,
+    "vowels": "AEIOU",
+    "grids": 2,
+    "distinct_observed_form_sets": 2,
+    "grids_after_one_boundary_label_mask": 0
+  },
+  {
+    "min_stable_signs": 3,
+    "max_prefix_signs": 2,
+    "vowels": "EI",
+    "grids": 0,
+    "distinct_observed_form_sets": 0,
+    "grids_after_one_boundary_label_mask": 0
+  },
+  {
+    "min_stable_signs": 3,
+    "max_prefix_signs": 2,
+    "vowels": "AEIOU",
+    "grids": 2,
+    "distinct_observed_form_sets": 2,
+    "grids_after_one_boundary_label_mask": 0
+  }
+]

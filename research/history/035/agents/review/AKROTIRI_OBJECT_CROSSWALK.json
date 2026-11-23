@@ -1,0 +1,53 @@
+{
+  "scope": "Bounded audit of available sources, not a universal no-inscription/no-analysis claim.",
+  "objects": [
+    {
+      "object": "N69",
+      "inventory": "Akrotiri A8942",
+      "CMS": "V Suppl.3 no.401",
+      "type": "one-hole hanging nodule",
+      "paste_group_macroscopic": "D",
+      "findspot": "D18b",
+      "readable_inscription": null,
+      "incision_status": "Lower half missing; original author says whether it was incised cannot be known.",
+      "laboratory_sample_id": null,
+      "object_specific_chemical_result_in_inspected_packet": null,
+      "source": "REV35-S01",
+      "pages": [
+        107,
+        108,
+        195,
+        196,
+        326
+      ]
+    },
+    {
+      "object": "N70",
+      "inventory": "Akrotiri A11695",
+      "CMS": null,
+      "CMS_absence_reason": "Seal impression is lost.",
+      "type": "two-hole hanging nodule",
+      "paste_group_macroscopic": "E",
+      "findspot": "D18b",
+      "readable_inscription": null,
+      "incision_status": "No readable designation recovered in inspected discussion and catalogue.",
+      "laboratory_sample_id": null,
+      "object_specific_chemical_result_in_inspected_packet": null,
+      "preservation_discrepancy": "Discussion p110 describes roughly one-third; catalogue p327 says half(?) preserved. Neither fraction used to infer a missing inscription.",
+      "source": "REV35-S01",
+      "pages": [
+        110,
+        195,
+        196,
+        327
+      ]
+    }
+  ],
+  "sampling_limit": "Karnava2018 p196 n912 reports fewer than20 Akrotiri samples and precise methodology/results not then published.",
+  "provenance_gate": "No exact sample-to-readable-designation join recovered.",
+  "earlier_chemical_source_status": {
+    "source": "Müller2005, Travelling sealings – evidence of emporia?, p789",
+    "access": "Bibliographic lead and later citation only; original source not independently acquired.",
+    "caution": "Do not equate this earlier analysis with the later Goren/Panagiotopoulos2005–06 programme, and do not use missing later sample IDs to disprove the earlier claim."
+  }
+}

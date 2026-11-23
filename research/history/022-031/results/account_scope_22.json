@@ -1,0 +1,217 @@
+{
+  "iteration": 22,
+  "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "exact_KIRO_records": 12,
+  "exact_KIRO_tokens": 16,
+  "scope_controls": [
+    {
+      "record": "HT88",
+      "local_items": 6,
+      "local_sum": 6,
+      "closing_quantity": "6",
+      "closing_damage": false,
+      "candidate_scope_sums": {
+        "KIRO_block": 6,
+        "prior_RE_ZA_alone": 6,
+        "include_prior_7": 13,
+        "include_prior_6_and_7": 19,
+        "whole_record_excluding_total": 39
+      },
+      "independent_boundary": "vacat line 3",
+      "arithmetic_closure_only_if_no_lost_numeral": false,
+      "numerically_compatible_candidate_scopes": [
+        "KIRO_block",
+        "prior_RE_ZA_alone"
+      ]
+    },
+    {
+      "record": "HT94b",
+      "local_items": 5,
+      "local_sum": 5,
+      "closing_quantity": "5[",
+      "closing_damage": true,
+      "candidate_scope_sums": {
+        "KIRO_block": 5,
+        "include_following_two_surviving_units": 7
+      },
+      "independent_boundary": "vacat line 4 after closing quantity; new *86 heading",
+      "arithmetic_closure_only_if_no_lost_numeral": true,
+      "numerically_compatible_candidate_scopes": [
+        "KIRO_block"
+      ]
+    },
+    {
+      "record": "HT117a",
+      "local_items": 10,
+      "local_sum": 10,
+      "closing_quantity": "10",
+      "closing_damage": false,
+      "candidate_scope_sums": {
+        "KIRO_first_block": 10,
+        "all_face_a_items": 15,
+        "both_faces_items": 17
+      },
+      "independent_boundary": "ruled line below KURO10; new SA-TA heading",
+      "arithmetic_closure_only_if_no_lost_numeral": false,
+      "numerically_compatible_candidate_scopes": [
+        "KIRO_first_block"
+      ]
+    }
+  ],
+  "HT1_later_subset_test": {
+    "target": 197,
+    "later_values": [
+      70,
+      52,
+      109,
+      105
+    ],
+    "all_nonempty_subsets": [
+      {
+        "indices": [
+          0
+        ],
+        "sum": 70
+      },
+      {
+        "indices": [
+          1
+        ],
+        "sum": 52
+      },
+      {
+        "indices": [
+          2
+        ],
+        "sum": 109
+      },
+      {
+        "indices": [
+          3
+        ],
+        "sum": 105
+      },
+      {
+        "indices": [
+          0,
+          1
+        ],
+        "sum": 122
+      },
+      {
+        "indices": [
+          0,
+          2
+        ],
+        "sum": 179
+      },
+      {
+        "indices": [
+          0,
+          3
+        ],
+        "sum": 175
+      },
+      {
+        "indices": [
+          1,
+          2
+        ],
+        "sum": 161
+      },
+      {
+        "indices": [
+          1,
+          3
+        ],
+        "sum": 157
+      },
+      {
+        "indices": [
+          2,
+          3
+        ],
+        "sum": 214
+      },
+      {
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "sum": 231
+      },
+      {
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "sum": 227
+      },
+      {
+        "indices": [
+          0,
+          2,
+          3
+        ],
+        "sum": 284
+      },
+      {
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "sum": 266
+      },
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sum": 336
+      }
+    ],
+    "matches": [],
+    "later_sum": 336
+  },
+  "HT94_same_object_test": {
+    "a_visible_component_sum": 111,
+    "a_KURO": 110,
+    "b_visible_KIRO_unit_sum": 5,
+    "a_sum_minus_b": 106,
+    "a_sum_plus_b": 116,
+    "a_total_minus_b": 105,
+    "a_total_plus_b": 115,
+    "a_discrepancy": 1,
+    "warning": "Source text has damaged/reworked signs; no repair chosen to force arithmetic."
+  },
+  "HT15_local_test": {
+    "values": [
+      684,
+      570,
+      400
+    ],
+    "684_minus_570": 114,
+    "equals_KIRO400": false,
+    "common_commodity_not_established": true
+  },
+  "edition_checked_records": [
+    "HT1",
+    "HT15",
+    "HT30",
+    "HT34",
+    "HT37",
+    "HT55a",
+    "HT88",
+    "HT93b",
+    "HT94b",
+    "HT117a",
+    "HT123+124a",
+    "HT123+124b"
+  ],
+  "verdict": "Two complete local unit-list closures, one damage-conditional closure; universal whole-record subtotal and selected cross-face residual models fail. Semantic class remains undetermined."
+}

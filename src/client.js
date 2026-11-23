@@ -22,11 +22,11 @@ document.querySelectorAll('[data-copy]').forEach(button => button.addEventListen
   const historical = button.dataset.copy === 'prompt';
   try {
     await navigator.clipboard.writeText(field.value);
-    status.textContent = button.dataset.copyMessage || (historical ? 'Historical prompt copied. Current corrections and the new research gate still apply.' : 'Current brief copied. No experiment has been started or task reserved.');
+    status.textContent = button.dataset.copyMessage || (historical ? 'Historical prompt copied. Read the current corrections and research requirements before using it.' : 'Current research brief copied. This does not start an experiment or reserve a task.');
   } catch {
     const disclosure = field.closest('details'); if (disclosure) disclosure.open = true;
     field.focus(); field.select();
-    status.textContent = 'The text is selected. Copy it manually. No experiment has been started or task reserved.';
+    status.textContent = 'Automatic copying is unavailable. The text is selected; copy it using your browser or keyboard.';
   }
 }));
 
@@ -50,8 +50,8 @@ if (controls) {
     document.querySelector('.equation-grid').classList.toggle('is-single', reading !== 'both');
     document.querySelectorAll('[data-label-a]').forEach(label => label.textContent = labels[0]);
     document.querySelectorAll('[data-label-b]').forEach(label => label.textContent = labels[1]);
-    const consequence = reading === '37' ? '70 + 37 = 107. This rejects the exact complement under the stated assumptions; it does not select a meaning.' : reading === '30' ? '70 + 30 = 100. The complement fits under the stated assumptions; its meaning remains open.' : 'The 30 branch gives 100; the 37 branch gives 107. The reading changes the arithmetic, while meaning still needs independent evidence.';
-    const story = interpretation.value === 'neutral' ? 'The labels are neutral quantities.' : `“${labels[0]} / ${labels[1]}” is an illustrative hypothesis, not a translation. Changing the labels adds no evidence.`;
+    const consequence = reading === '37' ? '70 + 37 = 107. Under the stated assumptions, the quantities do not add up to 100. This calculation does not establish what the entries mean.' : reading === '30' ? '70 + 30 = 100. Under the stated assumptions, the quantities add up to 100. Their meaning remains unresolved.' : 'Reading the numeral as 30 gives a total of 100; reading it as 37 gives 107. The reading changes the arithmetic. Establishing meaning still needs independent evidence.';
+    const story = interpretation.value === 'neutral' ? 'Part A and Part B name quantities without assigning them a meaning.' : `“${labels[0]} / ${labels[1]}” is an illustrative hypothesis, not a translation. Changing the labels adds no evidence.`;
     document.getElementById('demo-feedback').textContent = `${consequence} ${story}`;
   }
   controls.addEventListener('change', updateExample);
@@ -75,11 +75,11 @@ if (draftForm) {
   const keys = ['mission','title','target','body','sources','method','uncertainty','exposure','credit','license','relatedId'];
   const status = document.getElementById('draft-status');
   const guidance = {
-    source: 'A citation, access route and the page or figure that matters. A missing-source lead can be enough.',
+    source: 'Give the citation, where to find it, and the relevant page or figure. A lead to a missing source can be enough.',
     correction: 'The exact claim, your correction and supporting evidence. Identify what changes and what still holds.',
-    reproduction: 'Input version, commands, actual output and any mismatch. Reproducing an exposed result is different from unused validation.',
-    review: 'The work you reviewed, checks you performed and remaining uncertainty. Your review is public evidence for others to assess.',
-    idea: 'Serious alternatives, a separating observation and a finite checking route. Explain what would stop the investigation.',
+    reproduction: 'Give the input version, commands, actual output and any differences. Reproducing a known result checks the analysis; testing a prediction against previously unseen evidence is a separate step.',
+    review: 'Identify the work you reviewed, the checks you performed and the remaining uncertainty. Your review will be public for others to assess.',
+    idea: 'Explain the competing interpretations, what evidence could distinguish them, and how you would check it. State when you would stop the investigation.',
   };
   function values() { return Object.fromEntries(keys.map(key => [key, draftForm.elements.namedItem(key).value])); }
   function setRequirements() {
@@ -89,7 +89,7 @@ if (draftForm) {
     draftForm.elements.namedItem('method').required = ['reproduction','review'].includes(type);
   }
   function saveDraft() {
-    try { localStorage.setItem(storageKey, JSON.stringify(values())); status.textContent = 'Draft saved on this browser. It has not been submitted.'; }
+    try { localStorage.setItem(storageKey, JSON.stringify(values())); status.textContent = 'Draft saved in this browser. It has not been submitted.'; }
     catch { status.textContent = 'This browser cannot save the draft. Download a copy before leaving.'; }
   }
   try {
@@ -102,15 +102,19 @@ if (draftForm) {
           control.value = saved[key].slice(0, control.maxLength > 0 ? control.maxLength : 40000);
         }
       }
-      status.textContent = 'Your draft was restored on this browser. Nothing has been submitted.';
+      status.textContent = 'Your saved draft has been restored in this browser. It has not been submitted.';
     }
-  } catch { status.textContent = 'Local draft storage is unavailable. You can still write and download a copy.'; }
+  } catch { status.textContent = 'This browser cannot save drafts automatically. You can still write and download a copy.'; }
   const routeParams = new URLSearchParams(location.search);
   if (routeParams.has('type')) draftForm.elements.namedItem('mission').value = draftForm.dataset.draftType;
+  if (routeParams.has('target')) {
+    draftForm.elements.namedItem('target').value = routeParams.get('target').slice(0,1000);
+    status.textContent = 'This draft refers to the selected research record. Check any saved text before submitting.';
+  }
   if (draftForm.dataset.draftRelated) {
     draftForm.elements.namedItem('relatedId').value = draftForm.dataset.draftRelated;
     draftForm.elements.namedItem('target').value = location.origin + '/contributions/' + draftForm.dataset.draftRelated;
-    status.textContent = 'Independent review linked to the selected contribution. Any saved draft text is retained for you to check.';
+    status.textContent = 'This draft now links to the selected contribution for review. Any text from a saved draft is still here; check it before submitting.';
   }
   setRequirements();
   draftForm.addEventListener('input', () => {setRequirements(); saveDraft();});
@@ -126,21 +130,23 @@ if (draftForm) {
     document.getElementById('draft-title').focus({preventScroll:true});
   }));
   function markdownDraft(data) {
-    const labels = {target:'Evidence or claim',body:'Contribution',sources:'Sources and provenance',method:'Checks and reproduction',uncertainty:'Alternatives and limits',exposure:'Prior exposure',credit:'Credit and assistance'};
+    const labels = {target:'Evidence or claim',body:'Contribution',sources:'Sources and input versions',method:'Method and checks',uncertainty:'Alternatives and limits',exposure:'Evidence already seen',credit:'Credit and assistance'};
+    const typeLabel = {source:'Source contribution',correction:'Correction or challenge',reproduction:'Reproduction report',review:'Independent review',idea:'Evidence proposal'}[data.mission] || data.mission;
+    const reuse = {'CC-BY-4.0':'CC BY 4.0: reuse my original text with attribution.','CC0-1.0':'CC0 1.0: a public-domain dedication for my original text.','UNSPECIFIED':'No additional reuse license is granted for my original text.'}[data.license] || data.license;
     return '# ' + (data.title || 'Untitled contribution') + '\n\n' +
-      'Contribution type: ' + data.mission + '\nBaseline: C044 / D2026-10-26\nStatus: Draft — not submitted or reviewed\n\n' +
+      'Contribution type: ' + typeLabel + '\nResearch record: through campaign 048; documented on 18 November 2026\nStatus: Draft; not submitted or reviewed\n\n' +
       Object.entries(labels).map(([key,label]) => '## ' + label + '\n\n' + (data[key] || 'Not declared.') + '\n').join('\n') +
       '\n## Related contribution\n\n' + (data.relatedId ? 'https://linear-a-open-research.madebyhenry.chatgpt.site/contributions/' + data.relatedId : 'None specified.') +
-      '\n\n## Reuse permission\n\n' + data.license + ' for my original text. Referenced material retains its own rights.\n\n' +
-      'Prepared from https://linear-a-open-research.madebyhenry.chatgpt.site/contribute. This draft does not create a claim, start an experiment or change the reviewed research record.\n';
+      '\n\n## Reuse permission\n\n' + reuse + ' Referenced material retains its own rights.\n\n' +
+      'Prepared from https://linear-a-open-research.madebyhenry.chatgpt.site/contribute. Preparing this draft does not reserve a task, start an experiment or change the reviewed research record.\n';
   }
   document.querySelectorAll('[data-draft-download]').forEach(button => button.addEventListener('click', () => {
     const data = values(), format = button.dataset.draftDownload;
-    const text = format === 'json' ? JSON.stringify({format:'linear-a-contribution-draft',schemaVersion:1,status:'draft',baseline:'C044 / D2026-10-26',...data}, null, 2) : markdownDraft(data);
+    const text = format === 'json' ? JSON.stringify({format:'linear-a-contribution-draft',schemaVersion:1,status:'draft',baseline:'C048 / 2026-11-18',...data}, null, 2) : markdownDraft(data);
     const url = URL.createObjectURL(new Blob([text], {type:format === 'json' ? 'application/json' : 'text/markdown;charset=utf-8'}));
     const link = document.createElement('a'); link.href = url; link.download = 'linear-a-' + data.mission + '-draft.' + format;
     document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
-    status.textContent = 'Draft downloaded. It has not been submitted. Keep the sources, credit and reuse terms with your copy.';
+    status.textContent = 'Draft download started. It has not been submitted. Keep the sources, credit and reuse terms with your copy.';
   }));
   const github = document.querySelector('[data-github-draft]');
   github.addEventListener('click', event => {
@@ -155,9 +161,9 @@ if (draftForm) {
     const url = 'https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?' + params.toString();
     if (url.length > 7000) {
       event.preventDefault();
-      status.textContent = 'This draft is too long for a GitHub prefill link. Download Markdown, then use the empty GitHub form below and paste or attach your draft.';
+      status.textContent = 'This draft is too long to include in a GitHub link. Download the Markdown file, then open the blank GitHub form below and paste or attach your draft.';
       let fallback = document.getElementById('github-empty-form');
-      if (!fallback) { fallback = document.createElement('a'); fallback.id='github-empty-form'; fallback.href='https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?template=research.yml'; fallback.textContent='Open an empty GitHub contribution form'; fallback.className='text-link'; status.after(fallback); }
+      if (!fallback) { fallback = document.createElement('a'); fallback.id='github-empty-form'; fallback.href='https://github.com/HenryBranchAdams/linear-a-open-research/issues/new?template=research.yml'; fallback.textContent='Open a blank GitHub contribution form'; fallback.className='text-link'; status.after(fallback); }
       return;
     }
     saveDraft(); github.href = url;
@@ -165,8 +171,49 @@ if (draftForm) {
   document.getElementById('clear-draft').addEventListener('click', () => {
     try { localStorage.removeItem(storageKey); } catch {}
     draftForm.reset(); setRequirements();
-    status.textContent = 'Saved draft cleared on this browser. Downloaded files and submitted records are unchanged.';
+    status.textContent = 'Saved draft cleared from this browser. Downloaded files and submitted contributions are unchanged.';
   });
 }
 
-if(document.modelContext?.registerTool){const lifecycle=new AbortController();window.addEventListener('pagehide',()=>lifecycle.abort(),{once:true});for(const tool of [{name:'get_research_prompt',description:'Read the unchanged historical prompt on an archived research-task page. It predates the current baseline and does not authorize new work or create a claim.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:false},execute(input){if(!input||typeof input!=='object'||Object.keys(input).length)throw new Error('No arguments accepted.');let prompt=document.querySelector('#prompt');if(!prompt)throw new Error('Open a research-question page first.');return {prompt:prompt.value,archived:true,currentBrief:'/contribute',claimed:false};}},{name:'filter_research_questions',description:'Filter the historical research-task archive by type, original effort, and archival status.',inputSchema:{type:'object',properties:{kind:{type:'string'},effort:{type:'string'},availability:{type:'string'}},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:false},execute(input){if(!input||Object.keys(input).some(x=>!['kind','effort','availability'].includes(x)))throw new Error('Invalid filters.');for(const [key,value]of Object.entries(input)){const el=document.querySelector('#'+key);if(!el||![...el.options].some(o=>o.value===value))throw new Error('Unknown filter value.');}for(const [key,value]of Object.entries(input))document.querySelector('#'+key).value=value;filters();return {visible:[...document.querySelectorAll('[data-question]')].filter(el=>!el.hidden).map(el=>el.dataset.id)};}}])try{Promise.resolve(document.modelContext.registerTool(tool,{signal:lifecycle.signal})).catch(()=>{});}catch{}}
+if(document.modelContext?.registerTool){const lifecycle=new AbortController();window.addEventListener('pagehide',()=>lifecycle.abort(),{once:true});for(const tool of [{name:'get_research_prompt',description:'Read the unchanged historical prompt on an archived research-task page. It predates the current baseline and does not authorize new work or create a claim.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:false},execute(input){if(!input||typeof input!=='object'||Object.keys(input).length)throw new Error('No arguments accepted.');let prompt=document.querySelector('#prompt');if(!prompt)throw new Error('Open a page in the historical task archive first.');return {prompt:prompt.value,archived:true,currentBrief:'/contribute',claimed:false};}},{name:'filter_research_questions',description:'Filter the historical research-task archive by type, original effort, and archival status.',inputSchema:{type:'object',properties:{kind:{type:'string'},effort:{type:'string'},availability:{type:'string'}},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:false},execute(input){if(!input||Object.keys(input).some(x=>!['kind','effort','availability'].includes(x)))throw new Error('Invalid filters.');for(const [key,value]of Object.entries(input)){const el=document.querySelector('#'+key);if(!el||![...el.options].some(o=>o.value===value))throw new Error('Unknown filter value.');}for(const [key,value]of Object.entries(input))document.querySelector('#'+key).value=value;filters();return {visible:[...document.querySelectorAll('[data-question]')].filter(el=>!el.hidden).map(el=>el.dataset.id)};}}])try{Promise.resolve(document.modelContext.registerTool(tool,{signal:lifecycle.signal})).catch(()=>{});}catch{}}
+
+
+// Poll only real public contributions. The campaign record has its own dated snapshot.
+const communityPanel = document.querySelector('[data-community-panel]');
+if (communityPanel) {
+  const button = document.getElementById('refresh-community');
+  const status = document.getElementById('community-status');
+  const container = document.getElementById('community-items');
+  let checking = false;
+  async function refreshCommunity(manual = false) {
+    if(checking || (!manual && document.hidden)) return;
+    checking = true; button.disabled = true;
+    if(manual) status.textContent = 'Checking public contributions…';
+    try {
+      const response = await fetch('/api/activity', {headers:{Accept:'application/json'},cache:'no-store'});
+      if(!response.ok) throw new Error('Unavailable');
+      const data = await response.json();
+      if(!data.communityAvailable) throw new Error('Unavailable');
+      const fragment = document.createDocumentFragment();
+      if(!data.community.length) {
+        const p = document.createElement('p');p.textContent = 'No public contributions have been submitted yet. Bring a source, a question, or a result someone else can check.';fragment.append(p);
+      } else {
+        const list = document.createElement('ol');list.className='hub-activity';
+        for(const item of data.community.slice(0,3)) {
+          const row=document.createElement('li'),stamp=document.createElement('div'),content=document.createElement('div');stamp.className='activity-stamp';
+          const name=document.createElement('span'),time=document.createElement('time');name.textContent=item.handle||'Contributor';time.textContent=item.dateLabel;stamp.append(name,time);
+          const type=document.createElement('p');type.className='activity-category';type.textContent=item.type;
+          const title=document.createElement('h3'),link=document.createElement('a');link.href='/contributions/'+encodeURIComponent(item.id);link.textContent=item.title;title.append(link);
+          const summary=document.createElement('p');summary.textContent=item.summary;content.append(type,title,summary);row.append(stamp,content);list.append(row);
+        }
+        fragment.append(list);
+      }
+      container.replaceChildren(fragment);
+      status.textContent = 'Contributions checked at '+new Date(data.checkedAt).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+'.';
+    } catch {status.textContent='Public contributions could not be refreshed. The research record remains available.';}
+    finally {checking=false;button.disabled=false;}
+  }
+  button.addEventListener('click',()=>refreshCommunity(true));
+  const timer=setInterval(()=>refreshCommunity(false),60000);
+  window.addEventListener('pagehide',()=>clearInterval(timer),{once:true});
+}

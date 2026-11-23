@@ -1,0 +1,36 @@
+{
+  "source": "KARNAVA2016",
+  "reported_form": "A-TA-NA-*46",
+  "inherited_index_contains_form": false,
+  "not_added_to_original_screen": true,
+  "reported_physical_facts": [
+    "Inscribed before firing",
+    "Cretan manufacture",
+    "Imported to Akrotiri"
+  ],
+  "published_proposal": "AB46 may express provenance and TE movement towards a place; explicitly tentative in source.",
+  "competing_compatible_interpretations": [
+    {
+      "inscription_function": "production_place",
+      "reason": "A production location can be marked before firing and remain on an exported vessel."
+    },
+    {
+      "inscription_function": "intended_destination",
+      "reason": "A maker can mark an intended destination before firing; the observed export does not identify which word names that destination."
+    },
+    {
+      "inscription_function": "maker_designation",
+      "reason": "A maker name can travel on an exported vessel without marking a source grammatical case."
+    },
+    {
+      "inscription_function": "owner_designation",
+      "reason": "An owner or commissioning party may be recorded before firing, without the form expressing motion."
+    },
+    {
+      "inscription_function": "dedication",
+      "reason": "A dedicated vessel may be inscribed before firing and subsequently exported."
+    }
+  ],
+  "semantic_roles_independently_selected": false,
+  "no_probabilistic_or_impossibility_claim": true
+}

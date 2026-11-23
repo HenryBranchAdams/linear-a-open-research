@@ -1,0 +1,1134 @@
+[
+  {
+    "record": "HT20",
+    "token_index": 11,
+    "token": "*21M",
+    "raw": "𐘑",
+    "next": "¹⁄₈",
+    "next_numeric": true,
+    "next_raw": "𐝄",
+    "prefix": [
+      "DI",
+      "¹⁄₂",
+      "\n"
+    ],
+    "suffix": [
+      "¹⁄₈",
+      "\n",
+      "SA-RE-JU",
+      "¹⁄₈",
+      "\n"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT20/words/11"
+  },
+  {
+    "record": "HT23b",
+    "token_index": 9,
+    "token": "MU",
+    "raw": "𐝫𐘕𐝫",
+    "next": "QA2+[?]+PU",
+    "next_numeric": false,
+    "next_raw": "𐚻𐝫",
+    "prefix": [
+      "\n",
+      "MI+JA+RU",
+      "\n"
+    ],
+    "suffix": [
+      "\n",
+      "QA2+[?]+PU",
+      "\n",
+      "QA2+[?]+RE",
+      "1"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT23b/words/9"
+  },
+  {
+    "record": "HT30",
+    "token_index": 26,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "SA-RA-RA",
+      "¹⁄₂",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "KI-RO",
+      "𐄁",
+      "CYP"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT30/words/26"
+  },
+  {
+    "record": "HT30",
+    "token_index": 40,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇𐝫",
+    "prefix": [
+      "VIN",
+      "¹⁄₂",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "¹⁄₅",
+      "\n",
+      "OLE+TA"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT30/words/40"
+  },
+  {
+    "record": "HT38",
+    "token_index": 8,
+    "token": "AU",
+    "raw": "𐙄",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "*403-VS",
+      "1",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "CAP",
+      "3",
+      "\n"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT38/words/8"
+  },
+  {
+    "record": "HT38",
+    "token_index": 11,
+    "token": "CAP",
+    "raw": "𐘒",
+    "next": "3",
+    "next_numeric": true,
+    "next_raw": "𐄉",
+    "prefix": [
+      "AU",
+      "1",
+      "\n"
+    ],
+    "suffix": [
+      "3",
+      "\n",
+      "*554-*118",
+      "3",
+      "\n"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT38/words/11"
+  },
+  {
+    "record": "HT64",
+    "token_index": 11,
+    "token": "*21M",
+    "raw": "𐘑",
+    "next": "6",
+    "next_numeric": true,
+    "next_raw": "𐄌",
+    "prefix": [
+      "\n",
+      "3",
+      "\n"
+    ],
+    "suffix": [
+      "6",
+      "\n",
+      "𐝫",
+      "\n",
+      "𐝫"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT64/words/11"
+  },
+  {
+    "record": "HT112a",
+    "token_index": 0,
+    "token": "*21F",
+    "raw": "𐘐𐝫",
+    "next": "TU-PA",
+    "next_numeric": false,
+    "next_raw": "𐝫𐘹𐘂𐝫",
+    "prefix": [],
+    "suffix": [
+      "\n",
+      "TU-PA",
+      "\n",
+      "𐝫",
+      "\n"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT112a/words/0"
+  },
+  {
+    "record": "HT114a",
+    "token_index": 15,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": "3",
+    "next_numeric": true,
+    "next_raw": "𐄉",
+    "prefix": [
+      "VIN",
+      "1",
+      "\n"
+    ],
+    "suffix": [
+      "3"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT114a/words/15"
+  },
+  {
+    "record": "HT118",
+    "token_index": 0,
+    "token": "AU",
+    "raw": "𐙄",
+    "next": "*516",
+    "next_numeric": false,
+    "next_raw": "𐛀",
+    "prefix": [],
+    "suffix": [
+      "𐄁",
+      "*516",
+      "𐄁",
+      "\n",
+      "MA-DI"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT118/words/0"
+  },
+  {
+    "record": "HT121",
+    "token_index": 17,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": "3",
+    "next_numeric": true,
+    "next_raw": "𐄉",
+    "prefix": [
+      "VIN",
+      "3",
+      "\n"
+    ],
+    "suffix": [
+      "3"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT121/words/17"
+  },
+  {
+    "record": "HT126b",
+    "token_index": 9,
+    "token": "*21F",
+    "raw": "𐘐𐝫",
+    "next": "TWE",
+    "next_numeric": false,
+    "next_raw": "𐝫𐙆𐝫",
+    "prefix": [
+      "4",
+      "\n",
+      "𐄁"
+    ],
+    "suffix": [
+      "\n",
+      "𐝫",
+      "\n",
+      "TWE",
+      "\n"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT126b/words/9"
+  },
+  {
+    "record": "HT132",
+    "token_index": 7,
+    "token": "*22F",
+    "raw": "𐘓",
+    "next": "27",
+    "next_numeric": true,
+    "next_raw": "𐄑𐄍",
+    "prefix": [
+      "\n",
+      "QA-RE-TO",
+      "𐄁"
+    ],
+    "suffix": [
+      "27",
+      "\n",
+      "PA₃",
+      "𐄁",
+      "*305"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT132/words/7"
+  },
+  {
+    "record": "HT136a",
+    "token_index": 0,
+    "token": "*22F",
+    "raw": "𐝫𐘓",
+    "next": "30",
+    "next_numeric": true,
+    "next_raw": "𐄒𐝫",
+    "prefix": [],
+    "suffix": [
+      "30",
+      "\n",
+      "23",
+      "\n",
+      "𐝫"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/HT136a/words/0"
+  },
+  {
+    "record": "HTWc3014",
+    "token_index": 2,
+    "token": "CAP",
+    "raw": "𐘒",
+    "next": null,
+    "next_numeric": false,
+    "next_raw": null,
+    "prefix": [
+      "KU-MI-NA-QE",
+      "𐄁"
+    ],
+    "suffix": [],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Roundel",
+    "source_locator": "corpus/discovery_snapshot.json#/HTWc3014/words/2"
+  },
+  {
+    "record": "HTWc3024",
+    "token_index": 2,
+    "token": "*21F",
+    "raw": "𐘐",
+    "next": "6",
+    "next_numeric": true,
+    "next_raw": "𐄌",
+    "prefix": [
+      "A-RA-TU-ME",
+      "\n"
+    ],
+    "suffix": [
+      "6"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {
+      "transcription_corrected_in_working_copy": true,
+      "source": "Hallager, Godart and Olivier 1989, BCH 113, pp. 431–437",
+      "observed_logogram": "AB21f / OVISf",
+      "observed_quantity": "6",
+      "frozen_index_issue": "*22F miscoded and written numeral 6 omitted; see OM-AUD-001."
+    },
+    "support": "Roundel",
+    "source_locator": "corpus/discovery_snapshot.json#/HTWc3024/words/2"
+  },
+  {
+    "record": "IOZa3",
+    "token_index": 3,
+    "token": "AU",
+    "raw": "𐙄𐝫",
+    "next": null,
+    "next_numeric": false,
+    "next_raw": null,
+    "prefix": [
+      "𐄁",
+      "A-TA-I-*301-WA-JA",
+      "𐄁"
+    ],
+    "suffix": [],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Stone vessel",
+    "source_locator": "corpus/discovery_snapshot.json#/IOZa3/words/3"
+  },
+  {
+    "record": "KH6",
+    "token_index": 19,
+    "token": "*21M",
+    "raw": "𐝫𐘑",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "RI-TA-JE",
+      "CYP+D",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "CYP+D",
+      "¹⁄₂",
+      "\n"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/KH6/words/19"
+  },
+  {
+    "record": "KH6",
+    "token_index": 25,
+    "token": "MU",
+    "raw": "𐘕",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "CYP+D",
+      "¹⁄₂",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "PA",
+      "\n",
+      "RE"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/KH6/words/25"
+  },
+  {
+    "record": "KH87",
+    "token_index": 10,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "\n",
+      "¹⁄₂",
+      "\n"
+    ],
+    "suffix": [
+      "1"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/KH87/words/10"
+  },
+  {
+    "record": "KHWc2063",
+    "token_index": 0,
+    "token": "CAP",
+    "raw": "𐘒",
+    "next": null,
+    "next_numeric": false,
+    "next_raw": null,
+    "prefix": [],
+    "suffix": [],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Roundel",
+    "source_locator": "corpus/discovery_snapshot.json#/KHWc2063/words/0"
+  },
+  {
+    "record": "KHWc2069",
+    "token_index": 0,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": null,
+    "next_numeric": false,
+    "next_raw": null,
+    "prefix": [],
+    "suffix": [],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Roundel",
+    "source_locator": "corpus/discovery_snapshot.json#/KHWc2069/words/0"
+  },
+  {
+    "record": "KN28a",
+    "token_index": 4,
+    "token": "*22F",
+    "raw": "𐝫𐘓",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇𐝫",
+    "prefix": [
+      "\n",
+      "𐝫",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "*310",
+      "9",
+      "\n"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/KN28a/words/4"
+  },
+  {
+    "record": "KNWc29",
+    "token_index": 0,
+    "token": "*21M",
+    "raw": "𐘑",
+    "next": null,
+    "next_numeric": false,
+    "next_raw": null,
+    "prefix": [],
+    "suffix": [],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Roundel",
+    "source_locator": "corpus/discovery_snapshot.json#/KNWc29/words/0"
+  },
+  {
+    "record": "PH(?)31a",
+    "token_index": 9,
+    "token": "*21M",
+    "raw": "𐘑",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "1",
+      "\n",
+      "MA-DI"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "*22F",
+      "\n",
+      "𐄁"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31a/words/9"
+  },
+  {
+    "record": "PH(?)31a",
+    "token_index": 12,
+    "token": "*22F",
+    "raw": "𐘓𐝫",
+    "next": "NE",
+    "next_numeric": false,
+    "next_raw": "𐝫𐘗",
+    "prefix": [
+      "*21M",
+      "1",
+      "\n"
+    ],
+    "suffix": [
+      "\n",
+      "𐄁",
+      "NE",
+      "1",
+      "\n"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31a/words/12"
+  },
+  {
+    "record": "PH(?)31a",
+    "token_index": 29,
+    "token": "*21M",
+    "raw": "𐘑",
+    "next": "5",
+    "next_numeric": true,
+    "next_raw": "𐄋",
+    "prefix": [
+      "CAPm+KU",
+      "1",
+      "\n"
+    ],
+    "suffix": [
+      "5",
+      "\n",
+      "*21F",
+      "3"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31a/words/29"
+  },
+  {
+    "record": "PH(?)31a",
+    "token_index": 32,
+    "token": "*21F",
+    "raw": "𐘐",
+    "next": "3",
+    "next_numeric": true,
+    "next_raw": "𐄉𐝫",
+    "prefix": [
+      "*21M",
+      "5",
+      "\n"
+    ],
+    "suffix": [
+      "3"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31a/words/32"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 2,
+    "token": "*22F",
+    "raw": "𐝫𐘓",
+    "next": "2",
+    "next_numeric": true,
+    "next_raw": "𐄈",
+    "prefix": [
+      "𐝫",
+      "\n"
+    ],
+    "suffix": [
+      "2",
+      "\n",
+      "*21F",
+      "1",
+      "\n"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/2"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 5,
+    "token": "*21F",
+    "raw": "𐘐",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇𐝫",
+    "prefix": [
+      "*22F",
+      "2",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "DU-RI",
+      "*22M",
+      "1"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/5"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 9,
+    "token": "*22M",
+    "raw": "𐘔",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "1",
+      "\n",
+      "DU-RI"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "TU",
+      "\n",
+      "NE-*22M"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/9"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 17,
+    "token": "*22F",
+    "raw": "𐘓",
+    "next": "5",
+    "next_numeric": true,
+    "next_raw": "𐄋",
+    "prefix": [
+      "NE-*22M",
+      "1",
+      "\n"
+    ],
+    "suffix": [
+      "5",
+      "\n",
+      "TE-RI",
+      "*21M",
+      "\n"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/17"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 21,
+    "token": "*21M",
+    "raw": "𐘑𐝫",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐝫𐄇",
+    "prefix": [
+      "5",
+      "\n",
+      "TE-RI"
+    ],
+    "suffix": [
+      "\n",
+      "1",
+      "\n",
+      "RI-RU-MA-TI",
+      "*21M"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/21"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 26,
+    "token": "*21M",
+    "raw": "𐘑",
+    "next": "AU-SI-RE",
+    "next_numeric": false,
+    "next_raw": "𐙄𐘤𐘙",
+    "prefix": [
+      "1",
+      "\n",
+      "RI-RU-MA-TI"
+    ],
+    "suffix": [
+      "\n",
+      "AU-SI-RE",
+      "\n",
+      "A-MI-DA-O",
+      "*22M"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/26"
+  },
+  {
+    "record": "PH(?)31b",
+    "token_index": 31,
+    "token": "*22M",
+    "raw": "𐘔",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇𐝫",
+    "prefix": [
+      "AU-SI-RE",
+      "\n",
+      "A-MI-DA-O"
+    ],
+    "suffix": [
+      "1"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {
+      "source": "GORILA I pp. 318–319; source team inspected original edition photo, facsimile and normalized transcription",
+      "physical_line4": " ]-RU-MA-TI OVISm SUS+SI[ ",
+      "index_reading_not_diplomatic": true,
+      "qualification": "Frozen complete RI-RU-MA-TI and AU-SI-RE suppress damage/restoration. Retain tokens for discovery only; do not infer the same complete designation or a preserved RE.",
+      "numeral_between_sheep_and_next_group": "not written in source edition",
+      "separate_commodity_slot_expected": "conditional on segmentation",
+      "alternative": "The following compound may modify the sheep sign and have a lost quantity at the broken edge.",
+      "quantity_observed": null,
+      "quantity_inferred": null
+    },
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/PH(?)31b/words/31"
+  },
+  {
+    "record": "TELZb1",
+    "token_index": 0,
+    "token": "MU",
+    "raw": "𐘕",
+    "next": "≈",
+    "next_numeric": false,
+    "next_raw": "≈",
+    "prefix": [],
+    "suffix": [
+      "≈",
+      "WA-TE",
+      "≈",
+      "NI"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Clay vessel",
+    "source_locator": "corpus/discovery_snapshot.json#/TELZb1/words/0"
+  },
+  {
+    "record": "THEtab.4",
+    "token_index": 0,
+    "token": "CAP",
+    "raw": "𐝫𐘒",
+    "next": "7",
+    "next_numeric": true,
+    "next_raw": "𐄍𐝫",
+    "prefix": [],
+    "suffix": [
+      "7",
+      "\n",
+      "CAP",
+      "46"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/THEtab.4/words/0"
+  },
+  {
+    "record": "THEtab.4",
+    "token_index": 3,
+    "token": "CAP",
+    "raw": "𐝫𐘒",
+    "next": "46",
+    "next_numeric": true,
+    "next_raw": "𐄓𐄌𐝫",
+    "prefix": [
+      "CAP",
+      "7",
+      "\n"
+    ],
+    "suffix": [
+      "46"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/THEtab.4/words/3"
+  },
+  {
+    "record": "ZA9",
+    "token_index": 23,
+    "token": "*22F",
+    "raw": "𐘓",
+    "next": "2",
+    "next_numeric": true,
+    "next_raw": "𐄈",
+    "prefix": [
+      "\n",
+      "𐄁",
+      "MA-JU"
+    ],
+    "suffix": [
+      "2",
+      "\n",
+      "WI-RA-RE-MI-TE",
+      "*22F",
+      "1"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA9/words/23"
+  },
+  {
+    "record": "ZA9",
+    "token_index": 27,
+    "token": "*22F",
+    "raw": "𐘓",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇",
+    "prefix": [
+      "2",
+      "\n",
+      "WI-RA-RE-MI-TE"
+    ],
+    "suffix": [
+      "1"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA9/words/27"
+  },
+  {
+    "record": "ZA22",
+    "token_index": 2,
+    "token": "*22F",
+    "raw": "𐝫𐘓𐝫",
+    "next": "*22M",
+    "next_numeric": false,
+    "next_raw": "𐘔",
+    "prefix": [
+      "𐝫",
+      "\n"
+    ],
+    "suffix": [
+      "\n",
+      "*22M",
+      "1",
+      "\n",
+      "1"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA22/words/2"
+  },
+  {
+    "record": "ZA22",
+    "token_index": 4,
+    "token": "*22M",
+    "raw": "𐘔",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇𐝫",
+    "prefix": [
+      "\n",
+      "*22F",
+      "\n"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "1",
+      "\n",
+      "RA"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA22/words/4"
+  },
+  {
+    "record": "ZA22",
+    "token_index": 12,
+    "token": "*22F",
+    "raw": "𐘓",
+    "next": "1",
+    "next_numeric": true,
+    "next_raw": "𐄇𐝫",
+    "prefix": [
+      "RA",
+      "𐄁",
+      "𐝫"
+    ],
+    "suffix": [
+      "1",
+      "\n",
+      "6",
+      "\n",
+      "DU-JU"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA22/words/12"
+  },
+  {
+    "record": "ZA22",
+    "token_index": 19,
+    "token": "*22F",
+    "raw": "𐘓",
+    "next": "100",
+    "next_numeric": true,
+    "next_raw": "𐄙𐝫",
+    "prefix": [
+      "\n",
+      "DU-JU",
+      "\n"
+    ],
+    "suffix": [
+      "100"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA22/words/19"
+  },
+  {
+    "record": "ZA26a",
+    "token_index": 4,
+    "token": "*22F",
+    "raw": "𐝫𐘓",
+    "next": "13",
+    "next_numeric": true,
+    "next_raw": "𐄐𐄉",
+    "prefix": [
+      "𐄁",
+      "DI-DI",
+      "\n"
+    ],
+    "suffix": [
+      "13",
+      "\n",
+      "JA-KI",
+      "\n",
+      "KI"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA26a/words/4"
+  },
+  {
+    "record": "ZA26b",
+    "token_index": 0,
+    "token": "*22F",
+    "raw": "𐝫𐘓",
+    "next": "7",
+    "next_numeric": true,
+    "next_raw": "𐄍",
+    "prefix": [],
+    "suffix": [
+      "7",
+      "\n",
+      "𐝫"
+    ],
+    "raw_local_damage": true,
+    "source_qualification": {},
+    "support": "Tablet",
+    "source_locator": "corpus/discovery_snapshot.json#/ZA26b/words/0"
+  },
+  {
+    "record": "GOWc1b",
+    "token_index": 0,
+    "token": "*23M",
+    "raw": "𐘖",
+    "next": "5",
+    "next_numeric": true,
+    "next_raw": "𐄋",
+    "prefix": [],
+    "suffix": [
+      "5"
+    ],
+    "raw_local_damage": false,
+    "source_qualification": {},
+    "support": "Roundel",
+    "source_locator": "corpus/discovery_snapshot.json#/GOWc1b/words/0"
+  }
+]

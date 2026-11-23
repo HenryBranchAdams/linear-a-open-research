@@ -1,0 +1,73 @@
+{
+  "QE_index_labels": [
+    "*815-PA-TA-QE",
+    "E-TA2-QE",
+    "JA-QE",
+    "KA-PA-QE",
+    "KU-MI-NA-QE",
+    "PA-NU-QE",
+    "SA-RO-QE"
+  ],
+  "SE_index_labels": [
+    "*188-DU-SE",
+    "*363-KE-MA-SE",
+    "A-NA-NU-SI-JA-SE",
+    "A-SA-SU-MA-I-SE",
+    "A-SE",
+    "DI-DI-KA-SE",
+    "DI-KI-SE",
+    "DU-RE-ZA-SE",
+    "I-SE",
+    "JA-PA-RA-JA-SE",
+    "MA-KA-I-SE",
+    "MI-ZA-SE",
+    "NU-SE",
+    "O-TA-NI-ZA-SE",
+    "PA-SE",
+    "PI-TA-KA-SE",
+    "RA-KI-NI-SE",
+    "RA-TI-SE",
+    "RE-DI-SE",
+    "RU-MA-TA-SE",
+    "SE",
+    "TU-ME-SE",
+    "TU-MI-TI-ZA-SE",
+    "U-TA-I-SE"
+  ],
+  "strict_QE_always_ends_entire_document": {
+    "compatible": false,
+    "counterexample_ids": [
+      "ht6_kapaqe",
+      "za14_panuqe"
+    ],
+    "scope": "Rejects only an entire-document endpoint rule, not coordination, subgroup closure, or a suffix."
+  },
+  "SE_alone_encodes_ZA10_face": {
+    "compatible": false,
+    "counterexample_ids": [
+      "za10_durezase_a",
+      "za10_durezase_b"
+    ],
+    "scope": "No claim that the two faces are paid versus owed; only their literal faces are checked."
+  },
+  "same_composite_after_SE_and_SI": {
+    "ids": [
+      "kh7_utaise",
+      "kh16_utaisi"
+    ],
+    "composite": "*303+D",
+    "both_complete_words": false,
+    "known_transaction_direction": null
+  },
+  "cross_site_unchanged_controls": [
+    [
+      "ht6_sama",
+      "za10_sama"
+    ],
+    [
+      "ht88_pajare",
+      "za10_pajare"
+    ]
+  ],
+  "QE_or_SE_meaning_established": false
+}

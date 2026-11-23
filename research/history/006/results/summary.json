@@ -1,0 +1,23 @@
+{
+  "index_rows": 1019,
+  "eligible_unique_labels": 946,
+  "observation_rows": 29,
+  "physical_documents": 18,
+  "raw_rectangles": 5,
+  "distinct_four_form_sets": 3,
+  "rectangles_supported_by_this_source_audit": 0,
+  "after_three_label_mask": 0,
+  "QE_pairs_screened": 2,
+  "QE_pairs_complete_as_edited": 1,
+  "ME_pairs_screened": 4,
+  "ME_pairs_complete_as_edited": 0,
+  "SE_pairs_screened": 2,
+  "SE_pairs_complete_as_edited": 1,
+  "minimum_new_kumina_cells": 2,
+  "independently_identified_action": null,
+  "independently_identified_participant_role": null,
+  "new_English_sentence": null,
+  "publication_priority_established": false,
+  "index_sha256": "9722d073a30d134f333c1f3771e140bc3412f666f6d285545e838feb74bf34f6",
+  "caveat": "Finite index screen plus selected source audit. A mask is a sensitivity operation, not a corpus-wide emendation. No p-value or proof that Linear A lacks morphology."
+}

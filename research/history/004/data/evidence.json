@@ -1,0 +1,725 @@
+{
+  "metadata": {
+    "title": "Linear A: seal-linked constraints, round 4",
+    "date": "2026-09-06",
+    "transcription_source": "John G. Younger commentary mirrored by mwenge/lineara.xyz; manual selected extraction.",
+    "scope": "31 core individually identified objects, four auxiliary damaged/unassigned records; not the complete corpus.",
+    "inspected_facsimiles": false,
+    "ground_truth_translations": false,
+    "warning": "Readings and scribal assignments inherited from scholarship, not new autopsy. Clean-text extraction may flatten apparatus; flagged cases are excluded where relevant."
+  },
+  "records": [
+    {
+      "id": "HTWc3001",
+      "kind": "roundel",
+      "labels": [
+        "PA-SE-JA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": "HT:107",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "J"
+        ]
+      },
+      "note": "Fraction modifies an impression; count of impressions is not automatically a quantity of 3.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3001.html"
+    },
+    {
+      "id": "HTWc3002",
+      "kind": "roundel",
+      "labels": [
+        "PA-SE-JA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "HT:107",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3002.html"
+    },
+    {
+      "id": "HTWc3003",
+      "kind": "roundel",
+      "labels": [
+        "KA-RE-RO"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3003.html"
+    },
+    {
+      "id": "HTWc3004",
+      "kind": "roundel",
+      "labels": [
+        "TA-NI-KA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 4,
+      "count_kind": "exact",
+      "hand": "HT:108",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "SE"
+        ]
+      },
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3004.html"
+    },
+    {
+      "id": "HTWc3005",
+      "kind": "roundel",
+      "labels": [
+        "TA-NI-KA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "HT:108",
+      "hand_uncertain": false,
+      "label_uncertain": true,
+      "faces": {
+        "b": [
+          "SE"
+        ]
+      },
+      "note": "Final KA is treated conservatively as uncertain; not used in the strict hand test.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3005.html"
+    },
+    {
+      "id": "HTWc3006",
+      "kind": "roundel",
+      "labels": [
+        "WA-O-MI"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "RA-PU3-RA"
+        ]
+      },
+      "note": "Reported coarser temper; physical provenance not reassessed.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3006.html"
+    },
+    {
+      "id": "HTWc3007",
+      "kind": "roundel",
+      "labels": [
+        "WA-DI-NI"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "HT:109",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3007.html"
+    },
+    {
+      "id": "HTWc3008",
+      "kind": "roundel",
+      "labels": [
+        "WA-DI-NI"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": "HT:109",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "RU-JA-TA-DI"
+        ]
+      },
+      "note": "Reported coarser temper; physical provenance not reassessed.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3008.html"
+    },
+    {
+      "id": "HTWc3009",
+      "kind": "roundel",
+      "labels": [
+        "*333-DI-SU-KA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 4,
+      "count_kind": "exact",
+      "hand": "HT:109",
+      "hand_uncertain": true,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "*188"
+        ]
+      },
+      "note": "Published hand is 109?; raw HTML checked. Reverse has *188.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3009.html"
+    },
+    {
+      "id": "HTWc3010",
+      "kind": "roundel",
+      "labels": [
+        "*333-DI-NA-SU-KA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 4,
+      "count_kind": "exact",
+      "hand": "HT:109",
+      "hand_uncertain": true,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "Published hand is 109?; raw HTML checked. Blank table cell is not independently verified absence of all reverse writing.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3010.html"
+    },
+    {
+      "id": "HTWc3011",
+      "kind": "roundel",
+      "labels": [
+        "ZU-DI-RA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "HT:110",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3011.html"
+    },
+    {
+      "id": "HTWc3012",
+      "kind": "roundel",
+      "labels": [
+        "ZU-DI-RA"
+      ],
+      "seal": "CMS II.6 142",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "HT:110",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "RE-RO"
+        ]
+      },
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3012.html"
+    },
+    {
+      "id": "HTWc3013",
+      "kind": "roundel",
+      "labels": [
+        "*188"
+      ],
+      "seal": "CMS II.6 148",
+      "count": 1,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3013.html"
+    },
+    {
+      "id": "HTWc3014",
+      "kind": "roundel",
+      "labels": [
+        "KU-MI-NA-QE"
+      ],
+      "seal": "CMS II.6 77",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "CAP"
+        ]
+      },
+      "note": "Word spans faces a-b.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3014.html"
+    },
+    {
+      "id": "HTWc3015",
+      "kind": "roundel",
+      "labels": [
+        "KA-KU-PA"
+      ],
+      "seal": "CMS II.6 11",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "*303"
+        ]
+      },
+      "note": "Commentary also reports a suggested erased *303+D; not treated as secure visible text.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3015.html"
+    },
+    {
+      "id": "HTWc3016",
+      "kind": "roundel",
+      "labels": [
+        "KA-KU-PA"
+      ],
+      "seal": "CMS II.6 21",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "HT:111",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "*304+PA",
+          "*303+D"
+        ]
+      },
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3016.html"
+    },
+    {
+      "id": "HTWc3017",
+      "kind": "roundel",
+      "labels": [
+        "QA-KU-RE"
+      ],
+      "seal": "CMS II.6 21",
+      "count": 5,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "a_extra": [
+          "DI",
+          "*306"
+        ],
+        "b": [
+          "*625"
+        ]
+      },
+      "note": "DI and *306 may be separate logograms or DI-*306; not silently joined.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3017.html"
+    },
+    {
+      "id": "HTWc3019",
+      "kind": "roundel",
+      "labels": [
+        "TELA"
+      ],
+      "seal": "CMS II.6 33",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {
+        "b": [
+          "E"
+        ]
+      },
+      "note": "Three impressions corroborated by Weingarten 2017; fraction E on one impression. TELA not automatically equated with *164.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3019.html"
+    },
+    {
+      "id": "KHWc2036",
+      "kind": "roundel",
+      "labels": [
+        "*164d"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 5,
+      "count_kind": "exact",
+      "hand": "KH:55",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2036.html"
+    },
+    {
+      "id": "KHWc2037",
+      "kind": "roundel",
+      "labels": [
+        "*164d"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 5,
+      "count_kind": "exact",
+      "hand": "KH:55",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2037.html"
+    },
+    {
+      "id": "KHWc2038",
+      "kind": "roundel",
+      "labels": [
+        "*164d"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "KH:55",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2038.html"
+    },
+    {
+      "id": "KHWc2039",
+      "kind": "roundel",
+      "labels": [
+        "*164d"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": "KH:55",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2039.html"
+    },
+    {
+      "id": "KHWc2040",
+      "kind": "roundel",
+      "labels": [
+        "*164b"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 1,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2040.html"
+    },
+    {
+      "id": "KHWc2041",
+      "kind": "roundel",
+      "labels": [
+        "*164c"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 1,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2041.html"
+    },
+    {
+      "id": "KHWc2042",
+      "kind": "roundel",
+      "labels": [
+        "*164a"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": 2,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2042.html"
+    },
+    {
+      "id": "KHWc2043",
+      "kind": "roundel",
+      "labels": [
+        "*164a"
+      ],
+      "seal": "CMS V Supp.1A 165",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2043.html"
+    },
+    {
+      "id": "KHWc2010",
+      "kind": "roundel",
+      "labels": [
+        "*409"
+      ],
+      "seal": "CMS V Supp.1A 158",
+      "count": 9,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "Catalogue category; vessel versus human-composite interpretation is not an English word reading.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2010.html"
+    },
+    {
+      "id": "KHWc2017",
+      "kind": "roundel",
+      "labels": [
+        "*411"
+      ],
+      "seal": "CMS V Supp.1A 170",
+      "count": 3,
+      "count_kind": "exact",
+      "hand": "KH:54",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "Catalogue category; vessel versus human-composite interpretation is not an English word reading.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2017.html"
+    },
+    {
+      "id": "KHWc2032",
+      "kind": "roundel",
+      "labels": [
+        "*568"
+      ],
+      "seal": "CMS V Supp.1A 170",
+      "count": 9,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "Catalogue category; vessel versus human-composite interpretation is not an English word reading.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2032.html"
+    },
+    {
+      "id": "KHWa1011",
+      "kind": "hanging_nodule",
+      "labels": [
+        "*301"
+      ],
+      "seal": "CMS V Supp.1A 169",
+      "count": null,
+      "count_kind": "exact",
+      "hand": "KH:51",
+      "hand_uncertain": false,
+      "label_uncertain": false,
+      "faces": {},
+      "note": "Single sign on nodule; must not be conflated with *301 embedded in a ritual word.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWa1011.html"
+    },
+    {
+      "id": "PYRWc4",
+      "kind": "roundel",
+      "labels": [
+        "TI-?-I-SI?"
+      ],
+      "seal": null,
+      "count": null,
+      "count_kind": "exact",
+      "hand": null,
+      "hand_uncertain": false,
+      "label_uncertain": true,
+      "faces": {
+        "b": [
+          "UNKNOWN_LOGOGRAM"
+        ]
+      },
+      "note": "Unknown sign after TI, last SI doubtful. Reverse category unknown; possible gold comparison is not adopted.",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PYRWc4.html"
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "KHWc2044+2096",
+      "label": "*164a",
+      "seal": "CMS V Supp.1A 165",
+      "count_lower_bound": 5,
+      "status": "possible_join",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2044+2096.html",
+      "note": "Mirror joins 2044+2096; 2017 article discusses a possible relation of 2096 to 2095. Requires collation."
+    },
+    {
+      "id": "KHWc2045",
+      "label": "*164d",
+      "seal": null,
+      "count_reported": 6,
+      "status": "seal_unassigned_and_format_unchecked",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2045.html",
+      "note": "No seal catalogue entry supplied in consulted mirror; not filled from neighbouring records."
+    },
+    {
+      "id": "KHWc2095",
+      "label": "*164d",
+      "seal": "CMS V Supp.1A 165",
+      "count_lower_bound": 2,
+      "status": "reading_uncertainty_not_fully_verified",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2095.html",
+      "note": "Clean-text extraction loses typographic apparatus; excluded from strict graph."
+    },
+    {
+      "id": "KHWc2111",
+      "label": "*164d",
+      "seal": "CMS V Supp.1A 169",
+      "count_lower_bound": 1,
+      "status": "fragmentary_count",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KHWc2111.html",
+      "note": "Not combined with exact counts for an exact total."
+    }
+  ],
+  "aggregate_edges": [
+    {
+      "sign": "*74",
+      "kind": "hanging_nodule",
+      "seal": "CMS V Supp.1A 169",
+      "source": "https://www.academia.edu/35702481/WHEN_ONE_EQUALS_ONE_THE_MINOAN_ROUNDEL",
+      "locator": "printed p.105",
+      "note": "Published six nodules but cited range 1006-1010 lists only five IDs. One aggregate edge, no invented sixth document; not added to specimen count."
+    }
+  ],
+  "allocation": {
+    "id": "PYRWc4",
+    "seals": [
+      {
+        "seal": "CMS II.6 234",
+        "impressions": 2,
+        "ones_per_impression": [
+          1,
+          1
+        ]
+      },
+      {
+        "seal": "CMS II.6 235",
+        "impressions": 3,
+        "ones_per_impression": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "one_marks_source": "https://www.academia.edu/35702481/WHEN_ONE_EQUALS_ONE_THE_MINOAN_ROUNDEL",
+    "one_marks_locator": "printed p.101, n.6",
+    "seal_mapping_status": "Order of 2+3 is associated with ordered seal listing in the consulted commentary; confirm against original plate before treating exact association as definitive.",
+    "alternative_mapping_permitted": true,
+    "assumptions": [
+      "An impression represents an accountable unit.",
+      "A seal group identifies a responsibility stream, not necessarily a unique individual."
+    ],
+    "semantic_unknowns": [
+      "action",
+      "transfer_direction",
+      "commodity",
+      "personal_names",
+      "written_word_meanings"
+    ]
+  },
+  "search_audit": {
+    "ht_numeric_paths_attempted": 22,
+    "ht_successfully_read_ids": [
+      "HTWc3001",
+      "HTWc3002",
+      "HTWc3003",
+      "HTWc3004",
+      "HTWc3005",
+      "HTWc3006",
+      "HTWc3007",
+      "HTWc3008",
+      "HTWc3009",
+      "HTWc3010",
+      "HTWc3011",
+      "HTWc3012",
+      "HTWc3013",
+      "HTWc3014",
+      "HTWc3015",
+      "HTWc3016",
+      "HTWc3017",
+      "HTWc3019"
+    ],
+    "failed_plain_paths": [
+      "HTWc3018",
+      "HTWc3020",
+      "HTWc3021",
+      "HTWc3022"
+    ],
+    "search_resolved_not_fetched": [
+      "HTWc<3018>"
+    ],
+    "queries": [
+      {
+        "query": "AT 132",
+        "result": "Search returned only HT Wc3019 and HT Wc<3018> entries plus duplicate item pages; no nodule connection identified. Search absence is not a corpus-wide absence proof."
+      }
+    ],
+    "full_corpus_downloaded": false
+  },
+  "literature": [
+    {
+      "id": "W2017",
+      "author": "Judith Weingarten",
+      "year": 2017,
+      "title": "When one equals one: The Minoan roundel",
+      "url": "https://www.academia.edu/35702481/WHEN_ONE_EQUALS_ONE_THE_MINOAN_ROUNDEL",
+      "access": "Author-posted HTML text; images/plates were not inspected.",
+      "license": "Volume states CC BY 4.0."
+    },
+    {
+      "id": "W2024",
+      "author": "Judith Weingarten",
+      "year": 2024,
+      "title": "The Cat in the Cretan Hieroglyphic Script: ma, What It Means, and Where It Leads",
+      "url": "https://doi.org/10.1093/oso/9780198908746.003.0008",
+      "access": "HTML chapter consulted; related argument, not independent replication."
+    },
+    {
+      "id": "W2025",
+      "author": "Judith Weingarten",
+      "year": 2025,
+      "title": "Letting the Cretan-Hieroglyphic Cat Out of the Bag",
+      "url": "https://bsa.academia.edu/judithweingarten/Papers",
+      "access": "Author abstract only; no claim to have exhaustively checked novelty against full chapter."
+    },
+    {
+      "id": "BERG2025",
+      "author": "Ina Berg",
+      "year": 2025,
+      "title": "Shaping Minoan Clay Tablets and Hanging Nodules: Contributions from Experimental Research and X-radiography",
+      "url": "https://exarc.net/issue-2025-1/rev/shaping-minoan-clay-tablets",
+      "access": "Research summary and description of document functions consulted; not used as new evidence for a lexical meaning."
+    }
+  ]
+}

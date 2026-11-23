@@ -1,0 +1,148 @@
+{
+  "operational_frame": "(A-)TA-NA-{TE,TI}",
+  "square": {
+    "cells": [
+      {
+        "prefix": "",
+        "ending_sign": "TE",
+        "form": "TA-NA-TE",
+        "present_in_supplied_set": true
+      },
+      {
+        "prefix": "",
+        "ending_sign": "TI",
+        "form": "TA-NA-TI",
+        "present_in_supplied_set": true
+      },
+      {
+        "prefix": "A",
+        "ending_sign": "TE",
+        "form": "A-TA-NA-TE",
+        "present_in_supplied_set": true
+      },
+      {
+        "prefix": "A",
+        "ending_sign": "TI",
+        "form": "A-TA-NA-TI",
+        "present_in_supplied_set": false
+      }
+    ],
+    "missing": [
+      "A-TA-NA-TI"
+    ],
+    "missing_cell_count": 1
+  },
+  "complete_as_edited_observation_ids": [
+    "za10_tanate",
+    "za10_atanate",
+    "ht7_tanati",
+    "ht10_tanati",
+    "ht98_tanati"
+  ],
+  "strict_selected_witness_for_each_present_form": true,
+  "site_by_ending_occurrence_counts": {
+    "HT": {
+      "TI": 3
+    },
+    "ZA": {
+      "TE": 2
+    }
+  },
+  "within_site_TE_TI_contrast_found": false,
+  "all_TI_occurrences_share_one_quantity": false,
+  "quantity_one_supports_both_endings": true,
+  "phonetic_assumption_required_for_exact_square": false,
+  "new_predictive_string": "A-TA-NA-TI",
+  "present_in_index": false,
+  "github_literal_search": "No results returned for A-TA-NA-TI in mwenge/lineara.xyz during this pass; this is not a complete-corpus non-attestation claim.",
+  "ZA9": {
+    "default": "A-TA-NA-[one unresolved sign]",
+    "editorial_alternative": "A-TA-NA-TE?",
+    "candidate_set_is_only_a_demonstration": [
+      "TE",
+      "TI"
+    ],
+    "unknown_final_sign_admits": [
+      "TE",
+      "TI"
+    ],
+    "independent_TE_reading_would_admit": [
+      "TE"
+    ],
+    "independent_TI_reading_would_admit": [
+      "TI"
+    ],
+    "independently_identified_as_TI": false,
+    "not_exhaustive_sign_alternatives": true
+  },
+  "known_means_of_falsifying_a_simple_interpretation": [
+    "Different independently known names or entities could explain the forms without inflection.",
+    "The TE/TI contrast currently coincides with site; a site-sensitive spelling model fits it.",
+    "A-TA-NA-*46 reported on another object permits a different base/ending division; no fixed t-final base is established."
+  ],
+  "action_translated": false,
+  "participant_roles_translated": false,
+  "external_sign_level_extension": {
+    "reported_added_form": "A-TA-NA-*46",
+    "table": {
+      "cells": [
+        {
+          "prefix": "",
+          "ending_sign": "TE",
+          "form": "TA-NA-TE",
+          "present_in_supplied_set": true,
+          "present_in_original_index": true
+        },
+        {
+          "prefix": "",
+          "ending_sign": "TI",
+          "form": "TA-NA-TI",
+          "present_in_supplied_set": true,
+          "present_in_original_index": true
+        },
+        {
+          "prefix": "",
+          "ending_sign": "*46",
+          "form": "TA-NA-*46",
+          "present_in_supplied_set": false,
+          "present_in_original_index": false
+        },
+        {
+          "prefix": "A",
+          "ending_sign": "TE",
+          "form": "A-TA-NA-TE",
+          "present_in_supplied_set": true,
+          "present_in_original_index": true
+        },
+        {
+          "prefix": "A",
+          "ending_sign": "TI",
+          "form": "A-TA-NA-TI",
+          "present_in_supplied_set": false,
+          "present_in_original_index": false
+        },
+        {
+          "prefix": "A",
+          "ending_sign": "*46",
+          "form": "A-TA-NA-*46",
+          "present_in_supplied_set": true,
+          "present_in_original_index": false
+        }
+      ],
+      "missing": [
+        "TA-NA-*46",
+        "A-TA-NA-TI"
+      ],
+      "missing_cell_count": 2
+    },
+    "shared_endings_between_prefix_rows": [
+      "TE"
+    ],
+    "complete_two_by_two_present": false,
+    "either_missing_cell_would_complete_a_two_by_two": [
+      "TA-NA-*46",
+      "A-TA-NA-TI"
+    ],
+    "interpretation": "The fourth spelling adds an ending column; it does not supply a crossed alternation. This analysis assumes the forms are related, not proves they are."
+  }
+}

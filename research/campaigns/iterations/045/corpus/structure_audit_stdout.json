@@ -1,0 +1,214 @@
+{
+  "index_records": 1721,
+  "te_tablet_record_count": 26,
+  "te_tablet_record_ids": [
+    "HT6a",
+    "HT9a",
+    "HT13",
+    "HT14",
+    "HT17",
+    "HT19",
+    "HT21",
+    "HT40",
+    "HT42+59",
+    "HT51a",
+    "HT52a",
+    "HT55b",
+    "HT62+73",
+    "HT63",
+    "HT67",
+    "HT70",
+    "HT92",
+    "HT107",
+    "HT116a",
+    "HT133",
+    "KN28b",
+    "KN32b",
+    "PH27",
+    "ZA21a",
+    "ZA29",
+    "ARKH3a"
+  ],
+  "te_scope_results": {
+    "HT17_later_total": "15",
+    "HT17_first_is_exact_later_total": {
+      "37_branch": false,
+      "38_branch": false
+    },
+    "HT17_first_bounds_later_total": {
+      "37_branch": true,
+      "38_branch": true
+    },
+    "HT19_later_total_symbolic": "48+2J",
+    "HT19_later_minus_first_symbolic": "18+2J",
+    "HT19_lower_bound_if_J_positive": "later total > 48 > 30",
+    "HT19_later_total_if_J_half": "49",
+    "HT19_first_is_exact_later_total_for_positive_J": false,
+    "HT19_first_bounds_later_total_for_positive_J": false
+  },
+  "circle_extension_test": {
+    "source": "GORILA I p19; GORILA V p71 inspected for later corrections",
+    "reading_uncertainty_control": {
+      "source": "Recovered round3 evidence.json, cycle.HT9b_sensitivity, and REPORT.md; Younger HT9 mirrored critical transcription",
+      "control_path": "phase045_root/historical_round3_control",
+      "HT9b_PA-DE": "PA and DE underlined/doubtful",
+      "HT9b_*306-TU": "TU underlined/doubtful",
+      "frozen_index_preserves_these_flags": false
+    },
+    "orders": {
+      "HT9a": [
+        "PA-DE",
+        "*306-TU",
+        "DI-NA-U",
+        "QE-PU"
+      ],
+      "HT9b": [
+        "PA-DE",
+        "*306-TU",
+        "QE-PU",
+        "DI-NA-U"
+      ]
+    },
+    "all_rotations_and_reversals_of_HT9a": [
+      [
+        "PA-DE",
+        "*306-TU",
+        "DI-NA-U",
+        "QE-PU"
+      ],
+      [
+        "*306-TU",
+        "DI-NA-U",
+        "QE-PU",
+        "PA-DE"
+      ],
+      [
+        "DI-NA-U",
+        "QE-PU",
+        "PA-DE",
+        "*306-TU"
+      ],
+      [
+        "QE-PU",
+        "PA-DE",
+        "*306-TU",
+        "DI-NA-U"
+      ],
+      [
+        "QE-PU",
+        "DI-NA-U",
+        "*306-TU",
+        "PA-DE"
+      ],
+      [
+        "DI-NA-U",
+        "*306-TU",
+        "PA-DE",
+        "QE-PU"
+      ],
+      [
+        "*306-TU",
+        "PA-DE",
+        "QE-PU",
+        "DI-NA-U"
+      ],
+      [
+        "PA-DE",
+        "QE-PU",
+        "DI-NA-U",
+        "*306-TU"
+      ]
+    ],
+    "HT9b_is_rotation_or_reversal_of_HT9a": false,
+    "scope": "Conditional failure only when accepting the doubtful PA-DE and *306-TU readings on HT9b; no robust rejection under no-doubt sensitivity.",
+    "reading_sensitivities": [
+      {
+        "excluded_doubtful_groups": [],
+        "orders": {
+          "HT9a": [
+            "PA-DE",
+            "*306-TU",
+            "DI-NA-U",
+            "QE-PU"
+          ],
+          "HT9b": [
+            "PA-DE",
+            "*306-TU",
+            "QE-PU",
+            "DI-NA-U"
+          ]
+        },
+        "distinct_labels": 4,
+        "compatible_rotation_or_reversal": false,
+        "ordering_can_discriminate_this_model": true
+      },
+      {
+        "excluded_doubtful_groups": [
+          "PA-DE"
+        ],
+        "orders": {
+          "HT9a": [
+            "*306-TU",
+            "DI-NA-U",
+            "QE-PU"
+          ],
+          "HT9b": [
+            "*306-TU",
+            "QE-PU",
+            "DI-NA-U"
+          ]
+        },
+        "distinct_labels": 3,
+        "compatible_rotation_or_reversal": true,
+        "ordering_can_discriminate_this_model": false
+      },
+      {
+        "excluded_doubtful_groups": [
+          "*306-TU"
+        ],
+        "orders": {
+          "HT9a": [
+            "PA-DE",
+            "DI-NA-U",
+            "QE-PU"
+          ],
+          "HT9b": [
+            "PA-DE",
+            "QE-PU",
+            "DI-NA-U"
+          ]
+        },
+        "distinct_labels": 3,
+        "compatible_rotation_or_reversal": true,
+        "ordering_can_discriminate_this_model": false
+      },
+      {
+        "excluded_doubtful_groups": [
+          "PA-DE",
+          "*306-TU"
+        ],
+        "orders": {
+          "HT9a": [
+            "DI-NA-U",
+            "QE-PU"
+          ],
+          "HT9b": [
+            "QE-PU",
+            "DI-NA-U"
+          ]
+        },
+        "distinct_labels": 2,
+        "compatible_rotation_or_reversal": true,
+        "ordering_can_discriminate_this_model": false
+      }
+    ],
+    "strict_no_doubt_conclusion": "Only DI-NA-U and QE-PU remain from the tested quartet; order does not discriminate a freely started reversible circle. Even three distinct labels cannot do so.",
+    "not_claimed": [
+      "Refutation of the authors' explicitly selected 19-word subset",
+      "Unqualified rejection independent of doubtful readings",
+      "New validation on independent objects",
+      "Empirical p-value or semantic interpretation",
+      "Discovery priority"
+    ]
+  }
+}

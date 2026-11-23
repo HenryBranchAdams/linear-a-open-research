@@ -1,0 +1,139 @@
+{
+  "documentation_revision": "D2026-11-11",
+  "reviewed_on": "2026-11-11",
+  "timezone_for_dates": "Etc/UTC",
+  "research_through": 45,
+  "new_research_iteration": true,
+  "scientific_authority": [
+    "B2026-10-18",
+    "C038",
+    "C039",
+    "C040",
+    "C041",
+    "C042",
+    "C043",
+    "C044",
+    "C045"
+  ],
+  "latest_campaign_status": "completed_sustained_four_track_reviewed",
+  "mission": "Establish one Linear A construction whose action and relevant participant roles are independently supported and distinguish serious alternatives.",
+  "mission_achieved": false,
+  "active_candidates": 0,
+  "active_semantic_experiments": 0,
+  "next_iteration_number": 46,
+  "next_iteration_created": false,
+  "registry_counts": {
+    "claims": 96,
+    "experiments_and_access_feasibility_records": 43,
+    "source_access_records": 144,
+    "raw_discovery_records": 1721
+  },
+  "counts_interpretation": "Record continuity only. The experiments register includes historical computations and access work; counts are not semantic achievements.",
+  "recent_campaigns": {
+    "range": [
+      38,
+      45
+    ],
+    "claim_entries_added": 16,
+    "experiment_access_entries_added": 15,
+    "source_access_entries_added": 52,
+    "semantic_experiments_admitted": 2,
+    "new_semantic_relationships": 0,
+    "new_archaeological_discoveries_claimed": 0,
+    "graded_semantic_preferences": 1,
+    "semantic_relationship_count_definition": "Established exclusive referent/material binding, action or role. C044 adds graded category support, not that stronger binding.",
+    "semantic_comparison_count_note": "C045 admits a follow-up comparison of the existing vessel preference, not a new graded preference or established meaning."
+  },
+  "highest_value_conditional_dependency": "Exact Petras mark/use relationship; controlled H/K or H/F constraint/original solver; readable account replacement with total scope; exact ceramic full-form or A410 material counterpart. Prior unit/scope and sampled-object joins remain open.",
+  "canonical_paths": {
+    "entry": "START_HERE.md",
+    "current_state": "context/CURRENT_STATE.md",
+    "next": "NEXT.md",
+    "protocol": "context/RESEARCH_PROTOCOL.md",
+    "documentation_map": "context/DOCUMENTATION_MAP.md",
+    "queue": "registry/research_queue.json",
+    "review": "iterations/045/ADJUDICATION.md",
+    "archive_navigation": "registry/archive_navigation.json",
+    "iteration_template": "templates/ITERATION_BRIEF.md",
+    "verifier": "verify.py",
+    "manifest": "MANIFEST.json",
+    "phase_report": "iterations/045/REPORT.md",
+    "latest_report": "iterations/045/REPORT.md",
+    "verification_expectations": "registry/verification_expectations.json",
+    "reproduction": "iterations/045/REPRODUCE.md",
+    "reproduction_receipt": "iterations/045/REPRODUCTION_CHECK.json",
+    "preservation_pin": "registry/PRESERVATION_THROUGH_044.json"
+  },
+  "preservation": {
+    "original_checkpoint": "iterations/041/Linear_A_Campaign_041.zip",
+    "original_checkpoint_sha256": "b8e03e1d5476f1702e060aca8be20b995afd5923851649dae92738744d53598e",
+    "scientific_record_objects_changed": false,
+    "claims_envelope_authority_corrected": true,
+    "frozen_baseline_changed": false,
+    "raw_corpus_changed": false,
+    "recent_campaign_evidence_changed": false,
+    "inherited_record_prefixes_unchanged": true,
+    "appended_record_counts": {
+      "claims": 7,
+      "experiments": 4,
+      "sources": 15
+    },
+    "pinned_documentation_snapshot": "archive/D2026-10-25/Linear_A_Research_Current_through_042.zip",
+    "pinned_documentation_snapshot_sha256": "98e19e34100098485bafbccfd975b86197e08ffef759c266f9d5c2fe449d5c02",
+    "inherited_prefix_counts": {
+      "claims": 89,
+      "experiments": 39,
+      "sources": 129
+    },
+    "prior_pinned_snapshot": "archive/D2026-10-23/Linear_A_Research_Current_through_041.zip",
+    "prior_pinned_snapshot_sha256": "5d6429073a4735f99710ce73dbdec0487f798a681c1d6d0fc9c617d05fea7fcf",
+    "through042_prefix_counts": {
+      "claims": 87,
+      "experiments": 37,
+      "sources": 121
+    },
+    "through044_pin": "registry/PRESERVATION_THROUGH_044.json",
+    "through044_pin_sha256": "c157b4074e12782da1abd8f20f727ccfabee84867493f58e5ba349cf76b7d00d",
+    "through044_frozen_files": 66
+  },
+  "publication": {
+    "site_project_id": "appgprj_6ac02e2781b48191b83e560bd31d1ba0",
+    "url": "https://linear-a-open-research.madebyhenry.chatgpt.site",
+    "metadata_observed_on": "2026-10-23",
+    "version": 3,
+    "last_updated_at": "2026-10-20T23:15:37.722409+00:00",
+    "status": "active",
+    "content_inspected_in_review": false,
+    "deployed_in_review": false,
+    "automations_in_site_metadata": [],
+    "github_project_repository_verified": true,
+    "deployed_in_phase": false,
+    "metadata_rechecked_in_phase": false,
+    "github_url": "https://github.com/HenryBranchAdams/linear-a-open-research",
+    "github_commit_observed": "62064db9a1e07916959930ac7a8bec97434e2cdb",
+    "github_inspected_on": "2026-11-11",
+    "site_metadata_scope": "Existing dated metadata retained as a historical observation; C045 does not certify current rendered content or synchronization."
+  },
+  "external_correspondence_sent": false,
+  "new_recurring_search_created": false,
+  "historical_source_dates": "Preserved as originally recorded; the review does not reinterpret earlier date boundaries.",
+  "phase": {
+    "opened": "2026-11-11",
+    "completed": "2026-11-11",
+    "status": "completed_sustained_four_track_run",
+    "substantive_campaigns": [
+      45
+    ],
+    "highest_level": "conditional numerical/physical/scope exclusions, primary source overlays, and narrowed existing category preference; no action-role construction",
+    "next_iteration_created": false,
+    "report": "iterations/045/REPORT.md",
+    "unused_validation": false,
+    "external_correspondence_sent": false,
+    "tracks": [
+      "fractions",
+      "accounts_and_erasure",
+      "Petras_archaeology",
+      "vessel_comparison_and_corpus_crosswalk"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+// Public research views. HUB is compiled from the retained, versioned record.
+const recordUrl = path => '/record?path=' + encodeURIComponent(path);
+const recordLink = (path, label) => `<a href="${recordUrl(path)}">${esc(label || path.split('/').pop())}</a>`;
+const hubDate = value => value && /^\d{4}-\d{2}-\d{2}/.test(value) ? new Date(value.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}) : (value || 'Date not recorded');
+const statusText = value => String(value || 'Recorded').replaceAll('_',' ').replace(/\s+/g,' ');
+const hubSourceLinks = (sources = []) => `<ul class="hub-source-list">${sources.filter(s => s.path && Object.hasOwn(FILES,s.path)).map(s=>`<li>${recordLink(s.path,s.label)}</li>`).join('')}</ul>`;
+const hubProgram = id => HUB.programs.find(p=>p.id===id);
+const hubClaim = id => HUB.evidence.claims.find(c=>c.id===id);
+const evidenceUrl = (type,id) => '/evidence?type='+encodeURIComponent(type)+'&id='+encodeURIComponent(id);
+const boardGroups = [
+  ['retained','Retained within scope'],['qualified','Qualified / conditional'],
+  ['open','Open / untested'],['corrected','Corrected / retired']
+];
+function boardStage(claim) {
+  const s=String(claim.stage||'').toLowerCase();
+  if(/correct|retir|withdraw|refut|reject|supersed/.test(s))return 'corrected';
+  if(/qualif|condition|narrow|limit/.test(s))return 'qualified';
+  if(/retain|support|establish/.test(s))return 'retained';
+  return 'open';
+}
+function hubSubnav(active) {
+  return `<nav class="hub-subnav" aria-label="Research hub"><a href="/live" ${active==='map'?'aria-current="page"':''}>Research map</a><a href="/board" ${active==='board'?'aria-current="page"':''}>Claim board</a><a href="/journal" ${active==='journal'?'aria-current="page"':''}>Journal</a><a href="/evidence" ${active==='evidence'?'aria-current="page"':''}>Evidence</a><a href="/archive" ${active==='archive'?'aria-current="page"':''}>Archive</a><a href="/discussion" ${active==='discussion'?'aria-current="page"':''}>Discussion</a></nav>`;
+}
+function hubMap() {
+  return `<section class="research-map" aria-label="Map of research programs"><div class="map-canvas"><svg class="map-lines" viewBox="0 0 1200 560" preserveAspectRatio="none" aria-hidden="true"><circle cx="600" cy="280" r="128" class="map-orbit"/><path class="map-line lane-0" d="M600 280 C490 280 430 120 276 90"/><path class="map-line lane-1" d="M600 280 C710 280 770 120 924 90"/><path class="map-line lane-2" d="M600 280 L1008 280"/><path class="map-line lane-3" d="M600 280 C710 280 770 440 924 470"/><path class="map-line lane-4" d="M600 280 C490 280 430 440 276 470"/><path class="map-line lane-5" d="M600 280 L192 280"/></svg><a class="map-center" href="/methods"><span class="map-center-label">Evidence</span><span>Read · test · review</span></a>${HUB.programs.slice(0,6).map((p,i)=>`<a class="map-program lane-${i}" data-program="${esc(p.id)}" href="/programs/${esc(p.id)}"><span class="map-program-meta">${esc(statusText(p.status))}</span><strong>${esc(p.shortTitle||p.title)}</strong><span class="map-program-detail">${esc((p.campaignIds||[]).slice(-2).join(' · '))}</span></a>`).join('')}</div><div class="map-caption"><p>Six lines of inquiry. One shared evidence standard.</p><span>Select a program to explore its findings and next test.</span></div></section>`;
+}
+function activityRows(items) {
+  return `<ol class="hub-activity">${items.map(item=>`<li><div class="activity-stamp"><span>${esc(item.campaignId||item.kind||'Contribution')}</span><time>${esc(item.dateLabel||hubDate(item.date))}</time></div><div><p class="activity-category">${esc(item.type||'Research record')}</p><h3><a href="${esc(item.url||recordUrl(item.path))}">${esc(item.title)}</a></h3><p>${esc(item.summary||'')}</p></div></li>`).join('')}</ol>`;
+}
+async function hubActivity(ctx) {
+  let community=[],communityAvailable=true;
+  try { if(!ctx.db)throw new Error('No coordination database'); const r=await listPublicContributions(ctx.db,{limit:8,origin:ORIGIN});community=r.items.map(item=>({id:item.id,kind:'Contribution',type:CONTRIBUTION_STATUSES[item.status]||item.status,title:item.title,summary:item.body.slice(0,400),date:new Date(item.created).toISOString(),dateLabel:hubDate(new Date(item.created).toISOString()),url:'/contributions/'+item.id,handle:item.handle,status:item.status})); } catch {communityAvailable=false;}
+  return {schemaVersion:1,researchUpdated:HUB.updated,latestCampaign:HUB.latestCampaign,checkedAt:new Date().toISOString(),communityAvailable,community,research:HUB.activity};
+}
+async function hubHome(ctx) {
+  const activity=await hubActivity(ctx);
+  return `${hubSubnav('map')}<header class="hub-heading"><div><h1>Research in the open.</h1><p>Working toward a reading of Linear A.<br class="desktop-break"> Every claim, test, correction, and unanswered question.</p></div><dl class="hub-stats"><div><dt>Latest campaign</dt><dd>${esc(HUB.latestCampaign)}</dd></div><div><dt>Claim records</dt><dd>${HUB.counts.claims}</dd></div><div><dt>Source records</dt><dd>${HUB.counts.sources}</dd></div></dl></header><div class="record-bar"><span>Research record · ${hubDate(HUB.updated)}</span><a href="/research">Where we stand</a></div>${hubMap()}<section class="hub-current" id="assessment"><div><h2>The question now</h2><p>Does an omission carry an administrative meaning?</p></div><div><p>${esc(HUB.summary)}</p><a href="/journal/c048">Read the latest research note</a></div></section><div class="hub-columns"><section class="activity-panel"><div class="section-title-row"><h2>Inside the research</h2><a href="/archive?kind=reports">All campaign reports</a></div><p class="section-context">Documented findings and changes to the record.</p>${activityRows(HUB.activity.slice(0,7))}<p><a href="/journal">Read the journal</a> · <a href="/journal/feed.xml">Subscribe with RSS</a></p></section><aside class="hub-aside"><section><h2>What counts as progress?</h2><p>A clearer reading. A reproducible constraint. A strong alternative ruled out. An independently supported meaning.</p><p class="plain-limit">We have not yet established an expression’s action and participant roles.</p><a href="/methods">Our evidence standard</a></section><section><h2>Work with the record</h2><div class="aside-actions"><a href="/evidence">Trace a claim to its evidence</a><a href="/archive">Read the full research archive</a><a href="/contribute?type=reproduction#draft">Reproduce an analysis</a><a href="/contribute?type=correction#draft">Challenge or correct a claim</a><a href="/release.zip">Download the public release</a></div></section><section class="community-preview" data-community-panel><div class="section-title-row"><h2>Public contributions</h2><button class="text-button" type="button" id="refresh-community">Refresh</button></div><div id="community-items">${activity.communityAvailable?(activity.community.length?activityRows(activity.community.slice(0,3)):'<p>No public contributions have been submitted yet. Bring a source, a question, or a result someone else can check.</p>'):'<p>Public contributions are temporarily unavailable. The research archive remains readable.</p>'}</div><p><a href="/contribute#draft">Add a contribution</a> · <a href="/discussion">Open discussion</a></p><p class="meta" id="community-status" role="status">${activity.communityAvailable?'Public contributions checked on page load.':'Contribution service unavailable.'}</p></section><p class="telemetry-note">This map shows the published research record. It does not report live agent sessions. New public contributions are checked every minute while this page is open.</p></aside></div>`;
+}
+function hubPrograms() {
+  return heading('','Research programs','Different routes to the same goal: a meaning that survives contact with independent evidence.')+`<div class="program-grid">${HUB.programs.map((p,i)=>`<article class="program-card lane-${i}"><p class="activity-category">${esc(statusText(p.status))}</p><h2><a href="/programs/${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(p.summary)}</p><div class="program-next"><strong>What is missing</strong><p>${esc(p.currentBarrier)}</p></div><a href="/programs/${esc(p.id)}">Explore this program</a></article>`).join('')}</div>`;
+}
+function hubProgramPage(p) {
+  const campaigns=HUB.campaigns.filter(c=>p.campaignIds.includes(c.id));
+  const claims=(p.featuredClaimIds||[]).map(hubClaim).filter(Boolean);
+  return `<p class="breadcrumb"><a href="/live">Research map</a> / <a href="/programs">Programs</a></p>`+heading('',p.title,p.summary)+`<p class="state-date">${esc(statusText(p.status))} · Record through ${esc(HUB.latestCampaign)}</p><div class="program-reading"><section class="program-brief"><h2>The current barrier</h2><p>${esc(p.currentBarrier)}</p><h2>The next discriminating test</h2><p>${esc(p.nextTest)}</p><p><a class="btn-primary" href="/contribute?type=idea&target=${encodeURIComponent(p.title)}#draft">Contribute to this question</a></p>${hubSourceLinks(p.sources)}</section><aside class="program-sidebar"><h2>Findings in this program</h2>${p.findingIds.map(id=>DATA.findings.find(f=>f.id===id)).filter(Boolean).map(f=>`<a href="/findings/${esc(f.id)}"><strong>${esc(f.title)}</strong><span>${esc(f.tag)}</span></a>`).join('')}${claims.length?`<h2>Trace the claims</h2>${claims.map(c=>`<a href="${evidenceUrl('claims',c.id)}"><strong>${esc(c.id)}</strong><span>${esc(c.text)}</span></a>`).join('')}` : ''}</aside></div><section class="program-history"><h2>Campaigns and reports</h2>${campaignRows(campaigns)}<p><a href="/board?program=${esc(p.id)}">Claims in this program</a></p></section>`;
+}
+function campaignRows(campaigns) {
+  return `<ol class="campaign-list">${[...campaigns].sort((a,b)=>b.number-a.number).map(c=>`<li><span class="mono">${esc(c.id)}</span><div><h3>${recordLink(c.reportPath,c.title)}</h3><p>${esc(c.summary)}</p><p class="meta">${esc(c.dateLabel||hubDate(c.date))} · ${esc(statusText(c.status))}</p></div><a href="${recordUrl(c.reportPath)}" class="campaign-open">Read report</a></li>`).join('')}</ol>`;
+}
+function claimMatchesProgram(claim,id) {
+  const program=hubProgram(id);if(!program)return true;
+  return (program.featuredClaimIds||[]).includes(claim.id)||(claim.campaignIds||[]).some(c=>program.campaignIds.includes(c));
+}
+function hubBoard(url) {
+  const q=(url.searchParams.get('q')||'').slice(0,160),program=url.searchParams.get('program')||'',stage=url.searchParams.get('stage')||'';
+  const claims=HUB.evidence.claims.filter(c=>(!q||JSON.stringify(c).toLowerCase().includes(q.toLowerCase()))&&claimMatchesProgram(c,program)&&(!stage||boardStage(c)===stage));
+  const active=boardGroups.filter(([id])=>!stage||id===stage);
+  return `${hubSubnav('board')}${heading('','The claim board','Follow the strongest results, the assumptions they need, and the claims the record has corrected.')}<p class="state-date">${HUB.counts.claims} claim records · Updated ${hubDate(HUB.updated)} · Project assessments, not external peer review</p><form method="get" class="hub-filters"><label class="search-field">Search claims<input type="search" name="q" value="${esc(q)}" placeholder="Try HT89, omitted, vessel…" maxlength="160"></label><label>Program<select name="program"><option value="">All programs</option>${HUB.programs.map(p=>`<option value="${esc(p.id)}" ${program===p.id?'selected':''}>${esc(p.shortTitle||p.title)}</option>`).join('')}</select></label><label>Disposition<select name="stage"><option value="">All dispositions</option>${boardGroups.map(([id,label])=>`<option value="${id}" ${stage===id?'selected':''}>${label}</option>`).join('')}</select></label><button class="btn-primary">Filter</button></form><p class="results-count" role="status">${claims.length} ${claims.length===1?'record':'records'}${q?' matching “'+esc(q)+'”':''}. The exact recorded status appears on each claim.</p><div class="claim-board ${stage?'single-column':''}">${active.map(([id,label])=>{const rows=claims.filter(c=>boardStage(c)===id);return `<section class="claim-column stage-${id}"><h2>${label}<span>${rows.length}</span></h2>${rows.length?rows.map(c=>`<article class="claim-card"><p class="claim-id">${esc(c.id)}</p><h3><a href="${evidenceUrl('claims',c.id)}">${esc(c.text)}</a></h3><p class="claim-status">${esc(statusText(c.status))}</p><p class="claim-links">${(c.sourceIds||[]).length} ${(c.sourceIds||[]).length===1?'source':'sources'} · ${(c.experimentIds||[]).length} ${(c.experimentIds||[]).length===1?'check':'checks'}</p></article>`).join(''):'<p class="empty-state">No matching records in this column.</p>'}</section>`}).join('')}</div>`;
+}
+function evidenceHeading(item,type) { return type==='claims'?item.text:(item.title||item.id); }
+function evidenceCard(item,type) {
+  return `<article class="evidence-result"><div><p class="claim-id">${esc(item.id)}<span>${esc(statusText(item.status))}</span></p><h2><a href="${evidenceUrl(type,item.id)}">${esc(evidenceHeading(item,type))}</a></h2>${item.summary?`<p>${esc(item.summary)}</p>`:''}</div><a class="result-open" href="${evidenceUrl(type,item.id)}">Open record</a></article>`;
+}
+function evidenceDetail(item,type) {
+  const linked=HUB.evidence.links.filter(l=>l.source===item.id||l.target===item.id);
+  const relationRecords=linked.map(l=>{const id=l.source===item.id?l.target:l.source;for(const kind of ['claims','experiments','sources']){const record=HUB.evidence[kind].find(x=>x.id===id);if(record)return {kind,record,relation:l.type,direction:l.source===item.id?'out':'in'};}return null;}).filter(Boolean);
+  const paths=[...new Set([...(item.paths||[]),...(item.evidence||[]).filter(x=>typeof x==='string'&&Object.hasOwn(FILES,x))])];
+  const registry={claims:'research/campaigns/registry/claims.json',experiments:'research/campaigns/registry/experiments.json',sources:'research/campaigns/registry/sources.json'}[type];
+  return `<p class="breadcrumb"><a href="/evidence?type=${type}">Evidence explorer</a> / ${esc(item.id)}</p><header class="evidence-detail-heading"><p class="claim-id">${esc(item.id)} · ${esc(statusText(item.status))}</p><h1>${esc(evidenceHeading(item,type))}</h1></header><div class="evidence-detail-grid"><article><section class="evidence-object"><h2>The recorded claim and its scope</h2>${item.summary?`<p>${esc(item.summary)}</p>`:''}${type==='claims'?`<p>${esc(item.text)}</p>`:''}${item.limits?`<div class="claim-limits"><h3>Limits and assumptions</h3><p>${esc(item.limits)}</p></div>`:''}${item.strongestRival?`<h3>Strongest alternative</h3><p>${esc(item.strongestRival)}</p>`:''}${item.nextTest?`<h3>Next test</h3><p>${esc(item.nextTest)}</p>`:''}<p class="meta">The status is reproduced from the project registry. A supported calculation or observation does not by itself identify a linguistic meaning.</p>${item.url&&/^https?:\/\//.test(item.url)?`<p><a href="${esc(item.url)}" rel="noreferrer">Open the original source</a></p>`:''}</section><section><h2>Evidence and files</h2>${paths.length?hubSourceLinks(paths.map(path=>({path,label:path.split('/').pop()}))):'<p>Consult the full registry entry for the original evidence description and references.</p>'}${Object.hasOwn(FILES,registry)?`<p>${recordLink(registry,'Read the full '+type+' registry')}</p>`:''}<details class="raw-record"><summary>Machine-readable record</summary><pre><code>${esc(JSON.stringify(item,null,2))}</code></pre></details></section></article><aside class="relationships"><h2>Connected evidence</h2><p class="meta">Links recorded in the registry. Shared sources are not necessarily independent evidence.</p>${relationRecords.length?relationRecords.map(({kind,record,relation,direction})=>`<a class="relation" href="${evidenceUrl(kind,record.id)}"><span>${esc(statusText(relation))}${direction==='in'?' · incoming':''}</span><strong>${esc(record.id)}</strong><p>${esc(evidenceHeading(record,kind))}</p></a>`).join(''):'<p>No typed relationships are recorded for this entry. Check its original report before drawing a conclusion.</p>'}<p><a href="/contribute?type=review&target=${encodeURIComponent(item.id)}#draft">Review or challenge this record</a></p></aside></div>`;
+}
+function hubEvidence(url) {
+  const type=['claims','experiments','sources'].includes(url.searchParams.get('type'))?url.searchParams.get('type'):'claims';
+  const id=url.searchParams.get('id'); if(id){const item=HUB.evidence[type].find(x=>x.id===id);return item?evidenceDetail(item,type):null;}
+  const q=(url.searchParams.get('q')||'').slice(0,160),page=Math.max(1,parseInt(url.searchParams.get('page')||'1')||1),size=25;
+  const records=HUB.evidence[type].filter(x=>!q||JSON.stringify(x).toLowerCase().includes(q.toLowerCase()));
+  return `${hubSubnav('evidence')}${heading('','Follow the evidence.','Move between a claim, the checks behind it, and the sources those checks actually used.')}<nav class="record-tabs" aria-label="Evidence type">${['claims','experiments','sources'].map(key=>`<a href="/evidence?type=${key}" ${key===type?'aria-current="page"':''}>${key==='experiments'?'Experiments & access checks':key[0].toUpperCase()+key.slice(1)} <span>${HUB.evidence[key].length}</span></a>`).join('')}</nav><form class="archive-search" method="get"><input type="hidden" name="type" value="${type}"><label>Search the ${type} registry<input type="search" name="q" value="${esc(q)}" placeholder="An inscription, claim ID, researcher, or source" maxlength="160"></label><button class="btn-primary">Search</button></form><p class="results-count">${records.length} matching records</p><div class="evidence-results">${records.length?records.slice((page-1)*size,page*size).map(x=>evidenceCard(x,type)).join(''):'<p class="empty-state">No records match this search. Try an inscription label such as HT89 or a shorter term.</p>'}</div>${hubPagination('/evidence',url,page,records.length,size)}<p class="source-note">The source registry includes access attempts and earlier readings. An indexed source is not necessarily inspected, independent, or supportive. <a href="/api/research">Download the research index as JSON</a>.</p>`;
+}
+function hubPagination(path,url,page,count,size) {
+  const make=n=>{const params=new URLSearchParams(url.searchParams);params.set('page',n);return path+'?'+params.toString();};
+  return count>size?`<nav class="pagination" aria-label="Results pages">${page>1?`<a class="btn-ghost" href="${esc(make(page-1))}">Previous</a>`:''}<span>Page ${page} of ${Math.ceil(count/size)}</span>${page*size<count?`<a class="btn-ghost" href="${esc(make(page+1))}">Next</a>`:''}</nav>`:'';
+}
+function archiveKind(path) { return /(?:^|\/)(?:REPORT|ADJUDICATION|FINAL_REVIEW)\.md$/i.test(path)?'reports':/\.(csv|tsv|json|jsonl)$/.test(path)?'data':/\.(py|js|ts|sql|sh|mjs|cpp)$/.test(path)?'code':'documents'; }
+function archiveTitle(path,body='') {if(typeof FILE_META!=='undefined'&&Object.hasOwn(FILE_META,path))return FILE_META[path].title;const title=/^#\s+(.+)$/m.exec(body);return (title?title[1].replace(/[*`]/g,''):path.split('/').pop()).slice(0,180);}
+function hubArchive(url) {
+  const q=(url.searchParams.get('q')||'').slice(0,160),kind=url.searchParams.get('kind')||'',page=Math.max(1,parseInt(url.searchParams.get('page')||'1')||1),size=40;
+  const found=q?searchPublicFiles(q):null;
+  const entries=Object.keys(FILES).filter(path=>(!kind||archiveKind(path)===kind)&&(!found||found.has(path))).sort((a,b)=>Number(b.startsWith('research/current'))-Number(a.startsWith('research/current'))||Number(b.includes('/048/'))-Number(a.includes('/048/'))||a.localeCompare(b));
+  return `${hubSubnav('archive')}${heading('','The complete public record.','Read the reports, inspect the data, rerun the code, and see where earlier conclusions changed.')}<div class="archive-actions"><a class="btn-primary" href="/release.zip">Download the public release</a><a href="${REPOSITORY_URL}">Source on GitHub</a><a href="/record?path=research%2Fcampaigns%2FPUBLIC_RELEASE.md">Publication scope</a></div><p class="archive-scope">${Object.keys(FILES).length.toLocaleString('en-US')} indexed files · Research through ${esc(HUB.latestCampaign)} · Restricted source publications and images are linked, not redistributed. Historical reports preserve their original wording; check <a href="/research#correction-record">later corrections</a> before citing them.</p><form method="get" class="archive-search"><label>Search words in file names and full text<input type="search" name="q" value="${esc(q)}" placeholder="Try HT89, omission, REPORT, or a source name" maxlength="160"></label><label>File type<select name="kind"><option value="">All files</option>${[['reports','Reports & reviews'],['data','Data & registries'],['code','Analysis code'],['documents','Notes & documents']].map(([key,label])=>`<option value="${key}" ${key===kind?'selected':''}>${label}</option>`).join('')}</select></label><button class="btn-primary">Search</button></form><p class="results-count">${entries.length.toLocaleString('en-US')} files${q?' matching “'+esc(q)+'”':''}</p><div class="archive-results">${entries.slice((page-1)*size,page*size).map(path=>`<article class="archive-row"><span class="file-type">${esc(path.split('.').pop())}</span><div><h2>${recordLink(path,archiveTitle(path,FILES[path]))}</h2><p>${esc(path)}</p></div><a class="raw-download" href="/files/${esc(path)}" download>Raw file</a></article>`).join('')||'<p class="empty-state">No files match this search. Try a shorter term or choose all file types.</p>'}</div>${hubPagination('/archive',url,page,entries.length,size)}<details class="archive-coverage"><summary>About the historical coverage</summary><p>${esc(HUB.coverage.note)}</p><p>${recordLink('research/campaigns/PUBLISHED_FILES.json','Publication manifest')} · ${recordLink('research/campaigns/PUBLIC_RELEASE.md','Publication scope and exclusions')}</p></details>`;
+}
+function markdownTarget(value,path) {
+  const target=String(value).trim().replace(/^<|>$/g,'');
+  if(/^https?:\/\//i.test(target)){try{const u=new URL(target);return ['http:','https:'].includes(u.protocol)?u.href:null;}catch{return null;}}
+  if(target.startsWith('#'))return target;
+  if(/^[a-z][a-z0-9+.-]*:|^\/\//i.test(target))return null;
+  try {
+    const u=new URL(target,'https://local.invalid/'+path);
+    let key=decodeURIComponent(u.pathname.slice(1));
+    if(key.startsWith('files/'))key=key.slice(6);
+    if(Object.hasOwn(FILES,key))return recordUrl(key)+u.hash;
+    if(target.startsWith('/')&&/^\/(?:research|journal|findings|programs|evidence|archive|contribute|discussion|questions|methods|release)(?:[/?#]|$)/.test(target))return target;
+  }catch{}
+  return null;
+}
+function markdownInline(value,path) {
+  const tokens=[];
+  let s=String(value).replace(/`([^`]+)`/g,(_,code)=>{tokens.push('<code>'+esc(code)+'</code>');return '\u0000'+(tokens.length-1)+'\u0000';});
+  s=s.replace(/!?\[([^\]]+)\]\(([^\s)]+)(?:\s+"[^"]*")?\)/g,(whole,label,url)=>{const target=markdownTarget(url,path);tokens.push(target?`<a href="${esc(target)}">${esc(whole.startsWith('!')?'Image: '+label:label)}</a>`:esc(label)+' ('+esc(url)+')');return '\u0000'+(tokens.length-1)+'\u0000';});
+  s=esc(s).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/(?<![\p{L}\p{N}_*\-])\*([\p{L}][^*\n]*?)\*(?![\p{L}\p{N}_*])/gu,'<em>$1</em>');
+  return s.replace(/\u0000(\d+)\u0000/g,(_,n)=>tokens[Number(n)]||'');
+}
+function renderResearchMarkdown(text,path) {
+  const lines=text.replace(/\r\n/g,'\n').split('\n'),out=[];let paragraph=[],list=null,fence=false,code=[];
+  const flush=()=>{if(paragraph.length){out.push('<p>'+markdownInline(paragraph.join(' '),path)+'</p>');paragraph=[];}};
+  const closeList=()=>{if(list){out.push('</'+list+'>');list=null;}};
+  for(let i=0;i<lines.length;i++){
+    const line=lines[i];
+    if(/^\s*```|^\s*~~~/.test(line)){flush();closeList();if(fence){out.push('<pre><code>'+esc(code.join('\n'))+'</code></pre>');code=[];fence=false;}else fence=true;continue;}
+    if(fence){code.push(line);continue;}
+    if(!line.trim()){flush();closeList();continue;}
+    const h=/^(#{1,6})\s+(.+)$/.exec(line);if(h){flush();closeList();const level=Math.min(6,h[1].length+1),slug=h[2].toLowerCase().replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-');out.push(`<h${level} id="${esc(slug)}">${markdownInline(h[2],path)}</h${level}>`);continue;}
+    if(/^\s*(?:---+|___+|\*\*\*+)\s*$/.test(line)){flush();closeList();out.push('<hr>');continue;}
+    if(line.includes('|')&&i+1<lines.length&&/^\s*\|?\s*:?-{3,}/.test(lines[i+1])){flush();closeList();const split=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(x=>x.trim());const headers=split(line);out.push('<div class="record-table"><table><thead><tr>'+headers.map(h=>'<th>'+markdownInline(h,path)+'</th>').join('')+'</tr></thead><tbody>');i++;while(i+1<lines.length&&lines[i+1].includes('|')&&lines[i+1].trim()){i++;out.push('<tr>'+split(lines[i]).map(c=>'<td>'+markdownInline(c,path)+'</td>').join('')+'</tr>');}out.push('</tbody></table></div>');continue;}
+    const li=/^\s*(?:([-*+])|\d+[.)])\s+(.+)$/.exec(line);if(li){flush();const tag=li[1]?'ul':'ol';if(list!==tag){closeList();out.push('<'+tag+'>');list=tag;}out.push('<li>'+markdownInline(li[2],path)+'</li>');continue;}
+    if(/^>\s?/.test(line)){flush();closeList();out.push('<blockquote>'+markdownInline(line.replace(/^>\s?/,''),path)+'</blockquote>');continue;}
+    closeList();paragraph.push(line);
+  }
+  flush();closeList();if(code.length)out.push('<pre><code>'+esc(code.join('\n'))+'</code></pre>');return out.join('\n');
+}
+function hubRecord(path,body=FILES[path]) {
+  if(!path||!Object.hasOwn(FILES,path))return null;
+  const limit=180000,preview=body.slice(0,limit),title=archiveTitle(path,body),isMarkdown=path.endsWith('.md');
+  const readingPreview=isMarkdown?preview.replace(/^\s*#\s+(.+)\r?\n/, (line,firstTitle)=>firstTitle.replace(/[*`]/g,'').trim()===title.trim()?'':line):preview;
+  const historical=/research\/(history|publication-history)|\/iterations\/0(?:0\d|[1-3]\d|4[0-7])\//.test(path);
+  return `<div class="record-toolbar"><a href="/archive">Research archive</a><div><a href="/files/${esc(path)}" download>Download raw file</a><a href="/contribute?type=correction&target=${encodeURIComponent(path)}#draft">Suggest a correction</a></div></div><header class="record-heading"><p class="file-path">${esc(path)}</p><h1>${esc(title)}</h1></header>${historical?'<aside class="historical-notice"><strong>Historical research record.</strong> This file preserves the original assessment. Read the <a href="/research">current findings</a> and <a href="/research#correction-record">corrections</a> before relying on it.</aside>':''}${body.length>limit?'<p class="notice">This preview shows the first 180,000 characters. Download the raw file for the complete record.</p>':''}<article class="record-content ${isMarkdown?'markdown-record':'code-record'}">${isMarkdown?renderResearchMarkdown(readingPreview,path):'<pre><code>'+esc(preview)+'</code></pre>'}</article><p class="record-end">Part of the public Linear A research record. <a href="/archive">Browse the archive</a> · <a href="/methods">Evidence standards</a>.</p>`;
+}

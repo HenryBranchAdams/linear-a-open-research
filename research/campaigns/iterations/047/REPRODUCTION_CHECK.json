@@ -1,0 +1,421 @@
+{
+  "campaign": 47,
+  "passed": true,
+  "check_count": 52,
+  "analysis_internal_checks": 21,
+  "curated_rows": 90,
+  "physical_objects": 36,
+  "source_access_records": 20,
+  "source_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "scope": "Computational, provenance and portability reproduction. Published source judgments remain human inputs; no meaning, expected-slot or autopsy validation is implied.",
+  "checks": [
+    {
+      "check": "regenerated analysis/REPRODUCTION_CHECK.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/audit/transformation_audit_results.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/c046_dependency_check/account_category_results.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/c046_dependency_check/reproduction_comparison.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/c046_dependency_check/sara_exact_contexts.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/constraints/HT89_all32_subsets.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/constraints/exact_constraint_results.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/mixed_graphic_number_tokens.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/provisional_object_groups.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/record_inventory.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/roundel_record_inventory.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/roundel_token_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/screen_anomalies.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/screen_summary.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/token_opportunity_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/corrected_screen/unnumbered_candidate_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/livestock/livestock_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/livestock/livestock_screen_summary.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/overlays/omission_pipeline_corrections.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/overlays/roundel_source_aware_inventory.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/overlays/working_discovery_snapshot.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/roundel_initial/roundel_A_initial_object_ledger.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/roundel_initial/roundel_A_initial_results.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/mixed_graphic_number_tokens.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/provisional_object_groups.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/record_inventory.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/roundel_record_inventory.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/roundel_token_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/screen_anomalies.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/screen_summary.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/token_opportunity_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated analysis/screen/unnumbered_candidate_screen.json",
+      "passed": true
+    },
+    {
+      "check": "analysis runner passes all21 source, boundary, arithmetic and C046-dependency gates",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/younger_ht_reproducible_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/younger_misc_reproducible_screen.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/younger_screen_coverage.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/omission_source_ledger.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/omission_source_ledger.csv",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/source_constraint_results.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated source/source_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated roundels/roundel_opportunities.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated roundels/roundel_opportunities.csv",
+      "passed": true
+    },
+    {
+      "check": "roundel numerical and observable-history rival models reproduced",
+      "passed": true
+    },
+    {
+      "check": "regenerated comparanda/results/comparator_results.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated comparanda/results/independent_challenge_constraints.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated SOURCE_INDEX.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated SOURCE_CAPTURE_REFERENCES.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated OMISSION_EVIDENCE_LEDGER.json",
+      "passed": true
+    },
+    {
+      "check": "regenerated OMISSION_EVIDENCE_LEDGER.csv",
+      "passed": true
+    },
+    {
+      "check": "90 distinct opportunity IDs,36 objects, all source IDs resolved, no promoted status",
+      "passed": true
+    },
+    {
+      "check": "all source-image locators resolve after relocation",
+      "passed": true
+    },
+    {
+      "check": "watched release inputs and ledgers remain byte-identical",
+      "passed": true
+    }
+  ],
+  "compared_results": [
+    {
+      "path": "analysis/REPRODUCTION_CHECK.json",
+      "sha256": "23c4a8ce5a7f5c41e1e34ea4369ac47f88c787f5f8a330e0cd840f2a36f3950b"
+    },
+    {
+      "path": "analysis/audit/transformation_audit_results.json",
+      "sha256": "e7d18fa6880c4d2164b7bae8caf651f851b449ecef3e61f36451e9ed0e82bb25"
+    },
+    {
+      "path": "analysis/c046_dependency_check/account_category_results.json",
+      "sha256": "5d488361a76413a424febb6f686d7d31778b8ce393fa66586973885f63807c70"
+    },
+    {
+      "path": "analysis/c046_dependency_check/reproduction_comparison.json",
+      "sha256": "b49c726ecc5b1993928df042db17dc49a84988caf1e041965618b5b68cf61ff1"
+    },
+    {
+      "path": "analysis/c046_dependency_check/sara_exact_contexts.json",
+      "sha256": "ea8dc637870eb311b67c8701ab6bc889104fe5d6a9af18d17dcc1a613d3e1b2f"
+    },
+    {
+      "path": "analysis/constraints/HT89_all32_subsets.json",
+      "sha256": "e545b94c395c817f712ccf013ee0dc6e0639763b712987e1bc68b73a4383fd07"
+    },
+    {
+      "path": "analysis/constraints/exact_constraint_results.json",
+      "sha256": "5e02527c874f67a6109aa474ea2b529f67ed816c294dec88685031d4da1a552e"
+    },
+    {
+      "path": "analysis/corrected_screen/mixed_graphic_number_tokens.json",
+      "sha256": "57edccc894ba72df28ca4128ad8c1841b281d58331adfd32caffd3ee600f789b"
+    },
+    {
+      "path": "analysis/corrected_screen/provisional_object_groups.json",
+      "sha256": "2232c6047833904739573fbf9d77130fcb8403bbfb02bb777fd9afc1af356b7c"
+    },
+    {
+      "path": "analysis/corrected_screen/record_inventory.json",
+      "sha256": "ffb7770144b31c34e0a123aed99783108af36efcc3abdce466f8572a395473a6"
+    },
+    {
+      "path": "analysis/corrected_screen/roundel_record_inventory.json",
+      "sha256": "0d161ba5ab62fd2b5ab6bfbcfc06172df41840c079f095c533378630c2a41813"
+    },
+    {
+      "path": "analysis/corrected_screen/roundel_token_screen.json",
+      "sha256": "3601dec55af9704ffe46aedcba2363665de32b4ec70fff5652fab57682dd86f2"
+    },
+    {
+      "path": "analysis/corrected_screen/screen_anomalies.json",
+      "sha256": "f4d95ead1bd6b03995a406d8be7ea2ce7a02e5e1184cf8b7902b2957b1280a7d"
+    },
+    {
+      "path": "analysis/corrected_screen/screen_summary.json",
+      "sha256": "6f97a592a8761a132b534a693ff2537090665cb0ba5487f0a1252617f8e75285"
+    },
+    {
+      "path": "analysis/corrected_screen/token_opportunity_screen.json",
+      "sha256": "8fd642e600def715206ec250ce1723df4a7bc52a39b39c6ad6db3b4a7ab1b832"
+    },
+    {
+      "path": "analysis/corrected_screen/unnumbered_candidate_screen.json",
+      "sha256": "7d3b3df2d902c184b49c520d7186c6b563710f7910d10b705fe394b95f0d429a"
+    },
+    {
+      "path": "analysis/livestock/livestock_screen.json",
+      "sha256": "cef3a2a098d7ab5ad166737aa34782a1aacb3f972249e6af188c4396f7052046"
+    },
+    {
+      "path": "analysis/livestock/livestock_screen_summary.json",
+      "sha256": "1a91f95a5bbf40c2cb2f8731d6497f1b40fc54da872a97e1119163d72cc7418f"
+    },
+    {
+      "path": "analysis/overlays/omission_pipeline_corrections.json",
+      "sha256": "45c2af96dc261f97cf27c002b458ac30ab227cd38e79308538ca1d349c1ea955"
+    },
+    {
+      "path": "analysis/overlays/roundel_source_aware_inventory.json",
+      "sha256": "ccfb45b430cfe0a377dd420f8beef111fe09bfaf5c8898729fa4c55f777111f7"
+    },
+    {
+      "path": "analysis/overlays/working_discovery_snapshot.json",
+      "sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0"
+    },
+    {
+      "path": "analysis/roundel_initial/roundel_A_initial_object_ledger.json",
+      "sha256": "330461c310a0458448403255ca2d49de56c45187dd23509293fb4ad08e3aa7bd"
+    },
+    {
+      "path": "analysis/roundel_initial/roundel_A_initial_results.json",
+      "sha256": "62d10bdabc526472d3fa70e329a45cc92018d993b5a3c2d96f0e57204c7e2162"
+    },
+    {
+      "path": "analysis/screen/mixed_graphic_number_tokens.json",
+      "sha256": "57edccc894ba72df28ca4128ad8c1841b281d58331adfd32caffd3ee600f789b"
+    },
+    {
+      "path": "analysis/screen/provisional_object_groups.json",
+      "sha256": "2232c6047833904739573fbf9d77130fcb8403bbfb02bb777fd9afc1af356b7c"
+    },
+    {
+      "path": "analysis/screen/record_inventory.json",
+      "sha256": "71144151bac95a1627b5ccc18f303c18a6f8e7d08fa7037a1da956f81ee427cd"
+    },
+    {
+      "path": "analysis/screen/roundel_record_inventory.json",
+      "sha256": "ac1cfcc1c64d2d3eb4a21dc5002c3b3ba503ef90b3975dfa1bb4d8cf7a9dbb10"
+    },
+    {
+      "path": "analysis/screen/roundel_token_screen.json",
+      "sha256": "07aa0ce3592120572fdedeae9610f473173f09930771d2382801e46ae5e91910"
+    },
+    {
+      "path": "analysis/screen/screen_anomalies.json",
+      "sha256": "f4d95ead1bd6b03995a406d8be7ea2ce7a02e5e1184cf8b7902b2957b1280a7d"
+    },
+    {
+      "path": "analysis/screen/screen_summary.json",
+      "sha256": "d81e3a60026e381121f18d6ac1ad3e73fadfd66d58fb2deaa0a7db08c8c2d1e5"
+    },
+    {
+      "path": "analysis/screen/token_opportunity_screen.json",
+      "sha256": "b47998289b702d0257426f2780a6582ee7aedda677480ce0b794793e9ff315be"
+    },
+    {
+      "path": "analysis/screen/unnumbered_candidate_screen.json",
+      "sha256": "64e1a44bbcf6e84aba2d63e6c022884318878a91729a4424b144034ab568e219"
+    },
+    {
+      "path": "source/younger_ht_reproducible_screen.json",
+      "sha256": "7b66226ac52547f6d67704f08fcec5f09b5e2153036831360f51be5a2ccdbfba"
+    },
+    {
+      "path": "source/younger_misc_reproducible_screen.json",
+      "sha256": "c4a3f9e67f42176e17f2e92c96a9d0d333cda91ff19ed62c8a040258842c0384"
+    },
+    {
+      "path": "source/younger_screen_coverage.json",
+      "sha256": "3b2c9e6cfd4da5c4d607fae79cb827aa5812cb36f13fe7cc64a0e5dc8203e718"
+    },
+    {
+      "path": "source/omission_source_ledger.json",
+      "sha256": "f7141821bf51abfba34075d857038aadffe226834a8baed395586cac8a738a68"
+    },
+    {
+      "path": "source/omission_source_ledger.csv",
+      "sha256": "9ebb7a9f3a70313c7bada25e2f46123fe6b8a4f33d883f41ee7b9f1b298739de"
+    },
+    {
+      "path": "source/source_constraint_results.json",
+      "sha256": "d43143bd7bcec6d6bc70000261ef32b23cd87762f187d7476d94e396232a6528"
+    },
+    {
+      "path": "source/source_manifest.json",
+      "sha256": "746a36412875f898a4b70de762544a588ea546494ed1ab3f955b760d2fa8281b"
+    },
+    {
+      "path": "roundels/roundel_opportunities.json",
+      "sha256": "332104548b7849997c4025e9167dcbbc8a5c78245e45fe204b88860d67f79f33"
+    },
+    {
+      "path": "roundels/roundel_opportunities.csv",
+      "sha256": "26ea5177db1093c265f92adfeb808ba1797fd6774c017bd99d55301c98c0e3fe"
+    },
+    {
+      "path": "roundels/roundel_model_results.json",
+      "sha256": "a23430ccd7ca930da44a0166d3aa2b84fe2f2d7855ead31f70338f1673418e82"
+    },
+    {
+      "path": "comparanda/results/comparator_results.json",
+      "sha256": "ec347ab160e42a615e23ae104fd9aa32be862a03283f4052d592e1befd2782c6"
+    },
+    {
+      "path": "comparanda/results/independent_challenge_constraints.json",
+      "sha256": "05a45af7defe46735c2ac177a6ab911cd764ae7b3df53f48267068a4740761c3"
+    },
+    {
+      "path": "SOURCE_INDEX.json",
+      "sha256": "3c2fbcd55325e952d7c95f9a01b16f8e64a70c5164db82a47248cba9db743dd9"
+    },
+    {
+      "path": "SOURCE_CAPTURE_REFERENCES.json",
+      "sha256": "91e606f4321dd0f1bd4d9b4099db8586c4da39c305006e1185e547745f1ac52e"
+    },
+    {
+      "path": "OMISSION_EVIDENCE_LEDGER.json",
+      "sha256": "342226f95e277e62c52d3a4d6f6499331a3e510c48d3a2fa9e6d33a3f8088bf2"
+    },
+    {
+      "path": "OMISSION_EVIDENCE_LEDGER.csv",
+      "sha256": "b8cca584911ed6456d93d92f27eec9c041ea3f6a32662f0db39b4a9a8a865f0a"
+    }
+  ],
+  "watched_inputs_unchanged": {
+    "analysis/inputs/discovery_snapshot.json": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "source/omission_source_ledger.json": "f7141821bf51abfba34075d857038aadffe226834a8baed395586cac8a738a68",
+    "roundels/roundel_opportunities.json": "332104548b7849997c4025e9167dcbbc8a5c78245e45fe204b88860d67f79f33",
+    "OMISSION_EVIDENCE_LEDGER.json": "342226f95e277e62c52d3a4d6f6499331a3e510c48d3a2fa9e6d33a3f8088bf2"
+  }
+}

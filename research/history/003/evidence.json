@@ -1,0 +1,1172 @@
+{
+  "metadata": {
+    "title": "Linear A: competing completions and independent role constraints",
+    "date": "2026-09-05",
+    "scope": "Targeted expansion and deterministic audits; NOT full-corpus computation, blind validation, or a decipherment.",
+    "baseline_occurrences": 19,
+    "new_group_records": 4,
+    "status_legend": {
+      "P": "preserved/read without uncertainty mark in consulted transcription",
+      "D": "doubtful reading",
+      "R": "restored",
+      "G": "gap"
+    },
+    "prior_access_note": "Inherited baseline includes prior-pass source-access claims; only access_this_pass describes this pass."
+  },
+  "sources": {
+    "IO16": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa16.html",
+      "author": "John G. Younger",
+      "edition": "Karetsou/Godart/Olivier 2002–2003, pp. 443–444, cited by the mirror",
+      "access": "Transcription and linked low-resolution facsimile inspected. Original two-page article not retrieved."
+    },
+    "IO16_IMAGE": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/images/IOZa16-Facsimile.jpg",
+      "access": "Rendered in browser; no high-resolution autopsy or fracture measurement."
+    },
+    "IO16_ORIGINAL": {
+      "url": "https://revistas.usal.es/dos/index.php/0544-3733/article/view/16498/17135",
+      "access": "Located, but repeated retrieval timed out; content NOT inspected."
+    },
+    "HT9": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT9.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 18–19",
+      "access": "Transcription and commentary inspected."
+    },
+    "HT39": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT39.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 74–75",
+      "access": "Full mirrored commentary retrieved through Exa."
+    },
+    "HT47": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT47.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 90–91",
+      "access": "Transcription and commentary inspected."
+    },
+    "HT119": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT119.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 202–203",
+      "access": "Full mirrored commentary retrieved through Exa."
+    },
+    "AP2": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/APZa2.html",
+      "author": "John G. Younger",
+      "edition": "GORILA IV, pp. 4–5",
+      "access": "Transcription and commentary inspected; no new autopsy."
+    },
+    "DV2020": {
+      "url": "https://www.researchgate.net/publication/352343395_Names_and_designations_of_people_in_Linear_A_A_contextual_study_of_tablets_HT_85_and_117",
+      "doi": "10.2307/j.ctv1q26kwq.9",
+      "author": "Brent Davis and Miguel Valério",
+      "title": "Names and Designations of People in Linear A: A Contextual Study of Tablets HT 85 and 117",
+      "year": 2020,
+      "access": "Author-posted full-text HTML extraction inspected. Linear B comparison is this paper’s proposal, not independently collated here."
+    },
+    "MONTI": {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kadmos-2022-0005/html",
+      "author": "Orazio Monti",
+      "title": "Some observations on the language of Linear A",
+      "access": "Publisher abstract/metadata; not full article."
+    },
+    "THOMAS": {
+      "url": "https://www.degruyterbrill.com/de/document/doi/10.1515/kadmos-2020-0001/html",
+      "author": "Rose Thomas",
+      "title": "Some reflections on morphology in the language of the Linear A libation formula",
+      "access": "Publisher abstract/metadata; not full article."
+    },
+    "DAVIS2026": {
+      "url": "https://www.cambridge.org/core/books/abs/undeciphered-aegean-scripts/linear-a-syntax-and-orthography/2A6AFD14486F04532021EBBB3557FA1B",
+      "author": "Brent Davis",
+      "access": "Chapter summary only; detailed current prior-art audit incomplete."
+    },
+    "ZA20": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/ZA20.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "edition": "GORILA III, 192–193",
+      "access_this_pass": "Text retrieved; no fresh physical or high-resolution collation."
+    },
+    "KH53": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KH53.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "edition": "GORILA III, 76–77",
+      "access_this_pass": "Text retrieved; no fresh physical or high-resolution collation."
+    },
+    "HT96": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT96.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "edition": "GORILA I, 156–157",
+      "access_this_pass": "Text retrieved; no fresh physical or high-resolution collation."
+    },
+    "ZA4": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/ZA4.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "edition": "GORILA III, 148–150",
+      "access_this_pass": "Text retrieved; no fresh physical or high-resolution collation."
+    },
+    "ZA15": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/ZA15.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "edition": "GORILA III, 182–185",
+      "access_this_pass": "Text retrieved; no fresh physical or high-resolution collation."
+    },
+    "EXPLORER": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/LinearAInscriptions.js",
+      "author": "Linear A Explorer, derived from Douros/GORILA",
+      "access_this_pass": "Searched via browser. Full file NOT downloaded or parsed. Selected strings manually copied and separately collated where possible. translatedWords NOT used."
+    },
+    "HT15_DERIVED": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/LinearAInscriptions.js",
+      "locus": "HT15, transliteratedWords",
+      "access_this_pass": "Derived corpus only; original mirror fetch failed. Internal-sign negative control, not affirmative restoration evidence."
+    },
+    "SCOPE_NOTE": {
+      "url": "",
+      "access_this_pass": "The baseline was inherited from the prior attached research bundle, not newly collated in full. Old access notes refer to that earlier pass."
+    },
+    "HTWc3015": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3015.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "access_this_pass": "Text retrieved; seal identifiers and impression counts transcribed, not new seal-image attribution."
+    },
+    "HTWc3016": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HTWc3016.html",
+      "author": "John G. Younger, mirrored edition/commentary",
+      "access_this_pass": "Text retrieved; seal identifiers and impression counts transcribed, not new seal-image attribution."
+    },
+    "MUSEUM_ROUNDEL": {
+      "url": "https://ca.heraklionmuseum.gr/ca/pawtucket/index.php/Detail/objects/347",
+      "author": "Heraklion Archaeological Museum",
+      "access_this_pass": "Indexed official catalogue text retrieved. Direct page timed out. The outgoing-transaction interpretation is the catalogue’s interpretation, not newly proved here."
+    }
+  },
+  "lexical_occurrences": [
+    {
+      "id": "HT 9:a.1:SA-RO",
+      "object": "HT 9",
+      "locus": "a.1",
+      "signs": [
+        {
+          "sign": "SA",
+          "status": "P"
+        },
+        {
+          "sign": "RO",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": null,
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.2:PA-DE",
+      "object": "HT 9",
+      "locus": "a.2",
+      "signs": [
+        {
+          "sign": "PA",
+          "status": "P"
+        },
+        {
+          "sign": "DE",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "5JE",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.2–3:*306-TU",
+      "object": "HT 9",
+      "locus": "a.2–3",
+      "signs": [
+        {
+          "sign": "*306",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.3:DI-NA-U",
+      "object": "HT 9",
+      "locus": "a.3",
+      "signs": [
+        {
+          "sign": "DI",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "U",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "4",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.3–4:QE-PU",
+      "object": "HT 9",
+      "locus": "a.3–4",
+      "signs": [
+        {
+          "sign": "QE",
+          "status": "P"
+        },
+        {
+          "sign": "PU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.4:*324-DI-RA",
+      "object": "HT 9",
+      "locus": "a.4",
+      "signs": [
+        {
+          "sign": "*324",
+          "status": "P"
+        },
+        {
+          "sign": "DI",
+          "status": "P"
+        },
+        {
+          "sign": "RA",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2J",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.4–5:TA-I-*123",
+      "object": "HT 9",
+      "locus": "a.4–5",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2J",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.5–6:A-RU",
+      "object": "HT 9",
+      "locus": "a.5–6",
+      "signs": [
+        {
+          "sign": "A",
+          "status": "P"
+        },
+        {
+          "sign": "RU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "4E",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.6:KU-RO",
+      "object": "HT 9",
+      "locus": "a.6",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "RO",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "31JE",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:b.4:TA-I-*123",
+      "object": "HT 9",
+      "locus": "b.4",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "D"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 39:.1:TA-I-*123",
+      "object": "HT 39",
+      "locus": ".1",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT39",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 47:a.1–2:KU-PA3-NA-TU",
+      "object": "HT 47",
+      "locus": "a.1–2",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "PA3",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT47",
+      "quantity_as_edited": "20",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.2:RI-MI-SI",
+      "object": "HT 119",
+      "locus": ".2",
+      "signs": [
+        {
+          "sign": "RI",
+          "status": "P"
+        },
+        {
+          "sign": "MI",
+          "status": "P"
+        },
+        {
+          "sign": "SI",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "13",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.2:KO-JA",
+      "object": "HT 119",
+      "locus": ".2",
+      "signs": [
+        {
+          "sign": "KO",
+          "status": "P"
+        },
+        {
+          "sign": "JA",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.3:KU-PA3-NA-TU",
+      "object": "HT 119",
+      "locus": ".3",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "PA3",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "7",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.4:JA-*345",
+      "object": "HT 119",
+      "locus": ".4",
+      "signs": [
+        {
+          "sign": "JA",
+          "status": "P"
+        },
+        {
+          "sign": "*345",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.4:*306-TU",
+      "object": "HT 119",
+      "locus": ".4",
+      "signs": [
+        {
+          "sign": "*306",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "2",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.4:*327-JU",
+      "object": "HT 119",
+      "locus": ".4",
+      "signs": [
+        {
+          "sign": "*327",
+          "status": "P"
+        },
+        {
+          "sign": "JU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "8",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.5:KU-RO",
+      "object": "HT 119",
+      "locus": ".5",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "RO",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "160",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "ZA20:.3:TE-*123",
+      "object": "ZA 20",
+      "locus": ".3",
+      "signs": [
+        {
+          "sign": "TE",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "ZA20",
+      "quantity_as_edited": "12",
+      "semantic_role": "unassigned",
+      "notes": "Complete group in the consulted edition. Calling it a group does not settle whether *123 is syllabic or logographic.",
+      "boundary_basis": "grouping in the consulted transcription; not a new autopsy"
+    },
+    {
+      "id": "KH53:.1:partial-A-ME-*123",
+      "object": "KH 53",
+      "locus": ".1",
+      "signs": [
+        {
+          "sign": "A",
+          "status": "D"
+        },
+        {
+          "sign": "ME",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": false,
+      "right_complete": true,
+      "source": "KH53",
+      "quantity_as_edited": null,
+      "semantic_role": "unassigned",
+      "notes": "Initial A is underlined/doubtful in the edition; left edge lost. A right divider survives. This is not a complete lexical candidate.",
+      "boundary_basis": "grouping in the consulted transcription; not a new autopsy"
+    },
+    {
+      "id": "HT96:a.1-2:A-*123-TE",
+      "object": "HT 96",
+      "locus": "a.1–2",
+      "signs": [
+        {
+          "sign": "A",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        },
+        {
+          "sign": "TE",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT96",
+      "quantity_as_edited": null,
+      "semantic_role": "unassigned",
+      "notes": "The group is followed by a divider. *123 is internal, so it must NOT match a fragment ending at *123.",
+      "boundary_basis": "grouping in the consulted transcription; not a new autopsy"
+    },
+    {
+      "id": "HT15:DU-*123-A",
+      "object": "HT 15",
+      "locus": "a.1–2",
+      "signs": [
+        {
+          "sign": "DU",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        },
+        {
+          "sign": "A",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT15_DERIVED",
+      "quantity_as_edited": "684",
+      "semantic_role": "unassigned",
+      "notes": "Explorer string DU-AROM-A. Neutral alias conversion is source-specific; internal-sign negative control only.",
+      "boundary_basis": "grouping in the consulted transcription; not a new autopsy"
+    }
+  ],
+  "io16_fragment": {
+    "id": "IO Za 16:a:first_group",
+    "object": "IO Za 16",
+    "source": "IO16",
+    "signs": [
+      {
+        "sign": "*123",
+        "status": "P"
+      }
+    ],
+    "left_complete": false,
+    "right_complete": true,
+    "printed_excerpt": "]*123 • JA-SA-SA-RA-ME • U-NA-RU-KA[",
+    "notes": "Left fracture is not a witnessed word boundary. Final NA-SI of the UNA sequence is restored in the mirror and omitted here. This entry does not presume a commodity or personal name."
+  },
+  "standalone_candidate": {
+    "id": "hypothesis:standalone-*123",
+    "object": "IO Za 16",
+    "locus": "a",
+    "signs": [
+      {
+        "sign": "*123",
+        "status": "P"
+      }
+    ],
+    "left_complete": true,
+    "right_complete": true,
+    "source": "IO16",
+    "quantity_as_edited": null,
+    "semantic_role": "unassigned",
+    "notes": "Control interpretation; NOT an additional cross-register lexical occurrence.",
+    "boundary_basis": "grouping in the consulted transcription; not a new autopsy"
+  },
+  "alias_audit": [
+    {
+      "source": "EXPLORER",
+      "location": "HT9a",
+      "display": "TA-I-AROM",
+      "neutral": [
+        "TA",
+        "I",
+        "*123"
+      ]
+    },
+    {
+      "source": "EXPLORER",
+      "location": "ZA20",
+      "display": "TE-AROM",
+      "neutral": [
+        "TE",
+        "*123"
+      ]
+    },
+    {
+      "source": "EXPLORER",
+      "location": "HT96a",
+      "display": "A-AROM-TE",
+      "neutral": [
+        "A",
+        "*123",
+        "TE"
+      ]
+    },
+    {
+      "source": "EXPLORER",
+      "location": "HT15",
+      "display": "DU-AROM-A",
+      "neutral": [
+        "DU",
+        "*123",
+        "A"
+      ]
+    }
+  ],
+  "cycle": {
+    "source": "DV2020",
+    "names": {
+      "1": "DA-RI-DA",
+      "2": "PA3-NI / PA3-NI-NA",
+      "3": "U-*325-ZA / U-DE-ZA",
+      "4": "DA-SI-*118",
+      "5": "KU-ZU-NI",
+      "6": "TE-KI / TE-KE",
+      "7": "DA-RE",
+      "8": "TE-TU",
+      "9": "ME-ZA",
+      "10": "RA-TI-SE / RE-DI-SE",
+      "11": "WA-DU-NU-MI",
+      "12": "MA-DI",
+      "13": "QA-*310-I",
+      "14": "PA-DE",
+      "15": "*306-TU",
+      "16": "*324-DI-RA",
+      "17": "TA-I-*123",
+      "18": "A-RU",
+      "19": "KU-PA3-NU"
+    },
+    "rows": [
+      {
+        "tablet": "HT85a",
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "published_as_retrograde": false,
+        "phase": "construction",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT7",
+        "labels": [
+          7,
+          8
+        ],
+        "published_as_retrograde": false,
+        "phase": "construction",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT85b",
+        "labels": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "published_as_retrograde": false,
+        "phase": "construction",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT122a",
+        "labels": [
+          3,
+          4,
+          6,
+          13,
+          14,
+          15,
+          19,
+          1
+        ],
+        "published_as_retrograde": false,
+        "phase": "construction",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT9a",
+        "labels": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "published_as_retrograde": false,
+        "phase": "construction",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT49",
+        "labels": [
+          18,
+          19
+        ],
+        "published_as_retrograde": false,
+        "phase": "construction",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT93",
+        "labels": [
+          2,
+          1,
+          2
+        ],
+        "published_as_retrograde": false,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT122b",
+        "labels": [
+          3,
+          7
+        ],
+        "published_as_retrograde": false,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT13",
+        "labels": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "published_as_retrograde": true,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT10a",
+        "labels": [
+          7,
+          3,
+          1,
+          9
+        ],
+        "published_as_retrograde": true,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT6b",
+        "labels": [
+          11,
+          10,
+          2
+        ],
+        "published_as_retrograde": true,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "PH(?)31",
+        "labels": [
+          12,
+          19
+        ],
+        "published_as_retrograde": false,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT3",
+        "labels": [
+          12,
+          19,
+          12
+        ],
+        "published_as_retrograde": false,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      },
+      {
+        "tablet": "HT9b",
+        "labels": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "published_as_retrograde": false,
+        "phase": "additional",
+        "source": "DV2020",
+        "representation": "Reduced list from Table 8, with the three starred rows restored to their written order. Repetitions and omitted exceptions are not a full new collation."
+      }
+    ],
+    "model": "A fixed circle, unknown start, either direction, omissions permitted; at most one traversal for distinct groups.",
+    "warning": "Information audit only. Published list selection, variant unification, and exceptions were not independently validated. No combined p value is calculated.",
+    "HT9b_sensitivity": {
+      "source": "HT9",
+      "selected_groups": [
+        {
+          "label": 14,
+          "status": "D",
+          "why": "PA and DE underlined"
+        },
+        {
+          "label": 15,
+          "status": "D",
+          "why": "TU underlined"
+        },
+        {
+          "label": 16,
+          "status": "D",
+          "why": "*324 underlined"
+        },
+        {
+          "label": 17,
+          "status": "D",
+          "why": "I underlined"
+        }
+      ]
+    }
+  },
+  "accounts": {
+    "shared": [
+      {
+        "label": "QE-SI-ZU-E",
+        "ZA4": "4",
+        "ZA15": "57",
+        "label_preserved_both": true,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ]
+      },
+      {
+        "label": "Ib-NU-MA-RE",
+        "ZA4": "13",
+        "ZA15": "6",
+        "label_preserved_both": true,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ],
+        "note": "Ib is retained as the edition’s variant designation, not interpreted as a suffix."
+      },
+      {
+        "label": "SI-PI-KI",
+        "ZA4": "5",
+        "ZA15": "5/2",
+        "label_preserved_both": false,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ],
+        "note": "PI doubtful on ZA15. Quantity 2 J uses conditional J=1/2; excluded from strict name-pair test."
+      },
+      {
+        "label": "KA-DI",
+        "ZA4": "3",
+        "ZA15": "3",
+        "label_preserved_both": true,
+        "source": [
+          "ZA4",
+          "ZA15"
+        ]
+      }
+    ],
+    "ZA15_entries": [
+      {
+        "label": "QE-SI-ZU-E",
+        "quantity": "57",
+        "locus": "a.2",
+        "label_status": "P"
+      },
+      {
+        "label": "I-TI-NI-SA",
+        "quantity": "10",
+        "locus": "a.3",
+        "label_status": "P"
+      },
+      {
+        "label": "MI-ZA-SE",
+        "quantity": "3",
+        "locus": "a.4",
+        "label_status": "P"
+      },
+      {
+        "label": "Ib-NU-MA-RE",
+        "quantity": "6",
+        "locus": "a.4–5",
+        "label_status": "P"
+      },
+      {
+        "label": "SI-PI-KI",
+        "quantity": "5/2",
+        "locus": "a.5",
+        "label_status": "D"
+      },
+      {
+        "label": "JA-SA-MU",
+        "quantity": "5",
+        "locus": "a.6",
+        "label_status": "D"
+      },
+      {
+        "label": "SA-MI-DA-E",
+        "quantity": "4",
+        "locus": "a.6–7",
+        "label_status": "P"
+      },
+      {
+        "label": "SO-KE-MA-SE",
+        "quantity": "5",
+        "locus": "a.7",
+        "label_status": "P"
+      },
+      {
+        "label": "KA-DI",
+        "quantity": "3",
+        "locus": "b.1",
+        "label_status": "P"
+      }
+    ],
+    "ZA15_closing_totals": [
+      "78",
+      "17"
+    ],
+    "assumptions": [
+      "Shared groups denote the same account entities solely for the conditional test.",
+      "All quantities are comparable units solely for the conditional test.",
+      "J=1/2 for SI-PI-KI quantity; do not erase its half-unit.",
+      "No inter-tablet temporal ordering is independently established.",
+      "Do not identify physical source/recipient from English editorial glosses."
+    ],
+    "strict_model": "A single closed assessment/settlement relation, with no advances, revisions, overpayments, carryovers, or differences in accounting interval."
+  },
+  "decision_targets": [
+    {
+      "observation": "A preserved immediately preceding divider",
+      "effect": "Rejects both longer IO16 completions."
+    },
+    {
+      "observation": "Exactly one missing sign in this same group, established physically",
+      "effect": "Among the two complete multisign candidates, permits TE-*123 but not TA-I-*123; unknown words remain possible."
+    },
+    {
+      "observation": "Joining fragment preserving TA-I before *123 with no divider",
+      "effect": "Supports TA-I-*123; establishes identity more than semantics."
+    },
+    {
+      "observation": "Independently directed sealed delivery linked to the same written entity and commodity",
+      "effect": "Can break source/recipient reversal; does not automatically translate the verb."
+    }
+  ],
+  "roundels": {
+    "records": [
+      {
+        "id": "HT Wc 3015",
+        "written_group": [
+          "KA",
+          "KU",
+          "PA"
+        ],
+        "group_status": "P",
+        "impressions": 3,
+        "seal_id": "CMS II.6 11 / AT125",
+        "reverse_groups": [
+          "*303"
+        ],
+        "source": "HTWc3015",
+        "note": "An erased *303+D on side a is separately proposed in the commentary; not included among the visible fields."
+      },
+      {
+        "id": "HT Wc 3016",
+        "written_group": [
+          "KA",
+          "KU",
+          "PA"
+        ],
+        "group_status": "P",
+        "impressions": 2,
+        "seal_id": "CMS II.6 21 / AT112",
+        "reverse_groups": [
+          "*304+PA",
+          "*303+D"
+        ],
+        "source": "HTWc3016"
+      }
+    ],
+    "museum_control": {
+      "id": "Museum Π-Ν83",
+      "commodity": "bovine",
+      "written_quantity": 5,
+      "seal_impressions": 5,
+      "distinct_seal_designs": 1,
+      "source": "MUSEUM_ROUNDEL",
+      "name_or_predicate_read": false
+    },
+    "model_warning": "A different seal design is not proof of a different human. No seal is independently assigned to a named person here.",
+    "hypotheses": [
+      {
+        "id": "one_written_group_identifies_one_seal_design",
+        "prediction": "Every occurrence of the same group carries one seal design."
+      },
+      {
+        "id": "personal_name_multiple_seals_or_agents",
+        "prediction": "Different seals are permitted; personal identity remains unproved."
+      },
+      {
+        "id": "institution_or_account_category",
+        "prediction": "Different seals are permitted; lexical meaning remains unproved."
+      },
+      {
+        "id": "transaction_expression",
+        "prediction": "Different seals are permitted; action remains unproved."
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "cohort": [
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "SA-RU"
+  ],
+  "blocks": [
+    {
+      "id": "HT86a_upper",
+      "record": "HT86a",
+      "header": "A-KA-RU",
+      "commodity_scope": "GRA+K+L",
+      "retained_cohort_members": [
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "all_labels": [
+        "KU-NI-SU",
+        "SA-RU",
+        "DI-DE-RU",
+        "QA-RA₂-WA"
+      ],
+      "scope_status": "Visible upper block; commodity carried beyond first entry only under explicit bounded-scope assumption"
+    },
+    {
+      "id": "HT86a_lower",
+      "record": "HT86a",
+      "header": "A-DU",
+      "commodity_scope": "GRA+B",
+      "retained_cohort_members": [
+        "DA-ME",
+        "MI-NU-TE"
+      ],
+      "all_labels": [
+        "DA-ME",
+        "MI-NU-TE"
+      ],
+      "scope_status": "Visible lower block; commodity carried to MI-NU-TE only under explicit bounded-scope assumption"
+    },
+    {
+      "id": "HT95a_visible_list",
+      "record": "HT95a",
+      "header": "DA-DU-MA-TA",
+      "commodity_scope": "GRA",
+      "retained_cohort_members": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "all_labels": [
+        "DA-ME",
+        "MI-NU-TE",
+        "SA-RU",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U"
+      ],
+      "scope_status": "One visible list; initial commodity scope is an explicit assumption; edition-qualified signs remain qualified"
+    }
+  ],
+  "HT86a_block_sizes": [
+    3,
+    2
+  ],
+  "HT95a_block_sizes": [
+    5
+  ],
+  "HT86a_union_is_cohort": true,
+  "HT86a_blocks_disjoint_for_cohort": true,
+  "restricted_single_block_model": "contradicted_by_HT86a_source_layout",
+  "HT95b": {
+    "commodity": null,
+    "later_header_scope": null,
+    "reason": "Damaged span between SA-RU and DA-ME; GORILA I p155 preserves uncertain traces. No commodity or continuous A-DU scope is imputed across the gap.",
+    "source": "GORILA_I_155"
+  },
+  "role_result": "no_action_or_participant_role_identified"
+}

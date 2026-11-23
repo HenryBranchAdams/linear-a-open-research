@@ -1,0 +1,200 @@
+{
+  "question": "Can HT114a and HT121 be common-scale fixed baskets or nested quantities of the same commodity account?",
+  "assumptions": [
+    "local SA-RA2 scope as edited",
+    "same logogram has stable unit across compared records",
+    "no unrecorded transfers, substitutions, or commodity-dependent period lengths in tested simple model"
+  ],
+  "amounts": {
+    "HT114a": {
+      "GRA": 10,
+      "OLE": 7,
+      "NI": 1,
+      "VIN": 1,
+      "*23M": 3
+    },
+    "HT121": {
+      "GRA": 5,
+      "OLE": 4,
+      "NI": 2,
+      "VIN": 3,
+      "*23M": 3
+    }
+  },
+  "source_tier": "GORILA I normalized tables plus photographs/facsimiles visually checked",
+  "ratios_HT121_over_HT114a": {
+    "GRA": "1/2",
+    "OLE": "4/7",
+    "NI": "2",
+    "VIN": "3",
+    "*23M": "1"
+  },
+  "difference_HT121_minus_HT114a": {
+    "GRA": -5,
+    "OLE": -3,
+    "NI": 1,
+    "VIN": 2,
+    "*23M": 0
+  },
+  "rank": 2,
+  "all_2x2_minors": [
+    {
+      "commodities": [
+        "GRA",
+        "OLE"
+      ],
+      "determinant": 5,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "GRA",
+        "NI"
+      ],
+      "determinant": 15,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "GRA",
+        "VIN"
+      ],
+      "determinant": 25,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "GRA",
+        "*23M"
+      ],
+      "determinant": 15,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "OLE",
+        "NI"
+      ],
+      "determinant": 10,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "OLE",
+        "VIN"
+      ],
+      "determinant": 17,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "OLE",
+        "*23M"
+      ],
+      "determinant": 9,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "NI",
+        "VIN"
+      ],
+      "determinant": 1,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "NI",
+        "*23M"
+      ],
+      "determinant": -3,
+      "zero": false
+    },
+    {
+      "commodities": [
+        "VIN",
+        "*23M"
+      ],
+      "determinant": -6,
+      "zero": false
+    }
+  ],
+  "proportional": false,
+  "exact_ratio_range_factor": "6",
+  "componentwise_HT121_le_HT114a": false,
+  "componentwise_HT114a_le_HT121": false,
+  "conservative_core": {
+    "commodities": [
+      "GRA",
+      "NI"
+    ],
+    "ratios": {
+      "GRA": "1/2",
+      "NI": "2"
+    },
+    "proportional": false,
+    "nested_either_direction": false
+  },
+  "stable_conversion_result": "Any fixed per-commodity positive conversion factors cancel from corresponding B/A ratios; cannot restore proportionality.",
+  "rounding_sensitivity": {
+    "hypothetical_error_each_amount": "1/2",
+    "scale_intervals": {
+      "GRA": [
+        "3/7",
+        "11/19"
+      ],
+      "OLE": [
+        "7/15",
+        "9/13"
+      ],
+      "NI": [
+        "1",
+        "5"
+      ],
+      "VIN": [
+        "5/3",
+        "7"
+      ],
+      "*23M": [
+        "5/7",
+        "7/5"
+      ]
+    },
+    "intersection_lower": "5/3",
+    "intersection_upper": "11/19",
+    "nonempty": false,
+    "not_epigraphic_uncertainty": true
+  },
+  "minimax_relative_target_error": {
+    "criterion": "min_k max_c abs(k*A[c]-B[c])/B[c]",
+    "best_k": "6/7",
+    "minimum_error": "5/7",
+    "not_statistical_confidence": true
+  },
+  "weighted_equivalence_countermodel": {
+    "weights_arbitrary": {
+      "GRA": 1,
+      "OLE": 1,
+      "NI": 2,
+      "VIN": 3,
+      "*23M": 1
+    },
+    "total_A": 25,
+    "total_B": 25,
+    "free_positive_weights_not_evidence": "Single equality 5*wGRA+3*wOLE=wNI+2*wVIN; infinitely many positive choices. Equality fitted to these records does not identify conversion rates."
+  },
+  "not_excluded": [
+    "flexible provisioning",
+    "multiple ration types or separate periods by commodity",
+    "feasting",
+    "stocks, contributions, recipients or sources",
+    "institution or transaction term for SA-RA2",
+    "equal value under independently demonstrated prices"
+  ],
+  "entity_identity": "KI-RI-TA2 repeated, but no independent proof of same person/institution and no participant direction anchor",
+  "scope_exclusions": [
+    "HT114b SA VIN9 not merged",
+    "HT121 initial OLE+QE+DI10 not merged with OLE4",
+    "*23M retained conventionally; main exclusion survives omitting it"
+  ]
+}

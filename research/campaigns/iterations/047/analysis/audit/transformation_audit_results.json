@@ -1,0 +1,56 @@
+{
+  "corpus_sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+  "findings": [
+    {
+      "transformation": "C028 quantitative_events.events_for",
+      "zero_semantics": "Uses None for unknown-only fractions; sums only observed known components. Incomplete events retain flags and cannot pass complete-total equality.",
+      "disposition": "No missing→zero conversion found in this examined path."
+    },
+    {
+      "transformation": "C028 nearest-label extraction",
+      "risk": "Amounts without accepted labels are retained as events. Prior lowercase-variant omission already repaired.",
+      "disposition": "Reuse repair; no new discovery claim."
+    },
+    {
+      "transformation": "C031 SA-RA2 basket panels",
+      "zero_semantics": "Comparisons use explicit intersecting resource dimensions. Missing commodity keys are not padded as zero-valued amounts.",
+      "disposition": "No dependent correction required."
+    },
+    {
+      "transformation": "C046 account_category_analysis.value_dict and lower bound",
+      "zero_semantics": "Only source-coded positive values enter ratio comparisons. sum starts from modern additive identity0, with absent resources omitted from a lower-bound sum, not inferred ancient0.",
+      "disposition": "Source corrections are unrelated to selected SA-RA2 blocks; reproduce and compare separately."
+    },
+    {
+      "transformation": "C023 third-vector exact search",
+      "zero_semantics": "Predicted *23M0 is computed1−1, not observed. Requiring an explicit zero for the all-three match is over-restrictive for omission-sensitive searches.",
+      "disposition": "Relaxed to mandatory positive dimensions; no new same-record/object candidate appears. No retained main claim changes."
+    },
+    {
+      "transformation": "New omission screen",
+      "zero_semantics": "No missing quantity becomes0 or1. Fraction-only integer_part0 is bookkeeping with has_integer_sign=false; unresolved comma groups have integer_part=null.",
+      "disposition": "Source overlays and mixed-token exclusions prevent numerical-absence claims from a bare field."
+    }
+  ],
+  "HT30_omission_sensitive_residual_search": {
+    "predicted_vector": {
+      "CYP": "13/2",
+      "VIN": "8",
+      "*23M": "0 (inferred residual only)"
+    },
+    "source_conditions": "Nominal HT30 branch with damaged/source-qualified values; no independent account identity supplied.",
+    "CYP_positive_hits": [],
+    "VIN_positive_hits": [],
+    "explicit_zero_hits": [],
+    "mandatory_positive_dimensions_same_record": [],
+    "mandatory_positive_dimensions_same_provisional_object": [],
+    "surviving_all_three_if_zero_may_be_omitted": [],
+    "claim_effect": "No change to retained fixed-rate exclusion or absence of an independently demonstrated linked third account. This check does not prove all possible accounts absent."
+  },
+  "scope": "Reviewed main quantity/event parser, source-selected basket/model comparisons and one omission-sensitive linked-account search. Not an audit of unrelated site or morphology code.",
+  "historical_code_sha256": {
+    "historical_code/archive-10/quantitative_events.py": "6d38d4317369b2db79845c7a8bc1ef36881d145688dc3993a525fbc1f2283d1f",
+    "historical_code/archive-10/account_scope.py": "5ad2eeb821e58fb8cda0e845d69968bf97278543bebff0fc777f0d3236d04130",
+    "historical_code/archive-10/sara_baskets.py": "af399d5d681bd083a5015aa4af6ff6589f1b629b8d1cefac9aedba8fa73a891c"
+  }
+}

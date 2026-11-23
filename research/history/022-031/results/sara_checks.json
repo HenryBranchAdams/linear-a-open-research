@@ -1,0 +1,192 @@
+[
+  {
+    "check": "curated_index_match",
+    "document": "HT18",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT18",
+    "commodity": "NI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28a",
+    "commodity": "OLE+DI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28a",
+    "commodity": "NI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28a",
+    "commodity": "VIN",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28b",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28b",
+    "commodity": "OLE+DI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28b",
+    "commodity": "NI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT28b",
+    "commodity": "VIN",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT90",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT90",
+    "commodity": "NI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT90",
+    "commodity": "OLE+DI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT101",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT101",
+    "commodity": "OLE",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT101",
+    "commodity": "DI+QE",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT114a",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT114a",
+    "commodity": "OLE",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT114a",
+    "commodity": "NI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT114a",
+    "commodity": "VIN",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT114a",
+    "commodity": "*23M",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT121",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT121",
+    "commodity": "OLE",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT121",
+    "commodity": "NI",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT121",
+    "commodity": "VIN",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT121",
+    "commodity": "*23M",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT125a",
+    "commodity": "GRA",
+    "passed": true
+  },
+  {
+    "check": "curated_index_match",
+    "document": "HT125a",
+    "commodity": "OLE",
+    "passed": true
+  },
+  {
+    "check": "all_ten_pair_minors_nonzero",
+    "passed": true
+  },
+  {
+    "check": "ratios_distinct",
+    "passed": true
+  },
+  {
+    "check": "core_nonproportional",
+    "passed": true
+  },
+  {
+    "check": "core_crosses",
+    "passed": true
+  },
+  {
+    "check": "half_unit_sensitivity_disjoint",
+    "passed": true
+  },
+  {
+    "check": "weighted_countermodel",
+    "passed": true
+  },
+  {
+    "check": "no_pooled_faces",
+    "passed": true
+  }
+]

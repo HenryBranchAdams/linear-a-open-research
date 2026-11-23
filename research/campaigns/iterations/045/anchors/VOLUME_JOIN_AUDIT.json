@@ -1,0 +1,144 @@
+{
+  "source_sha256": "b98a22146d0af79deb211e1c1ce02c1c4ece6dc93a89e8aaf0c1fcca2ba093e5",
+  "pdf_pages_searched": 370,
+  "search_layer": "embedded PDF text/OCR; no claim of OCR completeness",
+  "patterns": {
+    "P89_533": "P\\s*89\\s*[/!Il.]\\s*533",
+    "12069": "12\\s*0\\s*69",
+    "11906": "11\\s*9\\s*06",
+    "P00_139": "P\\s*[0O]{2}\\s*[/!Il.]\\s*139",
+    "north_magazines": "north(?:ern)?\\s+maga\\s*zines?"
+  },
+  "hits": [
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 56,
+      "match_count": 1
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 57,
+      "match_count": 2
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 214,
+      "match_count": 1
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 219,
+      "match_count": 1
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 220,
+      "match_count": 1
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 267,
+      "match_count": 2
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 268,
+      "match_count": 2
+    },
+    {
+      "term": "P00_139",
+      "pdf_page_1_based": 269,
+      "match_count": 1
+    },
+    {
+      "term": "P00_139",
+      "pdf_page_1_based": 270,
+      "match_count": 1
+    },
+    {
+      "term": "P89_533",
+      "pdf_page_1_based": 272,
+      "match_count": 1
+    },
+    {
+      "term": "12069",
+      "pdf_page_1_based": 272,
+      "match_count": 1
+    },
+    {
+      "term": "P89_533",
+      "pdf_page_1_based": 273,
+      "match_count": 1
+    },
+    {
+      "term": "12069",
+      "pdf_page_1_based": 273,
+      "match_count": 1
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 273,
+      "match_count": 1
+    },
+    {
+      "term": "11906",
+      "pdf_page_1_based": 274,
+      "match_count": 2
+    },
+    {
+      "term": "north_magazines",
+      "pdf_page_1_based": 360,
+      "match_count": 1
+    }
+  ],
+  "target_identifier_results": {
+    "P89_533": [
+      272,
+      273
+    ],
+    "12069": [
+      272,
+      273
+    ],
+    "11906": [
+      274
+    ],
+    "P00_139": [
+      269,
+      270
+    ]
+  },
+  "context_passages_read": [
+    {
+      "author": "Tsipopoulou",
+      "printed_pages": [
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "author": "Christakis",
+      "printed_pages": [
+        212,
+        213,
+        217,
+        218
+      ]
+    },
+    {
+      "author": "Warren",
+      "printed_pages": [
+        357,
+        358
+      ]
+    }
+  ],
+  "result": "No target-specific content/sample, capacity or participant join recovered in the inspected passages. Qualified group oil-storage and collective capacity claims retained.",
+  "limits": [
+    "Search absences concern the text layer only.",
+    "The whole volume was searched, not read exhaustively line by line.",
+    "No target-specific chemical report or object capacity is inferred from a group description.",
+    "Source references cited by these chapters are not all independently acquired."
+  ]
+}

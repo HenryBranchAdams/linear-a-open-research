@@ -1,0 +1,36 @@
+{
+  "main_sum": 35,
+  "written_KURO": 30,
+  "recorded_KI_sum": 15,
+  "main_subset_matches": 0,
+  "signed_block_matches": [
+    {
+      "coefficients": [
+        1,
+        1,
+        -1
+      ],
+      "value": 30,
+      "matches": true
+    }
+  ],
+  "scope_matches": [
+    {
+      "alpha": 1,
+      "beta": 0,
+      "c": -1,
+      "start_gross": 40,
+      "end_gross": 30,
+      "gross_residual": 0,
+      "gross_balances": true,
+      "row_subset_valid": true,
+      "final_subset_valid": true,
+      "implied_KI_in_unpaired_flow": 0,
+      "KI_conservation_feasible": true,
+      "all_constraints_satisfied": true
+    }
+  ],
+  "one_cell_sensitivity_cases": 4,
+  "old_status_mutation_ignored": true,
+  "new_status_mutation_changes_current_quantity": true
+}

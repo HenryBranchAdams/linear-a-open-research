@@ -1,0 +1,20 @@
+test_AP2_four_preserved_signs_match (test_analysis.EvidenceTests.test_AP2_four_preserved_signs_match) ... ok
+test_actual_translation_not_claimed (test_analysis.EvidenceTests.test_actual_translation_not_claimed) ... ok
+test_doubtful_inside_base_would_block_match (test_analysis.EvidenceTests.test_doubtful_inside_base_would_block_match) ... ok
+test_doubtful_occurrence_excluded (test_analysis.EvidenceTests.test_doubtful_occurrence_excluded) ... ok
+test_left_boundary_excludes_missing_prefix (test_analysis.EvidenceTests.test_left_boundary_excludes_missing_prefix) ... ok
+test_linearB_comparison_is_not_exact_identity (test_analysis.EvidenceTests.test_linearB_comparison_is_not_exact_identity) ... ok
+test_missing_provenance_rejected (test_analysis.EvidenceTests.test_missing_provenance_rejected) ... ok
+test_nonempty_sign_sequence_required (test_analysis.EvidenceTests.test_nonempty_sign_sequence_required) ... ok
+test_restored_observation_not_counted_as_preserved (test_analysis.EvidenceTests.test_restored_observation_not_counted_as_preserved) ... ok
+test_right_boundary_excludes_extra_suffix (test_analysis.EvidenceTests.test_right_boundary_excludes_extra_suffix) ... ok
+test_roles_remain_underdetermined (test_analysis.EvidenceTests.test_roles_remain_underdetermined) ... ok
+test_source_evidence_does_not_fix_exact_action (test_analysis.EvidenceTests.test_source_evidence_does_not_fix_exact_action) ... ok
+test_standalone_sign_survives_both_boundary_cases (test_analysis.EvidenceTests.test_standalone_sign_survives_both_boundary_cases) ... ok
+test_unknown_boundary_admits_longer_word (test_analysis.EvidenceTests.test_unknown_boundary_admits_longer_word) ... ok
+test_wrong_ending_rejected (test_analysis.EvidenceTests.test_wrong_ending_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK

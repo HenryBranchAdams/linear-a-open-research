@@ -1,0 +1,202 @@
+{
+  "scope": "Retrospective diagnostic; exact-token comparisons and declared source-overlay arithmetic only.",
+  "input_sha256": {
+    "frozen": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "newer": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8",
+    "overlay": "7edfbf1046a2772daed1c153be50dd8f532ce30f296c5c99771d2e31999eda22"
+  },
+  "index_records": {
+    "frozen": 1721,
+    "newer": 1884
+  },
+  "five_external_name_comparisons": [
+    {
+      "place_comparator": "Amnisos",
+      "exact_target": "a-mi-ni-so",
+      "frozen_matches": [],
+      "newer_word_matches": []
+    },
+    {
+      "place_comparator": "Phaistos",
+      "exact_target": "pa-i-to",
+      "frozen_matches": [
+        {
+          "record": "HT97a",
+          "token_index": 13,
+          "following_tokens": [
+            "6",
+            "\n",
+            "DI"
+          ]
+        },
+        {
+          "record": "HT120",
+          "token_index": 23,
+          "following_tokens": [
+            "3",
+            "¹⁄₅"
+          ]
+        }
+      ],
+      "newer_word_matches": [
+        "HT 120",
+        "HT 97a"
+      ]
+    },
+    {
+      "place_comparator": "Kydonia",
+      "exact_target": "ku-do-ni-ja",
+      "frozen_matches": [],
+      "newer_word_matches": []
+    },
+    {
+      "place_comparator": "Knossos",
+      "exact_target": "ko-no-so",
+      "frozen_matches": [],
+      "newer_word_matches": []
+    },
+    {
+      "place_comparator": "Lyktos",
+      "exact_target": "ru-ki-to",
+      "frozen_matches": [],
+      "newer_word_matches": []
+    }
+  ],
+  "reading_sensitivity": {
+    "accepted_PA_I_TO_carriers": 2,
+    "fully_qualifier_free_PA_I_TO_carriers_under_GORILA": 0,
+    "newer_all_three_marked_certain_carriers": 2,
+    "meaning": "Accepted-reading and stricter no-doubt branches, not a probability or rejection of the accepted reading.",
+    "records": [
+      {
+        "record": "HT97a",
+        "carrier": "HT97 / HM1330",
+        "frozen_literal_present": true,
+        "accepted_graph_sequence": [
+          "AB03",
+          "AB28",
+          "AB05"
+        ],
+        "GORILA_doubtful_components": [
+          "AB05"
+        ],
+        "newer_selected_signs": [
+          {
+            "n": 9,
+            "type": "AB03",
+            "role": "syllabogram",
+            "reading": "pa",
+            "certain": true
+          },
+          {
+            "n": 10,
+            "type": "AB28",
+            "role": "syllabogram",
+            "reading": "i",
+            "certain": true
+          },
+          {
+            "n": 11,
+            "type": "AB05",
+            "role": "syllabogram",
+            "reading": "to",
+            "certain": true
+          }
+        ],
+        "all_newer_selected_signs_marked_certain": true,
+        "qualifier_free_under_GORILA": false,
+        "quantity": {
+          "integer": 6,
+          "fraction_symbol": null
+        },
+        "explicit_local_commodity": null
+      },
+      {
+        "record": "HT120",
+        "carrier": "HT120 / HM1363",
+        "frozen_literal_present": true,
+        "accepted_graph_sequence": [
+          "AB03",
+          "AB28",
+          "AB05"
+        ],
+        "GORILA_doubtful_components": [
+          "AB28",
+          "AB05"
+        ],
+        "newer_selected_signs": [
+          {
+            "n": 20,
+            "type": "AB03",
+            "role": "syllabogram",
+            "reading": "pa",
+            "certain": true
+          },
+          {
+            "n": 21,
+            "type": "AB28",
+            "role": "syllabogram",
+            "reading": "i",
+            "certain": true
+          },
+          {
+            "n": 22,
+            "type": "AB05",
+            "role": "syllabogram",
+            "reading": "to",
+            "certain": true
+          }
+        ],
+        "all_newer_selected_signs_marked_certain": true,
+        "qualifier_free_under_GORILA": false,
+        "quantity": {
+          "integer": 3,
+          "fraction_symbol": "D",
+          "fraction_value": null
+        },
+        "explicit_local_commodity": null
+      }
+    ]
+  },
+  "local_account_construction": {
+    "observed_entries": [
+      {
+        "record": "HT97a",
+        "designation": "PA-I-TO (source-qualified)",
+        "amount": "6"
+      },
+      {
+        "record": "HT120",
+        "designation": "PA-I-TO (source-qualified)",
+        "amount": "3+D"
+      }
+    ],
+    "independent_meaning_input": "If the designation refers to Phaistos or a Phaistos-related account, these are place-associated quantities.",
+    "semantic_consequence_of_place_identification": "The amounts would belong to a place-associated account or resource, rather than enumerating the unique place itself. This is an interpretation of the accepted referent, not an additional independent test or a refutation of personal-name accounts.",
+    "role_models_not_distinguished_by_these_fields": [
+      "source-associated account",
+      "destination-associated account",
+      "stock-location account",
+      "responsible establishment or administrator"
+    ]
+  },
+  "HT102_conditional_scope_calculation": {
+    "explicit_grain_nominal_subtotal": 1042,
+    "unmarked_nominal_subtotal": 28,
+    "nominal_full_sum": 1070,
+    "equals_Uchitel_restored_1070_ignoring_unresolved_tail": true,
+    "does_not_equal_preserved_1060_prefix_as_complete_total": true,
+    "with_unknown_positive_tail_x": "full sum = 1070+x; restored1070 would omit x",
+    "limit": "Arithmetic permits an omitted-commodity parallel conditionally; it cannot make every HT120 label a toponym or fix HT120 scope."
+  },
+  "not_claimed": [
+    "new or independent ancient witnesses from derivative rows",
+    "complete corpus absence",
+    "original reading validation by software",
+    "exact fractionD value",
+    "geographic identity from token equality alone",
+    "place-class homogeneity of every co-listed entry",
+    "source or destination role",
+    "held-out validation or discovery priority"
+  ]
+}

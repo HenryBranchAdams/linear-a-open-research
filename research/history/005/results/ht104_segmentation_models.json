@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "record": "ht104a",
+      "bound_suffix_tokens": [
+        "DA-KU-SE-NE-TI"
+      ],
+      "separate_sign_tokens": [
+        "DA-KU-SE-NE",
+        "TI"
+      ],
+      "same_sign_sequence": true,
+      "quantity": "45+J",
+      "uncertain_sign_positions": [
+        1
+      ],
+      "quantity_uncertain": false
+    },
+    {
+      "record": "ht104b",
+      "bound_suffix_tokens": [
+        "I-DU-TI"
+      ],
+      "separate_sign_tokens": [
+        "I-DU",
+        "TI"
+      ],
+      "same_sign_sequence": true,
+      "quantity": "20+J",
+      "uncertain_sign_positions": [],
+      "quantity_uncertain": true
+    },
+    {
+      "record": "ht104c",
+      "bound_suffix_tokens": [
+        "PA-DA-SU-TI"
+      ],
+      "separate_sign_tokens": [
+        "PA-DA-SU",
+        "TI"
+      ],
+      "same_sign_sequence": true,
+      "quantity": "29",
+      "uncertain_sign_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "quantity_uncertain": false
+    }
+  ],
+  "conditional_equation": "94 + 2*J = 95",
+  "conditional_J": "1/2",
+  "total_if_readings_accepted": "95",
+  "suffix_model_total": "95",
+  "separate_sign_model_total": "95",
+  "qualification": "J=1/2 here is a known-value arithmetic check, not a new fraction decipherment. The second J and some syllabic signs are doubtful. No inference selects a suffix, logogram, or English verb."
+}

@@ -1,0 +1,29 @@
+test_boundary_mask (test_analysis.AnalysisTests.test_boundary_mask) ... ok
+test_complete_word (test_analysis.AnalysisTests.test_complete_word) ... ok
+test_deduplicated_grid_count (test_analysis.AnalysisTests.test_deduplicated_grid_count) ... ok
+test_disputed_segmentation_not_proof_of_affix (test_analysis.AnalysisTests.test_disputed_segmentation_not_proof_of_affix) ... ok
+test_doubtful_sign_rejected (test_analysis.AnalysisTests.test_doubtful_sign_rejected) ... ok
+test_face_continuation_rejected (test_analysis.AnalysisTests.test_face_continuation_rejected) ... ok
+test_full_rectangle (test_analysis.AnalysisTests.test_full_rectangle) ... ok
+test_grid_count (test_analysis.AnalysisTests.test_grid_count) ... ok
+test_index_size (test_analysis.AnalysisTests.test_index_size) ... ok
+test_invalid_bounds (test_analysis.AnalysisTests.test_invalid_bounds) ... ok
+test_join_has_no_restoration (test_analysis.AnalysisTests.test_join_has_no_restoration) ... ok
+test_joined_preserved_text_accepted (test_analysis.AnalysisTests.test_joined_preserved_text_accepted) ... ok
+test_kumina_requires_two_new_cells (test_analysis.AnalysisTests.test_kumina_requires_two_new_cells) ... ok
+test_me_pairs (test_analysis.AnalysisTests.test_me_pairs) ... ok
+test_no_unearned_translation (test_analysis.AnalysisTests.test_no_unearned_translation) ... ok
+test_nonwords_excluded (test_analysis.AnalysisTests.test_nonwords_excluded) ... ok
+test_old_id_not_new_attestation (test_analysis.AnalysisTests.test_old_id_not_new_attestation) ... ok
+test_qe_pairs (test_analysis.AnalysisTests.test_qe_pairs) ... ok
+test_restoration_rejected (test_analysis.AnalysisTests.test_restoration_rejected) ... ok
+test_right_fracture_rejected (test_analysis.AnalysisTests.test_right_fracture_rejected) ... ok
+test_synthetic_fragment_null (test_analysis.AnalysisTests.test_synthetic_fragment_null) ... ok
+test_triangle_not_rectangle (test_analysis.AnalysisTests.test_triangle_not_rectangle) ... ok
+test_uncertain_quantity_does_not_erase_clear_word (test_analysis.AnalysisTests.test_uncertain_quantity_does_not_erase_clear_word) ... ok
+test_unknown_sign_identifier_allowed (test_analysis.AnalysisTests.test_unknown_sign_identifier_allowed) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.026s
+
+OK

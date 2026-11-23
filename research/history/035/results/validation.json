@@ -1,0 +1,176 @@
+{
+  "status": "pass",
+  "checks_passed": 42,
+  "checks_total": 42,
+  "checks": [
+    {
+      "check": "unchanged1721_record_snapshot",
+      "passed": true
+    },
+    {
+      "check": "exact_previous_archive",
+      "passed": true
+    },
+    {
+      "check": "embedded_prior_snapshot_identical",
+      "passed": true
+    },
+    {
+      "check": "prior_claims_matches_embedded_archive",
+      "passed": true
+    },
+    {
+      "check": "prior_experiments_matches_embedded_archive",
+      "passed": true
+    },
+    {
+      "check": "prior_sources_matches_embedded_archive",
+      "passed": true
+    },
+    {
+      "check": "claims_prefix_unchanged",
+      "passed": true
+    },
+    {
+      "check": "claims_unique_ids",
+      "passed": true
+    },
+    {
+      "check": "experiments_prefix_unchanged",
+      "passed": true
+    },
+    {
+      "check": "experiments_unique_ids",
+      "passed": true
+    },
+    {
+      "check": "sources_prefix_unchanged",
+      "passed": true
+    },
+    {
+      "check": "sources_unique_ids",
+      "passed": true
+    },
+    {
+      "check": "registry_summary_counts",
+      "passed": true
+    },
+    {
+      "check": "LA-035-001_dependencies",
+      "passed": true
+    },
+    {
+      "check": "LA-035-001_evidence_paths",
+      "passed": true
+    },
+    {
+      "check": "LA-035-001_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "LA-035-002_dependencies",
+      "passed": true
+    },
+    {
+      "check": "LA-035-002_evidence_paths",
+      "passed": true
+    },
+    {
+      "check": "LA-035-002_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "LA-035-003_dependencies",
+      "passed": true
+    },
+    {
+      "check": "LA-035-003_evidence_paths",
+      "passed": true
+    },
+    {
+      "check": "LA-035-003_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "LA-035-004_dependencies",
+      "passed": true
+    },
+    {
+      "check": "LA-035-004_evidence_paths",
+      "passed": true
+    },
+    {
+      "check": "LA-035-004_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "LA-035-005_dependencies",
+      "passed": true
+    },
+    {
+      "check": "LA-035-005_evidence_paths",
+      "passed": true
+    },
+    {
+      "check": "LA-035-005_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "LA-035-006_dependencies",
+      "passed": true
+    },
+    {
+      "check": "LA-035-006_evidence_paths",
+      "passed": true
+    },
+    {
+      "check": "LA-035-006_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "critical_overlay_preserves_raw_jar_entry",
+      "passed": true
+    },
+    {
+      "check": "production_order_output_reproduces",
+      "passed": true
+    },
+    {
+      "check": "timing_result_scope",
+      "passed": true
+    },
+    {
+      "check": "conditional_device_classes",
+      "passed": true
+    },
+    {
+      "check": "conditional_device_omission",
+      "passed": true
+    },
+    {
+      "check": "conditional_device_roles_unassigned",
+      "passed": true
+    },
+    {
+      "check": "protocol_unchanged",
+      "passed": true
+    },
+    {
+      "check": "DO_NOT_REUSE_historical_prefix_preserved",
+      "passed": true
+    },
+    {
+      "check": "HISTORY_historical_prefix_preserved",
+      "passed": true
+    },
+    {
+      "check": "CHANGELOG_historical_prefix_preserved",
+      "passed": true
+    },
+    {
+      "check": "independent_implementation_review_current",
+      "passed": true
+    }
+  ],
+  "scope": "Artifact preservation, authored dependency resolution and calculation reproduction. No archaeological, linguistic or participant-role proof."
+}

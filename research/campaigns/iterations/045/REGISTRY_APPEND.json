@@ -1,0 +1,544 @@
+{
+  "claims": [
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-001",
+      "claim": "HT34.3 H–K conditionally requires H>K; H1/16,K1/10 fails. With eleven other proposed values fixed, H1/7 and1/9 are feasible under the reconstructed printed expanded domain.",
+      "disposition": "conditional_assignment_incompatibility_with_explicit_countermodels",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "HT34.3",
+        "HT93a"
+      ],
+      "evidence_path": "iterations/045/fractions/FRACTION_REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S01",
+        "C045-S02",
+        "C045-S03",
+        "C045-S04",
+        "C045-S05"
+      ],
+      "basis_and_limits": "Requires common-unit fraction interpretation and decreasing order. Original solver/ranking not reproduced; feasible witnesses are not deciphered values.",
+      "strongest_rival": "Different reading, scope, convention or numerical assignment.",
+      "evidence_needed_to_reopen_or_advance": "Controlled H/K/F relation or original model code and independently discriminating numerical evidence.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false
+    },
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-002",
+      "claim": "Erasure coding under the external stated numeral-bearing-line rule yields5/6 versus2/8, nominal Fisherp4/39; positive descriptive contrast survives but clean separation andp.003 do not.",
+      "disposition": "reported_separation_not_retained_under_consistent_rule",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "HT104",
+        "HT117a",
+        "HT9a",
+        "HT13",
+        "HT94a",
+        "HT102",
+        "HT118",
+        "HT119"
+      ],
+      "evidence_path": "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S01",
+        "C045-S02",
+        "C045-S06"
+      ],
+      "basis_and_limits": "Retrospective selected sample;14faces12objects. General palimpsests differ from specific numeral alteration. No readable complete before/after account.",
+      "strongest_rival": "Updating, reuse, copying correction and arithmetic discrepancy remain possible.",
+      "evidence_needed_to_reopen_or_advance": "Prior numeral, replacement, total/list scope and chronology linking two account states.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false
+    },
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-003",
+      "claim": "HT19 later48+2J exceeds opening30 for positiveJ; a uniform closed enclosing-total/stock model fails under common unit and commodity scope.",
+      "disposition": "conditional_scope_exclusion",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "HT17",
+        "HT19"
+      ],
+      "evidence_path": "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S01",
+        "C045-S02"
+      ],
+      "basis_and_limits": "HT17 original38 and frozen37 retained. Does not reject open stock accounts, different scopes, or identify TE.",
+      "strongest_rival": "Independent entries, distinct scopes and opposite transfer directions.",
+      "evidence_needed_to_reopen_or_advance": "Independent scope or exact operational counterpart identifying direction.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false
+    },
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-004",
+      "claim": "PEZb7/P89/533/SM12069 has inscriptionb certainly before firing and isolatedA apparently afterward.2012edition does not establish frozenJA-WA-PI1.",
+      "disposition": "qualified_physical_sequence_and_reading_branches",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "PEZb7/P89/533/SM12069",
+        "PEZb8/SM11906"
+      ],
+      "evidence_path": "iterations/045/anchors/RESEARCH_NOTES.md",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S07",
+        "C045-S08"
+      ],
+      "basis_and_limits": "Later timing qualified; two episodes do not prove two actors. Proposed A100/102 has AB21f/A306 alternatives; terminal unresolved. Groupoil context lacks target-specific sample join.",
+      "strongest_rival": "Production, contents, ownership, destination or inspection labels remain unbound.",
+      "evidence_needed_to_reopen_or_advance": "Critical reading/autopsy plus exact target-specific contents, production/use or participant relationship.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false
+    },
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-005",
+      "claim": "PEZg6/P00/139 is terracotta, with edited first groupI-NA-[unknown]-TE followed by a dot; frozen stone classification and internal split are not secure analytical evidence.",
+      "disposition": "primary_source_overlay_required",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "PEZg6/P00/139"
+      ],
+      "evidence_path": "iterations/045/anchors/EVIDENCE_OVERLAY.json",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S07"
+      ],
+      "basis_and_limits": "Unknown third sign retained. No deity, offering or role meaning follows. Possible PEWy5/PEZg5 alias remains uncollapsed.",
+      "strongest_rival": "Unresolved sign and ritual/nontransactional interpretations.",
+      "evidence_needed_to_reopen_or_advance": "Later critical edition or an independent operational referent.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false
+    },
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-006",
+      "claim": "Exact ceramic partial matches narrow HT31 material diagnostics. The nearest inspected combined form remains bronze; exclusive material denotation is unconfirmed.",
+      "disposition": "prior_local_preference_retained_with_narrower_diagnostic_basis",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "HT31.1",
+        "MaliaMu3068",
+        "KnossosMMIIA532",
+        "Pefka534/PAI616"
+      ],
+      "evidence_path": "iterations/045/vessel/VESSEL_COMPARISON.md",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S01",
+        "C045-S09",
+        "C045-S10",
+        "C045-S13"
+      ],
+      "basis_and_limits": "PefkaFig71 uninspected. No composite ceramic rival; incised width not leg section. No tablet-to-batch event join.",
+      "strongest_rival": "Material-neutral vessel category and ceramic/mixed-material referents.",
+      "evidence_needed_to_reopen_or_advance": "Complete-form ceramic comparator or A410 with independently known material referents/event.",
+      "semantic_experiment_admitted": true,
+      "graded_semantic_preference": false
+    },
+    {
+      "iteration": 45,
+      "updated_date": "2026-11-11",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false,
+      "new_to_scholarship": false,
+      "novelty": "Newly controlled or tested here; no publication priority or decipherment claimed.",
+      "id": "LA-045-007",
+      "claim": "Three derivative A410 rows resolve to HT31 and one ring with duplicate unread57a/b placeholders; no new exact PU-KO word occurrence.",
+      "disposition": "index_crosswalk_and_dependence_correction",
+      "evidence_kind": "source-controlled exploratory analysis with explicit premises and independent review",
+      "witnesses": [
+        "HT31",
+        "KNZg57"
+      ],
+      "evidence_path": "iterations/045/vessel/A410_CROSSWALK_RESULT.json",
+      "additional_evidence_paths": [
+        "iterations/045/REPORT.md",
+        "iterations/045/ADJUDICATION.md"
+      ],
+      "dependencies": [
+        "C045-S11",
+        "C045-S12"
+      ],
+      "basis_and_limits": "Literal token and raw glyph queries differ. Primary overview confirms depiction, not material or PU-KO denotation.",
+      "strongest_rival": "Heading-versus-first-entry scope and material-neutral depiction.",
+      "evidence_needed_to_reopen_or_advance": "Detailed primary edition and independent referent relationship.",
+      "semantic_experiment_admitted": false,
+      "graded_semantic_preference": false
+    }
+  ],
+  "experiments": [
+    {
+      "id": "C045-FRACTIONS",
+      "iteration": 45,
+      "status": "completed_reviewed",
+      "kind": "source-controlled exploratory research",
+      "title": "HT34 order and restricted fraction feasibility",
+      "input": [
+        "C045-S01",
+        "C045-S02",
+        "C045-S03",
+        "C045-S04",
+        "C045-S05"
+      ],
+      "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+      "outputs": [
+        "iterations/045/fractions/FRACTION_REPORT.md",
+        "iterations/045/fractions/fraction_constraint_results.json",
+        "iterations/045/corpus/FRACTION_INDEPENDENT_REVIEW.md",
+        "iterations/045/vessel/CROSS_TRACK_REVIEW.md"
+      ],
+      "finding": "Conditional assignment failure, with two exact feasibility countermodels.",
+      "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false
+    },
+    {
+      "id": "C045-ACCOUNTS",
+      "iteration": 45,
+      "status": "completed_reviewed",
+      "kind": "source-controlled exploratory research",
+      "title": "Erasure coding, TE scope and uncertain circle extension",
+      "input": [
+        "C045-S01",
+        "C045-S02",
+        "C045-S06",
+        "C045-S15"
+      ],
+      "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+      "outputs": [
+        "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+        "iterations/045/corpus/erasure_sensitivity_results.json",
+        "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md",
+        "iterations/045/corpus/structure_audit_results.json"
+      ],
+      "finding": "Erasure separation fails broad rule; closed TE scope fails; circle exclusion depends on doubtful readings.",
+      "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false
+    },
+    {
+      "id": "C045-PETRAS",
+      "iteration": 45,
+      "status": "completed_reviewed",
+      "kind": "source-controlled exploratory research",
+      "title": "Petras readings, marking stages and exact volume joins",
+      "input": [
+        "C045-S07",
+        "C045-S08",
+        "C045-S14"
+      ],
+      "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+      "outputs": [
+        "iterations/045/anchors/RESEARCH_NOTES.md",
+        "iterations/045/anchors/EVIDENCE_OVERLAY.json",
+        "iterations/045/anchors/VOLUME_JOIN_AUDIT.json"
+      ],
+      "finding": "Qualified timing sequence and input repairs; no individual contents/use/role join.",
+      "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false
+    },
+    {
+      "id": "C045-VESSELS",
+      "iteration": 45,
+      "status": "completed_reviewed",
+      "kind": "source-controlled exploratory research",
+      "title": "Ceramic rivals and A410 witness crosswalk",
+      "input": [
+        "C045-S09",
+        "C045-S10",
+        "C045-S11",
+        "C045-S12",
+        "C045-S13"
+      ],
+      "method": "Primary pages, explicit source/model branches, exact arithmetic where applicable, and independent challenge.",
+      "outputs": [
+        "iterations/045/vessel/VESSEL_COMPARISON.md",
+        "iterations/045/vessel/A410_CROSSWALK_RESULT.json"
+      ],
+      "finding": "Ceramic partial match narrows diagnostics; duplicate placeholder corrected.",
+      "limitations": "No held-out validation or action-plus-participant translation; source-specific limitations in linked reports.",
+      "semantic_experiment_admitted": true,
+      "new_semantic_relationship": false,
+      "new_testable_linguistic_prediction": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "C045-S01",
+      "iteration": 45,
+      "title": "GORILA I: critical edition and selected original pages",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Primary edition; full source saved separately, selected pages inspected.",
+      "authored_record": "iterations/045/corpus/sources_ledger.json",
+      "evidence_paths": [
+        "iterations/045/fractions/FRACTION_REPORT.md",
+        "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+        "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S02",
+      "iteration": 45,
+      "title": "GORILA V: corrigenda pp70–74",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Primary critical corrigenda; actual page images inspected.",
+      "authored_record": "iterations/045/corpus/sources_ledger.json",
+      "evidence_paths": [
+        "iterations/045/corpus/sources/gorila5_p72.png",
+        "iterations/045/corpus/sources/gorila5_p71.png"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S03",
+      "iteration": 45,
+      "title": "Corazza et al.2021, Mathematical values of fraction signs, JAS125 105214",
+      "source_url": "https://doi.org/10.1016/j.jas.2020.105214",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Full Version of Record acquired; printed constraints/domain reconstructed, original solver not replicated.",
+      "authored_record": "iterations/045/fractions/FRACTION_REPORT.md",
+      "evidence_paths": [
+        "iterations/045/fractions/sources/Corazza_et_al_2021.pdf"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S04",
+      "iteration": 45,
+      "title": "Corazza2023 doctoral thesis, chapter4",
+      "source_url": "https://amsdottorato.unibo.it/id/eprint/10975/1/Tesi.pdf",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Full thesis acquired; later dependent account, not independent ancient evidence.",
+      "authored_record": "iterations/045/fractions/FRACTION_REPORT.md",
+      "evidence_paths": [
+        "iterations/045/fractions/sources/Corazza_thesis_2023.pdf"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S05",
+      "iteration": 45,
+      "title": "Bourdeau2026, Linear A: how far the tablets can be read, section04",
+      "source_url": "https://ciphers.jic.io/en/lineara.html",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Explicitly labelled unchanged mirror; prior H–K counterexample credited, semantic claims not adopted.",
+      "authored_record": "iterations/045/fractions/FRACTION_REPORT.md",
+      "evidence_paths": [],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S06",
+      "iteration": 45,
+      "title": "Gurdzhi2026, Erasures not errors, draftv0.2",
+      "source_url": "https://github.com/deemkeen/linear-a-arithmetic/blob/main/MANUSKRIPT_DRAFT_EN.md",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Unreviewed external proposal and source coding audited; not an ancient-reading authority.",
+      "authored_record": "iterations/045/corpus/ERASURE_SOURCE_AUDIT.md",
+      "evidence_paths": [
+        "iterations/045/corpus/external_deemkeen/MANUSKRIPT_DRAFT_EN.md",
+        "iterations/045/corpus/external_deemkeen/data/gorila_apparatus.json"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S07",
+      "iteration": 45,
+      "title": "Hallager2012, Literacy at Petras, in Petras25years, pp265–275; contextual chapters",
+      "source_url": "https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Complete official370-page volume acquired and searched; exact target figures and text inspected.",
+      "authored_record": "iterations/045/anchors/RESEARCH_NOTES.md",
+      "evidence_paths": [
+        "iterations/045/anchors/EVIDENCE_OVERLAY.json",
+        "iterations/045/anchors/VOLUME_JOIN_AUDIT.json",
+        "iterations/045/anchors/SOURCE_LEDGER.json"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S08",
+      "iteration": 45,
+      "title": "Montecchi2023, Rebus compositions in Linear A?, Kadmos61,97–106",
+      "source_url": "https://doi.org/10.1515/kadmos-2022-0004",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Institutional abstract/author summary only; full article unacquired, rebus not adjudicated.",
+      "authored_record": "iterations/045/anchors/SOURCE_LEDGER.json",
+      "evidence_paths": [],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S09",
+      "iteration": 45,
+      "title": "Knappett2025 Fig9a, reproducing Macdonald and Knappett2007 Fig3.32 no532",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662597/",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Actual image pixels inspected; exact ceramic shallow tripod bowl.",
+      "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+      "evidence_paths": [
+        "iterations/045/vessel/Knappett2025_Fig9_PMC.jpg",
+        "iterations/045/vessel/SOURCE_LEDGER.json"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S10",
+      "iteration": 45,
+      "title": "Alatzomouri Pefka2020, pottery cataloguep73 no534 PAI616 Fig71",
+      "source_url": "https://repository.cyi.ac.cy/bitstream/CyI/1134/1/AlatzomouriPefka_9781623034252.pdf",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Catalogue text inspected; exact Fig71 unacquired. Author excerpt obtained but does not contain target figure.",
+      "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+      "evidence_paths": [
+        "iterations/045/vessel/SOURCE_LEDGER.json",
+        "iterations/045/vessel/Pefka_Palaima2020.pdf"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S11",
+      "iteration": 45,
+      "title": "Navarre-AI Linear A derivative corpus, commit e4cb48bce98ba9f0979511774b5fa4338e64be35",
+      "source_url": "https://github.com/Navarre-AI/linear-a",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Discovery guide audited against frozen source and primary overview; duplicate unread ring placeholders.",
+      "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+      "evidence_paths": [
+        "iterations/045/vessel/A410_CROSSWALK_RESULT.json",
+        "iterations/045/vessel/navarre-corpus/linear_a/data/corpus.json"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S12",
+      "iteration": 45,
+      "title": "Kanta et al.2024 Anetaki overview, AriadneSuppl5 pp27–43",
+      "source_url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1841/1751/3474",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Full primary overview reinspected; previously known C042 source, not a new witness.",
+      "authored_record": "iterations/045/vessel/VESSEL_COMPARISON.md",
+      "evidence_paths": [
+        "iterations/045/vessel/KantaEtAl2024_Anetaki.pdf"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S13",
+      "iteration": 45,
+      "title": "Vandenabeele1974, BCH98.1, original HT31 and Malia3068 figures",
+      "source_url": "https://www.persee.fr/doc/bch_0007-4217_1974_num_98_1_2094",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Original page previews reacquired, hashes match C044; same objects, independent review only.",
+      "authored_record": "iterations/045/vessel/SOURCE_LEDGER.json",
+      "evidence_paths": [
+        "iterations/045/vessel/Vandenabeele1974_p18.jpg",
+        "iterations/045/vessel/Vandenabeele1974_p21.jpg"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S14",
+      "iteration": 45,
+      "title": "Watrous et al.2015, Excavations at Gournia2010–2012, pp446–448",
+      "source_url": "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Original report source text inspected for GO Wc3; no fresh autopsy or device-to-person identification.",
+      "authored_record": "iterations/045/anchors/RESEARCH_NOTES.md",
+      "evidence_paths": [
+        "iterations/045/anchors/SOURCE_LEDGER.json"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    },
+    {
+      "id": "C045-S15",
+      "iteration": 45,
+      "title": "Davis and Valério2020, Names and designations of people in Linear A, pp27–29",
+      "source_url": "https://doi.org/10.2307/j.ctv1q26kwq.9",
+      "retrieval_date": "2026-11-11",
+      "access_and_scope": "Published selected19-word circular-order proposal; prior project round3 recovered and preserved; no discovery-priority claim.",
+      "authored_record": "iterations/045/corpus/STRUCTURAL_SOURCE_AUDIT.md",
+      "evidence_paths": [
+        "iterations/045/fractions/historical_round3_control/evidence.json",
+        "iterations/045/corpus/structure_audit_results.json"
+      ],
+      "source_independence": "Inspect source-specific lineage; reprints, summaries, mirrors and repeated reviewers do not add independent ancient objects."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "corrections": [
+    {
+      "document": "HT103",
+      "qualification": "]6 J / ]8 alternative and possible leading loss;18J restoration is scholarly proposal",
+      "source": "history/Linear_A_Iteration_21/notes/HT103_SOURCE_AUDIT.md",
+      "target": "first DA-KU-SE-NE amount"
+    },
+    {
+      "document": "HT94b",
+      "qualification": "5[; trailing damage prevents unqualified total",
+      "source": "iterations/022/source_ledger.json",
+      "target": "KU-RO5"
+    },
+    {
+      "document": "HT30",
+      "qualification": "]14 J and1[ respectively",
+      "source": "iterations/022/source_ledger.json",
+      "target": "first CYP14½ and second *23M1"
+    },
+    {
+      "document": "HT93b",
+      "qualification": "Leading loss; amount precedes KI-RO",
+      "source": "iterations/022/source_ledger.json",
+      "target": "165 andKI-RO"
+    },
+    {
+      "document": "HT123+124b",
+      "qualification": "5[; trailing damage",
+      "source": "iterations/022/source_ledger.json",
+      "target": "KI-RO5"
+    },
+    {
+      "document": "HT130",
+      "qualification": "Edition gives separate SI and *303; do not assume a ligature",
+      "source": "iterations/023/REPORT.md",
+      "target": "SI-CYP"
+    },
+    {
+      "document": "HT114b",
+      "qualification": "Edition segmentation SA / VIN9; retain isolated VIN9 candidate",
+      "source": "iterations/023/source_overlay.json",
+      "target": "SA-VIN9"
+    },
+    {
+      "document": "PH(?)31b",
+      "qualification": "Initial sign/boundary damaged although index token unflagged",
+      "source": "sources/ti/source_reading_overrides.json",
+      "target": "RI-RU-MA-TI"
+    },
+    {
+      "document": "PKZa27",
+      "qualification": "Full word includes restoration; U/DE and next signs have stated primary uncertainty",
+      "source": "iterations/029/SOURCES.md",
+      "target": "U-NA-KA-NA-SI"
+    },
+    {
+      "document": "HT104",
+      "qualification": "Suffix and separate ideogram parses remain allowed; arithmetic cannot choose",
+      "source": "history/Linear_A_Iteration_21/notes/HT104_EXTERNAL_CONSTRAINT.md",
+      "target": "TI"
+    },
+    {
+      "document": "HT34",
+      "qualification": "Erasure-excluded30 and retained37 branches; not a single invariant partition",
+      "source": "iterations/022/source_ledger.json",
+      "target": "KI-RO30[[7]]"
+    }
+  ],
+  "policy": "Documentation overlay; frozen snapshot unchanged. Individual cycle code applies its named corrections. Do not assume every correction is globally applied to all exploratory outputs."
+}

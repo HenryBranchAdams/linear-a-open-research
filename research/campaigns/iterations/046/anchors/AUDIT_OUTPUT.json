@@ -1,0 +1,88 @@
+{
+  "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "overlay_sha256": "b5e220c84a0b656dce27084f35a06c64143249753fdb030fd90a445d3b598e0f",
+  "corpus_record_count": 1721,
+  "frozen_exact_A321_census": [
+    "HT6a",
+    "IOZa7",
+    "TY3a",
+    "ZA18a"
+  ],
+  "frozen_label_and_sign_census_agree": true,
+  "accepted_objects": 4,
+  "optional_objects": 1,
+  "accepted_with_preceding_syllabograms": 4,
+  "accepted_with_observed_right_word_end": 3,
+  "accepted_with_right_break_instead_of_word_end": [
+    "IOZa7"
+  ],
+  "accepted_with_following_separate_commodity_logogram": [
+    "TY3a",
+    "ZA18a"
+  ],
+  "preserved_reading_overlays": [
+    {
+      "object_id": "HT6a",
+      "A321_status": "accepted",
+      "local_sequence": "MA-*321 10",
+      "preceding_word_boundary": "entry begins after preceding fraction",
+      "right_boundary": "numeral 10, across line break",
+      "word_end_observed": true,
+      "preceding_syllabograms": [
+        "MA"
+      ],
+      "separate_commodity_after": null
+    },
+    {
+      "object_id": "TY3a",
+      "A321_status": "accepted",
+      "local_sequence": "]ZA-*321 OLE+KI 15 [fraction sign retained without needing numerical value]",
+      "preceding_word_boundary": "left broken",
+      "right_boundary": "separate oil-compound logogram",
+      "word_end_observed": true,
+      "preceding_syllabograms": [
+        "ZA"
+      ],
+      "separate_commodity_after": "OLE+KI"
+    },
+    {
+      "object_id": "ZA18a",
+      "A321_status": "accepted",
+      "local_sequence": "KU-*321 · GRA+PA 2 [two fraction signs]",
+      "preceding_word_boundary": "preceding lost text and divider retained separately",
+      "right_boundary": "word-divider then separate grain-compound logogram",
+      "word_end_observed": true,
+      "preceding_syllabograms": [
+        "KU"
+      ],
+      "separate_commodity_after": "GRA+PA"
+    },
+    {
+      "object_id": "IOZa7",
+      "A321_status": "accepted but damaged at right edge",
+      "local_sequence": "A-TA-I-*301-WA-JA · JA-TI-*321[",
+      "preceding_word_boundary": "divider after first formulaic group",
+      "right_boundary": "broken immediately after sign; end of word NOT preserved",
+      "word_end_observed": false,
+      "preceding_syllabograms": [
+        "JA",
+        "TI"
+      ],
+      "separate_commodity_after": null
+    },
+    {
+      "object_id": "HT102",
+      "A321_status": "disputed; optional fifth occurrence only",
+      "local_sequence": "MA-ZỤ 3 [GORILA normalization] OR MA-*321̣ 3 [Montecchi 2024 proposal]",
+      "preceding_word_boundary": "entry after preceding numeral 10",
+      "right_boundary": "numeral 3",
+      "word_end_observed": true,
+      "preceding_syllabograms": [
+        "MA"
+      ],
+      "separate_commodity_after": null
+    }
+  ],
+  "scope": "The exact corpus census is computed from frozen tokens. All context counts summarize declared manual reading overlays; the code does not establish phonetic function, pictorial origin, a translation, or a statistical confidence level.",
+  "working_provenance": "build_packet.py is the original workspace-dependent ledger builder with absolute paths. This audit uses only the three explicit command-line paths."
+}

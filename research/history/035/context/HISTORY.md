@@ -1,0 +1,115 @@
+# Research history recovered through iteration 9
+
+Compiled 9 September 2026 from the retained bundles. **No recovered round establishes a Linear A action and its participants’ roles independently.** This file records the path already explored so later iterations can add evidence instead of rediscovering prior comparisons.
+
+The consolidation inspected the archived reports and associated claim/result ledgers, with substantive coverage of rounds 3–5. It did **not** rerun every old program, independently collate the objects, or verify every modern-source assertion. “Computed” below means reported with executable code/results in the historical bundle. Fresh iteration-10 results belong in that iteration’s own record.
+
+The machine-readable companion is `registry/historical_claims.json`. Its `LA-H…` IDs are stable across future status updates. `context/DO_NOT_REUSE.md` records shortcuts and superseded assertions that must not silently return.
+
+## Recovered sequence
+
+The two earliest bundles are named `recheck` and `nextstep`; they have not been relabeled rounds 1 and 2, because the archive does not establish that numbering. Earlier conversation assertions are only available where later reports quote them; this is not a complete reconstruction of every early chat message.
+
+| Work package | What was actually added | What survived / changed | Evidence IDs |
+|---|---|---|---|
+| Recheck · 4 Sep | Selected accounting checks; 16 ritual records; explicit UNA counterexamples | Withdrew A-DU=SA-RA2+KI-RO as established; retained known KU-RO total function; HT 95 direction unresolved; TA-NA…U-TI-NU shared-frame hypothesis | LA-H001–006 |
+| Nextstep · 4 Sep | Boundary-aware IO Za 16 completion and AP Za 2/account comparison; action reversal countermodels | TA-I-*123 compatible but only one surviving sign matches; AP Za 2 core resembles a published possible name, without case or donor role | LA-H007–008 |
+| Round 3 · 5 Sep | Added TE-*123 rival; exact circular-order calculation; ZA 4/ZA 15 closed-settlement tests; KA-KU-PA seal pair | Unique IO Za 16 completion rejected; short circular-order matches carry no discrimination; equal KA-DI 3 does not fix payment; seal design does not equal person | LA-H007, 009–011 |
+| Round 4 · 6 Sep | 31 individually identified objects plus auxiliary/aggregate material; fixed-seal/hand audit; NA matched pair; seal-dependency graph; Pyrgos allocation | *333-DI-(NA)-SU-KA pair has same seal and count, but tentative hand and different reverse evidence; textile bridge has one independent seal route; 2+3 allocation does not select direction | LA-H012–015 |
+| Round 5 · 6 Sep | 1, 019-row derived-index screen; 289 distinct one-sign pairs; 12 NA candidates; KU-MI-NA family; HT 104 segmentation test | Internal NA did not replicate at base≥3; 9 NA pairs remain index-only; KU-MI-NA is a structural candidate; TI parses are arithmetically equivalent | LA-H016–021 |
+| Round 6 · 6 Sep | KU-MI-NA completion enumeration; broader rectangle search; source audits of QE/ME/SE | Three-form family is not a crossed paradigm; every raw rectangle needs an unsupported cell; retain KA-PA/QE and RU-MA-TA/SE comparisons, not meanings | LA-H019–024 |
+| Round 7 · consult package source dates | Three-corner TA-NA screen; ZA 9 target; imported jar; QE/SE contextual tests | TA-NA sign pattern survives boundary filtering; A-TA-NA-TI remains predicted; site and ending confounded; imported vessel cannot translate a direction marker | LA-H023, 025–026, 030 |
+| Round 8 · consult package source dates | Recomputed TA-NA limits; human-logogram context and published Linear B comparison; ZA 9 drawing access | Human-associated category is weaker than an identified participant; final-vowel-tolerant matching admits both TE/TI; no new sign reading or role | LA-H025–026, 028, 030 |
+| Round 9 · 7 Sep | Original ZA 9 plates/apparatus; LiBER critical person-slot controls; original jar publication/excavation notices; all 802 indexed SigLA faces; roundel and HT 24 pivots | No target-face identity bridge; ZA 9 unresolved; name category checked only in Linear B; jar pre-firing text supported without FROM/TO; exact HT 24 multiplier/yield sensitivity; sentence goal unmet | LA-H025–036 |
+
+## Work already done that matters most for the next candidate-pair search
+
+| Candidate | Previously controlled evidence | Remaining obstacle | Where to resume |
+|---|---|---|---|
+| HT Wc 3009 / HT Wc 3010 | Same seal CMS II.6 142/AT 31; four impressions each; *333-DI-SU-KA / *333-DI-NA-SU-KA | Common hand is109?; reverse *188 versus blank listing; no independent common referent or role | Round 4 `data/record_index.csv`, `data/evidence.json`; round 5 `results/na_candidate_ledger.csv`; LA-H012 |
+| Twelve roundels under seal 142 | Eight labels; strict hand-label clustering and tentative-hand sensitivity already tested | Repeated sequences may inform hand attribution; seal owner is not known; label can name counterpart/account | Round 4 `results/results.json`; LA-H013 |
+| ZA 4 / ZA 15 | Four shared edited labels, three when doubtful SI-PI-KI excluded; quantities compared in both directions | Closed assessment/settlement fails; intervals/subtypes/direction unknown | Round 3 `evidence.json`, `results.json`; LA-H010 |
+| HT 95 a / b | Six recurring labels with mixed quantity differences; headings differ | Correlation alone does not give paid/owed; units and account relationship need independent support | Recheck `evidence.json`, `results.json`; LA-H004 |
+| HT 28 a / b | Shared A-SI-JA-KA and SA-RA2; added U-MI-NA-SI on b; commodity bundles compared | Two sides do not independently establish completion/time/direction | Recheck `REPORT.md`; LA-H001 |
+| TA-NA target faces | Round 9 excluded target strings, one-sign labels, doubtful/broken labels; no cross-site complete multisign co-associate found | Sparse negative finding does not refute identity; opposite-face SA-MA overlap is weaker scope evidence | Round 9 `notes/identity.json`, `notes/identity_results.json`; LA-H025 |
+| ZA 10 KU-MI-NA forms / HT Wc 3014 | ZA 10 holds site, tablet, assigned writer and quantity 1 constant; roundel adds CAP context | Same referent and segmentation unproved; cross-face QE countermark alternative | Round 5 `results/kumina_family_audit.json`; round 6 `research/REPORT.md`; LA-H018–019 |
+| KA-PA / KA-PA-QE on HT 6 | Both complete as edited, in heading and list-entry positions | Heading/entry labels do not independently identify giver/recipient or lexical identity | Round 6 `results/suffix_audit.json`; round 7 `results/ending_context_tests.json`; LA-H023 |
+| Textile seals / PYR Wc 4 | Independent seal/count channel; single-seal textile bridge and 2+3 split already formalized | Activity association is not a word meaning; seal owner and transfer direction unresolved | Round 4 report and data; LA-H014–015 |
+| HT 24 | Secure/doubtful ME alternatives, totals, multipliers and processing-yield countermodel already computed | New epigraphic, metrological or physical-process evidence required; arithmetic alone cannot progress | Round 9 `results/anetaki_textile_test.json`, `notes/anetaki.md`; LA-H034 |
+
+## Important changes in evidential status
+
+1. A compatible IO Za 16 completion became **nonunique** when TE-*123 entered the inventory. Neither longer completion is a recovered prefix.
+2. Round 4’s apparently attractive label/hand equation became **sensitive** when tentative hand 109? records were admitted. Do not describe those assignments as independent identity evidence.
+3. Round 5’s KU-MI-NA family remained a genuine edited-string comparison, while round 6 **downgraded independent prefix/suffix recombination**. Round 9 then located an explicit published equivalent of the triple, removing any project-discovery claim for that comparison.
+4. Derived-index morphology candidates became **boundary-dependent or invalid**: missing endings and cross-face word segments supplied false shorter forms. The index is retained as a discovery aid, not an edition.
+5. Round 7–8’s jar manufacture description became more carefully qualified in round 9: **pre-firing incision is publication-supported; precise scientific provenance was not found**. Arrival location cannot independently identify a recipient.
+6. The external ta-na-to comparison gained **better Linear B category support** in round 9, but still did not establish any identity across the Linear A forms. The apparent complete ta-na-ti counterpart is left-broken; a simple Greek o-stem case story does not produce the proposed spelling contrast.
+7. HT 24 provided a new **conditional arithmetic sensitivity result**, not an exclusion of every alternative ME unit. Doubtful ME and lossless processing are decisive assumptions.
+
+## Evidence handling carried forward
+
+- Distinguish an inscription, its faces, sequence chunks, drawings, transcriptions and source mirrors. Those are not independent archaeological witnesses.
+- Preserve broken boundaries, uncertain sign components, restorations, join alternatives, unknown counts and uncertain hands in separate fields.
+- Full seal catalogue identifiers are entity keys. Visual motifs and convenient aliases are not enough to merge seals. Historical tablet/jar aliases require explicit concordance.
+- A same-seal pair is an independently matched document feature, not proof that its words name the seal owner. A human logogram establishes a category context, not a grammatical subject.
+- Existing results are reusable constraints. Mark unchanged reruns as reproductions; mark added source coverage or newly discriminating evidence separately.
+- Compare alternatives with identical evidential access. A hypothesis must not supply its own missing role, word boundary, total, sound law or identity bridge.
+- Keep semantic fields null until evidence selects them. No historical report warrants a newly deciphered sentence, percentage deciphered, language-family assignment or publication priority.
+
+## Archive map
+
+Paths below are relative to the research environment. `!/` denotes an archive member; a second `!/` opens a historical bundle retained inside the handoff ZIP. These references remain valid without duplicating every historical tree in the active workspace.
+
+- **recheck**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_recheck_bundle.zip!/linear_a_recheck/REPORT.md`
+- **nextstep**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_nextstep_bundle.zip!/linear_a_nextstep/REPORT.md`
+- **r3**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_round3_bundle.zip!/linear_a_round3/REPORT.md`
+- **r4**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_round4_bundle.zip!/linear_a_round4/research/report.md`
+- **r5**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_round5_bundle.zip!/linear_a_round5/research/report.html`
+- **r6**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_round6_bundle.zip!/linear_a_round6/research/REPORT.md`
+- **r7**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/history/linear_a_round7_bundle.zip!/linear_a_round7/research/REPORT.md`
+- **r8**: `archive/linear_a_codex_round9_handoff.zip!/linear_a_codex_round9_handoff/inputs/linear_a_round8/research/REPORT.md`
+- **r9**: `archive/linear_a_round9.zip!/linear_a_round9/REPORT.md`
+
+Every claim’s JSON provenance gives exact additional evidence/result paths. The archives contain the runnable source for those calculations. Do not edit archived originals to reflect a later finding; update the stable claim disposition and append the new evidence in the active iteration.
+
+
+## 15 October 2026 — campaign22–31
+
+Recovered iteration21 and executed ten bounded cycles across accounting scope, independent entities, TI morphology, numeric coverage, ritual constraints, arithmetic calibration and SA-RA2 baskets. Reports and provenance are in the current archive. The canonical entry point was stale at10; its earlier state and warnings were recovered before final conclusions. HT86/95 remains prior work. Iterations11–20 were not retrospectively claimed as freshly re-audited. Full retained21 checkpoint is in history/Linear_A_Iteration_21; original earlier bundles remain separately available. Cumulative claim register now59; five old experiment records preserved plus ten new cycles.
+
+
+## 15 October 2026 — iteration32
+
+Executed the selected ritual oil-sign comparison using the immutable corpus. Added a source-informed quarantine of SYZa2's index numeral1, preserved published reading/underdot qualifications, and tested matched flanks plus exhaustive alignment sensitivity. No uniquely established oil-word equation or action-and-role construction. The original Syme apparatus and KO physical layout remain incompletely accessed. Retained 59 prior claims unchanged; appended3 (total62); appended experimentR32. Prior campaign archive is preserved inside the checkpoint.
+
+
+## 16 October 2026 — Iteration 33
+
+Completed a multi-agent original-source and contextual comparison iteration continuing 32. Recovered and inspected the original GORILA ritual plates and Muhly–Olivier Syme edition. Resolved the SY Za 2 index numeral conflict at edition level, documented SI–A302 overlap and its editorial removal, and derived two conventional KO word crossings that refute an unqualified physical-face-END rule. Preserved reading alternatives with their unequal source support; full Montecchi rebus argument remained unaccessed.
+
+Recovered Montecchi2019 Room 7/9 inventory and original GORILA hand concordance. HT 86/95 share the certain Room 7 recovery group, but HT 95 has no original assigned hand and no event/direction anchor was recovered. Source-version and catalogue controls retain the HT 122 room conflict, distinct HT 154/154A identities and explicit HT123+124 mapping.
+
+Executed a new room-conditioned fixed-margin diagnostic for the previously known cohort: four pools, three sensitivities and 24 seeded chains. The lead remains distinctive, with the broader-pool four-label tie after omitting MI-NU-TE explicitly retained. Quantity values were not scored and the prior 20:10 calculation was not rerun. No historical-person identity, same event, action or participant role was established.
+
+Independent review reconstructed all rows, sets, pair results and boundary crossings (193 checks). It caught and corrected an investigator's false sign-number discrepancy before release; the correction remains in the QA record. Sampler mixing and semantic interpretation were not certified. All 62 previous claims were preserved and five appended (67 total); two experiments were added (18 total), along with ten source-access records (35 total).
+
+The exact Iteration 32 archive is retained inside the new checkpoint. Newly acquired complete external publications and scans are not redistributed; source locators/digests, human-coded observations and the runnable offline calculations are retained. Prior paths preserve their historical archive scope.
+
+
+## 16 October2026 — Iteration34
+
+Completed a multi-agent continuation of33. The full Montecchi2019 monograph and its published diary transcriptions became accessible; the contextual investigation found no named HT86/95 subpacket, event sequence or independent direction anchor in the inspected material. Shared Hand6 attribution for86/120/123 is retained;95 remains unassigned. Exact above/below-threshold source distinctions and the multiple-deposit alternative remain explicit.
+
+Original GORILA HT120 and108 checks enabled a new exact-adjacency census and a source-family follow-up. Across205 HT Tablet records,57 literal occurrences contain41 labels and4 differing-form labels; all59 newline-expanded occurrences and565 omissions are retained. DA-ME violates invariant exact-compound association. KI-RE-TA-NA violates invariant broader graphic-family association under the source-graded readings. VIR+[?] is not repaired. The known five-label cohort partitions3+2 on HT86a versus one visible HT95a list, with HT95b scope unknown. No quantities were fitted or old sampler rerun.
+
+Phaistos sources add PH12b's proposed organic work-surface contact as a rival to inference from PHWa32's tentative papyrus-like trace, retain the real RA/RI database/publication branches, and recover PHWa52's reported seal link to two box sealings. None identifies a unique historical user, written action or direction. A bounded Anetaki/supplement coverage check records sparse entries and incompatible counting units without claiming new objects or a full edition.
+
+Independent reconstruction passed111 checks; separate report/registry/coverage review passed14. Two implementation defects were corrected without changing principal findings. All67 inherited claims,18 experiments and35 source entries are unchanged; additions6/4/20 bring totals73/22/55. The exact33 checkpoint preserves the historical chain. New full external publications/images are outside the new payload; source observations, locators and digests are retained. The mission remains unresolved.
+
+
+## Iteration 35 — 17 October 2026
+
+Executed the proposed independent event/participant follow-up with parallel material, linked-sealing, transported-object and review workstreams. Recovered the full THEZb13 first edition and a material prefiring constraint; preserved reading/quantity alternatives and null roles. Established explicit HT museum/inscription crosswalks and originalAB01 versusAB02 sign classes, giving a conditional counterexample to one fixed incised sign per device only if the weak third member is retained. PHWa32 gained directGORILA AB53 and secondary-fill source control. PHWa52 enumeration and exactbox gates remain; Akrotiri analytical sample/readable-inscription join remains unmet. FullHalbherr 1903 acquired and its three-example count checked without a complete-census inference.
+
+Added six claims and four source/consistency experiments. Current cumulative counts:79 claims, 26 experiments,85 source/access records; inherited 73/22/55 retained unchanged. Raw snapshot unchanged. Independent source and implementation reviews completed. The exact34 archive is embedded; newly acquired full third-party publications/images remain excluded from the portable payload. No construction independently establishes action and participant roles.

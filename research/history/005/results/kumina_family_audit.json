@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "record": "za10_akumina",
+      "document": "ZA10",
+      "line": "a.1–2",
+      "form": "A-KU-MI-NA",
+      "left": [
+        "A"
+      ],
+      "core": "KU-MI-NA",
+      "right": [],
+      "complete_unqualified_as_edited": true,
+      "quantity": "1",
+      "quantity_kind": "entry_quantity",
+      "following_sign": null,
+      "seal": null,
+      "source": "ZA10"
+    },
+    {
+      "record": "za10_adukumina",
+      "document": "ZA10",
+      "line": "a.3–4",
+      "form": "A-DU-KU-MI-NA",
+      "left": [
+        "A",
+        "DU"
+      ],
+      "core": "KU-MI-NA",
+      "right": [],
+      "complete_unqualified_as_edited": true,
+      "quantity": "1",
+      "quantity_kind": "entry_quantity",
+      "following_sign": null,
+      "seal": null,
+      "source": "ZA10"
+    },
+    {
+      "record": "wc14",
+      "document": "HTWc3014",
+      "line": "a–b",
+      "form": "KU-MI-NA-QE",
+      "left": [],
+      "core": "KU-MI-NA",
+      "right": [
+        "QE"
+      ],
+      "complete_unqualified_as_edited": true,
+      "quantity": "3",
+      "quantity_kind": "seal_impressions",
+      "following_sign": "CAP",
+      "seal": "CMS II.6 77 / AT84",
+      "source": "HTWc3014"
+    },
+    {
+      "record": "ht54",
+      "document": "HT54",
+      "line": "a.2",
+      "form": "KU-MI-NA-QE",
+      "left": [],
+      "core": "KU-MI-NA",
+      "right": [
+        "QE"
+      ],
+      "complete_unqualified_as_edited": false,
+      "quantity": null,
+      "quantity_kind": null,
+      "following_sign": null,
+      "seal": null,
+      "source": "HT54"
+    }
+  ],
+  "complete_form_count": 3,
+  "claimed_action": null,
+  "claimed_participant_role": null,
+  "claimed_English_meaning": null,
+  "conditional_predictions": [
+    "A-KU-MI-NA-QE",
+    "A-DU-KU-MI-NA-QE"
+  ],
+  "qualification": "These predicted strings are unattested in this index and depend on independent combinability of the conjectured left and right material. No failure to find them disproves the family in this small corpus. Nagy already proposed ku-mi-na=cumin; we neither adopt that meaning nor claim first identification of this base."
+}

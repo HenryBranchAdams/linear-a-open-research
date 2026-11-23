@@ -1,0 +1,17 @@
+test_actual_single_bridge (test_analysis.TestEvidence.test_actual_single_bridge) ... ok
+test_allocation_conserved_in_both_directions (test_analysis.TestEvidence.test_allocation_conserved_in_both_directions) ... ok
+test_different_seals_not_merged_by_motif (test_analysis.TestEvidence.test_different_seals_not_merged_by_motif) ... ok
+test_duplicate_objects_rejected (test_analysis.TestEvidence.test_duplicate_objects_rejected) ... ok
+test_fraction_count_not_quantity (test_analysis.TestEvidence.test_fraction_count_not_quantity) ... ok
+test_insertion_not_pronunciation_guess (test_analysis.TestEvidence.test_insertion_not_pronunciation_guess) ... ok
+test_no_english_success_inferred (test_analysis.TestEvidence.test_no_english_success_inferred) ... ok
+test_scope (test_analysis.TestEvidence.test_scope) ... ok
+test_strict_and_relaxed_hand_tests_differ (test_analysis.TestEvidence.test_strict_and_relaxed_hand_tests_differ) ... ok
+test_synthetic_second_bridge_changes_cut (test_analysis.TestEvidence.test_synthetic_second_bridge_changes_cut) ... ok
+test_uncertain_hand_not_silently_accepted (test_analysis.TestEvidence.test_uncertain_hand_not_silently_accepted) ... ok
+test_unknown_seal_not_guessed (test_analysis.TestEvidence.test_unknown_seal_not_guessed) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

@@ -1,0 +1,523 @@
+{
+  "passed": true,
+  "check_count": 21,
+  "source_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "working_source_sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+  "scope": "Source-qualified discovery, exact conditional arithmetic, four roundel reading branches and C046 numerical dependency reproduction. This is not a validation of a translated administrative status.",
+  "checks": [
+    {
+      "check": "frozen source matches recovered C046 corpus",
+      "passed": true,
+      "observed": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+    },
+    {
+      "check": "C046 scientific results unchanged",
+      "passed": true,
+      "observed": {
+        "account_results_identical_excluding_input_provenance": true,
+        "old_inputs": {
+          "corpus_file": "discovery_snapshot.json",
+          "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+          "overlay_file": "account_source_overlay.json",
+          "overlay_sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225"
+        },
+        "new_inputs": {
+          "corpus_file": "working_discovery_snapshot.json",
+          "corpus_sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+          "overlay_file": "account_source_overlay.json",
+          "overlay_sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225"
+        },
+        "cause": "Working corrections affect HTWc3024, HT86b, GOWc3 and PH(?)31b; none enters the selected C046 SA-RA2 numerical contrasts.",
+        "fraction_or_zero_assumptions_changed": false
+      }
+    },
+    {
+      "check": "full inventory retained",
+      "passed": true,
+      "observed": 1721
+    },
+    {
+      "check": "numerical token coverage correction",
+      "passed": true,
+      "observed": [
+        394,
+        395
+      ]
+    },
+    {
+      "check": "roundel rows and provisional objects distinguished",
+      "passed": true,
+      "observed": [
+        151,
+        150
+      ]
+    },
+    {
+      "check": "roundel numerical token coverage correction",
+      "passed": true,
+      "observed": [
+        7,
+        8
+      ]
+    },
+    {
+      "check": "sole array alignment exception retained and excluded from joining",
+      "passed": true,
+      "observed": [
+        {
+          "record": "KNZg57b",
+          "kind": "unaligned_source_arrays",
+          "transliterated_length": 0,
+          "unicode_length": 10,
+          "action": "retain inventory; exclude token-joined discovery screen"
+        }
+      ]
+    },
+    {
+      "check": "erased HT86b removed from intact terminal candidate screen",
+      "passed": true,
+      "observed": {
+        "raw": [
+          "HT86b:token10"
+        ],
+        "corrected": []
+      }
+    },
+    {
+      "check": "section boundaries prevent five demonstrated numerical misattachments",
+      "passed": true,
+      "observed": [
+        {
+          "opportunity_id": "HT8b:token0",
+          "observed_integer_part_with_section_stop": 1,
+          "expected": 1
+        },
+        {
+          "opportunity_id": "HT49a:token42",
+          "observed_integer_part_with_section_stop": 1,
+          "expected": 1
+        },
+        {
+          "opportunity_id": "HT101:token24",
+          "observed_integer_part_with_section_stop": 2,
+          "expected": 2
+        },
+        {
+          "opportunity_id": "KH31:token2",
+          "observed_integer_part_with_section_stop": null,
+          "expected": null
+        },
+        {
+          "opportunity_id": "PH8a:token10",
+          "observed_integer_part_with_section_stop": 2,
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "check": "line continuation preserved as flagged discovery links",
+      "passed": true,
+      "observed": 74
+    },
+    {
+      "check": "GO3 comma groups recognized without addition to22",
+      "passed": true,
+      "observed": {
+        "integer_part": null,
+        "has_integer_sign": true,
+        "fraction_signs": [],
+        "damaged": false,
+        "raw": "𐄑,𐄈",
+        "separate_numeric_groups": [
+          {
+            "integer_part": 20,
+            "has_integer_sign": true,
+            "fraction_signs": [],
+            "damaged": false,
+            "raw": "𐄑"
+          },
+          {
+            "integer_part": 2,
+            "has_integer_sign": true,
+            "fraction_signs": [],
+            "damaged": false,
+            "raw": "𐄈"
+          }
+        ],
+        "group_relation_unresolved": true
+      }
+    },
+    {
+      "check": "three upstream HTML blanks have explicit frozen quantities",
+      "passed": true,
+      "observed": [
+        "HT49a KI1",
+        "HT50a OLE+E J",
+        "KH11 *3061"
+      ]
+    },
+    {
+      "check": "HT89 exhaustive subset result",
+      "passed": true,
+      "observed": [
+        {
+          "included_entry_ids": [
+            "HT89-q23",
+            "HT89-q22",
+            "HT89-q24",
+            "HT89-q13",
+            "HT89-q5"
+          ],
+          "excluded_entry_ids": [],
+          "sum": "87",
+          "equals_accepted_total": true
+        }
+      ]
+    },
+    {
+      "check": "HT89 final7 sensitivity includes at least one unclassified entry",
+      "passed": true,
+      "observed": {
+        "condition": "Only final units7 retained; do not select a restoration for the qualified tens digit",
+        "possible_subset_totals": [
+          "27",
+          "37",
+          "47",
+          "87"
+        ],
+        "admissible_subsets": [
+          {
+            "included_entry_ids": [
+              "HT89-q24",
+              "HT89-q13"
+            ],
+            "excluded_entry_ids": [
+              "HT89-q23",
+              "HT89-q22",
+              "HT89-q5"
+            ],
+            "sum": "37",
+            "equals_accepted_total": false
+          },
+          {
+            "included_entry_ids": [
+              "HT89-q22",
+              "HT89-q5"
+            ],
+            "excluded_entry_ids": [
+              "HT89-q23",
+              "HT89-q24",
+              "HT89-q13"
+            ],
+            "sum": "27",
+            "equals_accepted_total": false
+          },
+          {
+            "included_entry_ids": [
+              "HT89-q23",
+              "HT89-q24"
+            ],
+            "excluded_entry_ids": [
+              "HT89-q22",
+              "HT89-q13",
+              "HT89-q5"
+            ],
+            "sum": "47",
+            "equals_accepted_total": false
+          },
+          {
+            "included_entry_ids": [
+              "HT89-q23",
+              "HT89-q22",
+              "HT89-q24",
+              "HT89-q13",
+              "HT89-q5"
+            ],
+            "excluded_entry_ids": [],
+            "sum": "87",
+            "equals_accepted_total": true
+          }
+        ],
+        "every_admissible_subset_contains_an_unclassified_entry": true,
+        "both_unclassified_entries_always_included": false,
+        "result": "All three omission-only exclusions63,82,58 fail to end in7. At least one unclassified entry must contribute within this closed-list model; both require the accepted87 reading."
+      }
+    },
+    {
+      "check": "HT118 retains scope and reading nonidentifiability",
+      "passed": true,
+      "observed": [
+        {
+          "assumptions": [
+            "Closing total exactly15 with no lost numerical contribution",
+            "All four designations contribute nonnegative quantities to the same closed secondary total"
+          ],
+          "solution": "q = 0",
+          "solution_type": "inferred conditional value",
+          "observed_zero": false
+        },
+        {
+          "assumptions": [
+            "Closing total T = 15 + r, r >= 0",
+            "Same closed secondary scope"
+          ],
+          "solution": "q = r; any nonnegative r admitted by the reading and unit constraints remains possible",
+          "solution_type": "parameterized nonidentifiability",
+          "witnesses": [
+            {
+              "r": "0",
+              "q": "0"
+            },
+            {
+              "r": "1",
+              "q": "1"
+            },
+            {
+              "r": "2",
+              "q": "2"
+            }
+          ],
+          "witnesses_are_mathematical_assignments_not_restorations": true
+        },
+        {
+          "assumptions": [
+            "RI-RU-MA entry need not belong to closing KI scope"
+          ],
+          "solution": "Closing15 may aggregate the three written KI amounts only; no equation determines a secondary q for RI-RU-MA",
+          "solution_type": "scope alternative",
+          "q": null
+        }
+      ]
+    },
+    {
+      "check": "A-initial index cohort counted as four objects",
+      "passed": true,
+      "observed": [
+        "HTWc3024",
+        "MAWc<5>",
+        "ZAWc2",
+        "GOWc1"
+      ]
+    },
+    {
+      "check": "GO3 lacks a designation and is never called observed non-A",
+      "passed": true,
+      "observed": [
+        {
+          "accept_ZA2_numeral": false,
+          "accept_HT3016_numeral": false,
+          "face_numeral_objects": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "GOWc3"
+          ],
+          "face_numeral_object_count": 4,
+          "with_designation": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>"
+          ],
+          "with_designation_count": 3,
+          "A_initial_designation_count": 3,
+          "observed_non_A_designations": [],
+          "no_syllabic_designation": [
+            "GOWc3"
+          ],
+          "all_face_numeral_objects_have_A_designation": false,
+          "all_observed_designations_start_A": true,
+          "initial_status_for_GOWc3": null
+        },
+        {
+          "accept_ZA2_numeral": false,
+          "accept_HT3016_numeral": true,
+          "face_numeral_objects": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "GOWc3",
+            "HTWc3016"
+          ],
+          "face_numeral_object_count": 5,
+          "with_designation": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "HTWc3016"
+          ],
+          "with_designation_count": 4,
+          "A_initial_designation_count": 3,
+          "observed_non_A_designations": [
+            "HTWc3016"
+          ],
+          "no_syllabic_designation": [
+            "GOWc3"
+          ],
+          "all_face_numeral_objects_have_A_designation": false,
+          "all_observed_designations_start_A": false,
+          "initial_status_for_GOWc3": null
+        },
+        {
+          "accept_ZA2_numeral": true,
+          "accept_HT3016_numeral": false,
+          "face_numeral_objects": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "GOWc3",
+            "ZAWc2"
+          ],
+          "face_numeral_object_count": 5,
+          "with_designation": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "ZAWc2"
+          ],
+          "with_designation_count": 4,
+          "A_initial_designation_count": 4,
+          "observed_non_A_designations": [],
+          "no_syllabic_designation": [
+            "GOWc3"
+          ],
+          "all_face_numeral_objects_have_A_designation": false,
+          "all_observed_designations_start_A": true,
+          "initial_status_for_GOWc3": null
+        },
+        {
+          "accept_ZA2_numeral": true,
+          "accept_HT3016_numeral": true,
+          "face_numeral_objects": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "GOWc3",
+            "ZAWc2",
+            "HTWc3016"
+          ],
+          "face_numeral_object_count": 6,
+          "with_designation": [
+            "GOWc1",
+            "HTWc3024",
+            "MAWc<5>",
+            "ZAWc2",
+            "HTWc3016"
+          ],
+          "with_designation_count": 5,
+          "A_initial_designation_count": 4,
+          "observed_non_A_designations": [
+            "HTWc3016"
+          ],
+          "no_syllabic_designation": [
+            "GOWc3"
+          ],
+          "all_face_numeral_objects_have_A_designation": false,
+          "all_observed_designations_start_A": false,
+          "initial_status_for_GOWc3": null
+        }
+      ]
+    },
+    {
+      "check": "HT3016 reading branch tests actual non-A designation",
+      "passed": true,
+      "observed": [
+        {
+          "ZA2": false,
+          "HT3016": false,
+          "objects": 4,
+          "A_designations": 3,
+          "non_A": []
+        },
+        {
+          "ZA2": false,
+          "HT3016": true,
+          "objects": 5,
+          "A_designations": 3,
+          "non_A": [
+            "HTWc3016"
+          ]
+        },
+        {
+          "ZA2": true,
+          "HT3016": false,
+          "objects": 5,
+          "A_designations": 4,
+          "non_A": []
+        },
+        {
+          "ZA2": true,
+          "HT3016": true,
+          "objects": 6,
+          "A_designations": 4,
+          "non_A": [
+            "HTWc3016"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "restricted livestock coverage",
+      "passed": true,
+      "observed": [
+        47,
+        34
+      ]
+    },
+    {
+      "check": "HT30 zero-optional residual search gives no new object match",
+      "passed": true,
+      "observed": {
+        "predicted_vector": {
+          "CYP": "13/2",
+          "VIN": "8",
+          "*23M": "0 (inferred residual only)"
+        },
+        "source_conditions": "Nominal HT30 branch with damaged/source-qualified values; no independent account identity supplied.",
+        "CYP_positive_hits": [],
+        "VIN_positive_hits": [],
+        "explicit_zero_hits": [],
+        "mandatory_positive_dimensions_same_record": [],
+        "mandatory_positive_dimensions_same_provisional_object": [],
+        "surviving_all_three_if_zero_may_be_omitted": [],
+        "claim_effect": "No change to retained fixed-rate exclusion or absence of an independently demonstrated linked third account. This check does not prove all possible accounts absent."
+      }
+    },
+    {
+      "check": "frozen source unchanged after reproduction",
+      "passed": true,
+      "observed": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+    }
+  ],
+  "final_counts": {
+    "index_records": 1721,
+    "provisional_objects": 1600,
+    "recognized_numerical_records_raw": 394,
+    "recognized_numerical_records_corrected": 395,
+    "lexical_screen_slots": 3622,
+    "unnumbered_screen_candidates": 664,
+    "crossline_numeric_links": 74,
+    "raw_unqualified_interior_flags": 118,
+    "roundel_records": 151,
+    "roundel_provisional_objects": 150,
+    "roundel_numerical_records_raw": 7,
+    "roundel_numerical_records_corrected": 8,
+    "roundel_numerical_records_plus_located_HT3004": 9,
+    "all_counts_are_coverage_not_ancient_omission_prevalence": true
+  },
+  "code_sha256": {
+    "apply_omission_overlays.py": "ccf76cf720eb33459e9d0b83d0f9f35c9b76c813a143ff0e0ac96b3b1eaec331",
+    "audit_historical_transforms.py": "97a2890c77b87386db9173a59295b41528dd316a096e96e69edb0d2b3b3850d6",
+    "constraint_tests.py": "aa60c1b86206cd3b54e448d13a3b413cd3ca9428eb3ff3acac02dbcc10a78367",
+    "livestock_screen.py": "90ce1b85bd4a281b5ce1fc0d652faf9cb3252fdc1b5e375d38942772b8fee33d",
+    "roundel_initial_test.py": "7ca7d80e09476641086b1d6905c67d7cca90cde20bc2cedc4a546c34f798f657",
+    "run_analysis.py": "06c7036bbe5af1d04200f231623a91185fa7beed799eec16f54ba913f415a16e",
+    "screen_omissions.py": "f8c53726539d4d32e379f8414417a2e9cd8d95f5add55696fa5cc7da1e97c2e7"
+  },
+  "frozen_audit_input_sha256": {
+    "inputs/c046/account_category_analysis.py": "96946d760e7c48696540d0be1521841ba01fe068ce97233e1f42002eaccc6e8c",
+    "inputs/c046/account_source_overlay.json": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225",
+    "inputs/c046/baseline_account_category_results.json": "d330b6872c7f29c064a74e850b333dabd58d2c53c7ddb886027916b37bb2f04d",
+    "inputs/discovery_snapshot.json": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "inputs/historical_code_provenance.json": "e20c332ead9bcec6a54f119507dff444f5acbcd2f7a5a98e08545e755ef8684f"
+  }
+}

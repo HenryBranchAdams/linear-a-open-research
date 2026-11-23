@@ -1,0 +1,301 @@
+{
+  "scope": "Selected source captures and inherited inputs are bundled. Newly obtained complete publications are linked. No failed response is represented as a valid PDF.",
+  "sources": [
+    {
+      "id": "C047-S01",
+      "source_url": "https://www.researchgate.net/publication/327728135_Linear_A_dans_A-F_CHRISTIDIS_ed_A_History_of_Ancient_Greek_From_the_Beginnings_to_Late_Antiquity_Cambridge_Cambridge_University_Press_2007_pp_229-234_364",
+      "access": "Author-uploaded chapter narrative and selected texts read in full web extraction; no separate bibliography inspection. Numerical inventory and absence of a recognized zero sign do not establish an omission convention.",
+      "files": []
+    },
+    {
+      "id": "C047-S02",
+      "source_url": "https://cris.unibo.it/retrieve/e1dcb336-9b0e-7715-e053-1705fe0a6cc9/Montecchi_JAS_125_2021.pdf",
+      "access": "Full paper read. Attestation-count zeros distinguished from written values; mathematical/typological assumptions kept explicit. Prior C045 fraction conclusions preserved.",
+      "files": []
+    },
+    {
+      "id": "C047-S03",
+      "source_url": "https://www.academia.edu/85422677/Missing_Numerals_A_Neglected_Phenomenon_in_the_Linear_B_Documents",
+      "access": "Full author-uploaded extracted text, appendix, notes and bibliography read. Separate PDF unavailable. Edition-mediated cases, not artifact autopsies. Retrospective ablation of Ma123; earlier scholarly interpretation credited.",
+      "files": [
+        {
+          "path": "comparanda/sources/weilhartner_figure_2.jpg",
+          "bytes": 116139,
+          "sha256": "02c9c5ede067d69f351af190eb1d371a61e6ae7a6039f1bacc07e9037e4624c2"
+        }
+      ]
+    },
+    {
+      "id": "C047-S04",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+      "access": "Full scan obtained for navigation; listed photographs, facsimiles and editions inspected. Selected plates retained; no autopsy or claim to inspect all objects in the volume.",
+      "files": [
+        {
+          "path": "roundels/GORILA_II-064.png",
+          "bytes": 419885,
+          "sha256": "1dffa100f116d214e28a1779363d51134a53bde857b9d5857a40833f6322b346"
+        },
+        {
+          "path": "roundels/GORILA_II-132.png",
+          "bytes": 415092,
+          "sha256": "606a74ffa763ea74cf756750331d2d7520a214b1ac475694d76da758bbcb8249"
+        },
+        {
+          "path": "roundels/GORILA_II-133.png",
+          "bytes": 537661,
+          "sha256": "6557c40c853752f341ad09649b7a442e793660d021d1b48e2ed5e8e37b3ab83b"
+        },
+        {
+          "path": "roundels/GORILA_II-134.png",
+          "bytes": 540661,
+          "sha256": "15f4fbe99a730ddbc233618fb75f185941cdc181a7c016efef1d0fb41c17ded4"
+        },
+        {
+          "path": "roundels/GORILA_II-135.png",
+          "bytes": 413125,
+          "sha256": "436c01e01c72aed8c854f03f3d80f7ff0073a7810d6ecd8f6188c272c6ff72d6"
+        },
+        {
+          "path": "roundels/GORILA_II-136.png",
+          "bytes": 496552,
+          "sha256": "67950f5104a31446aa3fe3507cbf2574377c18ed4927fb1c5c2ce69b7eaeaf69"
+        },
+        {
+          "path": "roundels/GORILA_II-137.png",
+          "bytes": 458311,
+          "sha256": "5aff2b03ed21ac1a9ea916e408beeaf7c00e04693a8b93192df286086cd794cd"
+        },
+        {
+          "path": "roundels/GORILA_II-138.png",
+          "bytes": 392112,
+          "sha256": "d28e94966e32e1a0d67f6e8f21dfe891626769d00c212f77d76f99c4f12c92df"
+        },
+        {
+          "path": "roundels/GORILA_II-155.png",
+          "bytes": 490076,
+          "sha256": "dcb1ab30e5705f743d27d629df8f1c92364034b2083fba297ca7a47654940e78"
+        },
+        {
+          "path": "roundels/GORILA_II-158.png",
+          "bytes": 337391,
+          "sha256": "2c5bb922ba5be4ce60e6c949da1fb59d0773a97c4a6ada26b1f47092f8de0bb0"
+        }
+      ]
+    },
+    {
+      "id": "C047-S05",
+      "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+      "access": "Full author-uploaded text read. Published autopsy descriptions provide rim and preservation information; selected GORILA images independently inspected. Replacement/addition alternatives, matched groups, patches and disputed numeral readings tracked separately.",
+      "files": []
+    },
+    {
+      "id": "C047-S06",
+      "source_url": "https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733",
+      "access": "All seven page texts and images accessed through Persée after direct PDF failure. Selected face and patch illustrations inspected and retained. Seven-to-six stamp reconstruction is published; relative order of written6 and patch remains unknown.",
+      "files": [
+        {
+          "path": "roundels/sources/HTWc3024_pageurls.json",
+          "bytes": 786,
+          "sha256": "38c396981a244474327bee6c3f7bfe26e782ade3b462db6372443484e2c1cb4f"
+        },
+        {
+          "path": "roundels/sources/HTWc3024_pages_manifest.json",
+          "bytes": 2925,
+          "sha256": "90f85b24b95f0ea601425dcd825a001bbeed0a76cadbb2dfeecc00ce876cae0c"
+        },
+        {
+          "path": "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_1.png",
+          "bytes": 123549,
+          "sha256": "19ce8e2e3b0444f9a613e3f7b433939015df72a0ab05fa570bbf91e61d0f48d8"
+        },
+        {
+          "path": "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0432_0000_3.png",
+          "bytes": 30253,
+          "sha256": "c94d943c671a57a16ce5cab684a09b281bcffde657563c560b53a576ca32facb"
+        },
+        {
+          "path": "roundels/sources/bch_0007-4217_1989_num_113_2_T1_0433_0000_4.png",
+          "bytes": 59098,
+          "sha256": "bdc314b815da9054cb88c55cde32c87d22681bbd004bda153ed23eedc12480ec"
+        }
+      ]
+    },
+    {
+      "id": "C047-S07",
+      "source_url": "https://kuscholarworks.ku.edu/bitstreams/6cf62483-41ba-4ce8-8f57-d2c682aab777/download",
+      "access": "Institutional full text read via cached web extraction; direct re-fetch intermittently403. GO1 and PYR4 observations separated from speculative direction, morphology and journey. A working-note date1997 was corrected to2015 during release bibliography checking.",
+      "files": []
+    },
+    {
+      "id": "C047-S08",
+      "source_url": "https://nepub.lib.uoa.gr/index.php/aura/article/view/2642/",
+      "access": "Full chapter and figures read from publisher PDF and author upload. Publisher lists online release9January2026; volume title-page date2025 retained as bibliographic variation. Face-numeral/A-initial claim expanded with GO3; ZA2 terminal reading and contradictory two/four stamp statements remain explicit.",
+      "files": [
+        {
+          "path": "comparanda/sources/Anastasiadou_page_36.png",
+          "bytes": 263597,
+          "sha256": "5ae4d50f367c3ba2118ad6e721a53e4c9ae56aa328a98b79ba388a990732e501"
+        },
+        {
+          "path": "comparanda/sources/Anastasiadou_page_37.png",
+          "bytes": 316001,
+          "sha256": "6f59f5172ded0bdbd5d7a6bad7c5dac906df735296fe37d42417d7e32f9332bf"
+        },
+        {
+          "path": "comparanda/sources/Anastasiadou_page_38.png",
+          "bytes": 205764,
+          "sha256": "0d41499b2e2d0e9a1851c7ac5415fae3799464dd9df6f4600f076482b56661de"
+        }
+      ]
+    },
+    {
+      "id": "C047-S09",
+      "source_url": "https://ascsa.edu.gr/publications/hesperia/article/84/3/397-465",
+      "access": "Author-uploaded full PDF obtained. GO3 photograph, drawing and description inspected. Separate face numerical groups retained; no scalar22 or A-initial word supplied. A footnote's region description of HT3019 does not override the original rim catalogue.",
+      "files": [
+        {
+          "path": "roundels/GO3_primary-52.png",
+          "bytes": 623374,
+          "sha256": "f7ace2cd72b077b488f149a22e66d55d466b2029dd1ddb08f94cbc08a40e5b00"
+        }
+      ]
+    },
+    {
+      "id": "C047-S10",
+      "source_url": "https://www.academia.edu/2077118/The_Roundel_in_Linear_A_from_Zakro_Wc_2_HM_84_",
+      "access": "Full author-uploaded text read, including published autopsy-based numeral2 reading. Challenger independently rechecked PH41 two-impression correction. Segmentation into words/commodity and ration model remain hypotheses.",
+      "files": []
+    },
+    {
+      "id": "C047-S11",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "access": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. No artifact autopsy and no claim that all pages were inspected.",
+      "files": [
+        {
+          "path": "source/sources/GORILA-Vol1.pdf",
+          "bytes": 43784992,
+          "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4"
+        },
+        {
+          "path": "source/GORILA1_bibliography_5.png",
+          "bytes": 59326,
+          "sha256": "7ff7b89d22e624a140361276a92db2888fe8e08abf4ff49068f0e28cde930b35"
+        }
+      ]
+    },
+    {
+      "id": "C047-S12",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf",
+      "access": "Selected object photographs, facsimiles, normalized/tabular editions and apparatus inspected; title page inspected. KH Wc2113 inspection covers its face, not a rim montage. No artifact autopsy and no claim that all pages were inspected.",
+      "files": [
+        {
+          "path": "source/sources/GORILA-Vol3.pdf",
+          "bytes": 27125845,
+          "sha256": "b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae"
+        },
+        {
+          "path": "source/GORILA3_bibliography_6.png",
+          "bytes": 60292,
+          "sha256": "703fa6cb4ae86d284087d0a9afa4b7e4e36c748678d290193a6416d0b9fc91d2"
+        }
+      ]
+    },
+    {
+      "id": "C047-S13",
+      "source_url": "https://web.archive.org/web/20240109172638/http://people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "access": "Frozen HTML screened in full for the specified table structure; selected entries and commentary read. Modern missing fields, alternative reconstructions and multiple representations remain separate from ancient opportunities. PH31 modifier suggestion is Younger's following Fontán-Tejeiro2010 corrections.",
+      "files": [
+        {
+          "path": "source/younger_ht.html",
+          "bytes": 480855,
+          "sha256": "934a10a25a1aa84db650bd20d41946f540e7c7888481416ac0266c0246d1bcba"
+        },
+        {
+          "path": "source/younger_misc.html",
+          "bytes": 501356,
+          "sha256": "6e81b4be7d7c23bc0b41f51f2d20c6a76eb26a1a608d25be66f6603e1e877cf5"
+        }
+      ]
+    },
+    {
+      "id": "C047-S14",
+      "source_url": "https://www.academia.edu/115162799/Non_scribal_Communication_Media_in_the_Bronze_Age_Aegean_and_Surrounding_Areas",
+      "access": "Chapter read in downloaded full volume. Explicit alternative fractional rules and proposed incoming-production interpretation examined. These are published hypotheses, not independent proof of direction.",
+      "files": []
+    },
+    {
+      "id": "C047-S15",
+      "source_url": "https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%205%20%281990%29.%20Aegean%20Seals%2C%20Sealings%20and%20Administration/Hallager.pdf",
+      "access": "Full text accessible through web extraction, including p.127; direct download failed and no valid local full PDF was claimed. Rim addition sequence remains publication-mediated because the inspected GORILA plate shows only the face.",
+      "files": []
+    },
+    {
+      "id": "C047-S16",
+      "source_url": "https://fitz-cms-images.s3.eu-west-2.amazonaws.com/codebreakers.pdf",
+      "access": "Full PDF obtained for source inspection; Ma123 photograph visually checked at publication resolution. Selected page/figure images retained; full publication linked rather than redistributed.",
+      "files": [
+        {
+          "path": "comparanda/sources/codebreakers_page_51.png",
+          "bytes": 653986,
+          "sha256": "3b6e1a80bb7c42c44e21bf3f9b75fb81dd1588f4665a2d725b12006e10f20ef8"
+        },
+        {
+          "path": "comparanda/sources/codebreakers_p37_image_0.png",
+          "bytes": 70247,
+          "sha256": "657f7d763e1a032c4a6d99fa1ba8601982a33676484aa73c0eeb8647a95d5e70"
+        },
+        {
+          "path": "comparanda/sources/codebreakers_p37_image_1.png",
+          "bytes": 65054,
+          "sha256": "0c4355349856b8563929e5a880841fc8cafe7761ff140c588aca5846bcdd750f"
+        }
+      ]
+    },
+    {
+      "id": "C047-S17",
+      "source_url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/373/530/81115",
+      "access": "Full tool open was blocked. Indexed text used only as a limited classification lead; GORILA/catalogue evidence and exclusion remain explicit. No new quantity or sequence inferred from inaccessible text.",
+      "files": []
+    },
+    {
+      "id": "C047-S18",
+      "source_url": "https://sigla.phis.me/",
+      "access": "Record markup and image inspected as supplementary layout access. GORILA original edition controls preservation and reading. No new independent object or event supplied.",
+      "files": [
+        {
+          "path": "source/HT118_sigla.html",
+          "bytes": 18100,
+          "sha256": "3d766d5d0ebba2d6985b6490ffd07ff01fd91736110ae0861b8ec543f7e0df56"
+        },
+        {
+          "path": "source/HT118_sigla.png",
+          "bytes": 414791,
+          "sha256": "dca28f5733f135f030df29fbd64bc3a0f87e99e41913b4cc8a412e186d8f7443"
+        },
+        {
+          "path": "source/HT118_facsimile.jpg",
+          "bytes": 29072,
+          "sha256": "00dfc6c7306de7df5e76f5376c703613976b51f9b49af59f15825b3e8c06ff07"
+        },
+        {
+          "path": "source/HT118_photo.jpg",
+          "bytes": 102364,
+          "sha256": "49f8dbbe2751f21de0908e783d88729cb50ab96c20414c39ad73ea10dfe36a0b"
+        }
+      ]
+    },
+    {
+      "id": "C047-S19",
+      "source_url": "https://www.lockwoodpressonline.com/index.php/ebooks/catalog/book/94",
+      "access": "Two primary-edition PDFs located; web size rejection and direct Cloudflare403 prevented inspection. No new verified reading derived from this access record.",
+      "files": []
+    },
+    {
+      "id": "C047-S20",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/51DD3CD1D244D71072115EE4DD0D2FC6/S0068245423000059a.pdf/the-tablet-makers-of-pylos-an-experimental-investigation-into-the-production-of-linear-b-tablets.pdf",
+      "access": "Relevant introduction and source discussion read; no omission interpretation derived from its verso photograph. Supplementary method reference.",
+      "files": []
+    }
+  ],
+  "omitted_working_download_inventory": "SOURCE_CAPTURE_OMISSIONS.json"
+}

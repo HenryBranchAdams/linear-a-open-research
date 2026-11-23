@@ -1,0 +1,358 @@
+{
+  "scope": {
+    "ritual_or_vessel_records": 16,
+    "arithmetic_cases_including_negative_control": 8,
+    "preserved_unique_sequences_at_least_five_signs": 9,
+    "all_pairs_searched_for_shared_frame": 36,
+    "statistical_status": "Purposive sample; exploratory diagnostics, not blind held-out results or a p-value."
+  },
+  "arithmetic": [
+    {
+      "id": "HT85a_personnel",
+      "document": "HT85",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT85.html",
+      "amounts": [
+        "12",
+        "12",
+        "6",
+        "24",
+        "5",
+        "3",
+        "4"
+      ],
+      "written_total": "66",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "Entity readings partly doubtful, but amounts retained as published. Not a random corpus sample.",
+      "computed_total": "66",
+      "computed_minus_written": "0",
+      "matches_under_stated_readings": true
+    },
+    {
+      "id": "HT88_KIRO_section",
+      "document": "HT88",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT88.html",
+      "amounts": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "written_total": "6",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "Only the six one-unit entries after KIRO; not the personnel/fig quantities above the blank line.",
+      "computed_total": "6",
+      "computed_minus_written": "0",
+      "matches_under_stated_readings": true
+    },
+    {
+      "id": "HT94b_KIRO_section",
+      "document": "HT94",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT94.html",
+      "amounts": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "written_total": "5",
+      "marker": "KU-RO",
+      "quality": "doubtful total",
+      "caveat": "Total 5 is underlined/doubtful in the source. Later entries belong to another section.",
+      "computed_total": "5",
+      "computed_minus_written": "0",
+      "matches_under_stated_readings": true
+    },
+    {
+      "id": "HT117a_first_list",
+      "document": "HT117",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT117.html",
+      "amounts": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "written_total": "10",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "First list only, before dividing line. Later lists are not included.",
+      "computed_total": "10",
+      "computed_minus_written": "0",
+      "matches_under_stated_readings": true
+    },
+    {
+      "id": "HT94a_mixed_personnel_categories",
+      "document": "HT94",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT94.html",
+      "amounts": [
+        "62",
+        "20",
+        "7",
+        "18",
+        "4"
+      ],
+      "written_total": "110",
+      "marker": "KU-RO",
+      "quality": "preserved",
+      "caveat": "Source explicitly notes non-reconciliation; no numeral is silently changed.",
+      "computed_total": "111",
+      "computed_minus_written": "1",
+      "matches_under_stated_readings": false
+    },
+    {
+      "id": "HT13_literal_damaged_reading",
+      "document": "HT13",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT13.html",
+      "amounts": [
+        "11/2",
+        "56",
+        "55/2",
+        "18",
+        "19",
+        "5"
+      ],
+      "written_total": "261/2",
+      "marker": "KU-RO",
+      "quality": "damaged first amount",
+      "caveat": "RE-ZA number damaged; 5 + J is taken literally, J=1/2. This is a conditional residual, not proof of a scribal error.",
+      "computed_total": "131",
+      "computed_minus_written": "1/2",
+      "matches_under_stated_readings": false
+    },
+    {
+      "id": "HT122_include_postsubtotal_entry",
+      "document": "HT122",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT122.html",
+      "amounts": [
+        "31",
+        "1",
+        "65"
+      ],
+      "written_total": "97",
+      "marker": "PO-TO-KU-RO",
+      "quality": "doubtful final digit",
+      "caveat": "Final 7 of 97 is doubtful. KU-DA 1 follows first subtotal. B-side itemization incomplete; this checks published higher-level figures only.",
+      "computed_total": "97",
+      "computed_minus_written": "0",
+      "matches_under_stated_readings": true
+    },
+    {
+      "id": "HT122_omit_postsubtotal_entry",
+      "document": "HT122",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT122.html",
+      "amounts": [
+        "31",
+        "65"
+      ],
+      "written_total": "97",
+      "marker": "PO-TO-KU-RO",
+      "quality": "deliberately incomplete scope",
+      "caveat": "Negative control: omits the surviving KU-DA 1 entry. Not a different ancient account.",
+      "computed_total": "96",
+      "computed_minus_written": "-1",
+      "matches_under_stated_readings": false
+    }
+  ],
+  "ritual_features": [
+    {
+      "id": "KO Za 1",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/KOZa1.html",
+      "una_reading": "U-NA-KA-NA-SI",
+      "ru_preserved": false,
+      "una_ending_preserved": "SI",
+      "opening_ending_preserved": "WA-JA",
+      "sasara_initial_preserved": null,
+      "una_fully_preserved": true
+    },
+    {
+      "id": "SY Za 2",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/SYZa2.html",
+      "una_reading": "U-NA-KA-NA-SI",
+      "ru_preserved": false,
+      "una_ending_preserved": "SI",
+      "opening_ending_preserved": "WA-JA",
+      "sasara_initial_preserved": null,
+      "una_fully_preserved": true
+    },
+    {
+      "id": "IO Za 2",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa2.html",
+      "una_reading": "[U]-[NA]-[KA]-[NA]-SI",
+      "ru_preserved": null,
+      "una_ending_preserved": "SI",
+      "opening_ending_preserved": "WA-JA",
+      "sasara_initial_preserved": "JA",
+      "una_fully_preserved": false
+    },
+    {
+      "id": "PK Za 11",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa11.html",
+      "una_reading": "U-NA-RU-KA-NA-TI",
+      "ru_preserved": true,
+      "una_ending_preserved": "TI",
+      "opening_ending_preserved": "WA-E",
+      "sasara_initial_preserved": null,
+      "una_fully_preserved": true
+    },
+    {
+      "id": "PK Za 12",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa12.html",
+      "una_reading": "U-NA-RU-KA-[NA]-JA-SI",
+      "ru_preserved": true,
+      "una_ending_preserved": "JA-SI",
+      "opening_ending_preserved": "WA-JA",
+      "sasara_initial_preserved": null,
+      "una_fully_preserved": false
+    },
+    {
+      "id": "TL Za 1",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/TLZa1.html",
+      "una_reading": "U-NA-KA-NA?-[SI]",
+      "ru_preserved": false,
+      "una_ending_preserved": null,
+      "opening_ending_preserved": "WA-JA",
+      "sasara_initial_preserved": "JA",
+      "una_fully_preserved": false
+    },
+    {
+      "id": "IO Za 16",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa16.html",
+      "una_reading": "U-NA-RU-KA-…",
+      "ru_preserved": true,
+      "una_ending_preserved": null,
+      "opening_ending_preserved": null,
+      "sasara_initial_preserved": "JA",
+      "una_fully_preserved": false
+    },
+    {
+      "id": "PK Za 8",
+      "source": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/PKZa8.html",
+      "una_reading": "U-NA-KA-NA-SI?",
+      "ru_preserved": false,
+      "una_ending_preserved": null,
+      "opening_ending_preserved": null,
+      "sasara_initial_preserved": "JA",
+      "una_fully_preserved": false
+    }
+  ],
+  "strict_rules": [
+    {
+      "claim": "RU in UNA always requires terminal TI",
+      "checked": [
+        "PK Za 11",
+        "PK Za 12"
+      ],
+      "counterexamples": [
+        "PK Za 12"
+      ],
+      "note": "Tests only this strict co-occurrence rule; does not identify grammatical number, person, case, or tense."
+    },
+    {
+      "claim": "RU in UNA always requires opening WA-E",
+      "checked": [
+        "PK Za 11",
+        "PK Za 12"
+      ],
+      "counterexamples": [
+        "PK Za 12"
+      ],
+      "note": "Tests only this strict co-occurrence rule; does not identify grammatical number, person, case, or tense."
+    },
+    {
+      "claim": "RU in UNA always requires SASARA to start A (not JA)",
+      "checked": [
+        "IO Za 16"
+      ],
+      "counterexamples": [
+        "IO Za 16"
+      ],
+      "note": "Tests only this strict co-occurrence rule; does not identify grammatical number, person, case, or tense."
+    }
+  ],
+  "shared_frame_candidates": [
+    {
+      "a": "TA-NA-I-*301-U-TI-NU",
+      "b": "TA-NA-RA-TE-U-TI-NU",
+      "a_sources": [
+        "IO Za 6:opening"
+      ],
+      "b_sources": [
+        "IO Za 2:closing"
+      ],
+      "prefix": [
+        "TA",
+        "NA"
+      ],
+      "suffix": [
+        "U",
+        "TI",
+        "NU"
+      ],
+      "middle_a": [
+        "I",
+        "*301"
+      ],
+      "middle_b": [
+        "RA",
+        "TE"
+      ],
+      "shared_signs": 5
+    }
+  ],
+  "conditional_edit_distances": [
+    {
+      "a": "U-NA-KA-NA-SI",
+      "b": "U-NA-RU-KA-NA-TI",
+      "distance": 2,
+      "status": "Both complete sequences are preserved in consulted readings."
+    },
+    {
+      "a": "U-NA-KA-NA-SI",
+      "b": "U-NA-RU-KA-[NA]-JA-SI",
+      "distance": 2,
+      "status": "Conditional on restoring NA in PK Za 12; not all signs survive."
+    }
+  ],
+  "paired_account_differences": [
+    {
+      "id": "HT28",
+      "a_minus_b_on_shared_labels": {
+        "FIC": "0",
+        "OLE+DI": "-4",
+        "VINa": "-1"
+      },
+      "a_only": [],
+      "b_only": [
+        "GRA"
+      ],
+      "caveat": "Selected SARa2 bundles only, not complete sides. Interpretation of a/b as fulfilled/outstanding is a hypothesis, not a directly translated label. Missing GRA on a is not automatically numeric zero.",
+      "interpretation": "Differences only; direction of transfer and meaning of headings are not inferred."
+    },
+    {
+      "id": "HT95",
+      "a_minus_b_on_shared_labels": {
+        "DA-ME": "0",
+        "DI-DE-RU": "0",
+        "KU-NI-SU": "0",
+        "MI-NU-TE": "0",
+        "QE-RA2-U": "-3",
+        "SA-RU": "10"
+      },
+      "a_only": [],
+      "b_only": [],
+      "caveat": "Same six labels on both sides, order differs. a-minus-b is not interpreted as paid/owed without independent evidence.",
+      "interpretation": "Differences only; direction of transfer and meaning of headings are not inferred."
+    }
+  ]
+}

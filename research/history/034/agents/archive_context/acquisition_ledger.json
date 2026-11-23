@@ -1,0 +1,157 @@
+{
+  "iteration": 34,
+  "branch": "archive_context",
+  "retrieved_at_utc": "2026-10-16T22:38:20.662451+00:00",
+  "acquisitions": [
+    {
+      "log_file": "raw/acquisition01.json",
+      "file": "Montecchi2019_CNR_full.pdf",
+      "url": "https://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "log_file": "raw/acquisition01.json",
+      "file": "Montecchi2019_CNR_record.html",
+      "url": "https://eprints.bice.rm.cnr.it/23866/",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "log_file": "raw/acquisition02.json",
+      "file": "Montecchi2019_CNR_full.pdf",
+      "url": "http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "final_url": "http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf",
+      "bytes": 19763781,
+      "sha256": "9377d0dcca5742aa078aed6a0f5a3345d369eaecdd922a6f8858e2fc14ca5762"
+    },
+    {
+      "log_file": "raw/acquisition02.json",
+      "file": "Montecchi2019_CNR_record.html",
+      "url": "http://eprints.bice.rm.cnr.it/23866/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "http://eprints.bice.rm.cnr.it/23866/",
+      "bytes": 19747,
+      "sha256": "c4d1e7f8fa03c99d87d79693698427c1547adf3b7b58c98a50c0476bb676fa66"
+    },
+    {
+      "log_file": "raw/acquisition02.json",
+      "file": "Tomas_context.pdf",
+      "url": "https://hrcak.srce.hr/file/8676",
+      "error": "HTTP Error 418: I'm a teapot"
+    },
+    {
+      "log_file": "raw/acquisition03.json",
+      "file": "Militello_Academia_profile.html",
+      "url": "https://unict.academia.edu/MilitelloPietroMaria",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://unict.academia.edu/MilitelloPietroMaria",
+      "bytes": 180342,
+      "sha256": "aac9ea182610cf90766644082eeb83bd427f1860eb940500df77af5faab0d139"
+    },
+    {
+      "log_file": "raw/acquisition03.json",
+      "file": "SigLA_HT120.html",
+      "url": "https://sigla.phis.me/document/HT%20120/",
+      "status": 200,
+      "content_type": "text/html",
+      "final_url": "https://sigla.phis.me/document/HT%20120/",
+      "bytes": 24218,
+      "sha256": "7f31bb1a269a83542a7ecba84910a687081f9726521737ffc5bb0cb34e45cc41"
+    },
+    {
+      "log_file": "raw/acquisition04.json",
+      "file": "GORILA_I_scan240_HT120.jpg",
+      "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_240.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_240.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "bytes": 116083,
+      "sha256": "a72986779e9a2cc31009c528784602d5269604730e05fb4bffa64497d403903a"
+    },
+    {
+      "log_file": "raw/acquisition04.json",
+      "file": "GORILA_I_scan241_HT120.jpg",
+      "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_241.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_241.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "bytes": 54094,
+      "sha256": "8bb9a1474613e131f04fd0d413cfa6ecde59a170c0312e89d25ffffa6fdb8c05"
+    },
+    {
+      "log_file": "raw/acquisition04.json",
+      "file": "Militello2011_Academia87751000.html",
+      "url": "https://www.academia.edu/87751000/Ayia_Triada_Tablets_Findspots_and_Scribes_a_Reappraisal",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.academia.edu/87751000/Ayia_Triada_Tablets_Findspots_and_Scribes_a_Reappraisal",
+      "bytes": 38680,
+      "sha256": "1c6aaf0ed769738ddf9eeca012de0659f3d29f1cc1088ad019f92fa6bf998abe"
+    },
+    {
+      "log_file": "raw/acquisition04.json",
+      "file": "Militello2011_Academia113282544.html",
+      "url": "https://www.academia.edu/113282544/Ayia_Triada_Tablets_Findspots_and_Scribes_a_Reappraisal",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.academia.edu/113282544/Ayia_Triada_Tablets_Findspots_and_Scribes_a_Reappraisal",
+      "bytes": 38601,
+      "sha256": "4aaebaa26a2910f27e68e8bc39e950f2a2fa282dd3a9c05dc6a34b5000a49bc0"
+    },
+    {
+      "log_file": "raw/acquisition05.json",
+      "file": "Halbherr_Stefani_Banti1977_Academia.html",
+      "url": "https://www.academia.edu/39270295/Annuario_della_Scuola_Archeologica_di_Atene_e_delle_Missioni_Italiane_in_Oriente_vol_55_1977_1980_",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.academia.edu/39270295/Annuario_della_Scuola_Archeologica_di_Atene_e_delle_Missioni_Italiane_in_Oriente_vol_55_1977_1980_",
+      "bytes": 193366,
+      "sha256": "ec04580704b6425809bea72ff541fb557dfca05833ccde010b6e6c5b6b88d761"
+    },
+    {
+      "access_type": "Search-service original OCR",
+      "url": "https://www.academia.edu/39270295/Annuario_della_Scuola_Archeologica_di_Atene_e_delle_Missioni_Italiane_in_Oriente_vol_55_1977_1980_",
+      "status": "retrieved",
+      "raw_capture": {
+        "raw_path": "raw/HSB1977_web_source_excerpt.json",
+        "bytes": 21678,
+        "sha256": "6131ba383c1ed73387408210da502498e29e3c894342a953c7d1db6a8871ecc0"
+      },
+      "limitations": "PDF download not completed; HTML snapshot and indexed original text differ in extent."
+    },
+    {
+      "log_file": "raw/acquisition06.json",
+      "file": "GORILA_I_scan210_HT108.jpg",
+      "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_210.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_210.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "bytes": 81427,
+      "sha256": "01ed660f5f9748d119d1f91151d0deed1b33618ddd38dcba895b46d094793e4d"
+    },
+    {
+      "log_file": "raw/acquisition06.json",
+      "file": "GORILA_I_scan211_HT108.jpg",
+      "url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_211.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "final_url": "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-1_1976_211.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-1_1976%2FEtCret_21-1_1976_VolumeBroche&r=1294",
+      "bytes": 57663,
+      "sha256": "3cb9efcbadc3b55976423dfb89372fe1634daaa684c1409911cb2eda0a9cc9c9"
+    }
+  ],
+  "explicit_unavailable_sources": [
+    {
+      "source_id": "ARC34-S04",
+      "result": "No uploaded paper at either observed author-profile entry; restricted institutional attachment not attempted."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/8676",
+      "result": "HTTP 418; no article text acquired."
+    }
+  ],
+  "raw_retention": "Raw source publications and images are scratch-only, excluded from deliverables."
+}

@@ -1,0 +1,38 @@
+{
+  "experiment_id": "R34-COVERAGE-GATE",
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "corpus_index_records": 1721,
+  "selected_records": [
+    {
+      "record": "KNZg57a",
+      "support": "ivory object",
+      "indexed_token_slots": 17,
+      "nonblank_indexed_tokens": 17,
+      "raw_token_slots": 17,
+      "nonblank_raw_tokens": 17,
+      "complete_edition_transcription_claimed": false
+    },
+    {
+      "record": "KNZg57b",
+      "support": "ivory object",
+      "indexed_token_slots": 0,
+      "nonblank_indexed_tokens": 0,
+      "raw_token_slots": 10,
+      "nonblank_raw_tokens": 10,
+      "complete_edition_transcription_claimed": false
+    },
+    {
+      "record": "KNZg58",
+      "support": "ivory object",
+      "indexed_token_slots": 1,
+      "nonblank_indexed_tokens": 0,
+      "raw_token_slots": 1,
+      "nonblank_raw_tokens": 0,
+      "complete_edition_transcription_claimed": false
+    }
+  ],
+  "new_ancient_objects_discovered": 0,
+  "negative_lexical_absence_inference_allowed": false,
+  "source_observations": "sources/coverage_observations.json",
+  "limit": "Index record counts, object counts, inscription counts and sign counts are not interchangeable; no RILA-S1 crosswalk was constructed."
+}

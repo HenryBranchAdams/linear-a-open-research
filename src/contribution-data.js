@@ -22,12 +22,14 @@ const currentContributionTypes = new Set(['source', 'correction', 'reproduction'
 
 /** Validate a new structured brief, or preserve the older body-only intake. */
 export function validateContributionInput(form) {
+  const fieldLabels = {mission:'contribution type',format:'contribution format',body:'contribution text',title:'title',target:'evidence or claim this concerns',sources:'sources and input versions',method:'method and checks',uncertainty:'alternatives and limits',exposure:'evidence already seen',credit:'credit and assistance',license:'reuse permission',rights:'permission to share publicly',relatedId:'related contribution ID',related_id:'related contribution ID'};
   const read = (key, max, required = false) => {
+    const label = fieldLabels[key] || key;
     const raw = typeof form?.get === 'function' ? form.get(key) : form?.[key];
-    if (raw !== undefined && raw !== null && typeof raw !== 'string') throw new Error('Use text for ' + key + '.');
+    if (raw !== undefined && raw !== null && typeof raw !== 'string') throw new Error('Use text for ' + label + '.');
     const value = (raw || '').trim();
-    if (value.length > max) throw new Error(key + ' is too long (maximum ' + max + ' characters).');
-    if (required && !value) throw new Error('Add ' + key + ' to your contribution.');
+    if (value.length > max) throw new Error('The ' + label + ' field is too long. Use no more than ' + max + ' characters.');
+    if (required && !value) throw new Error('Add the ' + label + ' to your contribution.');
     return value;
   };
   const mission = read('mission', 40, true);
@@ -35,7 +37,7 @@ export function validateContributionInput(form) {
   if (format && format !== 'contribution-v1') throw new Error('Unknown contribution format.');
   const structured = format === 'contribution-v1';
   const body = read('body', structured ? 24000 : 40000, true);
-  if (body.length < 20) throw new Error('Add a substantive contribution and its evidence (at least 20 characters).');
+  if (body.length < 20) throw new Error('Describe your contribution and its evidence in at least 20 characters.');
   if (!currentContributionTypes.has(mission) && (structured || !/^LA-M\d{3}$/.test(mission))) {
     throw new Error('Choose a valid contribution type.');
   }
@@ -53,7 +55,7 @@ export function validateContributionInput(form) {
   const credit = read('credit', 1000);
   const license = read('license', 40) || 'UNSPECIFIED';
   if (!CONTRIBUTION_LICENSES.includes(license)) throw new Error('Choose a supported license for your original contribution.');
-  if (read('rights', 10) !== 'yes') throw new Error('Confirm that your original text and references are safe to share.');
+  if (read('rights', 10) !== 'yes') throw new Error('Confirm that you have the right to share this material publicly.');
   const relatedId = read('relatedId', 128) || read('related_id', 128) || null;
   if (relatedId && !/^[A-Za-z0-9_-]{1,128}$/.test(relatedId)) throw new Error('Use a valid related contribution ID.');
   return {structured, mission, body, title, target, sources, method, uncertainty, exposure, credit, license, relatedId};
@@ -132,7 +134,7 @@ async function addContributionDetails(db, items) {
   });
   for (const review of reviews) byId.get(review.contribution_id)?.reviewHistory.push({
     id: review.id, status: review.action.slice(7), note: review.note, created: review.created,
-    handle: review.handle || 'Project steward',
+    handle: review.handle || 'Project reviewer',
   });
   return items;
 }
@@ -202,7 +204,7 @@ export function contributionSchema() {
   return {
     $schema: 'https://json-schema.org/draft/2020-12/schema',
     title: 'Linear A public contribution export v1', type: 'object',
-    description: 'A public, paginated research record. Contributions are not reviewed findings unless an explicit project disposition and reviewed reference say so. Licenses apply only to the contributor’s own original text; third-party sources retain their rights.',
+    description: 'Public contribution records, returned one page at a time. A contribution becomes part of the reviewed project record only through a documented review decision and reference. Licenses apply only to the contributor’s original text; third-party sources retain their rights.',
     required: ['schemaVersion', 'items', 'nextCursor'],
     properties: {
       schemaVersion: {const: 1}, items: {type: 'array', items: {$ref: '#/$defs/contribution'}}, nextCursor: nullableText,

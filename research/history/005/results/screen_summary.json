@@ -1,0 +1,37 @@
+{
+  "source_index_entries": 1019,
+  "screenable_unique_labels": 946,
+  "excluded_or_noneligible_labels": 73,
+  "placeholder_count": 13,
+  "candidate_alignments": 297,
+  "distinct_candidate_pairs": 289,
+  "NA_candidate_pairs": 12,
+  "NA_placement_counts": {
+    "suffix": 6,
+    "internal": 4,
+    "prefix": 2
+  },
+  "NA_internal_short_at_least_3": [
+    {
+      "short_id": 457,
+      "short": "*333-DI-SU-KA",
+      "long_id": 458,
+      "long": "*333-DI-NA-SU-KA",
+      "inserted": "NA",
+      "position": 2,
+      "kind": "internal",
+      "short_length": 4
+    }
+  ],
+  "critical_records": 25,
+  "mixed_edge_core_candidates": [
+    "KU-MI-NA",
+    "SA-SA-RA"
+  ],
+  "NA_audit_counts": {
+    "index_only": 9,
+    "complete_as_edited": 2,
+    "not_two_complete_forms": 1
+  },
+  "limits": "Complete search within a derived 1019-label inventory, not a complete critical corpus. No p-value, discovery priority, or English translation follows."
+}

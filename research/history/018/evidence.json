@@ -1,0 +1,54 @@
+{
+  "iteration": 18,
+  "ht9_matched_pairs": [
+    [
+      "PA-DE",
+      5.75,
+      3
+    ],
+    [
+      "*306-TU",
+      10,
+      8
+    ],
+    [
+      "*324-DI-RA",
+      2.5,
+      2
+    ],
+    [
+      "QE-PU",
+      2,
+      2
+    ],
+    [
+      "TA-I-*123",
+      2.5,
+      2
+    ],
+    [
+      "DI-NA-U",
+      4,
+      4
+    ]
+  ],
+  "counts": {
+    "decrease": 4,
+    "equal": 2,
+    "increase": 0
+  },
+  "conditional_sign_null_p": 0.0625,
+  "ht34": {
+    "reference": 100,
+    "pa3": 70,
+    "ki_ro_current": 30,
+    "erased": 7
+  },
+  "status": {
+    "pa3_direction": "favored: realized/fulfilled subset",
+    "ki_ro_local": "favored: residual/open complement",
+    "english_glosses": "not established",
+    "standalone_ki_equals_ki_ro": "unproven",
+    "sentence_action_roles": "not established"
+  }
+}

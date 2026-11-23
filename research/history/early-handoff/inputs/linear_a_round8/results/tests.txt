@@ -1,0 +1,14 @@
+test_damaged_strings_not_searchable_as_complete (test_analysis.AuditTests.test_damaged_strings_not_searchable_as_complete) ... ok
+test_edit_distance_tie (test_analysis.AuditTests.test_edit_distance_tie) ... ok
+test_end_to_end_frozen_inputs (test_analysis.AuditTests.test_end_to_end_frozen_inputs) ... ok
+test_exact_does_not_match (test_analysis.AuditTests.test_exact_does_not_match) ... ok
+test_invalid_rule (test_analysis.AuditTests.test_invalid_rule) ... ok
+test_nonmatching_and_unassigned_signs (test_analysis.AuditTests.test_nonmatching_and_unassigned_signs) ... ok
+test_prefix_requires_explicit_rule (test_analysis.AuditTests.test_prefix_requires_explicit_rule) ... ok
+test_relaxed_matches_both (test_analysis.AuditTests.test_relaxed_matches_both) ... ok
+test_signs_not_characters (test_analysis.AuditTests.test_signs_not_characters) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

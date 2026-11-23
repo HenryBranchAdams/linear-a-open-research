@@ -1,0 +1,215 @@
+{
+  "schema": "participant37.source_ledger.v1",
+  "run": 37,
+  "date": "2026-10-17",
+  "outcome": "A_access_unresolved",
+  "status": "parked",
+  "prospective_gate": "PROSPECTIVE_GATE.md",
+  "source_policy": "Public source-access discovery only. No new original article or object dossier obtained. Metadata cannot establish object relationships.",
+  "baseline_files": [
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/NEXT.md",
+      "sha256": "cc65e5c48d5d3dea8fb20b828eb228414cd12d2c0948d04da0563aa410345b24",
+      "bytes": 4648,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/REPORT.md",
+      "sha256": "a2b17b798bd18820e33fb8020134b794c54644b1244f537dae341660a8d5c8bc",
+      "bytes": 20935,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/context/RESEARCH_PROTOCOL.md",
+      "sha256": "a00199be3137a23fb0b09b4c6dfa0be8fc9f2de384146803a17c39c5612fbcf3",
+      "bytes": 3024,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/context/DO_NOT_REUSE.md",
+      "sha256": "fe41c7aaa5c95482ade2a5b0b36f1f3838d91cb0e4c12c36ecceeaeda6a3f820",
+      "bytes": 16881,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/agents/seal_relations/audit.md",
+      "sha256": "b545ba2d78c9f222882ca6af8faf8ff8d1a263a87d9e0e1ce9061a3afa1934cf",
+      "bytes": 12276,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/agents/seal_relations/source_ledger.json",
+      "sha256": "98697b4f0a23a1fc28e90b1287a95a1587cf973498f5a38f6193a172541b4b07",
+      "bytes": 33870,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/agents/seal_relations/observations.json",
+      "sha256": "2ed0392864e8820df8108e825ba32ec0614f566a9800274b60259556306c52ec",
+      "bytes": 14403,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    },
+    {
+      "path": "../../baseline/checkpoint35/Linear_A_Iteration_35/agents/seal_relations/acquisition_log.json",
+      "sha256": "556c049292ec552f2eeb922ea50387ad31ebb1aa1841b07e65c4006e12503fd6",
+      "bytes": 39905,
+      "digest_scope": "Authored Iteration 35 baseline artifact; not ancient source bytes",
+      "modified_in_run": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "P37-S01",
+      "title": "Flouda 2024, Agency and materiality entangled, Pasiphae 18, 117–131",
+      "doi": "10.19272/202433301008",
+      "status": "inherited_abstract_only",
+      "new_to_project": false,
+      "new_to_scholarship": false,
+      "baseline_source_id": "SR-S06",
+      "baseline_path": "../../baseline/checkpoint35/Linear_A_Iteration_35/agents/seal_relations/source_ledger.json",
+      "object_ids": [
+        "HMΣ-Τ789θ"
+      ],
+      "catalogue_ids": [
+        "CMS II.5 no.205"
+      ],
+      "urls": [
+        "https://www.academia.edu/122500245/Flouda_Georgia_2024_Agency_and_materiality_entangled_new_insights_into_Minoan_clay_sealed_documents_from_Protopalatial_Phaistos_in_L_Godart_and_A_Sacconi_eds_70o_Anniversario_della_decifrazione_della_Linear_B_1953_2023_Pasiphae_XVIII_pp_117_131_PDF_sent_uppon_request_",
+        "https://doi.org/10.19272/202433301008",
+        "https://www.libraweb.net/articoli3.php?articolo=202433301008&chiave=202433301&rivista=333",
+        "https://www.torrossa.com/en/resources/an/5821463"
+      ],
+      "locators": [
+        "Article pp.117–131: not inspected",
+        "Baseline author abstract lines47–50: inherited, not reacquired"
+      ],
+      "components_read_in_run": "Authored Iteration 35 audit and source-ledger descriptions only",
+      "components_not_read": "Original full article, figures, tables, appendices, individual object dossiers",
+      "supports": "Baseline source gap and reason for access gate only",
+      "uncertainty": "No secure writing-to-administrator bridge established in acquired baseline; no claim that such a bridge is absent from the unread full article",
+      "source_independence": "Not a new ancient witness or new observation"
+    },
+    {
+      "id": "P37-S02",
+      "title": "mEDRA multiple-resolution record for DOI10.19272/202433301008",
+      "source_type": "Official DOI-resolution metadata; access evidence only",
+      "urls": [
+        "https://dx.medra.org/10.19272/202433301008",
+        "http://www.medra.org/servlet/MREngine?hdl=10.19272/202433301008"
+      ],
+      "tool_refs": [
+        "turn190search1",
+        "turn192view0"
+      ],
+      "locators": [
+        "Resolver lines6–21; content routes at line19"
+      ],
+      "access": "Search record and opened resolver extraction",
+      "components_read": "Bibliographic heading and two destination labels: Casalini Torrossa and Libraweb; plain unlinked Read Full Text string",
+      "components_not_read": "Destination pages or any article text",
+      "supports": "Inspected resolver exposes only known vendor/publisher route families; no newly located full-copy endpoint in this inspected record",
+      "uncertainty": "Web-tool extraction is not a global public-access availability audit; actual destination URLs were not followed",
+      "object_ids": [],
+      "new_to_project": "Newly inspected access record relative to the inherited branch ledger",
+      "new_to_scholarship": false,
+      "semantic_evidence": false,
+      "capture_files": [
+        {
+          "path": "raw/access_search.json",
+          "sha256": "38e91658b769dc71de94226529e73694fe79dff222795b68f5fe790db465a116",
+          "bytes": 26133,
+          "digest_scope": "Saved web-tool search response, not source PDF or article bytes",
+          "include_in_handoff": false
+        },
+        {
+          "path": "raw/access_candidates.json",
+          "sha256": "61915c359f1dfa652732435575326023b2fdaa39acd32c60ca6862e36d83733b",
+          "bytes": 1531,
+          "digest_scope": "Saved web-tool open response, not original HTML or article bytes",
+          "include_in_handoff": false
+        }
+      ]
+    },
+    {
+      "id": "P37-S03",
+      "title": "ORCID record 0000-0001-7155-5933",
+      "source_type": "Public researcher metadata; access evidence only",
+      "urls": [
+        "https://orcid.org/0000-0001-7155-5933"
+      ],
+      "tool_refs": [
+        "turn190search2",
+        "turn192view1"
+      ],
+      "locators": [
+        "Search result: article DOI and 2024 journal record",
+        "Opened page line0: JavaScript prompt"
+      ],
+      "access": "Search listing plus opened JavaScript shell",
+      "components_read": "Indexed bibliographic excerpt and single-line access shell",
+      "components_not_read": "Work details accessible through client-side application or any article text",
+      "supports": "No full article content or new copy link obtained through this inspection",
+      "uncertainty": "Shell response does not prove ORCID lacks a link accessible by other legitimate means; no browser or alternate API used",
+      "object_ids": [],
+      "new_to_project": "Newly inspected access record relative to inherited branch ledger",
+      "new_to_scholarship": false,
+      "semantic_evidence": false,
+      "capture_files": [
+        {
+          "path": "raw/access_search.json",
+          "sha256": "38e91658b769dc71de94226529e73694fe79dff222795b68f5fe790db465a116",
+          "bytes": 26133,
+          "digest_scope": "Saved web-tool search response, not source PDF or article bytes",
+          "include_in_handoff": false
+        },
+        {
+          "path": "raw/access_candidates.json",
+          "sha256": "61915c359f1dfa652732435575326023b2fdaa39acd32c60ca6862e36d83733b",
+          "bytes": 1531,
+          "digest_scope": "Saved web-tool open response, not original HTML or article bytes",
+          "include_in_handoff": false
+        }
+      ]
+    },
+    {
+      "id": "P37-S04",
+      "title": "Bibliography relevant to Mycenaean studies since 2020",
+      "source_type": "UNED conference bibliography; secondary bibliographic discovery metadata only",
+      "urls": [
+        "https://blogs.uned.es/madridmycenaeancolloquium/wp-content/uploads/sites/601/2025/09/Bibliography-relevant-to-Mycenaean-studies-since-2020.pdf"
+      ],
+      "tool_refs": [
+        "turn190search0"
+      ],
+      "locators": [
+        "Search-index extraction: Flouda 2024 article citation; original bibliography page not visually inspected"
+      ],
+      "access": "Search extraction only; PDF not opened or downloaded",
+      "components_read": "Indexed bibliographic citation",
+      "components_not_read": "Original bibliography page/scan; full article",
+      "supports": "Result is a bibliography, not a surfaced full copy of the Flouda article",
+      "uncertainty": "Pagination and full bibliographic context not verified visually",
+      "object_ids": [],
+      "new_to_project": "Newly surfaced discovery record relative to inherited branch ledger",
+      "new_to_scholarship": false,
+      "semantic_evidence": false,
+      "capture_files": [
+        {
+          "path": "raw/access_search.json",
+          "sha256": "38e91658b769dc71de94226529e73694fe79dff222795b68f5fe790db465a116",
+          "bytes": 26133,
+          "digest_scope": "Saved web-tool search response, not source PDF or article bytes",
+          "include_in_handoff": false
+        }
+      ]
+    }
+  ],
+  "raw_source_policy": "Raw captures are transient research intermediates, excluded from authored handoff. No new full publication acquired or redistributed."
+}

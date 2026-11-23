@@ -1,0 +1,37 @@
+{
+  "scope": "Bounded source-led search for metadata and a role/event discriminator for the already selected HT 86/95 pair. Not an exhaustive literature search.",
+  "use_policy": "Modern derivative corpus projects and claimed translations were locators or excluded, not independent evidence.",
+  "searches": [
+    {
+      "provider": "Web search",
+      "query": "Linear A HT 86 HT 95 findspot scribe hand",
+      "outcome": "Located institutional and scholarly corpus sources; downstream projects excluded as independent evidence."
+    },
+    {
+      "provider": "Web search",
+      "query": "Haghia Triada 86 Montecchi",
+      "outcome": "Located author-uploaded 2019 monograph extract; primary English abstract recovered."
+    },
+    {
+      "provider": "Exa",
+      "query": "Scholarly discussion of Linear A tablets HT 86 and HT 95 from Haghia Triada, identifying their scribal hands, including Scribe 6 and hand assignments by Schoep or Militello",
+      "outcome": "Located Militello 2011 institutional abstract and Schoep 2001 article; derivative Hand 6 locator later verified against original GORILA."
+    },
+    {
+      "provider": "Exa",
+      "query": "Full text of Pietro Militello 2011 Ayia Triada tablets, findspots and scribes: A reappraisal, Pasiphae V pages 59–70",
+      "outcome": "Institutional full text restricted to archive managers; public abstract available. No full-argument claims made."
+    },
+    {
+      "provider": "Exa",
+      "query": "Barbara Montecchi A Classification Proposal of Linear A Tablets from Haghia Triada in Classes and Series full paper HT86 HT95 hand scribe",
+      "outcome": "Author full-text copy recovered; p.22 tentative hand distinction and p.15 attribution provenance accessed."
+    },
+    {
+      "provider": "Exa",
+      "query": "Scholarly explanation perforated pierced Linear A clay tablets HT 95 holes lower upper edge purpose suspension",
+      "outcome": "Four results returned; none established the specific HT 95 hole function or a link to HT 86. A general cutting-tablets chapter was not substituted as evidence for holes."
+    }
+  ],
+  "no_role_anchor_found_means": "No qualifying independent role or event discriminator in the actually acquired evidence set, not proof of universal absence."
+}

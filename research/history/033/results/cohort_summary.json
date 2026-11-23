@@ -1,0 +1,372 @@
+{
+  "branches": [
+    {
+      "chain_global_tail_counts": [
+        0,
+        0
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 24,
+      "pairs": 276,
+      "pool": "room7_certain",
+      "resolved_objects": 30,
+      "samples_per_chain": 2000,
+      "sensitivity": "baseline",
+      "source_id_count": 31,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        2,
+        1
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 23,
+      "pairs": 253,
+      "pool": "room7_certain",
+      "resolved_objects": 30,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_MI_NU_TE",
+      "source_id_count": 31,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "target_overlap": 4,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        0,
+        0
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 21,
+      "pairs": 210,
+      "pool": "room7_certain",
+      "resolved_objects": 30,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_raw_flagged_spans",
+      "source_id_count": 31,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        0,
+        0
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 28,
+      "pairs": 378,
+      "pool": "room7_with_hypothetical",
+      "resolved_objects": 35,
+      "samples_per_chain": 2000,
+      "sensitivity": "baseline",
+      "source_id_count": 36,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        1,
+        1
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 27,
+      "pairs": 351,
+      "pool": "room7_with_hypothetical",
+      "resolved_objects": 35,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_MI_NU_TE",
+      "source_id_count": 36,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "target_overlap": 4,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        0,
+        0
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 22,
+      "pairs": 231,
+      "pool": "room7_with_hypothetical",
+      "resolved_objects": 35,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_raw_flagged_spans",
+      "source_id_count": 36,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        4,
+        0
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 37,
+      "pairs": 666,
+      "pool": "both_rooms_certain",
+      "resolved_objects": 43,
+      "samples_per_chain": 2000,
+      "sensitivity": "baseline",
+      "source_id_count": 45,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A",
+        "HT154"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        11,
+        9
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 36,
+      "pairs": 630,
+      "pool": "both_rooms_certain",
+      "resolved_objects": 43,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_MI_NU_TE",
+      "source_id_count": 45,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "target_overlap": 4,
+      "target_rank": 1,
+      "target_ties": 2,
+      "unresolved_ids": [
+        "HT154A",
+        "HT154"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        0,
+        1
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 33,
+      "pairs": 528,
+      "pool": "both_rooms_certain",
+      "resolved_objects": 43,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_raw_flagged_spans",
+      "source_id_count": 45,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A",
+        "HT154"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        1,
+        0
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 45,
+      "pairs": 990,
+      "pool": "both_rooms_with_uncertain",
+      "resolved_objects": 59,
+      "samples_per_chain": 2000,
+      "sensitivity": "baseline",
+      "source_id_count": 62,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A",
+        "HT154",
+        "HT138"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        6,
+        9
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 44,
+      "pairs": 946,
+      "pool": "both_rooms_with_uncertain",
+      "resolved_objects": 59,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_MI_NU_TE",
+      "source_id_count": 62,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "target_overlap": 4,
+      "target_rank": 1,
+      "target_ties": 2,
+      "unresolved_ids": [
+        "HT154A",
+        "HT154",
+        "HT138"
+      ]
+    },
+    {
+      "chain_global_tail_counts": [
+        0,
+        1
+      ],
+      "chain_target_tail_counts": [
+        0,
+        0
+      ],
+      "informative_objects": 36,
+      "pairs": 630,
+      "pool": "both_rooms_with_uncertain",
+      "resolved_objects": 59,
+      "samples_per_chain": 2000,
+      "sensitivity": "exclude_raw_flagged_spans",
+      "source_id_count": 62,
+      "target_common": [
+        "DA-ME",
+        "DI-DE-RU",
+        "KU-NI-SU",
+        "MI-NU-TE",
+        "SA-RU"
+      ],
+      "target_overlap": 5,
+      "target_rank": 1,
+      "target_ties": 1,
+      "unresolved_ids": [
+        "HT154A",
+        "HT154",
+        "HT138"
+      ]
+    }
+  ],
+  "experiment": "R33-CONTEXT",
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "quantity_values_used_in_scoring": false
+}

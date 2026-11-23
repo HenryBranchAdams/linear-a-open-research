@@ -1,0 +1,313 @@
+{
+  "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "face_records": 1721,
+  "targets": {
+    "A646": {
+      "exact_token": "*341+PI",
+      "tokens": 1,
+      "faces": 1,
+      "hits": [
+        {
+          "face": "HT33",
+          "token_index": 22,
+          "next_token": "100",
+          "direct_integer": 100,
+          "window": [
+            "*305",
+            "90",
+            "\n",
+            "*341+PI",
+            "100",
+            "\n",
+            "PA3+QE",
+            "100"
+          ]
+        }
+      ]
+    },
+    "A537": {
+      "exact_token": "PA3+QE",
+      "tokens": 1,
+      "faces": 1,
+      "hits": [
+        {
+          "face": "HT33",
+          "token_index": 25,
+          "next_token": "100",
+          "direct_integer": 100,
+          "window": [
+            "*341+PI",
+            "100",
+            "\n",
+            "PA3+QE",
+            "100"
+          ]
+        }
+      ]
+    },
+    "A305": {
+      "exact_token": "*305",
+      "tokens": 12,
+      "faces": 11,
+      "hits": [
+        {
+          "face": "HT33",
+          "token_index": 19,
+          "next_token": "90",
+          "direct_integer": 90,
+          "window": [
+            "MI+JA+KA",
+            "¹⁄₅",
+            "\n",
+            "*305",
+            "90",
+            "\n",
+            "*341+PI",
+            "100"
+          ]
+        },
+        {
+          "face": "HT41a",
+          "token_index": 7,
+          "next_token": "𐄁",
+          "direct_integer": null,
+          "window": [
+            "QE-TU",
+            "10",
+            "\n",
+            "*305",
+            "𐄁",
+            "*304",
+            "10",
+            "\n"
+          ]
+        },
+        {
+          "face": "HT45a",
+          "token_index": 8,
+          "next_token": "2",
+          "direct_integer": 2,
+          "window": [
+            "\n",
+            "*86",
+            "𐄁",
+            "*305",
+            "2",
+            "\n",
+            "*318",
+            "𐄁"
+          ]
+        },
+        {
+          "face": "HT45a",
+          "token_index": 13,
+          "next_token": "2",
+          "direct_integer": 2,
+          "window": [
+            "\n",
+            "*318",
+            "𐄁",
+            "*305",
+            "2"
+          ]
+        },
+        {
+          "face": "HT45b",
+          "token_index": 17,
+          "next_token": "7",
+          "direct_integer": 7,
+          "window": [
+            "\n",
+            "*318",
+            "𐄁",
+            "*305",
+            "7",
+            "\n",
+            "QA2+[?]+RE+PU",
+            "𐝉"
+          ]
+        },
+        {
+          "face": "HT57b",
+          "token_index": 0,
+          "next_token": "8",
+          "direct_integer": 8,
+          "window": [
+            "*305",
+            "8",
+            "\n",
+            "𐝫",
+            "\n"
+          ]
+        },
+        {
+          "face": "HT63",
+          "token_index": 0,
+          "next_token": "𐄁",
+          "direct_integer": null,
+          "window": [
+            "*305",
+            "𐄁",
+            "TE",
+            "1",
+            "\n"
+          ]
+        },
+        {
+          "face": "HT79+83",
+          "token_index": 2,
+          "next_token": "\n",
+          "direct_integer": null,
+          "window": [
+            "I",
+            "𐄁",
+            "*305",
+            "\n",
+            "KA",
+            "𐄁",
+            "\n"
+          ]
+        },
+        {
+          "face": "HT89",
+          "token_index": 4,
+          "next_token": "23",
+          "direct_integer": 23,
+          "window": [
+            "𐄁",
+            "*307",
+            "𐄁",
+            "*305",
+            "23",
+            "\n",
+            "JU+*317+QE",
+            "22"
+          ]
+        },
+        {
+          "face": "HT100",
+          "token_index": 12,
+          "next_token": "5",
+          "direct_integer": 5,
+          "window": [
+            "KI",
+            "2",
+            "\n",
+            "*305",
+            "5",
+            "\n",
+            "VIR+*313a",
+            "16"
+          ]
+        },
+        {
+          "face": "HT126b",
+          "token_index": 0,
+          "next_token": "3",
+          "direct_integer": 3,
+          "window": [
+            "*305",
+            "3",
+            "\n",
+            "6",
+            "\n"
+          ]
+        },
+        {
+          "face": "HT132",
+          "token_index": 12,
+          "next_token": "1",
+          "direct_integer": 1,
+          "window": [
+            "\n",
+            "PA₃",
+            "𐄁",
+            "*305",
+            "1",
+            "\n",
+            "𐝫",
+            "\n"
+          ]
+        }
+      ]
+    }
+  },
+  "A646_raw_glyph_faces": [
+    "HT33"
+  ],
+  "HT33_raw_record": {
+    "support": "Tablet",
+    "transliteratedWords": [
+      "SA-RA₂",
+      "𐄁",
+      "*401+*304",
+      "\n",
+      "QA2+[?]+RE+PU",
+      "1",
+      "¹⁄₄",
+      "\n",
+      "QA2+[?]+RE",
+      "𐝉𐝋𐝫",
+      "\n",
+      "3",
+      "\n",
+      "E+KA",
+      "𐝃𐝉",
+      "\n",
+      "MI+JA+KA",
+      "¹⁄₅",
+      "\n",
+      "*305",
+      "90",
+      "\n",
+      "*341+PI",
+      "100",
+      "\n",
+      "PA3+QE",
+      "100"
+    ],
+    "words": [
+      "𐘞𐘽",
+      "𐄁",
+      "𐜫",
+      "\n",
+      "𐚺",
+      "𐄇",
+      "𐝃",
+      "\n",
+      "𐚹",
+      "𐝉𐝋𐝫",
+      "\n",
+      "𐝫𐄉",
+      "\n",
+      "𐛆",
+      "𐝃𐝉",
+      "\n",
+      "𐛜",
+      "𐝂",
+      "\n",
+      "𐙙",
+      "𐄘",
+      "\n",
+      "𐜦",
+      "𐄙",
+      "\n",
+      "𐛐",
+      "𐄙"
+    ]
+  },
+  "assertions": {
+    "A646_one_face_HT33": true,
+    "A646_raw_glyph_one_face_HT33": true,
+    "A646_integer_100": true,
+    "A537_integer_100_same_face": true,
+    "A305_integer_90_HT33": true
+  },
+  "interpretive_limits": [
+    "The raw snapshot flattens source damage and assigns some disputed fraction values.",
+    "Exact-token occurrence counts are index checks, not a critical exhaustive edition.",
+    "Other integer quantities on HT33 prevent scale alone uniquely selecting A646 as root.",
+    "No common physical unit or measurement volume is assumed across signs or scripts.",
+    "No statistical significance, held-out validation or decipherment is claimed."
+  ]
+}

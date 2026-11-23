@@ -1,0 +1,29 @@
+{
+  "other_objects_screened": 3,
+  "object_ids": [
+    "HT 26",
+    "HT 82",
+    "HT 103"
+  ],
+  "assignment_status": "Inherited scribal classifications, not re-certified palaeography",
+  "matching_complete_repeated_KI_KURO_templates_in_retrieved_text": 0,
+  "HT103_symbolic_local_candidates": [
+    {
+      "subtracted_label": "DA-KU-NA",
+      "residual_coefficients": [
+        5,
+        1
+      ],
+      "matches_KI_RA": true
+    },
+    {
+      "subtracted_label": "DA-KU-SE-NE",
+      "residual_coefficients": [
+        5,
+        1
+      ],
+      "matches_KI_RA": true
+    }
+  ],
+  "limits": "No corpus-wide absence claim and no full HT103 account interpretation."
+}

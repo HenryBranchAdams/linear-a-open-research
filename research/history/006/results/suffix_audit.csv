@@ -1,0 +1,9 @@
+short,long,suffix,min_base_length,short_observation,long_observation,short_strict,long_strict,both_complete_unqualified_in_audited_sources,suffix_semantics_established
+KA-PA,KA-PA-QE,QE,2,ht6_kapa,ht6_kapaqe,True,True,True,False
+SA-RO,SA-RO-QE,QE,2,not separately audited,ht73_saroqe,,False,False,False
+A-RA-TU,A-RA-TU-ME,ME,3,za7_aratu,wc3024_aratume,True,False,False,False
+A-SA-SA-RA,A-SA-SA-RA-ME,ME,3,pk4_asasara,pk11_asasarame,False,False,False,False
+I-JA-PA,I-JA-PA-ME,ME,3,io5_ijapa,kh7_ijapame,False,True,False,False
+JA-SA-SA-RA,JA-SA-SA-RA-ME,ME,3,io16_face_a,io6_jasasara,False,True,False,False
+DU-RE-ZA,DU-RE-ZA-SE,SE,3,kh20_dureza,za10_durezase_b,False,True,False,False
+RU-MA-TA,RU-MA-TA-SE,SE,3,ht29_rumata,za20_rumatase,True,True,True,False

@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-10-17T03:52:47.529358+00:00",
+  "status": "registered_before_decisive_new_source_inspection",
+  "known_inherited_information": [
+    "THE Zb13 has a published A588 component conventionally decomposed AB131+04; its prefiring inscription phase does not discriminate producer, contents, intended recipient, or commission roles.",
+    "KN Zb34 is cited as a parallel; raw index shorthand is VIN+TE. No original KN Zb34 page or object context has been inspected in this run."
+  ],
+  "question": "Does the original KN Zb34 reading and independent object/context evidence discriminate an interpretation of the shared component among serious content/category, production, and intended-recipient rivals?",
+  "competing_interpretations": [
+    {
+      "id": "C",
+      "claim": "The shared component denotes contents/product class or a capacity/account category.",
+      "discriminating_observation_required": "An independent identification of product or measured capacity plus a comparison in which production/recipient affiliation varies while the mark follows the product or capacity category. A single residue, pot shape, or number next to a mark is insufficient."
+    },
+    {
+      "id": "P",
+      "claim": "The shared component identifies a producer or workshop, potentially in a commission or batch context.",
+      "discriminating_observation_required": "An independently attributable workshop or producer relation with comparison across differing products/capacities or recipients, and evidence that the mark follows that relation. Local manufacture or prefiring incision alone is insufficient."
+    },
+    {
+      "id": "R",
+      "claim": "The shared component identifies an intended recipient, owner, or allocation endpoint.",
+      "discriminating_observation_required": "An independently located commission, allocation, or ownership relationship with a comparative change separating recipient from producer and product. Findspot or transport alone is insufficient."
+    }
+  ],
+  "gates": [
+    "G1: Confirm the exact original object designation, published sign reading, preservation, and independently documented writing/manufacturing/use context; preserve ambiguity.",
+    "G2: Locate an independent relationship capable of giving different predictions under C, P, or R; do not infer the relationship from the component being interpreted.",
+    "G3: Only if G1 and G2 pass, formulate a frozen prediction for evidence not used to choose the model. No held-out claim if no genuinely unused evidence exists."
+  ],
+  "stop_conditions": [
+    "Bound the research to about 20\u201325 minutes and direct cited-source routes; stop earlier if original KN Zb34 is only a parallel sign on an otherwise unanchored vessel.",
+    "If G2 has no acquired independent discriminator, park semantic interpretation even if G1 adds a secure repeated sign.",
+    "Do not reuse general prefiring chronology, shared occurrence, conventional VIN/TE labels, or a plausible English gloss as a role anchor.",
+    "Do not widen into an uncapped hunt for vaguely relevant publications, rerun corpus counts, or interpret source access as a decipherment advance."
+  ],
+  "deliverable": "Concise report, observations and source ledger with pass/park decision; distinguish inherited evidence, new-to-project retrieval, and any genuinely novel result."
+}

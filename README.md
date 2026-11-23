@@ -4,7 +4,7 @@ An open, AI-assisted Linear A investigation by Henry Adams and contributors. Thi
 
 ## Research state
 
-Research is current through C044 (documentation D2026-10-26). The latest result is a graded local preference for HT31’s first vessel sign as a bronze-cauldron class; exclusive material denotation and action/participant roles remain open. C042’s numeral/capacity constraint and C043’s failed comparison gate are preserved. No semantic experiment is active and C045 has not been created.
+Research is current through C048, documented on 18 November 2026 (D2026-11-18). The latest campaign strengthens a conditional account-membership result on HT 89 and excludes a particular hidden-amount explanation at Zakros. It also bounds a damaged KI summary without treating absence as observed zero. No administrative status encoded by omission, translated action, or participant-role construction has been independently established. C045–C048 are complete; no semantic experiment is active and C049 is unopened.
 
 Live site: https://linear-a-open-research.madebyhenry.chatgpt.site
 
@@ -14,17 +14,17 @@ Start with [CURRENT_STATE.md](CURRENT_STATE.md), [the full public baseline](rese
 
 ## Site
 
-The site uses a compact research-document layout with a contents index, current assessment, evidence/result/limitation table, source references and an optional HT34 reading-and-scope comparison. Typography, navigation, findings, methods and contribution pages follow the same restrained system. The research page, methods/glossary, contribution brief and source release provide progressively deeper reading.
+The site presents the current assessment, findings and limitations alongside their sources. An optional HT34 comparison shows how alternative readings affect the arithmetic while leaving the meaning unresolved. Research summaries, the journal, methods and glossary, contribution guidance and source downloads let readers choose how much detail to explore.
 
-The original eight tasks are archived. Original prompt and input bytes are preserved. Historical discussions, submissions and release of existing claims remain available. New claims and renewals are closed; source notes, corrections, reproductions, independent reviews and evidence proposals use the open contribution hub. Everyone can prepare a portable draft before choosing on-site submission or GitHub.
+The original eight tasks are archived, with their prompts and input files preserved unchanged. Their discussions remain open, and contributors can submit results or release an existing reservation. New reservations and renewals are closed. The contribution page accepts sources, corrections, reproduction reports, independent reviews and evidence proposals. Anyone can prepare and download a draft before choosing to submit on the site or GitHub.
 
 The site uses the existing Cloudflare Worker, managed ChatGPT sign-in and managed D1 database. An additive `contribution_records` table explicitly links new submissions with their discussion, provenance, reuse permission and related work. Existing research, submissions and discussions are preserved; old links are not guessed. Private identity fields remain out of public responses and exports. Public visibility inherits moderation of linked records and ancestors.
 
 ## Journal and collaboration
 
-`/journal` offers readable notes from the reviewed C042–C044 record, each connected to its existing finding discussion. `/journal/feed.xml` is a public RSS feed of the editorial notes. Campaign documentation dates are labeled separately from publication dates. `/discussion` remains the open forum.
+`/journal` offers readable notes from the project-reviewed C042–C048 record, each connected to its finding’s discussion. `/journal/feed.xml` is a public RSS feed of these notes. Dates identify when the underlying research was documented; they do not imply a new study or publication date. `/discussion` is the open forum.
 
-`/contribute` is an account-free draft workspace with local browser autosave, Markdown/JSON downloads and a prefilled GitHub issue route. Posting here requires sign-in and a public handle. `/contributions` lists new, explicitly linked public records with review status, evidence, replies and independent reviews. The site and GitHub are separate channels with explicit cross-links, not automatic synchronization.
+`/contribute` lets visitors draft without an account, save the draft in their browser, download it as Markdown or JSON, or open a prefilled GitHub issue. Posting on the site requires sign-in and a public handle. `/contributions` lists new public records with evidence, project-review status, replies and related independent reviews. Contributions made on GitHub and the site can link to each other; they do not synchronize automatically.
 
 Public reads use `/api/contributions`, `/api/contributions/export` and `/api/contributions/:id`; `/api/contributions/schema` describes the version 1 export envelope. List/export responses accept `type`, `status`, `q`, `related`, `limit` and `cursor`. Follow `nextCursor` until null to retrieve all pages. Public JSON allows cross-origin reads. It excludes hidden material and private authentication identities, respects each contribution’s reuse permission and does not relicense cited third-party sources. The existing `/api/export` remains steward-only.
 
@@ -38,8 +38,8 @@ Requires Node.js 24 and Python 3. Run `python3 scripts/verify-public-research.py
 
 `src/editorial.js` contains the public narrative. `content/findings.json` stores current finding dispositions. `research/current/` contains the full public reference packet. `DESIGN.md` records the current research-archive design and validation approach.
 
-Research prose is CC BY 4.0. Original datasets, publications, photos and fonts retain their stated licenses. See [LICENSES.md](LICENSES.md). The first site's root documents remain under research/publication-history/2026-10-02/ as historical records.
+Project-authored research prose is CC BY 4.0. Community contributions state their own reuse terms. Datasets, publications, photos and fonts retain their stated licenses. See [LICENSES.md](LICENSES.md). The first site's root documents remain under research/publication-history/2026-10-02/ as historical records.
 
 ## Public research projection
 
-`research/campaigns/` preserves the authored record through C044. Its publication manifest pins original bytes and lists omitted nested archives and private metadata. Read [PUBLIC_RELEASE.md](research/campaigns/PUBLIC_RELEASE.md) for scope. The original complete-snapshot verifier needs those omitted archives; use the public verifier above for this checkout. Passing software checks does not establish ancient meanings.
+`research/campaigns/` preserves the authored record through C048. Its publication manifest pins recovered bytes, records one public recovery-link substitution, and lists omitted nested archives, restricted captures and private metadata. Read [PUBLIC_RELEASE.md](research/campaigns/PUBLIC_RELEASE.md) for scope. The original complete-snapshot verifier needs those omitted archives; use the public verifier above for this checkout. Newly recovered earlier reports and code are preserved under `research/history/` with their recovery manifest. Passing software checks does not establish ancient meanings.

@@ -1,0 +1,257 @@
+{
+  "id": "LA34-CRITICAL-COMMODITY-CONTEXTS",
+  "raw_snapshot_is_unchanged": true,
+  "conventions": "Aliases such as GRA+B are exact graphic categories in this analysis; no specific material, biological subtype, process or unit is decoded. Newlines in the index are not the edition line map.",
+  "direct_witnesses": [
+    {
+      "row_id": "HT86a:21",
+      "record": "HT86a",
+      "label": "DA-ME",
+      "commodity": "GRA+B",
+      "raw_label": "𐘀𐘋",
+      "raw_commodity": "𐛳",
+      "source_grade": "edition_image_checked",
+      "observation_id": "LA34-READ-001",
+      "sources": [
+        "GORILA_I_135"
+      ],
+      "physical_line_range": "4",
+      "limits": "Same exact conventional sign sequence; no independently established referent or participant role. Indexed adjacency is not a same-physical-line assertion."
+    },
+    {
+      "row_id": "HT120:3",
+      "record": "HT120",
+      "label": "DA-ME",
+      "commodity": "GRA+K+L",
+      "raw_label": "𐘀𐘋",
+      "raw_commodity": "𐛷",
+      "source_grade": "edition_image_checked",
+      "observation_id": "LA34-READ-002",
+      "sources": [
+        "GORILA_I_204",
+        "GORILA_I_205"
+      ],
+      "physical_line_range": "1–2",
+      "limits": "Same exact conventional sign sequence; no independently established referent or participant role. Indexed adjacency is not a same-physical-line assertion."
+    }
+  ],
+  "cohort": [
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "SA-RU"
+  ],
+  "blocks": [
+    {
+      "id": "HT86a_upper",
+      "record": "HT86a",
+      "header": "A-KA-RU",
+      "commodity_scope": "GRA+K+L",
+      "direct_commodity_label": "KU-NI-SU",
+      "labels": [
+        "KU-NI-SU",
+        "SA-RU",
+        "DI-DE-RU",
+        "QA-RA₂-WA"
+      ],
+      "source": "GORILA_I_135",
+      "scope_status": "Visible upper block; commodity carried beyond first entry only under explicit bounded-scope assumption",
+      "physical_lines": "1–3",
+      "end": "visible horizontal rule",
+      "header_index": 0,
+      "start_index": 0,
+      "end_index_exclusive": 16,
+      "label_indices": [
+        3,
+        7,
+        10,
+        13
+      ],
+      "commodity_index": 4,
+      "source_grade": "edition_image_checked_layout_with_explicit_scope_assumption",
+      "physical_divider_index": 16
+    },
+    {
+      "id": "HT86a_lower",
+      "record": "HT86a",
+      "header": "A-DU",
+      "commodity_scope": "GRA+B",
+      "direct_commodity_label": "DA-ME",
+      "labels": [
+        "DA-ME",
+        "MI-NU-TE"
+      ],
+      "source": "GORILA_I_135",
+      "scope_status": "Visible lower block; commodity carried to MI-NU-TE only under explicit bounded-scope assumption",
+      "physical_lines": "4–5",
+      "start": "after visible horizontal rule",
+      "header_index": 18,
+      "start_index": 18,
+      "end_index_exclusive": 27,
+      "label_indices": [
+        21,
+        25
+      ],
+      "commodity_index": 22,
+      "source_grade": "edition_image_checked_layout_with_explicit_scope_assumption",
+      "physical_divider_index": 16
+    },
+    {
+      "id": "HT95a_visible_list",
+      "record": "HT95a",
+      "header": "DA-DU-MA-TA",
+      "commodity_scope": "GRA",
+      "direct_commodity_label": null,
+      "labels": [
+        "DA-ME",
+        "MI-NU-TE",
+        "SA-RU",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U"
+      ],
+      "source": "GORILA_I_155",
+      "scope_status": "One visible list; initial commodity scope is an explicit assumption; edition-qualified signs remain qualified",
+      "physical_lines": "1–5",
+      "header_index": 0,
+      "start_index": 0,
+      "end_index_exclusive": 21,
+      "label_indices": [
+        4,
+        7,
+        10,
+        13,
+        16,
+        19
+      ],
+      "commodity_index": 2,
+      "source_grade": "edition_image_checked_layout_with_explicit_scope_assumption"
+    }
+  ],
+  "HT95b_limit": {
+    "commodity": null,
+    "later_header_scope": null,
+    "reason": "Damaged span between SA-RU and DA-ME; GORILA I p155 preserves uncertain traces. No commodity or continuous A-DU scope is imputed across the gap.",
+    "source": "GORILA_I_155"
+  },
+  "hand_control": {
+    "documents": [
+      "HT86",
+      "HT120"
+    ],
+    "published_hand": "6 HT",
+    "source": "Inherited GORILA V concordance pp85–86, scribe_metadata.json; confirmed by Montecchi2019 pp66,68.",
+    "HT95": null,
+    "limit": "Published palaeographic attribution, not proof of one event, historical actor or equal commodity meaning."
+  },
+  "source_ledger": [
+    {
+      "id": "GORILA_I_135",
+      "title": "Godart and Olivier, GORILA I",
+      "printed_page": 135,
+      "publisher_scan": 171,
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=171&volume_number=21",
+      "acquisition_path": "iteration33/agents/accounts/inherited/iterations/025/sources/GORILA_I_scan171.jpg",
+      "sha256": "56fdbee8034100fbe41bd1c738d9149cdea29f99327278207b022679d3d0db40",
+      "bytes": 50124,
+      "access": "Edition image inspected; no ancient object autopsy; source file not redistributed in the new payload."
+    },
+    {
+      "id": "GORILA_I_155",
+      "title": "Godart and Olivier, GORILA I",
+      "printed_page": 155,
+      "publisher_scan": 191,
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=191&volume_number=21",
+      "acquisition_path": "iteration33/agents/accounts/inherited/iterations/025/sources/GORILA_I_scan191.jpg",
+      "sha256": "96a6441fca28d46040ece7f7cf2d84e1ffa075e571ef94dacae107f33cd1a271",
+      "bytes": 57723,
+      "access": "Edition image inspected; no ancient object autopsy; source file not redistributed in the new payload."
+    },
+    {
+      "id": "GORILA_I_204",
+      "title": "Godart and Olivier, GORILA I",
+      "printed_page": 204,
+      "publisher_scan": 240,
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=240&volume_number=21",
+      "acquisition_path": "iteration34/agents/archive_context/raw/GORILA_I_scan240_HT120.jpg",
+      "sha256": "a72986779e9a2cc31009c528784602d5269604730e05fb4bffa64497d403903a",
+      "bytes": 116083,
+      "access": "Edition image inspected; no ancient object autopsy; source file not redistributed in the new payload."
+    },
+    {
+      "id": "GORILA_I_205",
+      "title": "Godart and Olivier, GORILA I",
+      "printed_page": 205,
+      "publisher_scan": 241,
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=241&volume_number=21",
+      "acquisition_path": "iteration34/agents/archive_context/raw/GORILA_I_scan241_HT120.jpg",
+      "sha256": "8bb9a1474613e131f04fd0d413cfa6ecde59a170c0312e89d25ffffa6fdb8c05",
+      "bytes": 54094,
+      "access": "Edition image inspected; no ancient object autopsy; source file not redistributed in the new payload."
+    },
+    {
+      "id": "GORILA_I_174",
+      "title": "Godart and Olivier, GORILA I",
+      "printed_page": 174,
+      "publisher_scan": 210,
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=210&volume_number=21",
+      "acquisition_path": "iteration34/agents/archive_context/raw/GORILA_I_scan210_HT108.jpg",
+      "sha256": "01ed660f5f9748d119d1f91151d0deed1b33618ddd38dcba895b46d094793e4d",
+      "bytes": 81427,
+      "access": "Edition images checked by source agent; root independently viewed p175; no ancient object autopsy; source files not redistributed."
+    },
+    {
+      "id": "GORILA_I_175",
+      "title": "Godart and Olivier, GORILA I",
+      "printed_page": 175,
+      "publisher_scan": 211,
+      "url": "https://cefael.efa.gr/detail.php?actionID=page&issue_number=1&serie_id=EtCret&site_id=1&sp=211&volume_number=21",
+      "acquisition_path": "iteration34/agents/archive_context/raw/GORILA_I_scan211_HT108.jpg",
+      "sha256": "3cb9efcbadc3b55976423dfb89372fe1634daaa684c1409911cb2eda0a9cc9c9",
+      "bytes": 57663,
+      "access": "Edition images checked by source agent; root independently viewed p175; no ancient object autopsy; source files not redistributed."
+    }
+  ],
+  "access_limits": [
+    "The two primary seed sequences were visually checked by root; HT120 also checked independently by two agents.",
+    "HT86a and HT95a scope blocks were checked against GORILA I pp135,155; later normalizations do not erase source uncertainty.",
+    "No amount equality, conversion rate or chronology is used.",
+    "The seed was selected retrospectively before the bounded extension; no claim of discovery priority."
+  ],
+  "family_witnesses": [
+    {
+      "row_id": "HT108:0",
+      "record": "HT108",
+      "label": "KI-RE-TA-NA",
+      "commodity": "VIR+[?]",
+      "raw_label": "𐘸𐘙𐘳𐘅",
+      "raw_commodity": "𐙇",
+      "allowed_graphic_families": [
+        "A100/102_family"
+      ],
+      "sources": [
+        "GORILA_I_175"
+      ],
+      "source_grade": "edition_image_checked_graphic_family",
+      "limits": "Detailed anthropomorphic variant/sex/adjunct unresolved; the raw VIR+[?] convention is not repaired."
+    },
+    {
+      "row_id": "HT120:16",
+      "record": "HT120",
+      "label": "KI-RE-TA-NA",
+      "commodity": "GRA+B",
+      "raw_label": "𐘸𐘙𐘳𐘅",
+      "raw_commodity": "𐛳",
+      "allowed_graphic_families": [
+        "AB120_compound_family"
+      ],
+      "sources": [
+        "GORILA_I_205"
+      ],
+      "source_grade": "edition_image_checked_graphic_family",
+      "limits": "Exact GRA+B form source-checked; no unit, material subtype or role interpretation."
+    }
+  ],
+  "family_followup_status": "Retrospective source check of a candidate produced by the new bounded census; not independent prediction or discovery priority."
+}

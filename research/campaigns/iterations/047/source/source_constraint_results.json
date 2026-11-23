@@ -1,0 +1,123 @@
+{
+  "HT89": {
+    "observed_quantities": [
+      23,
+      22,
+      24,
+      13,
+      5
+    ],
+    "assumed_total": 87,
+    "all_subset_assignments_tested": 32,
+    "solutions": [
+      {
+        "included": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "total": 87
+      }
+    ],
+    "excluding_MAIMI24_total": 63,
+    "excluding_TARA5_total": 82,
+    "excluding_both_unmarked_total": 58,
+    "scope_assumptions": [
+      "all5 primary entries exhaust relevant account",
+      "each counted once",
+      "no unobserved amount",
+      "KURO87 reading accepted"
+    ],
+    "result": "At87 all5 positive entries are required. Commodity/classifier absence is compatible with inclusion, not exclusion, under these assumptions.",
+    "units_only_sensitivity": {
+      "assumption": "Total has finalunits7 and is a subset sum of shown5 integer amounts, each at mostonce, with no unobserved additions/subtractions",
+      "solutions": [
+        {
+          "included": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "total": 37,
+          "unclassified_included": [
+            "MA-I-MI24"
+          ]
+        },
+        {
+          "included": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "total": 27,
+          "unclassified_included": [
+            "TA-RA5"
+          ]
+        },
+        {
+          "included": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "total": 47,
+          "unclassified_included": [
+            "MA-I-MI24"
+          ]
+        },
+        {
+          "included": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 87,
+          "unclassified_included": [
+            "MA-I-MI24",
+            "TA-RA5"
+          ]
+        }
+      ],
+      "all_solutions_include_at_least_one_unclassified": true,
+      "result": "Even rejectingtens8, every eligible subset ending7 includesMA-I-MI24 orTA-RA5. Universal exclusion of both unclassified entries is impossible in this boundedmodel."
+    },
+    "sensitivity": "All-five inclusion depends on87; at-least-one unclassified inclusion depends only onunits7 and boundedsubsetscope. Extra/unobserved amounts, nonadditive operations, repeatedcounting or rejectionof7 defeat the respective result. Exact classifier and operation remain unresolved."
+  },
+  "HT118": {
+    "KI_written_sum": 15,
+    "conditional_missing_group_q": "T−15",
+    "q_at_exact_T15": 0,
+    "primary_readings": {
+      "main4": 35,
+      "main5": 36,
+      "written_KURO": 30
+    },
+    "source_obstacle": "T=15[ incomplete; missing element iswholeKIgroup; same summary scope not independent"
+  },
+  "ZA15": {
+    "first_group_integer_sum": 78,
+    "first_group_if_J_half": 78.5,
+    "second_group_sum": 17,
+    "written_totals": [
+      78,
+      17
+    ],
+    "source_history": "GorilaIII183 already proposesJ-like markas separation; no new decipherment",
+    "obstacle": "Balance depends onreading and partition; doesnot proveMEVIN numeral slot"
+  },
+  "HT102": {
+    "minimum_named_entry_sum": 1070,
+    "visible_total": "1060[",
+    "obstacle": "Uncertain total andfirst33[ prevent automatic balancing; removing a10 is a model choice, not observation"
+  }
+}

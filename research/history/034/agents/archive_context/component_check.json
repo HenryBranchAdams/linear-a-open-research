@@ -1,0 +1,52 @@
+{
+  "id": "ARC34-KIRETANA-COMPONENT-CHECK",
+  "retrospective": true,
+  "raw_snapshot_modified": false,
+  "raw_snapshot_path": "iteration34/data/discovery_snapshot.json",
+  "raw_snapshot_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "exact_label": "KI-RE-TA-NA",
+  "exact_raw_label": "𐘸𐘙𐘳𐘅",
+  "witnesses": [
+    {
+      "screen_row": "HT108:0",
+      "record": "HT108",
+      "physical_lines": "1",
+      "raw_alias": "VIR+[?]",
+      "raw_category": "𐙇",
+      "raw_codepoints": [
+        "U+10647"
+      ],
+      "broad_graphic_family": "A100/102",
+      "broad_graphic_family_status": "primary_edition_checked",
+      "exact_variant_or_adjunct_status": "unresolved",
+      "sex_or_gender_status": "unresolved",
+      "visible_source_question_or_lacuna_at_target": false,
+      "index_uncertainty_flag_retained": true,
+      "index_qualifier_provenance": "not resolved by checked sources",
+      "following_numeral": 1,
+      "observation": "ARC34-O20",
+      "source": "ARC34-S06"
+    },
+    {
+      "screen_row": "HT120:16",
+      "record": "HT120",
+      "physical_lines": "4–5",
+      "raw_alias": "GRA+B",
+      "raw_category": "𐛳",
+      "raw_codepoints": [
+        "U+106F3"
+      ],
+      "broad_graphic_family": "AB120 compound family",
+      "exact_graphic_category": "A580 / GRA+B",
+      "broad_graphic_family_status": "primary_edition_checked",
+      "visible_source_question_or_lacuna_at_target": false,
+      "following_numeral": 60,
+      "observation": "ARC34-O22",
+      "source": "ARC34-S03",
+      "conventional_family_alias": "GRA"
+    }
+  ],
+  "conclusion": "Source-supported contrast of broad graphic families following an exact label; no role, identity, action, sex, or same-event conclusion.",
+  "main_archive_finding_changed": false,
+  "timing": "Targeted source check performed after the parent’s bounded census; retrospective."
+}

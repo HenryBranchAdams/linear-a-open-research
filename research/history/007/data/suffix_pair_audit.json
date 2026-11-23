@@ -1,0 +1,42 @@
+[
+  {
+    "short": "KA-PA",
+    "long": "KA-PA-QE",
+    "suffix": "QE",
+    "observation_ids": [
+      "ht6_kapa",
+      "ht6_kapaqe"
+    ],
+    "verdict": "Both complete as edited; different document positions, same referent unproved."
+  },
+  {
+    "short": "SA-RO",
+    "long": "SA-RO-QE",
+    "suffix": "QE",
+    "observation_ids": [
+      "ht73_saroqe"
+    ],
+    "verdict": "Long form has broken right boundary; no securely bounded ending here."
+  },
+  {
+    "short": "RU-MA-TA",
+    "long": "RU-MA-TA-SE",
+    "suffix": "SE",
+    "observation_ids": [
+      "ht29_rumata",
+      "za20_rumatase"
+    ],
+    "verdict": "Complete words; differing sites and unproved identity prevent semantic-role assignment."
+  },
+  {
+    "short": "DU-RE-ZA",
+    "long": "DU-RE-ZA-SE",
+    "suffix": "SE",
+    "observation_ids": [
+      "kh20_dureza",
+      "za10_durezase_a",
+      "za10_durezase_b"
+    ],
+    "verdict": "Short form has broken left boundary and doubtful first sign; not a secure minimal pair."
+  }
+]

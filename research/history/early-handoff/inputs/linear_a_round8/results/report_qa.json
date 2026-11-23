@@ -1,0 +1,35 @@
+{
+  "local_links": [
+    {
+      "href": "REPORT.md",
+      "exists": true
+    },
+    {
+      "href": "../results/claim_ledger.csv",
+      "exists": true
+    },
+    {
+      "href": "../results/anchor_specificity.json",
+      "exists": true
+    }
+  ],
+  "browser_views": [
+    {
+      "view": "desktop",
+      "viewport": 1440,
+      "document": 1440,
+      "table_count": 5,
+      "passes": true
+    },
+    {
+      "view": "mobile",
+      "viewport": 390,
+      "document": 390,
+      "table_count": 5,
+      "passes": true
+    }
+  ],
+  "external_sources_not_rechecked_by_browser": true,
+  "rendering": "HTML supplied directly; file URL navigation was blocked; relative links checked on disk",
+  "screenshot_directory_outside_bundle": "/mnt/data/linear_a_round8_qa"
+}

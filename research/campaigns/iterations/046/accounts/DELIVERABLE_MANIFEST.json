@@ -1,0 +1,45 @@
+{
+  "status": "Final C046 accounts packet and independent cross-track review",
+  "files": [
+    {
+      "path": "ACCOUNT_CATEGORY_REPORT.md",
+      "sha256": "5b286e310ab003c6a4490ce782396c3e771c929d89c23c8410c52fa919c6a867",
+      "bytes": 16583
+    },
+    {
+      "path": "CROSS_TRACK_REVIEW.md",
+      "sha256": "a6106599ca9805c73d2efc4978e335659bf50915b3c81d58bc136cc87473ff62",
+      "bytes": 9288
+    },
+    {
+      "path": "account_category_analysis.py",
+      "sha256": "96946d760e7c48696540d0be1521841ba01fe068ce97233e1f42002eaccc6e8c",
+      "bytes": 12164
+    },
+    {
+      "path": "account_source_overlay.json",
+      "sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225",
+      "bytes": 10285
+    },
+    {
+      "path": "results/account_category_results.json",
+      "sha256": "d330b6872c7f29c064a74e850b333dabd58d2c53c7ddb886027916b37bb2f04d",
+      "bytes": 26974
+    },
+    {
+      "path": "results/sara_exact_contexts.json",
+      "sha256": "16dcebb15d88eb49f73e53e48ee21629052071035986f4e338a8d87aefcaa291",
+      "bytes": 22030
+    },
+    {
+      "path": "SOURCE_LEDGER.json",
+      "sha256": "9ffd15045f98aec47970585f35eb8daaf22392b3aa317c390f5371fba6d67d46",
+      "bytes": 17821
+    },
+    {
+      "path": "REPRODUCTION_CHECK.json",
+      "sha256": "be99dc231792d4b6a80281462888bdbd491675cb82a85b1beba4de06093357e8",
+      "bytes": 1679
+    }
+  ]
+}

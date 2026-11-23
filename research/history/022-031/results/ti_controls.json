@@ -1,0 +1,4086 @@
+{
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "question": "Does stripping terminal TI yield independently attested multi-sign strings unusually often compared with matched other endings?",
+  "unit": "Distinct clean digitally grouped syllabic types, at least three signs; one final sign removed; remaining base must be at least two signs.",
+  "type_count": 355,
+  "ending_comparison": [
+    {
+      "ending": "A",
+      "opportunities": 3,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.3333333333333333
+    },
+    {
+      "ending": "DA",
+      "opportunities": 5,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.2
+    },
+    {
+      "ending": "DE",
+      "opportunities": 2,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "DI",
+      "opportunities": 3,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "DU",
+      "opportunities": 4,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "E",
+      "opportunities": 3,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.3333333333333333
+    },
+    {
+      "ending": "I",
+      "opportunities": 6,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "JA",
+      "opportunities": 18,
+      "with_bare": 5,
+      "same_site_bare": 2,
+      "rate": 0.2777777777777778
+    },
+    {
+      "ending": "JE",
+      "opportunities": 3,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "JU",
+      "opportunities": 6,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "KA",
+      "opportunities": 5,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "KE",
+      "opportunities": 2,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "KI",
+      "opportunities": 4,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "KO",
+      "opportunities": 1,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "KU",
+      "opportunities": 5,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "MA",
+      "opportunities": 11,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.09090909090909091
+    },
+    {
+      "ending": "ME",
+      "opportunities": 8,
+      "with_bare": 4,
+      "same_site_bare": 2,
+      "rate": 0.5
+    },
+    {
+      "ending": "MI",
+      "opportunities": 8,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.125
+    },
+    {
+      "ending": "MU",
+      "opportunities": 3,
+      "with_bare": 2,
+      "same_site_bare": 0,
+      "rate": 0.6666666666666666
+    },
+    {
+      "ending": "NA",
+      "opportunities": 24,
+      "with_bare": 2,
+      "same_site_bare": 1,
+      "rate": 0.08333333333333333
+    },
+    {
+      "ending": "NE",
+      "opportunities": 13,
+      "with_bare": 1,
+      "same_site_bare": 1,
+      "rate": 0.07692307692307693
+    },
+    {
+      "ending": "NI",
+      "opportunities": 9,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "NU",
+      "opportunities": 6,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "O",
+      "opportunities": 1,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "PA",
+      "opportunities": 4,
+      "with_bare": 2,
+      "same_site_bare": 1,
+      "rate": 0.5
+    },
+    {
+      "ending": "PA₃",
+      "opportunities": 2,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "PI",
+      "opportunities": 2,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "PU",
+      "opportunities": 1,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "PU₂",
+      "opportunities": 1,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 1.0
+    },
+    {
+      "ending": "QA",
+      "opportunities": 2,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.5
+    },
+    {
+      "ending": "QE",
+      "opportunities": 5,
+      "with_bare": 1,
+      "same_site_bare": 1,
+      "rate": 0.2
+    },
+    {
+      "ending": "RA",
+      "opportunities": 13,
+      "with_bare": 2,
+      "same_site_bare": 0,
+      "rate": 0.15384615384615385
+    },
+    {
+      "ending": "RA₂",
+      "opportunities": 5,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "RE",
+      "opportunities": 19,
+      "with_bare": 1,
+      "same_site_bare": 1,
+      "rate": 0.05263157894736842
+    },
+    {
+      "ending": "RI",
+      "opportunities": 5,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.2
+    },
+    {
+      "ending": "RO",
+      "opportunities": 11,
+      "with_bare": 2,
+      "same_site_bare": 1,
+      "rate": 0.18181818181818182
+    },
+    {
+      "ending": "RU",
+      "opportunities": 8,
+      "with_bare": 1,
+      "same_site_bare": 1,
+      "rate": 0.125
+    },
+    {
+      "ending": "SA",
+      "opportunities": 3,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.3333333333333333
+    },
+    {
+      "ending": "SE",
+      "opportunities": 14,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.07142857142857142
+    },
+    {
+      "ending": "SI",
+      "opportunities": 9,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "SU",
+      "opportunities": 4,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.25
+    },
+    {
+      "ending": "TA",
+      "opportunities": 17,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.058823529411764705
+    },
+    {
+      "ending": "TA₂",
+      "opportunities": 3,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "TE",
+      "opportunities": 27,
+      "with_bare": 2,
+      "same_site_bare": 0,
+      "rate": 0.07407407407407407
+    },
+    {
+      "ending": "TI",
+      "opportunities": 21,
+      "with_bare": 3,
+      "same_site_bare": 1,
+      "rate": 0.14285714285714285
+    },
+    {
+      "ending": "TO",
+      "opportunities": 2,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "TU",
+      "opportunities": 6,
+      "with_bare": 1,
+      "same_site_bare": 1,
+      "rate": 0.16666666666666666
+    },
+    {
+      "ending": "U",
+      "opportunities": 4,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "WA",
+      "opportunities": 4,
+      "with_bare": 0,
+      "same_site_bare": 0,
+      "rate": 0.0
+    },
+    {
+      "ending": "WI",
+      "opportunities": 3,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.3333333333333333
+    },
+    {
+      "ending": "ZA",
+      "opportunities": 5,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.2
+    },
+    {
+      "ending": "ZU",
+      "opportunities": 2,
+      "with_bare": 1,
+      "same_site_bare": 0,
+      "rate": 0.5
+    }
+  ],
+  "TI_opportunities": 21,
+  "TI_with_bare": 3,
+  "TI_same_site_bare": 1,
+  "TI_types": [
+    {
+      "word": "TA-NA-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 3,
+      "frequency_bin": "2+",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT10b",
+        "HT7a",
+        "HT98a"
+      ],
+      "base_records": [],
+      "base": "TA-NA",
+      "derived_occurrences": [
+        {
+          "record": "HT7a",
+          "index": 10,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "TA-NA-TI",
+          "raw": "𐘳𐘅𐘠",
+          "raw_codepoints": [
+            "U+10633",
+            "U+10605",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "DU-JA",
+            "4",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "\n",
+            "DA-RE",
+            "1"
+          ],
+          "raw_syllabic_clean": true
+        },
+        {
+          "record": "HT10b",
+          "index": 16,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "TA-NA-TI",
+          "raw": "𐘳𐘅𐘠",
+          "raw_codepoints": [
+            "U+10633",
+            "U+10605",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "9",
+          "next_is_number": true,
+          "prefix": [
+            "KA-SA-RU",
+            "6",
+            "\n"
+          ],
+          "suffix": [
+            "9",
+            "¹⁄₄"
+          ],
+          "raw_syllabic_clean": true
+        },
+        {
+          "record": "HT98a",
+          "index": 8,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "TA-NA-TI",
+          "raw": "𐘳𐘅𐘠",
+          "raw_codepoints": [
+            "U+10633",
+            "U+10605",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "³⁄₄",
+          "next_is_number": true,
+          "prefix": [
+            "TU",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "³⁄₄",
+            "\n",
+            "DI-RE-DI-NA",
+            "¹⁄₂"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "PA₃-KA-RA-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT8a"
+      ],
+      "base_records": [],
+      "base": "PA₃-KA-RA",
+      "derived_occurrences": [
+        {
+          "record": "HT8a",
+          "index": 4,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "PA₃-KA-RA-TI",
+          "raw": "𐘰𐘾𐘴𐘠",
+          "raw_codepoints": [
+            "U+10630",
+            "U+1063E",
+            "U+10634",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "OLE+KI",
+            "10",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "¹⁄₂",
+            "\n",
+            "PA"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "KA-NU-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT97a"
+      ],
+      "base_records": [],
+      "base": "KA-NU",
+      "derived_occurrences": [
+        {
+          "record": "HT97a",
+          "index": 10,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "KA-NU-TI",
+          "raw": "𐘾𐘯𐘠",
+          "raw_codepoints": [
+            "U+1063E",
+            "U+1062F",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "25",
+          "next_is_number": true,
+          "prefix": [
+            "*327",
+            "33",
+            "\n"
+          ],
+          "suffix": [
+            "25",
+            "\n",
+            "PA-I-TO",
+            "6"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "DA-KU-SE-NE-TI",
+      "ending": "TI",
+      "sign_count": 5,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": true,
+      "same_site_bare": true,
+      "derived_records": [
+        "HT104"
+      ],
+      "base_records": [
+        "HT103"
+      ],
+      "base": "DA-KU-SE-NE",
+      "derived_occurrences": [
+        {
+          "record": "HT104",
+          "index": 5,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "DA-KU-SE-NE-TI",
+          "raw": "𐘀𐙂𐘈𐘗𐘠",
+          "raw_codepoints": [
+            "U+10600",
+            "U+10642",
+            "U+10608",
+            "U+10617",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "45",
+          "next_is_number": true,
+          "prefix": [
+            "TE+RO[",
+            "𐄁",
+            "\n"
+          ],
+          "suffix": [
+            "45",
+            "¹⁄₂",
+            "\n",
+            "I-DU-TI"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": [
+        {
+          "record": "HT103",
+          "index": 17,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "DA-KU-SE-NE",
+          "raw": "𐘀𐙂𐘈𐘗",
+          "raw_codepoints": [
+            "U+10600",
+            "U+10642",
+            "U+10608",
+            "U+10617"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "DA-KU-NA",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "\n",
+            "KI-RA",
+            "5"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ]
+    },
+    {
+      "word": "I-DU-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT104"
+      ],
+      "base_records": [],
+      "base": "I-DU",
+      "derived_occurrences": [
+        {
+          "record": "HT104",
+          "index": 9,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "I-DU-TI",
+          "raw": "𐘚𐘬𐘠",
+          "raw_codepoints": [
+            "U+1061A",
+            "U+1062C",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "20",
+          "next_is_number": true,
+          "prefix": [
+            "45",
+            "¹⁄₂",
+            "\n"
+          ],
+          "suffix": [
+            "20",
+            "¹⁄₂",
+            "\n",
+            "PA-DA-SU-TI"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "PA-DA-SU-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT104"
+      ],
+      "base_records": [],
+      "base": "PA-DA-SU",
+      "derived_occurrences": [
+        {
+          "record": "HT104",
+          "index": 13,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "PA-DA-SU-TI",
+          "raw": "𐘂𐘀𐘲𐘠",
+          "raw_codepoints": [
+            "U+10602",
+            "U+10600",
+            "U+10632",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "29",
+          "next_is_number": true,
+          "prefix": [
+            "20",
+            "¹⁄₂",
+            "\n"
+          ],
+          "suffix": [
+            "29",
+            "\n",
+            "KU-RO",
+            "95"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "KO-SA-I-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT117a"
+      ],
+      "base_records": [],
+      "base": "KO-SA-I",
+      "derived_occurrences": [
+        {
+          "record": "HT117a",
+          "index": 48,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "KO-SA-I-TI",
+          "raw": "𐘺𐘞𐘚𐘠",
+          "raw_codepoints": [
+            "U+1063A",
+            "U+1061E",
+            "U+1061A",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "KU-KU-DA-RA",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "\n",
+            "DA-MI-NU",
+            "1"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "DA-NE-KU-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HT117a"
+      ],
+      "base_records": [],
+      "base": "DA-NE-KU",
+      "derived_occurrences": [
+        {
+          "record": "HT117a",
+          "index": 54,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "DA-NE-KU-TI",
+          "raw": "𐘀𐘗𐙂𐘠",
+          "raw_codepoints": [
+            "U+10600",
+            "U+10617",
+            "U+10642",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "DA-MI-NU",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "\n",
+            "KI-DA-RO",
+            "1"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "WI-JA-SU-MA-TI-TI",
+      "ending": "TI",
+      "sign_count": 6,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "HTZd157+156"
+      ],
+      "base_records": [],
+      "base": "WI-JA-SU-MA-TI",
+      "derived_occurrences": [
+        {
+          "record": "HTZd157+156",
+          "index": 0,
+          "support": "Graffito",
+          "site": "HTZ",
+          "text": "WI-JA-SU-MA-TI-TI",
+          "raw": "𐘣𐘱𐘲𐙁𐘠𐘠",
+          "raw_codepoints": [
+            "U+10623",
+            "U+10631",
+            "U+10632",
+            "U+10641",
+            "U+10620",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "*904",
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [
+            "*904",
+            "1",
+            "\n",
+            "*904"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "KA-NA-NI-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "KHWc2005"
+      ],
+      "base_records": [],
+      "base": "KA-NA-NI",
+      "derived_occurrences": [
+        {
+          "record": "KHWc2005",
+          "index": 0,
+          "support": "Roundel",
+          "site": "KHW",
+          "text": "KA-NA-NI-TI",
+          "raw": "𐘾𐘅𐘝𐘠",
+          "raw_codepoints": [
+            "U+1063E",
+            "U+10605",
+            "U+1061D",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": null,
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "JA-KU-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": true,
+      "same_site_bare": false,
+      "derived_records": [
+        "KN1a"
+      ],
+      "base_records": [
+        "MA2b"
+      ],
+      "base": "JA-KU",
+      "derived_occurrences": [
+        {
+          "record": "KN1a",
+          "index": 0,
+          "support": "Tablet",
+          "site": "KN",
+          "text": "JA-KU-TI",
+          "raw": "𐘱𐙂𐘠",
+          "raw_codepoints": [
+            "U+10631",
+            "U+10642",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "E",
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [
+            "E",
+            "240"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": [
+        {
+          "record": "MA2b",
+          "index": 6,
+          "support": "3-sided bar",
+          "site": "MA",
+          "text": "JA-KU",
+          "raw": "𐘱𐙂",
+          "raw_codepoints": [
+            "U+10631",
+            "U+10642"
+          ],
+          "damage": false,
+          "next_nonseparator": "2",
+          "next_is_number": true,
+          "prefix": [
+            "TI",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "2",
+            "\n",
+            "TI"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ]
+    },
+    {
+      "word": "JA-DU-RA-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "KN1b"
+      ],
+      "base_records": [],
+      "base": "JA-DU-RA",
+      "derived_occurrences": [
+        {
+          "record": "KN1b",
+          "index": 0,
+          "support": "Tablet",
+          "site": "KN",
+          "text": "JA-DU-RA-TI",
+          "raw": "𐘱𐘬𐘴𐘠",
+          "raw_codepoints": [
+            "U+10631",
+            "U+1062C",
+            "U+10634",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "E",
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [
+            "E",
+            "105"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "A-TU-RI-SI-TI",
+      "ending": "TI",
+      "sign_count": 5,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "KNZb5"
+      ],
+      "base_records": [],
+      "base": "A-TU-RI-SI",
+      "derived_occurrences": [
+        {
+          "record": "KNZb5",
+          "index": 0,
+          "support": "Clay vessel",
+          "site": "KNZ",
+          "text": "A-TU-RI-SI-TI",
+          "raw": "𐘇𐘹𐘭𐘤𐘠",
+          "raw_codepoints": [
+            "U+10607",
+            "U+10639",
+            "U+1062D",
+            "U+10624",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": null,
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [
+            "𐄁"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "A-KA-NU-ZA-TI",
+      "ending": "TI",
+      "sign_count": 5,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "KNZc7"
+      ],
+      "base_records": [],
+      "base": "A-KA-NU-ZA",
+      "derived_occurrences": [
+        {
+          "record": "KNZc7",
+          "index": 0,
+          "support": "Inked inscription",
+          "site": "KNZ",
+          "text": "A-KA-NU-ZA-TI",
+          "raw": "𐘇𐘾𐘯𐘍𐘠",
+          "raw_codepoints": [
+            "U+10607",
+            "U+1063E",
+            "U+1062F",
+            "U+1060D",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "DU-RA-RE",
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [
+            "𐄁",
+            "DU-RA-RE",
+            "𐄁",
+            "A-ZU-RA"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "TI-DI-TE-QA-TI",
+      "ending": "TI",
+      "sign_count": 5,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "KNZf31"
+      ],
+      "base_records": [],
+      "base": "TI-DI-TE-QA",
+      "derived_occurrences": [
+        {
+          "record": "KNZf31",
+          "index": 12,
+          "support": "Metal object",
+          "site": "KNZ",
+          "text": "TI-DI-TE-QA-TI",
+          "raw": "𐘠𐘆𐘃𐘌𐘠",
+          "raw_codepoints": [
+            "U+10620",
+            "U+10606",
+            "U+10603",
+            "U+1060C",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "TA-SA-ZA",
+          "next_is_number": false,
+          "prefix": [
+            "𐄁",
+            "A-DA-RA",
+            "𐄁"
+          ],
+          "suffix": [
+            "𐄁",
+            "TA-SA-ZA",
+            "𐄁",
+            "TA-TE-I-KE-ZA-RE"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "RI-RU-MA-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": true,
+      "same_site_bare": false,
+      "derived_records": [
+        "PH(?)31b"
+      ],
+      "base_records": [
+        "HT118"
+      ],
+      "base": "RI-RU-MA",
+      "derived_occurrences": [
+        {
+          "record": "PH(?)31b",
+          "index": 25,
+          "support": "Tablet",
+          "site": "PH",
+          "text": "RI-RU-MA-TI",
+          "raw": "𐘭𐘘𐙁𐘠",
+          "raw_codepoints": [
+            "U+1062D",
+            "U+10618",
+            "U+10641",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "*21M",
+          "next_is_number": false,
+          "prefix": [
+            "\n",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "*21M",
+            "\n",
+            "AU-SI-RE",
+            "\n"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": [
+        {
+          "record": "HT118",
+          "index": 23,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "RI-RU-MA",
+          "raw": "𐘭𐘘𐙁",
+          "raw_codepoints": [
+            "U+1062D",
+            "U+10618",
+            "U+10641"
+          ],
+          "damage": false,
+          "next_nonseparator": "10",
+          "next_is_number": true,
+          "prefix": [
+            "KI",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "10",
+            "\n",
+            "KU-RO",
+            "30"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ]
+    },
+    {
+      "word": "MA-TE-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "PK1"
+      ],
+      "base_records": [],
+      "base": "MA-TE",
+      "derived_occurrences": [
+        {
+          "record": "PK1",
+          "index": 47,
+          "support": "Tablet",
+          "site": "PK",
+          "text": "MA-TE-TI",
+          "raw": "𐙁𐘃𐘠",
+          "raw_codepoints": [
+            "U+10641",
+            "U+10603",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "\n",
+            "—",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "\n",
+            "MA-KA-I-TA",
+            "1"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "U-NA-RU-KA-NA-TI",
+      "ending": "TI",
+      "sign_count": 6,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "PKZa11"
+      ],
+      "base_records": [],
+      "base": "U-NA-RU-KA-NA",
+      "derived_occurrences": [
+        {
+          "record": "PKZa11",
+          "index": 16,
+          "support": "Stone vessel",
+          "site": "PKZ",
+          "text": "U-NA-RU-KA-NA-TI",
+          "raw": "𐘉𐘅𐘘𐘾𐘅𐘠",
+          "raw_codepoints": [
+            "U+10609",
+            "U+10605",
+            "U+10618",
+            "U+1063E",
+            "U+10605",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "I-PI-NA-MI-NA",
+          "next_is_number": false,
+          "prefix": [
+            "\n",
+            "SA-SA-RA-ME",
+            "𐄁"
+          ],
+          "suffix": [
+            "𐄁",
+            "\n",
+            "I-PI-NA-MI-NA",
+            "SI-RU"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "U-QE-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "PLZf1"
+      ],
+      "base_records": [],
+      "base": "U-QE",
+      "derived_occurrences": [
+        {
+          "record": "PLZf1",
+          "index": 4,
+          "support": "Metal object",
+          "site": "PLZ",
+          "text": "U-QE-TI",
+          "raw": "𐘉𐘿𐘠",
+          "raw_codepoints": [
+            "U+10609",
+            "U+1063F",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "JA-SA-SA-RA-ME",
+          "next_is_number": false,
+          "prefix": [
+            "𐄁",
+            "WI-TE-JA-MU",
+            "𐄁"
+          ],
+          "suffix": [
+            "𐄁",
+            "JA-SA-SA-RA-ME",
+            "𐄁",
+            "TA-NU-NI-KI-NA"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "QA-KI-SE-NU-TI",
+      "ending": "TI",
+      "sign_count": 5,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "other",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "CR(?)Zf1"
+      ],
+      "base_records": [],
+      "base": "QA-KI-SE-NU",
+      "derived_occurrences": [
+        {
+          "record": "CR(?)Zf1",
+          "index": 6,
+          "support": "Metal object",
+          "site": "CR",
+          "text": "QA-KI-SE-NU-TI",
+          "raw": "𐘌𐘸𐘈𐘯𐘠",
+          "raw_codepoints": [
+            "U+1060C",
+            "U+10638",
+            "U+10608",
+            "U+1062F",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "A-TA-DE",
+          "next_is_number": false,
+          "prefix": [
+            "𐄁",
+            "I-JA",
+            "𐄁"
+          ],
+          "suffix": [
+            "𐄁",
+            "A-TA-DE"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    },
+    {
+      "word": "DE-KI-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": false,
+      "same_site_bare": false,
+      "derived_records": [
+        "KH105"
+      ],
+      "base_records": [],
+      "base": "DE-KI",
+      "derived_occurrences": [
+        {
+          "record": "KH105",
+          "index": 0,
+          "support": "Tablet",
+          "site": "KH",
+          "text": "DE-KI-TI",
+          "raw": "𐘦𐘸𐘠",
+          "raw_codepoints": [
+            "U+10626",
+            "U+10638",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": null,
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": []
+    }
+  ],
+  "matched_opportunities": [
+    {
+      "word": "TA-NA-TI",
+      "stratum": [
+        3,
+        "2+",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 24,
+      "control_bare": 5,
+      "control_same_site": 5,
+      "expected_bare": 0.20833333333333334,
+      "control_words": [
+        "QE-RA₂-U",
+        "KU-PA₃-NU",
+        "A-KA-RU",
+        "DA-QE-RA",
+        "PA₃-NI-NA",
+        "PA-JA-RE",
+        "DI-NA-U",
+        "KU-NI-SU",
+        "DA-RI-DA",
+        "KU-ZU-NI",
+        "SI-DA-RE",
+        "MA-RU-ME",
+        "RU-MA-TA",
+        "KI-RE-TA₂",
+        "DI-DE-RU",
+        "MI-NU-TE",
+        "DI-KI-SE",
+        "DI-RI-NA",
+        "QA-QA-RU",
+        "PA-TA-NE",
+        "PA-I-TO",
+        "KI-RI-TA₂",
+        "PA-RA-NE",
+        "QA-NU-MA"
+      ]
+    },
+    {
+      "word": "PA₃-KA-RA-TI",
+      "stratum": [
+        4,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 29,
+      "control_bare": 0,
+      "control_same_site": 0,
+      "expected_bare": 0.0,
+      "control_words": [
+        "DI-DI-ZA-KE",
+        "A-RA-NA-RE",
+        "O-RA₂-DI-NE",
+        "MA-RI-RE-I",
+        "QA-TI-DA-TE",
+        "KA-U-DE-TA",
+        "I-DU-NE-SI",
+        "A-PU₂-NA-DU",
+        "PI-TA-KA-SE",
+        "KU-PA₃-RI-JA",
+        "PA-SA-RI-JA",
+        "MI-KI-SE-NA",
+        "KA-U-ZU-NI",
+        "A-RU-DA-RA",
+        "A-RE-DA-I",
+        "KA-DU-MA-NE",
+        "QE-TI-RA-DU",
+        "KI-KI-RA-JA",
+        "PI-TA-KE-SI",
+        "I-KU-RI-NA",
+        "DA-DU-MA-TA",
+        "DI-RE-DI-NA",
+        "DA-RU-NE-TE",
+        "DA-KU-SE-NE",
+        "KU-KU-DA-RA",
+        "JA-MI-DA-RE",
+        "TU-PA-DI-DA",
+        "DU-MA-I-NA",
+        "WA-TU-MA-RE"
+      ]
+    },
+    {
+      "word": "KA-NU-TI",
+      "stratum": [
+        3,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 85,
+      "control_bare": 9,
+      "control_same_site": 4,
+      "expected_bare": 0.10588235294117647,
+      "control_words": [
+        "DA-TA-RA",
+        "PI-TA-JA",
+        "KA-PA-QE",
+        "QE-PI-TA",
+        "RA-TI-SE",
+        "DU-DA-MA",
+        "I-RU-JA",
+        "SI-KI-RA",
+        "TA-RI-NA",
+        "KA-SA-RU",
+        "KA-RO-NA",
+        "A-SU-JA",
+        "RU-ZU-NA",
+        "SA-QE-RI",
+        "QE-TU-NE",
+        "DU-ME-DI",
+        "PA-RO-SU",
+        "KU-MA-JU",
+        "QE-KU-RE",
+        "SA-RE-JU",
+        "SA-SA-ME",
+        "RU-I-KO",
+        "U-RE-WI",
+        "WI-TE-RO",
+        "TI-NI-TA",
+        "I-TA-JA",
+        "WI-DI-NA",
+        "SA-RA-RA",
+        "SA-JA-MA",
+        "DA-JU-TE",
+        "I-KU-TA",
+        "DU-ZU-WA",
+        "DA-RO-PA",
+        "KU-RE-JU",
+        "KI-DA-TA",
+        "MI-DA-NI",
+        "MA-SI-DU",
+        "KI-DA-RO",
+        "TI-DU-NI",
+        "TU-SU-PU₂",
+        "RE-DI-SE",
+        "QA-RA₂-WA",
+        "JA-RE-MI",
+        "QE-SU-PU",
+        "KU-RU-KU",
+        "KI-KI-NA",
+        "KU-PA₃-PA₃",
+        "SA-MA-RO",
+        "DA-TA-RE",
+        "A-SA-RA₂",
+        "MA-I-MI",
+        "KI-DI-NI",
+        "DE-JU-KU",
+        "KE-KI-RU",
+        "SI-MI-TA",
+        "PI-TA-RA",
+        "DA-KU-NA",
+        "DI-NA-RO",
+        "DU-SU-NI",
+        "A-RA-JU",
+        "SE-KU-TU",
+        "A-SE-JA",
+        "KA-PO-RU",
+        "TI-NU-JA",
+        "DU-PA₃-NA",
+        "KU-RU-MA",
+        "U-TA-RO",
+        "KU-PA-JA",
+        "SI-KI-NE",
+        "KU-RA-MU",
+        "TU-JU-MA",
+        "U-DI-MI",
+        "TE-JA-RE",
+        "NA-DA-RE",
+        "DA-MI-NU",
+        "A-RI-SU",
+        "RI-RU-MA",
+        "RI-MI-SI",
+        "U-DE-ZA",
+        "KI-TA-I",
+        "TI-DA-TA",
+        "DA-NA-SI",
+        "SI-DI-JA",
+        "QA-RE-TO",
+        "RI-KA-TA"
+      ]
+    },
+    {
+      "word": "DA-KU-SE-NE-TI",
+      "stratum": [
+        5,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": true,
+      "TI_same_site": true,
+      "controls": 5,
+      "control_bare": 0,
+      "control_same_site": 0,
+      "expected_bare": 0.0,
+      "control_words": [
+        "SI-RU-MA-RI-TA₂",
+        "I-TI-TI-KU-NI",
+        "RI-TA-MA-NU-WI",
+        "MI-RU-TA-RA-RE",
+        "TU-RU-NU-SE-ME"
+      ]
+    },
+    {
+      "word": "I-DU-TI",
+      "stratum": [
+        3,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 85,
+      "control_bare": 9,
+      "control_same_site": 4,
+      "expected_bare": 0.10588235294117647,
+      "control_words": [
+        "DA-TA-RA",
+        "PI-TA-JA",
+        "KA-PA-QE",
+        "QE-PI-TA",
+        "RA-TI-SE",
+        "DU-DA-MA",
+        "I-RU-JA",
+        "SI-KI-RA",
+        "TA-RI-NA",
+        "KA-SA-RU",
+        "KA-RO-NA",
+        "A-SU-JA",
+        "RU-ZU-NA",
+        "SA-QE-RI",
+        "QE-TU-NE",
+        "DU-ME-DI",
+        "PA-RO-SU",
+        "KU-MA-JU",
+        "QE-KU-RE",
+        "SA-RE-JU",
+        "SA-SA-ME",
+        "RU-I-KO",
+        "U-RE-WI",
+        "WI-TE-RO",
+        "TI-NI-TA",
+        "I-TA-JA",
+        "WI-DI-NA",
+        "SA-RA-RA",
+        "SA-JA-MA",
+        "DA-JU-TE",
+        "I-KU-TA",
+        "DU-ZU-WA",
+        "DA-RO-PA",
+        "KU-RE-JU",
+        "KI-DA-TA",
+        "MI-DA-NI",
+        "MA-SI-DU",
+        "KI-DA-RO",
+        "TI-DU-NI",
+        "TU-SU-PU₂",
+        "RE-DI-SE",
+        "QA-RA₂-WA",
+        "JA-RE-MI",
+        "QE-SU-PU",
+        "KU-RU-KU",
+        "KI-KI-NA",
+        "KU-PA₃-PA₃",
+        "SA-MA-RO",
+        "DA-TA-RE",
+        "A-SA-RA₂",
+        "MA-I-MI",
+        "KI-DI-NI",
+        "DE-JU-KU",
+        "KE-KI-RU",
+        "SI-MI-TA",
+        "PI-TA-RA",
+        "DA-KU-NA",
+        "DI-NA-RO",
+        "DU-SU-NI",
+        "A-RA-JU",
+        "SE-KU-TU",
+        "A-SE-JA",
+        "KA-PO-RU",
+        "TI-NU-JA",
+        "DU-PA₃-NA",
+        "KU-RU-MA",
+        "U-TA-RO",
+        "KU-PA-JA",
+        "SI-KI-NE",
+        "KU-RA-MU",
+        "TU-JU-MA",
+        "U-DI-MI",
+        "TE-JA-RE",
+        "NA-DA-RE",
+        "DA-MI-NU",
+        "A-RI-SU",
+        "RI-RU-MA",
+        "RI-MI-SI",
+        "U-DE-ZA",
+        "KI-TA-I",
+        "TI-DA-TA",
+        "DA-NA-SI",
+        "SI-DI-JA",
+        "QA-RE-TO",
+        "RI-KA-TA"
+      ]
+    },
+    {
+      "word": "PA-DA-SU-TI",
+      "stratum": [
+        4,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 29,
+      "control_bare": 0,
+      "control_same_site": 0,
+      "expected_bare": 0.0,
+      "control_words": [
+        "DI-DI-ZA-KE",
+        "A-RA-NA-RE",
+        "O-RA₂-DI-NE",
+        "MA-RI-RE-I",
+        "QA-TI-DA-TE",
+        "KA-U-DE-TA",
+        "I-DU-NE-SI",
+        "A-PU₂-NA-DU",
+        "PI-TA-KA-SE",
+        "KU-PA₃-RI-JA",
+        "PA-SA-RI-JA",
+        "MI-KI-SE-NA",
+        "KA-U-ZU-NI",
+        "A-RU-DA-RA",
+        "A-RE-DA-I",
+        "KA-DU-MA-NE",
+        "QE-TI-RA-DU",
+        "KI-KI-RA-JA",
+        "PI-TA-KE-SI",
+        "I-KU-RI-NA",
+        "DA-DU-MA-TA",
+        "DI-RE-DI-NA",
+        "DA-RU-NE-TE",
+        "DA-KU-SE-NE",
+        "KU-KU-DA-RA",
+        "JA-MI-DA-RE",
+        "TU-PA-DI-DA",
+        "DU-MA-I-NA",
+        "WA-TU-MA-RE"
+      ]
+    },
+    {
+      "word": "KO-SA-I-TI",
+      "stratum": [
+        4,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 29,
+      "control_bare": 0,
+      "control_same_site": 0,
+      "expected_bare": 0.0,
+      "control_words": [
+        "DI-DI-ZA-KE",
+        "A-RA-NA-RE",
+        "O-RA₂-DI-NE",
+        "MA-RI-RE-I",
+        "QA-TI-DA-TE",
+        "KA-U-DE-TA",
+        "I-DU-NE-SI",
+        "A-PU₂-NA-DU",
+        "PI-TA-KA-SE",
+        "KU-PA₃-RI-JA",
+        "PA-SA-RI-JA",
+        "MI-KI-SE-NA",
+        "KA-U-ZU-NI",
+        "A-RU-DA-RA",
+        "A-RE-DA-I",
+        "KA-DU-MA-NE",
+        "QE-TI-RA-DU",
+        "KI-KI-RA-JA",
+        "PI-TA-KE-SI",
+        "I-KU-RI-NA",
+        "DA-DU-MA-TA",
+        "DI-RE-DI-NA",
+        "DA-RU-NE-TE",
+        "DA-KU-SE-NE",
+        "KU-KU-DA-RA",
+        "JA-MI-DA-RE",
+        "TU-PA-DI-DA",
+        "DU-MA-I-NA",
+        "WA-TU-MA-RE"
+      ]
+    },
+    {
+      "word": "DA-NE-KU-TI",
+      "stratum": [
+        4,
+        "1",
+        "tablet",
+        "HT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 29,
+      "control_bare": 0,
+      "control_same_site": 0,
+      "expected_bare": 0.0,
+      "control_words": [
+        "DI-DI-ZA-KE",
+        "A-RA-NA-RE",
+        "O-RA₂-DI-NE",
+        "MA-RI-RE-I",
+        "QA-TI-DA-TE",
+        "KA-U-DE-TA",
+        "I-DU-NE-SI",
+        "A-PU₂-NA-DU",
+        "PI-TA-KA-SE",
+        "KU-PA₃-RI-JA",
+        "PA-SA-RI-JA",
+        "MI-KI-SE-NA",
+        "KA-U-ZU-NI",
+        "A-RU-DA-RA",
+        "A-RE-DA-I",
+        "KA-DU-MA-NE",
+        "QE-TI-RA-DU",
+        "KI-KI-RA-JA",
+        "PI-TA-KE-SI",
+        "I-KU-RI-NA",
+        "DA-DU-MA-TA",
+        "DI-RE-DI-NA",
+        "DA-RU-NE-TE",
+        "DA-KU-SE-NE",
+        "KU-KU-DA-RA",
+        "JA-MI-DA-RE",
+        "TU-PA-DI-DA",
+        "DU-MA-I-NA",
+        "WA-TU-MA-RE"
+      ]
+    },
+    {
+      "word": "WI-JA-SU-MA-TI-TI",
+      "stratum": [
+        5,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 18,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.05555555555555555,
+      "control_words": [
+        "SU-KI-RI-TE-I-JA",
+        "TA-NA-RA-TE-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-RA-A-NA-NE",
+        "TE-SU-DE-SE-KE-I",
+        "TA-TE-I-KE-ZA-RE",
+        "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+        "WA-PI-TI-NA-RA₂",
+        "I-PI-NA-MI-NA",
+        "I-NA-JA-PA-QA",
+        "TA-NU-NI-KI-NA",
+        "JA-PA-RA-JA-SE",
+        "PI-MI-TA-TI-RA₂",
+        "DU-MI-TA-TI-RA₂",
+        "A-RE-PI-RE-NA",
+        "JA-KI-SI-KI-NU",
+        "A-SA-SU-MA-I-SE"
+      ]
+    },
+    {
+      "word": "KA-NA-NI-TI",
+      "stratum": [
+        4,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 30,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.03333333333333333,
+      "control_words": [
+        "KU-MI-NA-QE",
+        "RU-JA-TA-DI",
+        "A-RA-TU-ME",
+        "JA-DI-KI-TU",
+        "I-PI-NA-MA",
+        "JA-SA-SA-RA",
+        "ZU-RI-NI-MA",
+        "KA-SI-A-TE",
+        "DA-DU-MI-NE",
+        "JA-TI-TU-KU",
+        "A-SA-DA-KA",
+        "TA-NA-MA-JE",
+        "SU-KI-RI-TA",
+        "A-KO-A-NE",
+        "KI-TA-NI-TE",
+        "WI-TE-JA-MU",
+        "SE-TO-I-JA",
+        "DA-SE-RA-TE",
+        "QA-SA-RA-KU",
+        "A-RE-SA-NA",
+        "O-SU-QA-RE",
+        "DI-DI-KA-SE",
+        "A-SA-MU-NE",
+        "SE-WA-AU-DE",
+        "I-DA-MA-TE",
+        "MI-DA-MA-RA₂",
+        "A-MA-WA-SI",
+        "KA-NI-JA-MI",
+        "A-TA-NA-JE",
+        "I-KI-RU-QE"
+      ]
+    },
+    {
+      "word": "JA-KU-TI",
+      "stratum": [
+        3,
+        "1",
+        "tablet",
+        "nonHT"
+      ],
+      "TI_has_bare": true,
+      "TI_same_site": false,
+      "controls": 41,
+      "control_bare": 9,
+      "control_same_site": 1,
+      "expected_bare": 0.21951219512195122,
+      "control_words": [
+        "WI-NA-DU",
+        "KU-PA-ZU",
+        "RI-TA-JE",
+        "AU-RE-TE",
+        "E-NA-SI",
+        "QA-TI-KI",
+        "A-MA-JA",
+        "KU-NI-TE",
+        "KU-PA-RI",
+        "A-RI-PA",
+        "QA-QA-DA",
+        "SE-SA-PA₃",
+        "I-NA-WA",
+        "A-DU-ZA",
+        "TA₂-TA-RE",
+        "TA₂-TI-TE",
+        "O-TE-JA",
+        "PA-DA-RU",
+        "KI-RI-SI",
+        "PI-KU-ZU",
+        "KI-RE-ZA",
+        "A-TI-RU",
+        "KI-NI-MA",
+        "A-RA-TU",
+        "A-TA-RE",
+        "KA-I-RO",
+        "TA-NA-TE",
+        "A-MI-TA",
+        "RA₂-RO-RE",
+        "E-TO-RI",
+        "ME-KI-DI",
+        "QA-TI-JU",
+        "PA-NU-QE",
+        "MI-ZA-SE",
+        "JA-SA-MU",
+        "SI-TE-TU",
+        "SI-DA-TE",
+        "A-KI-RO",
+        "A-DA-RO",
+        "DA-NA-TU",
+        "SI-DA-RO"
+      ]
+    },
+    {
+      "word": "JA-DU-RA-TI",
+      "stratum": [
+        4,
+        "1",
+        "tablet",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 22,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.045454545454545456,
+      "control_words": [
+        "A-RA-U-DA",
+        "WI-SA-SA-NE",
+        "I-JA-PA-ME",
+        "U-TA-I-SE",
+        "I-PA-SA-JA",
+        "A-SI-KI-RA",
+        "RA-O-DI-KI",
+        "PI-RU-E-JU",
+        "A-MI-DA-O",
+        "RA-NA-TU-SU",
+        "SA-MI-DA-E",
+        "KU-TU-KO-RE",
+        "MA-KA-I-SE",
+        "A-KU-MI-NA",
+        "A-TA-NA-TE",
+        "A-MI-DA-U",
+        "MA-KI-DE-TE",
+        "KA-KU-NE-TE",
+        "I-TI-NI-SA",
+        "RU-MA-TA-SE",
+        "A-SU-PU-WA",
+        "I-SA-RI-KE"
+      ]
+    },
+    {
+      "word": "A-TU-RI-SI-TI",
+      "stratum": [
+        5,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 18,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.05555555555555555,
+      "control_words": [
+        "SU-KI-RI-TE-I-JA",
+        "TA-NA-RA-TE-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-RA-A-NA-NE",
+        "TE-SU-DE-SE-KE-I",
+        "TA-TE-I-KE-ZA-RE",
+        "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+        "WA-PI-TI-NA-RA₂",
+        "I-PI-NA-MI-NA",
+        "I-NA-JA-PA-QA",
+        "TA-NU-NI-KI-NA",
+        "JA-PA-RA-JA-SE",
+        "PI-MI-TA-TI-RA₂",
+        "DU-MI-TA-TI-RA₂",
+        "A-RE-PI-RE-NA",
+        "JA-KI-SI-KI-NU",
+        "A-SA-SU-MA-I-SE"
+      ]
+    },
+    {
+      "word": "A-KA-NU-ZA-TI",
+      "stratum": [
+        5,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 18,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.05555555555555555,
+      "control_words": [
+        "SU-KI-RI-TE-I-JA",
+        "TA-NA-RA-TE-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-RA-A-NA-NE",
+        "TE-SU-DE-SE-KE-I",
+        "TA-TE-I-KE-ZA-RE",
+        "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+        "WA-PI-TI-NA-RA₂",
+        "I-PI-NA-MI-NA",
+        "I-NA-JA-PA-QA",
+        "TA-NU-NI-KI-NA",
+        "JA-PA-RA-JA-SE",
+        "PI-MI-TA-TI-RA₂",
+        "DU-MI-TA-TI-RA₂",
+        "A-RE-PI-RE-NA",
+        "JA-KI-SI-KI-NU",
+        "A-SA-SU-MA-I-SE"
+      ]
+    },
+    {
+      "word": "TI-DI-TE-QA-TI",
+      "stratum": [
+        5,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 18,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.05555555555555555,
+      "control_words": [
+        "SU-KI-RI-TE-I-JA",
+        "TA-NA-RA-TE-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-RA-A-NA-NE",
+        "TE-SU-DE-SE-KE-I",
+        "TA-TE-I-KE-ZA-RE",
+        "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+        "WA-PI-TI-NA-RA₂",
+        "I-PI-NA-MI-NA",
+        "I-NA-JA-PA-QA",
+        "TA-NU-NI-KI-NA",
+        "JA-PA-RA-JA-SE",
+        "PI-MI-TA-TI-RA₂",
+        "DU-MI-TA-TI-RA₂",
+        "A-RE-PI-RE-NA",
+        "JA-KI-SI-KI-NU",
+        "A-SA-SU-MA-I-SE"
+      ]
+    },
+    {
+      "word": "RI-RU-MA-TI",
+      "stratum": [
+        4,
+        "1",
+        "tablet",
+        "nonHT"
+      ],
+      "TI_has_bare": true,
+      "TI_same_site": false,
+      "controls": 22,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.045454545454545456,
+      "control_words": [
+        "A-RA-U-DA",
+        "WI-SA-SA-NE",
+        "I-JA-PA-ME",
+        "U-TA-I-SE",
+        "I-PA-SA-JA",
+        "A-SI-KI-RA",
+        "RA-O-DI-KI",
+        "PI-RU-E-JU",
+        "A-MI-DA-O",
+        "RA-NA-TU-SU",
+        "SA-MI-DA-E",
+        "KU-TU-KO-RE",
+        "MA-KA-I-SE",
+        "A-KU-MI-NA",
+        "A-TA-NA-TE",
+        "A-MI-DA-U",
+        "MA-KI-DE-TE",
+        "KA-KU-NE-TE",
+        "I-TI-NI-SA",
+        "RU-MA-TA-SE",
+        "A-SU-PU-WA",
+        "I-SA-RI-KE"
+      ]
+    },
+    {
+      "word": "MA-TE-TI",
+      "stratum": [
+        3,
+        "1",
+        "tablet",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 41,
+      "control_bare": 9,
+      "control_same_site": 1,
+      "expected_bare": 0.21951219512195122,
+      "control_words": [
+        "WI-NA-DU",
+        "KU-PA-ZU",
+        "RI-TA-JE",
+        "AU-RE-TE",
+        "E-NA-SI",
+        "QA-TI-KI",
+        "A-MA-JA",
+        "KU-NI-TE",
+        "KU-PA-RI",
+        "A-RI-PA",
+        "QA-QA-DA",
+        "SE-SA-PA₃",
+        "I-NA-WA",
+        "A-DU-ZA",
+        "TA₂-TA-RE",
+        "TA₂-TI-TE",
+        "O-TE-JA",
+        "PA-DA-RU",
+        "KI-RI-SI",
+        "PI-KU-ZU",
+        "KI-RE-ZA",
+        "A-TI-RU",
+        "KI-NI-MA",
+        "A-RA-TU",
+        "A-TA-RE",
+        "KA-I-RO",
+        "TA-NA-TE",
+        "A-MI-TA",
+        "RA₂-RO-RE",
+        "E-TO-RI",
+        "ME-KI-DI",
+        "QA-TI-JU",
+        "PA-NU-QE",
+        "MI-ZA-SE",
+        "JA-SA-MU",
+        "SI-TE-TU",
+        "SI-DA-TE",
+        "A-KI-RO",
+        "A-DA-RO",
+        "DA-NA-TU",
+        "SI-DA-RO"
+      ]
+    },
+    {
+      "word": "U-NA-RU-KA-NA-TI",
+      "stratum": [
+        5,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 18,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.05555555555555555,
+      "control_words": [
+        "SU-KI-RI-TE-I-JA",
+        "TA-NA-RA-TE-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-RA-A-NA-NE",
+        "TE-SU-DE-SE-KE-I",
+        "TA-TE-I-KE-ZA-RE",
+        "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+        "WA-PI-TI-NA-RA₂",
+        "I-PI-NA-MI-NA",
+        "I-NA-JA-PA-QA",
+        "TA-NU-NI-KI-NA",
+        "JA-PA-RA-JA-SE",
+        "PI-MI-TA-TI-RA₂",
+        "DU-MI-TA-TI-RA₂",
+        "A-RE-PI-RE-NA",
+        "JA-KI-SI-KI-NU",
+        "A-SA-SU-MA-I-SE"
+      ]
+    },
+    {
+      "word": "U-QE-TI",
+      "stratum": [
+        3,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 37,
+      "control_bare": 11,
+      "control_same_site": 0,
+      "expected_bare": 0.2972972972972973,
+      "control_words": [
+        "JE-TA-NA",
+        "KA-RE-RO",
+        "WA-O-MI",
+        "QA-KU-RE",
+        "A-JE-SA",
+        "SA-RA-ME",
+        "JA-SI-E",
+        "A-PA-KI",
+        "U-NA-A",
+        "NI-JA-NU",
+        "DU-RA-RE",
+        "A-ZU-RA",
+        "KE-SI-TE",
+        "A-WA-PI",
+        "A-DA-RA",
+        "TA-SA-ZA",
+        "JA-SA-JA",
+        "TU-RU-SA",
+        "I-DA-A",
+        "DA-MA-TE",
+        "QE-SI-TE",
+        "JA-WA-PI",
+        "TI-TI-MA",
+        "E-TA₂-QE",
+        "I-JA-TE",
+        "TU-ME-I",
+        "PI-TE-RI",
+        "JA-PA-QA",
+        "MI-DA-RA",
+        "NI-NU-NI",
+        "I-DA-MI",
+        "PA₃-NI-WI",
+        "A-TA-DE",
+        "I-DA-DA",
+        "A-RO-TE",
+        "TU-PI-TA",
+        "RI-DA-U"
+      ]
+    },
+    {
+      "word": "QA-KI-SE-NU-TI",
+      "stratum": [
+        5,
+        "1",
+        "other",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 18,
+      "control_bare": 1,
+      "control_same_site": 0,
+      "expected_bare": 0.05555555555555555,
+      "control_words": [
+        "SU-KI-RI-TE-I-JA",
+        "TA-NA-RA-TE-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-RA-A-NA-NE",
+        "TE-SU-DE-SE-KE-I",
+        "TA-TE-I-KE-ZA-RE",
+        "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+        "WA-PI-TI-NA-RA₂",
+        "I-PI-NA-MI-NA",
+        "I-NA-JA-PA-QA",
+        "TA-NU-NI-KI-NA",
+        "JA-PA-RA-JA-SE",
+        "PI-MI-TA-TI-RA₂",
+        "DU-MI-TA-TI-RA₂",
+        "A-RE-PI-RE-NA",
+        "JA-KI-SI-KI-NU",
+        "A-SA-SU-MA-I-SE"
+      ]
+    },
+    {
+      "word": "DE-KI-TI",
+      "stratum": [
+        3,
+        "1",
+        "tablet",
+        "nonHT"
+      ],
+      "TI_has_bare": false,
+      "TI_same_site": false,
+      "controls": 41,
+      "control_bare": 9,
+      "control_same_site": 1,
+      "expected_bare": 0.21951219512195122,
+      "control_words": [
+        "WI-NA-DU",
+        "KU-PA-ZU",
+        "RI-TA-JE",
+        "AU-RE-TE",
+        "E-NA-SI",
+        "QA-TI-KI",
+        "A-MA-JA",
+        "KU-NI-TE",
+        "KU-PA-RI",
+        "A-RI-PA",
+        "QA-QA-DA",
+        "SE-SA-PA₃",
+        "I-NA-WA",
+        "A-DU-ZA",
+        "TA₂-TA-RE",
+        "TA₂-TI-TE",
+        "O-TE-JA",
+        "PA-DA-RU",
+        "KI-RI-SI",
+        "PI-KU-ZU",
+        "KI-RE-ZA",
+        "A-TI-RU",
+        "KI-NI-MA",
+        "A-RA-TU",
+        "A-TA-RE",
+        "KA-I-RO",
+        "TA-NA-TE",
+        "A-MI-TA",
+        "RA₂-RO-RE",
+        "E-TO-RI",
+        "ME-KI-DI",
+        "QA-TI-JU",
+        "PA-NU-QE",
+        "MI-ZA-SE",
+        "JA-SA-MU",
+        "SI-TE-TU",
+        "SI-DA-TE",
+        "A-KI-RO",
+        "A-DA-RO",
+        "DA-NA-TU",
+        "SI-DA-RO"
+      ]
+    }
+  ],
+  "matched_expected_bare": 1.8335076794545948,
+  "matched_expected_same_site": 0.3756217120994739,
+  "conditional_random_label_reference": {
+    "observed": 3,
+    "TI_opportunities": 21,
+    "expected": 1.9937798156023088,
+    "tail_at_least_observed": 0.3189414521587745,
+    "distribution": {
+      "0": 0.10436446889895815,
+      "1": 0.269867365516965,
+      "2": 0.30682671342530254,
+      "3": 0.20242438950140498,
+      "4": 0.08608065769648157,
+      "5": 0.0247702749963793,
+      "6": 0.0049224936493723614,
+      "7": 0.0006763805219418626,
+      "8": 6.323047519326148e-05,
+      "9": 3.876585123198912e-06,
+      "10": 1.457410216534191e-07,
+      "11": 2.967273363644576e-09,
+      "12": 2.4582946337857532e-11
+    },
+    "strata": [
+      {
+        "stratum": [
+          3,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 38,
+        "K": 11,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 87,
+        "K": 9,
+        "TI_count": 2,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 44,
+        "K": 10,
+        "TI_count": 3,
+        "TI_matches": 1
+      },
+      {
+        "stratum": [
+          3,
+          "2+",
+          "tablet",
+          "HT"
+        ],
+        "N": 25,
+        "K": 5,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 31,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 33,
+        "K": 0,
+        "TI_count": 4,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 24,
+        "K": 2,
+        "TI_count": 2,
+        "TI_matches": 1
+      },
+      {
+        "stratum": [
+          5,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 24,
+        "K": 1,
+        "TI_count": 6,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          5,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 6,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 1
+      }
+    ],
+    "warning": "Conditional random-label reference assumes type exchangeability; shared lexemes/editorial groups can violate it. Exploratory, not a decipherment p-value."
+  },
+  "conditional_reference_excluding_HT104": {
+    "observed": 2,
+    "TI_opportunities": 18,
+    "expected": 1.7248677600022022,
+    "tail_at_least_observed": 0.5433697973679202,
+    "distribution": {
+      "0": 0.13968782760322088,
+      "1": 0.3169423750288592,
+      "2": 0.3072104261604167,
+      "3": 0.16672830259699029,
+      "4": 0.055756704127623485,
+      "5": 0.01190505023747837,
+      "6": 0.0016247423714404997,
+      "7": 0.00013764330393599384,
+      "8": 6.75892689347599e-06,
+      "9": 1.6803910418156008e-07,
+      "10": 1.6040372485452039e-09
+    },
+    "strata": [
+      {
+        "stratum": [
+          3,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 38,
+        "K": 11,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 86,
+        "K": 9,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 44,
+        "K": 10,
+        "TI_count": 3,
+        "TI_matches": 1
+      },
+      {
+        "stratum": [
+          3,
+          "2+",
+          "tablet",
+          "HT"
+        ],
+        "N": 25,
+        "K": 5,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 31,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 32,
+        "K": 0,
+        "TI_count": 3,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 24,
+        "K": 2,
+        "TI_count": 2,
+        "TI_matches": 1
+      },
+      {
+        "stratum": [
+          5,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 24,
+        "K": 1,
+        "TI_count": 6,
+        "TI_matches": 0
+      }
+    ],
+    "warning": "Conditional random-label reference assumes type exchangeability; shared lexemes/editorial groups can violate it. Exploratory, not a decipherment p-value."
+  },
+  "conditional_reference_source_qualified": {
+    "observed": 2,
+    "TI_opportunities": 20,
+    "expected": 1.8705914098052072,
+    "tail_at_least_observed": 0.5896037400521306,
+    "distribution": {
+      "0": 0.11927367874166643,
+      "1": 0.29112258120620316,
+      "2": 0.3087099284790859,
+      "3": 0.1872190474250587,
+      "4": 0.07189626965673734,
+      "5": 0.018275608567447667,
+      "6": 0.0031201669989888315,
+      "7": 0.00035528755438166154,
+      "8": 2.6219014383296306e-05,
+      "9": 1.1829436692508732e-06,
+      "10": 2.9117382530540524e-08,
+      "11": 2.949953560542904e-10
+    },
+    "strata": [
+      {
+        "stratum": [
+          3,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 38,
+        "K": 11,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 87,
+        "K": 9,
+        "TI_count": 2,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 44,
+        "K": 10,
+        "TI_count": 3,
+        "TI_matches": 1
+      },
+      {
+        "stratum": [
+          3,
+          "2+",
+          "tablet",
+          "HT"
+        ],
+        "N": 25,
+        "K": 5,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 31,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 33,
+        "K": 0,
+        "TI_count": 4,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 23,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          5,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 24,
+        "K": 1,
+        "TI_count": 6,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          5,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 6,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 1
+      }
+    ],
+    "warning": "Conditional random-label reference assumes type exchangeability; shared lexemes/editorial groups can violate it. Exploratory, not a decipherment p-value."
+  },
+  "conditional_reference_source_qualified_excluding_HT104": {
+    "observed": 1,
+    "TI_opportunities": 17,
+    "expected": 1.6016793542051007,
+    "tail_at_least_observed": 0.8403567684534622,
+    "distribution": {
+      "0": 0.15964323154653814,
+      "1": 0.3390681331203888,
+      "2": 0.3022866663110505,
+      "3": 0.14745937466980008,
+      "4": 0.04298705787478023,
+      "5": 0.007675860567383734,
+      "6": 0.000827132753551376,
+      "7": 5.093090464391382e-05,
+      "8": 1.5930034165627868e-06,
+      "9": 1.9248446982542444e-08
+    },
+    "strata": [
+      {
+        "stratum": [
+          3,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 38,
+        "K": 11,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 86,
+        "K": 9,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          3,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 44,
+        "K": 10,
+        "TI_count": 3,
+        "TI_matches": 1
+      },
+      {
+        "stratum": [
+          3,
+          "2+",
+          "tablet",
+          "HT"
+        ],
+        "N": 25,
+        "K": 5,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 31,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "HT"
+        ],
+        "N": 32,
+        "K": 0,
+        "TI_count": 3,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          4,
+          "1",
+          "tablet",
+          "nonHT"
+        ],
+        "N": 23,
+        "K": 1,
+        "TI_count": 1,
+        "TI_matches": 0
+      },
+      {
+        "stratum": [
+          5,
+          "1",
+          "other",
+          "nonHT"
+        ],
+        "N": 24,
+        "K": 1,
+        "TI_count": 6,
+        "TI_matches": 0
+      }
+    ],
+    "warning": "Conditional random-label reference assumes type exchangeability; shared lexemes/editorial groups can violate it. Exploratory, not a decipherment p-value."
+  },
+  "source_qualified_TI_opportunities": 20,
+  "source_qualified_TI_with_bare": 2,
+  "source_qualified_matched_expected_bare": 1.7880531340000494,
+  "unmatched_TI_types": [],
+  "quantified_label_concentration": [
+    {
+      "record": "HT104",
+      "n": 3,
+      "endings": {
+        "TI": 3
+      },
+      "maximum_share": 1.0,
+      "TI_share": 1.0,
+      "labels": [
+        "DA-KU-SE-NE-TI",
+        "I-DU-TI",
+        "PA-DA-SU-TI"
+      ]
+    },
+    {
+      "record": "HT97a",
+      "n": 5,
+      "endings": {
+        "TI": 3,
+        "TO": 1,
+        "DI": 1
+      },
+      "maximum_share": 0.6,
+      "TI_share": 0.6,
+      "labels": [
+        "KA-NU-TI",
+        "PA-I-TO",
+        "NA-TI",
+        "MA-DI",
+        "TA-TI"
+      ]
+    },
+    {
+      "record": "HT10b",
+      "n": 5,
+      "endings": {
+        "TI": 2,
+        "RE": 1,
+        "NA": 1,
+        "RU": 1
+      },
+      "maximum_share": 0.4,
+      "TI_share": 0.4,
+      "labels": [
+        "U-TI",
+        "DA-RE",
+        "TA-RI-NA",
+        "KA-SA-RU",
+        "TA-NA-TI"
+      ]
+    },
+    {
+      "record": "HT8a",
+      "n": 3,
+      "endings": {
+        "TI": 1,
+        "RA": 1,
+        "NA": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.3333333333333333,
+      "labels": [
+        "PA₃-KA-RA-TI",
+        "SI-KI-RA",
+        "KI-RE-TA-NA"
+      ]
+    },
+    {
+      "record": "HT98a",
+      "n": 3,
+      "endings": {
+        "TI": 1,
+        "NA": 1,
+        "KE": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.3333333333333333,
+      "labels": [
+        "TA-NA-TI",
+        "DI-RE-DI-NA",
+        "RO-KE"
+      ]
+    },
+    {
+      "record": "HT7a",
+      "n": 5,
+      "endings": {
+        "JA": 2,
+        "TI": 1,
+        "RE": 1,
+        "TU": 1
+      },
+      "maximum_share": 0.4,
+      "TI_share": 0.2,
+      "labels": [
+        "I-RU-JA",
+        "DU-JA",
+        "TA-NA-TI",
+        "DA-RE",
+        "TE-TU"
+      ]
+    },
+    {
+      "record": "HT117a",
+      "n": 15,
+      "endings": {
+        "SU": 1,
+        "TU": 1,
+        "MU": 1,
+        "RU": 1,
+        "NU": 2,
+        "MA": 1,
+        "MI": 1,
+        "RE": 3,
+        "RA": 1,
+        "TI": 2,
+        "RO": 1
+      },
+      "maximum_share": 0.2,
+      "TI_share": 0.13333333333333333,
+      "labels": [
+        "U-SU",
+        "MI-TU",
+        "KU-RA-MU",
+        "MA-RU",
+        "KU-PA₃-NU",
+        "TU-JU-MA",
+        "U-DI-MI",
+        "MI-RU-TA-RA-RE",
+        "TE-JA-RE",
+        "NA-DA-RE",
+        "KU-KU-DA-RA",
+        "KO-SA-I-TI",
+        "DA-MI-NU",
+        "DA-NE-KU-TI",
+        "KI-DA-RO"
+      ]
+    },
+    {
+      "record": "PK1",
+      "n": 12,
+      "endings": {
+        "QA": 1,
+        "ZA": 1,
+        "RE": 1,
+        "TE": 2,
+        "NA": 1,
+        "JA": 1,
+        "SU": 2,
+        "MI": 1,
+        "TI": 1,
+        "TA": 1
+      },
+      "maximum_share": 0.16666666666666666,
+      "TI_share": 0.08333333333333333,
+      "labels": [
+        "KA-QA",
+        "A-DU-ZA",
+        "TA₂-TA-RE",
+        "TA₂-TI-TE",
+        "O-KA-MI-ZA-SI-I-NA",
+        "O-TE-JA",
+        "RA-NA-TU-SU",
+        "NI-MI",
+        "TU-SU",
+        "MA-TI-ZA-I-TE",
+        "MA-TE-TI",
+        "MA-KA-I-TA"
+      ]
+    },
+    {
+      "record": "HT86a",
+      "n": 4,
+      "endings": {
+        "RU": 2,
+        "WA": 1,
+        "TE": 1
+      },
+      "maximum_share": 0.5,
+      "TI_share": 0.0,
+      "labels": [
+        "SA-RU",
+        "DI-DE-RU",
+        "QA-RA₂-WA",
+        "MI-NU-TE"
+      ]
+    },
+    {
+      "record": "ZA20",
+      "n": 4,
+      "endings": {
+        "TU": 2,
+        "SE": 1,
+        "RA": 1
+      },
+      "maximum_share": 0.5,
+      "TI_share": 0.0,
+      "labels": [
+        "SI-TE-TU",
+        "SI-TU",
+        "RU-MA-TA-SE",
+        "KU-RA"
+      ]
+    },
+    {
+      "record": "HT85a",
+      "n": 5,
+      "endings": {
+        "DA": 1,
+        "NI": 2,
+        "KE": 1,
+        "RE": 1
+      },
+      "maximum_share": 0.4,
+      "TI_share": 0.0,
+      "labels": [
+        "DA-RI-DA",
+        "PA₃-NI",
+        "KU-ZU-NI",
+        "TE-KE",
+        "DA-RE"
+      ]
+    },
+    {
+      "record": "HT94b",
+      "n": 5,
+      "endings": {
+        "MA": 1,
+        "NE": 1,
+        "DI": 1,
+        "RU": 2
+      },
+      "maximum_share": 0.4,
+      "TI_share": 0.0,
+      "labels": [
+        "TU-MA",
+        "PA-TA-NE",
+        "DE-DI",
+        "KE-KI-RU",
+        "SA-RU"
+      ]
+    },
+    {
+      "record": "ZA8",
+      "n": 5,
+      "endings": {
+        "TA": 2,
+        "PA": 1,
+        "SE": 1,
+        "RO": 1
+      },
+      "maximum_share": 0.4,
+      "TI_share": 0.0,
+      "labels": [
+        "A-RI-NI-TA",
+        "TA-I-NU-MA-PA",
+        "MA-KA-I-SE",
+        "DA-I-PI-TA",
+        "KA-I-RO"
+      ]
+    },
+    {
+      "record": "HT102",
+      "n": 3,
+      "endings": {
+        "NA": 1,
+        "ZU": 1,
+        "KA": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "DI-RI-NA",
+        "MA-ZU",
+        "I-KA"
+      ]
+    },
+    {
+      "record": "HT119",
+      "n": 3,
+      "endings": {
+        "SI": 1,
+        "JA": 1,
+        "TU": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "RI-MI-SI",
+        "KO-JA",
+        "KU-PA₃-NA-TU"
+      ]
+    },
+    {
+      "record": "HT123+124b",
+      "n": 3,
+      "endings": {
+        "SA": 1,
+        "DA": 1,
+        "NA": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "PI-SA",
+        "TU-PA-DI-DA",
+        "DU-MA-I-NA"
+      ]
+    },
+    {
+      "record": "HT25a",
+      "n": 3,
+      "endings": {
+        "WI": 1,
+        "U": 1,
+        "TA": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "U-RE-WI",
+        "DI-NA-U",
+        "A-RI-NI-TA"
+      ]
+    },
+    {
+      "record": "HT93a",
+      "n": 3,
+      "endings": {
+        "NI": 1,
+        "RA₂": 1,
+        "KU": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "KI-DI-NI",
+        "SA-RA₂",
+        "DE-JU-KU"
+      ]
+    },
+    {
+      "record": "HT95a",
+      "n": 6,
+      "endings": {
+        "ME": 1,
+        "TE": 1,
+        "RU": 2,
+        "SU": 1,
+        "U": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "DA-ME",
+        "MI-NU-TE",
+        "SA-RU",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U"
+      ]
+    },
+    {
+      "record": "HT95b",
+      "n": 6,
+      "endings": {
+        "RU": 2,
+        "ME": 1,
+        "TE": 1,
+        "SU": 1,
+        "U": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "SA-RU",
+        "DA-ME",
+        "MI-NU-TE",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U"
+      ]
+    },
+    {
+      "record": "HT96a",
+      "n": 3,
+      "endings": {
+        "SA": 1,
+        "RA": 1,
+        "NI": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "RU-SA",
+        "PI-TA-RA",
+        "TE-NI"
+      ]
+    },
+    {
+      "record": "PE2",
+      "n": 3,
+      "endings": {
+        "PA": 1,
+        "DA": 1,
+        "ME": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "A-RI-PA",
+        "QA-QA-DA",
+        "TO-ME"
+      ]
+    },
+    {
+      "record": "PH2",
+      "n": 3,
+      "endings": {
+        "KI": 1,
+        "JU": 1,
+        "PA₃": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "RA-O-DI-KI",
+        "PI-RU-E-JU",
+        "SE-SA-PA₃"
+      ]
+    },
+    {
+      "record": "ZA15a",
+      "n": 6,
+      "endings": {
+        "E": 2,
+        "SA": 1,
+        "SE": 1,
+        "KI": 1,
+        "MU": 1
+      },
+      "maximum_share": 0.3333333333333333,
+      "TI_share": 0.0,
+      "labels": [
+        "QE-SI-ZU-E",
+        "I-TI-NI-SA",
+        "MI-ZA-SE",
+        "SI-PI-KI",
+        "JA-SA-MU",
+        "SA-MI-DA-E"
+      ]
+    },
+    {
+      "record": "HT6b",
+      "n": 7,
+      "endings": {
+        "MI": 1,
+        "SE": 1,
+        "I": 1,
+        "MA": 2,
+        "KI": 1,
+        "NA": 1
+      },
+      "maximum_share": 0.2857142857142857,
+      "TI_share": 0.0,
+      "labels": [
+        "WA-DU-NI-MI",
+        "RA-TI-SE",
+        "MA-RI-RE-I",
+        "DU-DA-MA",
+        "DA-KI",
+        "SA-MA",
+        "PA₃-NI-NA"
+      ]
+    },
+    {
+      "record": "ZA10a",
+      "n": 7,
+      "endings": {
+        "TE": 2,
+        "NA": 2,
+        "U": 1,
+        "TA": 1,
+        "SE": 1
+      },
+      "maximum_share": 0.2857142857142857,
+      "TI_share": 0.0,
+      "labels": [
+        "TA-NA-TE",
+        "A-KU-MI-NA",
+        "A-TA-NA-TE",
+        "A-MI-DA-U",
+        "A-DU-KU-MI-NA",
+        "DA-I-PI-TA",
+        "DU-RE-ZA-SE"
+      ]
+    },
+    {
+      "record": "HT1",
+      "n": 4,
+      "endings": {
+        "SU": 1,
+        "KE": 1,
+        "NU": 1,
+        "RE": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "ZU-SU",
+        "DI-DI-ZA-KE",
+        "KU-PA₃-NU",
+        "A-RA-NA-RE"
+      ]
+    },
+    {
+      "record": "HT10a",
+      "n": 4,
+      "endings": {
+        "MA": 1,
+        "RE": 1,
+        "DA": 1,
+        "ZA": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "SA-MA",
+        "DA-RE",
+        "DA-RI-DA",
+        "ME-ZA"
+      ]
+    },
+    {
+      "record": "HT115a",
+      "n": 4,
+      "endings": {
+        "WI": 1,
+        "TU": 1,
+        "NE": 1,
+        "RU": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "RI-TA-MA-NU-WI",
+        "SE-KU-TU",
+        "PA-RA-NE",
+        "KA-PO-RU"
+      ]
+    },
+    {
+      "record": "HT118",
+      "n": 4,
+      "endings": {
+        "DI": 1,
+        "RU": 1,
+        "SU": 1,
+        "MA": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "MA-DI",
+        "QA-QA-RU",
+        "A-RI-SU",
+        "RI-RU-MA"
+      ]
+    },
+    {
+      "record": "HT29",
+      "n": 4,
+      "endings": {
+        "TA": 1,
+        "RE": 1,
+        "I": 1,
+        "NE": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "RU-MA-TA",
+        "PA-JA-RE",
+        "A-RE-DA-I",
+        "KA-DU-MA-NE"
+      ]
+    },
+    {
+      "record": "HT49a",
+      "n": 4,
+      "endings": {
+        "NI": 1,
+        "RU": 1,
+        "NU": 1,
+        "PU₂": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "TI-DU-NI",
+        "A-RU",
+        "KU-PA₃-NU",
+        "TU-SU-PU₂"
+      ]
+    },
+    {
+      "record": "HT6a",
+      "n": 4,
+      "endings": {
+        "JA": 1,
+        "NE": 1,
+        "QE": 1,
+        "TA": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "PI-TA-JA",
+        "O-RA₂-DI-NE",
+        "KA-PA-QE",
+        "QE-PI-TA"
+      ]
+    },
+    {
+      "record": "HT88",
+      "n": 8,
+      "endings": {
+        "ZA": 1,
+        "NA": 1,
+        "PA₃": 1,
+        "JU": 1,
+        "NU": 1,
+        "RE": 2,
+        "RO": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "RE-ZA",
+        "KI-KI-NA",
+        "KU-PA₃-PA₃",
+        "KA-JU",
+        "KU-PA₃-NU",
+        "PA-JA-RE",
+        "SA-MA-RO",
+        "DA-TA-RE"
+      ]
+    },
+    {
+      "record": "HT9a",
+      "n": 4,
+      "endings": {
+        "DE": 1,
+        "U": 1,
+        "PU": 1,
+        "RU": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "PA-DE",
+        "DI-NA-U",
+        "QE-PU",
+        "A-RU"
+      ]
+    },
+    {
+      "record": "HT9b",
+      "n": 4,
+      "endings": {
+        "DE": 1,
+        "SI": 1,
+        "PU": 1,
+        "U": 1
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "PA-DE",
+        "A-SI",
+        "QE-PU",
+        "DI-NA-U"
+      ]
+    },
+    {
+      "record": "ZA10b",
+      "n": 8,
+      "endings": {
+        "ZA": 1,
+        "TE": 2,
+        "MA": 1,
+        "DE": 1,
+        "TA": 1,
+        "RE": 2
+      },
+      "maximum_share": 0.25,
+      "TI_share": 0.0,
+      "labels": [
+        "MA-ZA",
+        "MA-KI-DE-TE",
+        "SA-MA",
+        "A-DE",
+        "A-MI-TA",
+        "RA₂-RO-RE",
+        "PA-JA-RE",
+        "KA-KU-NE-TE"
+      ]
+    },
+    {
+      "record": "HT122a",
+      "n": 10,
+      "endings": {
+        "ZA": 1,
+        "KI": 1,
+        "RE": 2,
+        "DE": 1,
+        "NU": 2,
+        "NE": 1,
+        "DA": 2
+      },
+      "maximum_share": 0.2,
+      "TI_share": 0.0,
+      "labels": [
+        "U-DE-ZA",
+        "TE-KI",
+        "JA-MI-DA-RE",
+        "SI-DA-RE",
+        "PA-DE",
+        "KU-PA₃-NU",
+        "PA-TA-NE",
+        "KU-PA₃-NU",
+        "DA-RI-DA",
+        "KU-DA"
+      ]
+    },
+    {
+      "record": "HT13",
+      "n": 5,
+      "endings": {
+        "ZA": 1,
+        "TU": 1,
+        "KI": 1,
+        "NI": 1,
+        "SI": 1
+      },
+      "maximum_share": 0.2,
+      "TI_share": 0.0,
+      "labels": [
+        "RE-ZA",
+        "TE-TU",
+        "TE-KI",
+        "KU-ZU-NI",
+        "I-DU-NE-SI"
+      ]
+    },
+    {
+      "record": "HT87",
+      "n": 5,
+      "endings": {
+        "SI": 1,
+        "MI": 1,
+        "SE": 1,
+        "PU": 1,
+        "KU": 1
+      },
+      "maximum_share": 0.2,
+      "TI_share": 0.0,
+      "labels": [
+        "PI-TA-KE-SI",
+        "JA-RE-MI",
+        "DI-KI-SE",
+        "QE-SU-PU",
+        "KU-RU-KU"
+      ]
+    },
+    {
+      "record": "ZA14",
+      "n": 5,
+      "endings": {
+        "DI": 1,
+        "JU": 1,
+        "PI": 1,
+        "SE": 1,
+        "QE": 1
+      },
+      "maximum_share": 0.2,
+      "TI_share": 0.0,
+      "labels": [
+        "ME-KI-DI",
+        "QA-TI-JU",
+        "KU-PI",
+        "TU-MI-TI-ZA-SE",
+        "PA-NU-QE"
+      ]
+    },
+    {
+      "record": "ZA4a",
+      "n": 5,
+      "endings": {
+        "RU": 1,
+        "PA": 1,
+        "E": 1,
+        "KI": 1,
+        "DI": 1
+      },
+      "maximum_share": 0.2,
+      "TI_share": 0.0,
+      "labels": [
+        "A-TI-RU",
+        "JA-PA",
+        "QE-SI-ZU-E",
+        "SI-PI-KI",
+        "KA-DI"
+      ]
+    },
+    {
+      "record": "HT85b",
+      "n": 6,
+      "endings": {
+        "TA₂": 1,
+        "KA": 1,
+        "ZA": 1,
+        "SE": 1,
+        "MI": 1,
+        "DI": 1
+      },
+      "maximum_share": 0.16666666666666666,
+      "TI_share": 0.0,
+      "labels": [
+        "KI-RE-TA₂",
+        "QE-KA",
+        "ME-ZA",
+        "RE-DI-SE",
+        "WA-DU-NI-MI",
+        "MA-DI"
+      ]
+    }
+  ],
+  "cross_context_pairs": [
+    {
+      "word": "DA-KU-SE-NE-TI",
+      "ending": "TI",
+      "sign_count": 5,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "HT",
+      "has_bare": true,
+      "same_site_bare": true,
+      "derived_records": [
+        "HT104"
+      ],
+      "base_records": [
+        "HT103"
+      ],
+      "base": "DA-KU-SE-NE",
+      "derived_occurrences": [
+        {
+          "record": "HT104",
+          "index": 5,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "DA-KU-SE-NE-TI",
+          "raw": "𐘀𐙂𐘈𐘗𐘠",
+          "raw_codepoints": [
+            "U+10600",
+            "U+10642",
+            "U+10608",
+            "U+10617",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "45",
+          "next_is_number": true,
+          "prefix": [
+            "TE+RO[",
+            "𐄁",
+            "\n"
+          ],
+          "suffix": [
+            "45",
+            "¹⁄₂",
+            "\n",
+            "I-DU-TI"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": [
+        {
+          "record": "HT103",
+          "index": 17,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "DA-KU-SE-NE",
+          "raw": "𐘀𐙂𐘈𐘗",
+          "raw_codepoints": [
+            "U+10600",
+            "U+10642",
+            "U+10608",
+            "U+10617"
+          ],
+          "damage": false,
+          "next_nonseparator": "1",
+          "next_is_number": true,
+          "prefix": [
+            "DA-KU-NA",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "1",
+            "\n",
+            "KI-RA",
+            "5"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ]
+    },
+    {
+      "word": "JA-KU-TI",
+      "ending": "TI",
+      "sign_count": 3,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": true,
+      "same_site_bare": false,
+      "derived_records": [
+        "KN1a"
+      ],
+      "base_records": [
+        "MA2b"
+      ],
+      "base": "JA-KU",
+      "derived_occurrences": [
+        {
+          "record": "KN1a",
+          "index": 0,
+          "support": "Tablet",
+          "site": "KN",
+          "text": "JA-KU-TI",
+          "raw": "𐘱𐙂𐘠",
+          "raw_codepoints": [
+            "U+10631",
+            "U+10642",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "E",
+          "next_is_number": false,
+          "prefix": [],
+          "suffix": [
+            "E",
+            "240"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": [
+        {
+          "record": "MA2b",
+          "index": 6,
+          "support": "3-sided bar",
+          "site": "MA",
+          "text": "JA-KU",
+          "raw": "𐘱𐙂",
+          "raw_codepoints": [
+            "U+10631",
+            "U+10642"
+          ],
+          "damage": false,
+          "next_nonseparator": "2",
+          "next_is_number": true,
+          "prefix": [
+            "TI",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "2",
+            "\n",
+            "TI"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ]
+    },
+    {
+      "word": "RI-RU-MA-TI",
+      "ending": "TI",
+      "sign_count": 4,
+      "frequency": 1,
+      "frequency_bin": "1",
+      "support": "tablet",
+      "site_group": "nonHT",
+      "has_bare": true,
+      "same_site_bare": false,
+      "derived_records": [
+        "PH(?)31b"
+      ],
+      "base_records": [
+        "HT118"
+      ],
+      "base": "RI-RU-MA",
+      "derived_occurrences": [
+        {
+          "record": "PH(?)31b",
+          "index": 25,
+          "support": "Tablet",
+          "site": "PH",
+          "text": "RI-RU-MA-TI",
+          "raw": "𐘭𐘘𐙁𐘠",
+          "raw_codepoints": [
+            "U+1062D",
+            "U+10618",
+            "U+10641",
+            "U+10620"
+          ],
+          "damage": false,
+          "next_nonseparator": "*21M",
+          "next_is_number": false,
+          "prefix": [
+            "\n",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "*21M",
+            "\n",
+            "AU-SI-RE",
+            "\n"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ],
+      "bare_occurrences": [
+        {
+          "record": "HT118",
+          "index": 23,
+          "support": "Tablet",
+          "site": "HT",
+          "text": "RI-RU-MA",
+          "raw": "𐘭𐘘𐙁",
+          "raw_codepoints": [
+            "U+1062D",
+            "U+10618",
+            "U+10641"
+          ],
+          "damage": false,
+          "next_nonseparator": "10",
+          "next_is_number": true,
+          "prefix": [
+            "KI",
+            "1",
+            "\n"
+          ],
+          "suffix": [
+            "10",
+            "\n",
+            "KU-RO",
+            "30"
+          ],
+          "raw_syllabic_clean": true
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "descriptive comparison, not a random-language model or calibrated significance test",
+    "controls may share stems; morphology and editorial tokenization can affect every ending",
+    "matching uses sign length (5+ pooled), occurrence count 1/2+, Tablet/other, HT/nonHT",
+    "selected HT104 concentration is a local pattern, not independent evidence of grammatical meaning",
+    "pooled absence of suffix enrichment cannot disprove a local TI affix"
+  ]
+}

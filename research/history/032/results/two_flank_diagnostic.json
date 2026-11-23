@@ -1,0 +1,988 @@
+{
+  "definition": "Different records, same immediate observed nonempty left and right lexical flanks, target and flanks without detected raw/source flags. No matching of unknown boundaries.",
+  "serialized_OLE_contexts": [
+    {
+      "record": "HT23b",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        4
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "¹⁄₃",
+      "right": "¹⁄₃",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT42+59",
+      "lexical_start": 9,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        22
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "KU",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT53a",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        8
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "𐝫",
+      "right": "RA",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT101",
+      "lexical_start": 7,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        17
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "DI+QE",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT114a",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        6
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "NI",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT116a",
+      "lexical_start": 14,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        34
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "OLE+MI",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT116b",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        7
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "*304",
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT121",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        8
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "NI",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT125a",
+      "lexical_start": 9,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        18
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT129",
+      "lexical_start": 10,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        22
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "OLE+KI",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT131a",
+      "lexical_start": 5,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        13
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "¹⁄₂",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT137",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        9
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "OLE+MI",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT139",
+      "lexical_start": 2,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        5
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "¹⁄₂",
+      "flanks_eligible": false
+    },
+    {
+      "record": "KH80",
+      "lexical_start": 1,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        2
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "¹⁄₅",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "KNZb35",
+      "lexical_start": 1,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        1
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "JA-DI-WI",
+      "right": "NI",
+      "flanks_eligible": false
+    },
+    {
+      "record": "PEZg5",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": null,
+      "right": "*307",
+      "flanks_eligible": false
+    },
+    {
+      "record": "SYZa2",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        5
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "U-NA-KA-NA-SI",
+      "right": "A-JA",
+      "flanks_eligible": true
+    },
+    {
+      "record": "THEfr.2",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": null,
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "THEfr.3",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": null,
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "TY3a",
+      "lexical_start": 25,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        53
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "KO-A-DU-WA",
+      "right": "¹⁄₅",
+      "flanks_eligible": false
+    },
+    {
+      "record": "ARKH3b",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        8
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "ARKH3b",
+      "lexical_start": 6,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        14
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "𐝫",
+      "right": "VIN",
+      "flanks_eligible": false
+    },
+    {
+      "record": "KH103",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": null,
+      "right": "OLE-JA",
+      "flanks_eligible": false
+    }
+  ],
+  "separate_AJA_OLE_contexts": [
+    {
+      "record": "HT23b",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        4
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "¹⁄₃",
+      "right": "¹⁄₃",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT42+59",
+      "lexical_start": 9,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        22
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "KU",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT53a",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        8
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "𐝫",
+      "right": "RA",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT101",
+      "lexical_start": 7,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        17
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "DI+QE",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT114a",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        6
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "NI",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT116a",
+      "lexical_start": 14,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        34
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "OLE+MI",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT116b",
+      "lexical_start": 3,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        7
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "*304",
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT121",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        8
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "NI",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT125a",
+      "lexical_start": 9,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        18
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT129",
+      "lexical_start": 10,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        22
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "OLE+KI",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT131a",
+      "lexical_start": 5,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        13
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "¹⁄₂",
+      "flanks_eligible": true
+    },
+    {
+      "record": "HT137",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        9
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "OLE+MI",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "HT139",
+      "lexical_start": 2,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        5
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "¹⁄₂",
+      "flanks_eligible": false
+    },
+    {
+      "record": "KH80",
+      "lexical_start": 1,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        2
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "¹⁄₅",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "KNZb35",
+      "lexical_start": 1,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        1
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "JA-DI-WI",
+      "right": "NI",
+      "flanks_eligible": false
+    },
+    {
+      "record": "PEZg5",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": null,
+      "right": "*307",
+      "flanks_eligible": false
+    },
+    {
+      "record": "SYZa2",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        5
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "U-NA-KA-NA-SI",
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "THEfr.2",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": null,
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "THEfr.3",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": null,
+      "right": null,
+      "flanks_eligible": false
+    },
+    {
+      "record": "TY3a",
+      "lexical_start": 25,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        53
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "KO-A-DU-WA",
+      "right": "¹⁄₅",
+      "flanks_eligible": false
+    },
+    {
+      "record": "ARKH3b",
+      "lexical_start": 4,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        8
+      ],
+      "raw_damage": true,
+      "source_flags": [],
+      "left": "GRA",
+      "right": "𐝫",
+      "flanks_eligible": false
+    },
+    {
+      "record": "ARKH3b",
+      "lexical_start": 6,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        14
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": "𐝫",
+      "right": "VIN",
+      "flanks_eligible": false
+    },
+    {
+      "record": "KH103",
+      "lexical_start": 0,
+      "target": [
+        "OLE"
+      ],
+      "raw_indices": [
+        0
+      ],
+      "raw_damage": false,
+      "source_flags": [],
+      "left": null,
+      "right": "OLE-JA",
+      "flanks_eligible": false
+    }
+  ],
+  "syllabic_candidate_contexts": {
+    "I-PI-NA-MA": [
+      {
+        "record": "IOZa2",
+        "lexical_start": 4,
+        "target": [
+          "I-PI-NA-MA"
+        ],
+        "raw_indices": [
+          8
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "U-NA-KA-NA-SI",
+        "right": "SI-RU-TE",
+        "flanks_eligible": false
+      },
+      {
+        "record": "IOZa15",
+        "lexical_start": 0,
+        "target": [
+          "I-PI-NA-MA"
+        ],
+        "raw_indices": [
+          0
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": null,
+        "right": "SI-RU-TE",
+        "flanks_eligible": false
+      },
+      {
+        "record": "KOZa1",
+        "lexical_start": 5,
+        "target": [
+          "I-PI-NA-MA"
+        ],
+        "raw_indices": [
+          12
+        ],
+        "raw_damage": false,
+        "source_flags": [],
+        "left": "U-NA-KA-NA-SI",
+        "right": "SI-RU-TE",
+        "flanks_eligible": true
+      },
+      {
+        "record": "TLZa1",
+        "lexical_start": 4,
+        "target": [
+          "I-PI-NA-MA"
+        ],
+        "raw_indices": [
+          9
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "U-NA-KA-NA",
+        "right": "SI-RU-TE",
+        "flanks_eligible": false
+      },
+      {
+        "record": "VRYZa1",
+        "lexical_start": 0,
+        "target": [
+          "I-PI-NA-MA"
+        ],
+        "raw_indices": [
+          0
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": null,
+        "right": "SI-RU-TE",
+        "flanks_eligible": false
+      },
+      {
+        "record": "APZa2",
+        "lexical_start": 1,
+        "target": [
+          "I-PI-NA-MA"
+        ],
+        "raw_indices": [
+          2
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "NA-SI",
+        "right": "I-KU-PA₃-NA-TU-NA-TE",
+        "flanks_eligible": false
+      }
+    ],
+    "SI-RU-TE": [
+      {
+        "record": "IOZa2",
+        "lexical_start": 5,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          11
+        ],
+        "raw_damage": false,
+        "source_flags": [],
+        "left": "I-PI-NA-MA",
+        "right": "TA-NA-RA-TE-U-TI-NU",
+        "flanks_eligible": false
+      },
+      {
+        "record": "IOZa14",
+        "lexical_start": 0,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          0
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": null,
+        "right": "I-DI",
+        "flanks_eligible": false
+      },
+      {
+        "record": "IOZa15",
+        "lexical_start": 1,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          2
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "I-PI-NA-MA",
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "KOZa1",
+        "lexical_start": 6,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          14
+        ],
+        "raw_damage": false,
+        "source_flags": [],
+        "left": "I-PI-NA-MA",
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "SYZa3",
+        "lexical_start": 2,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          2
+        ],
+        "raw_damage": false,
+        "source_flags": [],
+        "left": "SE-KA-NA-SI",
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "TLZa1",
+        "lexical_start": 5,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          10
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "I-PI-NA-MA",
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "VRYZa1",
+        "lexical_start": 1,
+        "target": [
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          2
+        ],
+        "raw_damage": false,
+        "source_flags": [],
+        "left": "I-PI-NA-MA",
+        "right": null,
+        "flanks_eligible": false
+      }
+    ],
+    "I-PI-NA-MA+SI-RU-TE": [
+      {
+        "record": "IOZa2",
+        "lexical_start": 4,
+        "target": [
+          "I-PI-NA-MA",
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          8,
+          11
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "U-NA-KA-NA-SI",
+        "right": "TA-NA-RA-TE-U-TI-NU",
+        "flanks_eligible": false
+      },
+      {
+        "record": "IOZa15",
+        "lexical_start": 0,
+        "target": [
+          "I-PI-NA-MA",
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          0,
+          2
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": null,
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "KOZa1",
+        "lexical_start": 5,
+        "target": [
+          "I-PI-NA-MA",
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          12,
+          14
+        ],
+        "raw_damage": false,
+        "source_flags": [],
+        "left": "U-NA-KA-NA-SI",
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "TLZa1",
+        "lexical_start": 4,
+        "target": [
+          "I-PI-NA-MA",
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          9,
+          10
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": "U-NA-KA-NA",
+        "right": null,
+        "flanks_eligible": false
+      },
+      {
+        "record": "VRYZa1",
+        "lexical_start": 0,
+        "target": [
+          "I-PI-NA-MA",
+          "SI-RU-TE"
+        ],
+        "raw_indices": [
+          0,
+          2
+        ],
+        "raw_damage": true,
+        "source_flags": [],
+        "left": null,
+        "right": null,
+        "flanks_eligible": false
+      }
+    ]
+  },
+  "serialized_certificates": [],
+  "separate_AJA_certificates": [],
+  "scope": "Named I, S and I+S targets in this frozen index with only explicitly listed overlays. No claim of all possible Linear A substitutions."
+}

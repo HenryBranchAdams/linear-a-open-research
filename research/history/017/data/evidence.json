@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "iteration": "017",
+  "date": "2026-10-06",
+  "provenance": "Manually curated from tool-retrieved source text. Not a byte-identical copy of the public release. Historical project claims are not independent ancient evidence.",
+  "ht118": {
+    "document": "HT 118",
+    "inventory": "83734",
+    "source_ids": [
+      "S01",
+      "S02",
+      "S03"
+    ],
+    "exposure": "Previously investigated by this project; not a held-out object.",
+    "header_readings": [
+      {
+        "source": "S01",
+        "reading": "*85 , 28 , 80-07",
+        "layer": "INSCRIBE standard transnumeration"
+      },
+      {
+        "source": "S02",
+        "reading": "SUS , *516 , MA-DI",
+        "layer": "Salgarella conventional transliteration"
+      },
+      {
+        "source": "S03",
+        "reading": "SUS • I+[?] {*516} •",
+        "layer": "Younger editorial header"
+      }
+    ],
+    "rows": [
+      {
+        "label": "MA-DI",
+        "main": 15,
+        "ki": 10,
+        "ki_record_state": "present",
+        "source_lines": "S02 .1-.2"
+      },
+      {
+        "label": "QA-QA-RU",
+        "main": 6,
+        "ki": 4,
+        "ki_record_state": "present",
+        "source_lines": "S02 .2-.3"
+      },
+      {
+        "label": "A-RI-SU",
+        "main": 4,
+        "ki": 1,
+        "ki_record_state": "present",
+        "source_lines": "S02 .3-.4"
+      },
+      {
+        "label": "RI-RU-MA",
+        "main": 10,
+        "ki": null,
+        "ki_record_state": "not_recorded",
+        "source_lines": "S02 .4"
+      }
+    ],
+    "totals": {
+      "kuro": 30,
+      "ki": {
+        "value": 15,
+        "notation": "15[",
+        "trailing_break": true,
+        "numeric_completion_secure": false
+      }
+    },
+    "epigraphic_limits": [
+      "No original tablet autopsy, original GORILA photograph inspection, or 3D-model inspection in this run.",
+      "The accessible drawing is by Salgarella after GORILA; it is not an independent ancient witness.",
+      "Not-recorded KI is not the observed number zero.",
+      "The following calculations condition on the edited numeric endpoint 15, while preserving the break."
+    ],
+    "semantic_nonassumptions": [
+      "No KI = KI-RO identification built into the computation.",
+      "No label classified as a supplier, recipient, deity, or place by the numerical model.",
+      "The same-unit, single-pool assumption is a model assumption; the second header sign remains unresolved."
+    ]
+  },
+  "ht34": {
+    "document": "HT 34",
+    "source_ids": [
+      "P01",
+      "P02",
+      "P03"
+    ],
+    "critical_sequence": [
+      {
+        "token": "SA+MU+KU",
+        "quantity": 100,
+        "status": "written"
+      },
+      {
+        "token": "PA3",
+        "quantity": 70,
+        "status": "written"
+      },
+      {
+        "token": "KI-RO",
+        "quantity": 30,
+        "status": "written_current"
+      },
+      {
+        "token": "7",
+        "quantity": 7,
+        "status": "erased",
+        "notation": "[[7]]"
+      }
+    ],
+    "association_of_extra_seven": "unknown",
+    "shared_account_scope": "unconfirmed",
+    "note": "Association and common scope are separate from reading the erasure status. No erasure chronology is established."
+  },
+  "same_hand_controls": [
+    {
+      "document": "HT 26",
+      "source": "S06",
+      "assignment": "HT Scribe 3, inherited Younger metadata",
+      "finding": "Both faces broken; no comparable complete repeated-KI/KU-RO account in the retrieved transcription. KI+ME is a ligature, not admitted as a standalone KI row marker."
+    },
+    {
+      "document": "HT 82",
+      "source": "S07",
+      "assignment": "HT Scribe 3, inherited Younger metadata",
+      "finding": "Fragmentary signs and fractional notation; no comparable complete repeated-KI/KU-RO account in the retrieved transcription."
+    },
+    {
+      "document": "HT 103",
+      "source": "S08",
+      "assignment": "HT Scribe 3, inherited Younger metadata",
+      "finding": "KI-RA appears, but not a complete repeated-KI/KU-RO template. Two separate entries of 1 can satisfy the same symbolic local subtraction.",
+      "symbolic_local_start": [
+        6,
+        1
+      ],
+      "symbolic_local_end": [
+        5,
+        1
+      ],
+      "possible_subtrahends": [
+        {
+          "label": "DA-KU-NA",
+          "value": [
+            1,
+            0
+          ]
+        },
+        {
+          "label": "DA-KU-SE-NE",
+          "value": [
+            1,
+            0
+          ]
+        }
+      ],
+      "symbolic_basis": "(integer coefficient, coefficient of J); the equality does not assign a numerical value to J.",
+      "unaccounted_by_local_subtraction": [
+        "Header FIC 40",
+        "*188 13",
+        "the other 1 entry"
+      ],
+      "limits": "This is a local arithmetic ambiguity demonstration, not an interpretation of the complete tablet."
+    }
+  ]
+}

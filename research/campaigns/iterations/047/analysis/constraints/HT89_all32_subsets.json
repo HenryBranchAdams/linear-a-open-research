@@ -1,0 +1,416 @@
+[
+  {
+    "included_entry_ids": [],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "0",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "sum": "5",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "sum": "13",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24"
+    ],
+    "sum": "18",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q24"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "24",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q13"
+    ],
+    "sum": "29",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q5"
+    ],
+    "sum": "37",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q22"
+    ],
+    "sum": "42",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "22",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "sum": "27",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "sum": "35",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q24"
+    ],
+    "sum": "40",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q24"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "46",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q13"
+    ],
+    "sum": "51",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23",
+      "HT89-q5"
+    ],
+    "sum": "59",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q23"
+    ],
+    "sum": "64",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "23",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "sum": "28",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "sum": "36",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q24"
+    ],
+    "sum": "41",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q24"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "47",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q13"
+    ],
+    "sum": "52",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22",
+      "HT89-q5"
+    ],
+    "sum": "60",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q22"
+    ],
+    "sum": "65",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "45",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "sum": "50",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "sum": "58",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q24"
+    ],
+    "sum": "63",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "sum": "69",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q13"
+    ],
+    "sum": "74",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13"
+    ],
+    "excluded_entry_ids": [
+      "HT89-q5"
+    ],
+    "sum": "82",
+    "equals_accepted_total": false
+  },
+  {
+    "included_entry_ids": [
+      "HT89-q23",
+      "HT89-q22",
+      "HT89-q24",
+      "HT89-q13",
+      "HT89-q5"
+    ],
+    "excluded_entry_ids": [],
+    "sum": "87",
+    "equals_accepted_total": true
+  }
+]

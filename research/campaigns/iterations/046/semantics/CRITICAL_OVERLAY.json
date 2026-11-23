@@ -1,0 +1,62 @@
+{
+  "kind": "human-coded source overlay; raw indexes unchanged",
+  "date": "2026-11-11",
+  "target": "PA-I-TO / AB03-AB28-AB05",
+  "records": [
+    {
+      "id": "HT97a",
+      "carrier": "HT97 / HM1330",
+      "locus": "a.3",
+      "primary_edition": "GORILA I printed158-159",
+      "accepted_graph_sequence": ["AB03", "AB28", "AB05"],
+      "conventional_transliteration": "PA-I-TO",
+      "primary_edition_doubtful_components": ["AB05"],
+      "source_flag_rendering": "PA-I-TO(underdotted)",
+      "quantity": {"integer": 6, "fraction_symbol": null},
+      "adjacent_commodity_sign_between_label_and_quantity": null,
+      "local_relation": "Three-sign designation followed directly by six unit strokes in physical line3, after KA-NU-TI25.",
+      "broader_context": "Earlier line1 has the anthropomorphic-family compound conventionally VIR+KA82 and another counted sign A32733. Subsequent rows mix multi-sign labels and single signs. This is not a local human determinative immediately attached to PA-I-TO.",
+      "later_apparatus": "GORILA V73: traces of erasure passim in lines1-6; original apparatus line3 reference should read line4. No correction here upgrades target TO certainty.",
+      "modern_derivative_sign_positions": [9, 10, 11],
+      "independent_confirmation_of_modern_certainty": false,
+      "source_reading_confirmation": "Jimenez Delgado2025 printed442 retains doubtful TO."
+    },
+    {
+      "id": "HT120",
+      "carrier": "HT120 / HM1363",
+      "locus": ".6",
+      "primary_edition": "GORILA I printed204-205",
+      "accepted_graph_sequence": ["AB03", "AB28", "AB05"],
+      "conventional_transliteration": "PA-I-TO",
+      "primary_edition_doubtful_components": ["AB28", "AB05"],
+      "source_flag_rendering": "PA-I(underdotted)-TO(underdotted)",
+      "quantity": {"integer": 3, "fraction_symbol": "D", "fraction_value": null},
+      "adjacent_commodity_sign_between_label_and_quantity": null,
+      "local_relation": "Target occurs at the end of physical line6 followed by three strokes and fractionD; GRA+PA48 precedes the target on that line.",
+      "broader_context": "Five earlier amounts accompany cereal-family compounds. Commodity carry-forward to PA-I-TO is plausible but is an inference, not an explicit repeated sign.",
+      "later_apparatus": "GORILA V74 changes line1 punctuation, not the target in line6.",
+      "modern_derivative_sign_positions": [20, 21, 22],
+      "independent_confirmation_of_modern_certainty": false,
+      "source_reading_confirmation": "Jimenez Delgado2025 printed442 retains doubtful I and TO.",
+      "frozen_quantity_warning": "The frozen transliterated fraction is 1/5, but original graph is fractionD. No numerical value is assigned here."
+    }
+  ],
+  "external_name_set": [
+    {"place": "Amnisos", "linear_b_spelling": "a-mi-ni-so", "egyptian_final_form": "imnS", "egyptian_citations": "Cline-Stannish2011 pp7,10", "qualification": "First occurrence recut; second occurrence separately attested on same monument; one place, one Egyptian carrier."},
+    {"place": "Phaistos", "linear_b_spelling": "pa-i-to", "egyptian_final_form": "bySt", "egyptian_citations": "Cline-Stannish2011 pp7-9", "qualification": "Final recut reading. Proposed earlier bySy/Pisaia is a different uncertain state, not another Phaistos witness."},
+    {"place": "Kydonia", "linear_b_spelling": "ku-do-ni-ja", "egyptian_final_form": "ktny", "egyptian_citations": "Cline-Stannish2011 pp7-9", "qualification": "Final recut reading. Proposed earlier Amyklai is disputed."},
+    {"place": "Knossos", "linear_b_spelling": "ko-no-so", "egyptian_final_form": "knS", "egyptian_citations": "Cline-Stannish2011 p10", "qualification": "Published geographic identification; not directly read here as a new Egyptological decipherment."},
+    {"place": "Lyktos", "linear_b_spelling": "ru-ki-to", "egyptian_final_form": "rkt", "egyptian_citations": "Cline-Stannish2011 p10", "qualification": "Follows this paper's identification; other identifications of Linear B ru-ki-to exist. The exact spelling query does not settle them."}
+  ],
+  "HT102_scope_control": {
+    "source": "GORILA I169; GORILA V73; Uchitel2016 pp18-19",
+    "nominal_amounts_with_explicit_grain_compounds": [976, 33, 33],
+    "nominal_amounts_without_explicit_grain_compounds": [10, 3, 10, 5],
+    "unresolved_tail_after_first_33": "Traces to right; GORILA apparatus favors a fraction over a difficult I; value unknown.",
+    "preserved_total": "1060[ with source qualifiers",
+    "restored_total_used_in_Uchitel_argument": "1070 = 1060[+10]",
+    "later_correction": "GORILA V73 corrects I-KA graph in line4; does not establish a complete total or the damaged tail.",
+    "semantic_limit": "Arithmetic permits an omitted-commodity parallel conditionally; it cannot make every HT120 label a toponym or fix HT120 scope."
+  },
+  "visual_access": "Rendered original edition photographs, facsimiles, normalized text and relevant corrigenda inspected. No physical autopsy or newly calibrated imaging; underdots are retained from the edition."
+}

@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "mode": "full",
+  "checks": {
+    "expectations_sha256": "186cf151fe7b3b8eb40ae7700dae952b1c294da188b8dbef104114da06064920",
+    "pinned_through042_archive": {
+      "path": "archive/D2026-10-25/Linear_A_Research_Current_through_042.zip",
+      "sha256": "98e19e34100098485bafbccfd975b86197e08ffef759c266f9d5c2fe449d5c02",
+      "old_verifier_sha256": "f4839b2bb7bd35dd1bbde5839fc9e724755fe09622f93434781405722454a9ab"
+    },
+    "scientific_prefix_counts_unchanged": {
+      "claims": 87,
+      "experiments": 37,
+      "sources": 121
+    },
+    "appended_record_ids": {
+      "claims": [
+        "LA-043-001",
+        "LA-044-001",
+        "LA-045-001",
+        "LA-045-002",
+        "LA-045-003",
+        "LA-045-004",
+        "LA-045-005",
+        "LA-045-006",
+        "LA-045-007"
+      ],
+      "experiments": [
+        "C043-CORD-JOIN",
+        "C044-VESSEL-CLASS",
+        "C045-FRACTIONS",
+        "C045-ACCOUNTS",
+        "C045-PETRAS",
+        "C045-VESSELS"
+      ],
+      "sources": [
+        "C043-S01",
+        "C043-S02",
+        "C044-S01",
+        "C044-S02",
+        "C044-S03",
+        "C044-S04",
+        "C044-S05",
+        "C044-S06",
+        "C045-S01",
+        "C045-S02",
+        "C045-S03",
+        "C045-S04",
+        "C045-S05",
+        "C045-S06",
+        "C045-S07",
+        "C045-S08",
+        "C045-S09",
+        "C045-S10",
+        "C045-S11",
+        "C045-S12",
+        "C045-S13",
+        "C045-S14",
+        "C045-S15"
+      ]
+    },
+    "immutable_inherited_files_checked": 198,
+    "through044_preservation": {
+      "pin_path": "registry/PRESERVATION_THROUGH_044.json",
+      "pin_sha256": "c157b4074e12782da1abd8f20f727ccfabee84867493f58e5ba349cf76b7d00d",
+      "scientific_prefix_counts_unchanged": {
+        "claims": 89,
+        "experiments": 39,
+        "sources": 129
+      },
+      "frozen_evidence_files_checked": 66
+    },
+    "queue_and_status": {
+      "research_through": 45,
+      "documentation_revision": "D2026-11-11",
+      "queue_records": 31,
+      "active_candidates": 0,
+      "active_semantic_experiments": 0,
+      "evidence_paths": 74,
+      "related_ids": 75,
+      "registry_counts": {
+        "claims": 96,
+        "experiments_and_access_feasibility_records": 43,
+        "source_access_records": 144,
+        "raw_discovery_records": 1721
+      }
+    },
+    "scientific_evidence_navigation": {
+      "files_checked": 188,
+      "dependency_entries_reviewed": 104,
+      "historical_scope": "Older free-form experiment inputs and original archive paths are preserved in their source snapshot. Their archives remain nested inside pinned C041; C042–C045 input IDs and archive paths are checked in this root."
+    },
+    "analysis_artifact_chains": 1,
+    "analysis_validation_scope": "input/rule hash joins and declared scenario coverage; equations not rerun here",
+    "configured_frozen_hashes": 15,
+    "reproducible_outputs": [
+      {
+        "script_path": "iterations/043/analysis/check_join.py",
+        "result_path": "iterations/043/analysis/result.json",
+        "script_sha256": "aa83a83ce1d29af416fda0fc5ee5a104f0c8ba8d936f7df3400176616421a67a",
+        "result_sha256": "abe5afbe73d5063e854b459f2f6186e651f6f15039a34e3ead038ef55cafdde3"
+      },
+      {
+        "script_path": "iterations/044/analysis/extract_target.py",
+        "result_path": "iterations/044/analysis/target_index_result.json",
+        "script_sha256": "dae4ed475402cd5bdc62c7c02213b2712e5b1a1d2aa7456555e8e90f9f8f7e99",
+        "result_sha256": "409e6fde3a9175cecde13ac1a880d750b87579de2e8e4049977fe78f89dec5dd"
+      }
+    ],
+    "reproduction_scope": "Configured local Python scripts only; JSON values/types compared without formatting. Scripts must be reviewed as read-only before inclusion. This is computational consistency, not ancient meaning.",
+    "current_navigation": {
+      "documents": 90,
+      "relative_links": 350,
+      "anchors": "not checked"
+    },
+    "manifest_files": 415
+  },
+  "errors": [],
+  "scope": "Preservation, metadata consistency, current evidence-file joins and navigation only; not source authenticity adjudication, epigraphic reading, autopsy, physical measurement, assay replication, unused-witness validation, or validation of ancient meaning."
+}

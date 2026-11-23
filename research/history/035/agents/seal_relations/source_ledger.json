@@ -1,0 +1,779 @@
+{
+  "schema": "iteration35.seal_relations.source_ledger.v1",
+  "branch": "seal_relations",
+  "date": "2026-10-17",
+  "prospective_plan": "plan.md",
+  "source_independence_policy": "CMS print edition and Arachne are one documentary lineage; corroborating metadata is not an independent ancient witness. Inherited Hallager evidence is not counted as a new discovery.",
+  "sources": [
+    {
+      "id": "SR-S01",
+      "title": "Erik Hallager, Four inscribed hanging nodules in the Heraklion Museum (1995)",
+      "source_type": "primary object study; inherited full PDF",
+      "urls": [
+        "https://tidsskrift.dk/pdia/article/view/15453",
+        "https://tidsskrift.dk/pdia/article/download/15453/14975/39233"
+      ],
+      "locators": [
+        "printed pp.11–13, figs.6–9; discussion p.15"
+      ],
+      "components_read": "Inherited Iteration34 report and ledger; full article already acquired and inspected in Iteration34. This branch used its stated object and seal-device link; did not claim a new Hallager acquisition.",
+      "object_ids": [
+        "PH Wa52",
+        "HM689"
+      ],
+      "catalogue_ids": [
+        "Levi1957 type189",
+        "CMS II.5 no.300"
+      ],
+      "supports": [
+        "inscribed hanging nodule linked to two small-box sealings, Fiandra typeG",
+        "probable AB131a on sideB; exact commodity interpretation not established",
+        "precise findspot qualification must be retained"
+      ],
+      "source_files": [
+        {
+          "path": "iteration34/agents/role_anchors/raw/Hallager1995_Four_Nodules.pdf",
+          "sha256": "dcd2a3b9d63a8b72b72ea3d19a3a0c8b9ff98f8d2938b04f0d4a4ea74e75d46b",
+          "included_in_final_package": false
+        }
+      ],
+      "uncertainty": "Two box sealings have no individual inventory suffixes in the passage. The entire group need not contain only three objects."
+    },
+    {
+      "id": "SR-S02",
+      "title": "Doro Levi, L’archivio di cretule a Festòs, Annuario 35–36 (1957–1958)",
+      "source_type": "primary excavation publication; publisher-uploaded volume text extraction",
+      "urls": [
+        "https://www.academia.edu/35642052/Annuario_della_Scuola_Archeologica_di_Atene_e_delle_Missioni_Italiane_in_Oriente_vol_35_36_1957_1958_1958_"
+      ],
+      "tool_refs": [
+        "turn162view0",
+        "turn162view2"
+      ],
+      "locators": [
+        "printed p.105, type189, fig.254, tav.XIII",
+        "printed p.99, type167, fig.232, tav.XII"
+      ],
+      "object_ids": [
+        "Inv.689",
+        "Inv.C.789"
+      ],
+      "catalogue_ids": [
+        "Levi type189",
+        "Levi type167"
+      ],
+      "components_read": "Relevant extracted text at the two entries; original page and plate images not inspected.",
+      "supports": [
+        "Type189 / Inv.689 enumerates four sealings and distinguishes one longitudinally pierced, countermarked example",
+        "Type167 / Inv.C.789 enumerates thirteen sealings"
+      ],
+      "uncertainty": "Text extraction can misrender signs. Do not read its ASCII w as an epigraphic transcription. Levi’s written-document function is his interpretation. No suffixed inventories provided here.",
+      "source_files": [
+        {
+          "path": "raw/Levi1957_web_extract.json",
+          "sha256": "e76bc90c966861a212d681892dac8c604ad09b9c5517acbffa58e8fd0b13d12d",
+          "bytes": 20892,
+          "included_in_final_package": false
+        }
+      ],
+      "digest_scope": "Digest of saved search-service extraction, not of the original volume."
+    },
+    {
+      "id": "SR-S03",
+      "title": "Corpus der minoischen und mykenischen Siegel II.5, Pini1970, official open-access route",
+      "source_type": "publisher catalogue / failed original-volume acquisition",
+      "urls": [
+        "https://www.uni-heidelberg.de/fakultaeten/philosophie/zaw/cms/cmsseries/theseries.html",
+        "https://doi.org/10.11588/propylaeum.97.117",
+        "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/97/117/616"
+      ],
+      "locators": [
+        "catalogue no.300",
+        "catalogue no.205"
+      ],
+      "components_read": "Official series and DOI metadata only. Download response was challenge HTML.",
+      "supports": [
+        "bibliographic identity and public catalogue route"
+      ],
+      "uncertainty": "No original CMSII.5 pages acquired from this route; direct catalogue argument and reverse descriptions remain unread.",
+      "source_files": [
+        {
+          "path": "raw/CMS_II5_public_view_response.html",
+          "sha256": "978e080e6b7c19bd8b48eeb854ec37dee2244dc115030373369fe9b01e63c75a",
+          "bytes": 4716,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/CMS_II5_catalogue.html",
+          "sha256": "4be3c4497ce0902a390b621fef17f8bc7b35dac28f6a7f25bd347098bf5097f8",
+          "bytes": 4715,
+          "included_in_final_package": false
+        }
+      ],
+      "digest_scope": "Challenge-response bytes only; not a PDF digest.",
+      "access": "blocked; no bypass attempted"
+    },
+    {
+      "id": "SR-S04",
+      "title": "DAI/Arachne CMS II.5 no.300 design and HMs689 carrier records",
+      "source_type": "public institutional catalogue; derivative of CMS",
+      "urls": [
+        "https://arachne.dainst.org/entity/1152859",
+        "https://arachne.dainst.org/data/entity/1152859",
+        "https://arachne.dainst.org/data/contexts/1152859",
+        "https://arachne.dainst.org/entity/1164964",
+        "https://arachne.dainst.org/data/entity/1164964",
+        "https://arachne.dainst.org/data/contexts/1164964"
+      ],
+      "locators": [
+        "design entity1152859, internalID160043",
+        "carrier entity1164964, internalID172149",
+        "carrier sections: Identifikation; Herkunft; Form/Typus; Beschriftung; linked CMS number"
+      ],
+      "object_ids": [
+        "HMs689 (unsuffixed inventory)"
+      ],
+      "catalogue_ids": [
+        "CMSII.5 no.300"
+      ],
+      "supports": [
+        "explicit catalogue-to-inventory link",
+        "carrier labelled Schnurendplombe, RoomXXV, MMIIB",
+        "no individual box-sealing identifiers in linked records"
+      ],
+      "uncertainty": "Structured Schriftzeichennein does not encode Hallager’s known inscription. Unsuffixed inventory and a generic form must not be expanded into an individual-object census. Catalogue RoomXXV does not remove Hallager’s context qualification.",
+      "source_files": [
+        {
+          "path": "raw/Arachne_Siegelabdruck_CMS_II_5_300.json",
+          "sha256": "87c6f40d36ff2b4996368084c40d29353b64323b6e3378d0d693524a0bcab6f3",
+          "bytes": 5326,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS300_contexts.json",
+          "sha256": "56c73ccb19b303fd70b4e51d9a4ca893c3457208f94590530e7f1d28cb29a814",
+          "bytes": 3073,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_HMs689_entity",
+          "sha256": "68e52b586159445c22b0efef9f960d6759fc8288464d721757082639fdeadfa9",
+          "bytes": 4725,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_HMs689_contexts",
+          "sha256": "15d672587ed588996a48396ec625737a23df8dd0f253d4361f7cb5a0320fa8f2",
+          "bytes": 1831,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS300_2506578.jpg",
+          "sha256": "c009a90a05c95354be8dc6f3d52f5ff15b81230f77b8768b26714d0d45acbd6c",
+          "bytes": 220045,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS300_2506579.jpg",
+          "sha256": "8ca7cafd214f49ab6175ebbdf1efcb0ac8f1cc68385d5ebe30cacb8b5558e6fd",
+          "bytes": 239359,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS300_2506580.jpg",
+          "sha256": "412c9ef3107068f94dbadd6b1f2cc0611fa9e35f936d325d10a71f7bdfa12f1b",
+          "bytes": 254471,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525630.jpg",
+          "sha256": "048e392bac22c99251183e44bc59dfe5c65c25b0b32690df46ac0684650c9361",
+          "bytes": 220788,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525631.jpg",
+          "sha256": "b4ce919803e91a72ff21554892550d35a8d12d756722afd684f3ee5c5b6660a1",
+          "bytes": 240224,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525632.jpg",
+          "sha256": "8f01b367ed4c4ea8af3a763b6081d7bd67c7c8344a0df98f16d224e9bd804e32",
+          "bytes": 254553,
+          "included_in_final_package": false
+        }
+      ],
+      "images_inspected": [
+        {
+          "id": 2506578,
+          "url": "https://arachne.dainst.org/data/image/2506578",
+          "observation": "motif drawing or impression photograph only; no reverse, suffix or box-closure support identification"
+        },
+        {
+          "id": 2506579,
+          "url": "https://arachne.dainst.org/data/image/2506579",
+          "observation": "motif drawing or impression photograph only; no reverse, suffix or box-closure support identification"
+        },
+        {
+          "id": 2506580,
+          "url": "https://arachne.dainst.org/data/image/2506580",
+          "observation": "motif drawing or impression photograph only; no reverse, suffix or box-closure support identification"
+        },
+        {
+          "id": 2525630,
+          "url": "https://arachne.dainst.org/data/image/2525630",
+          "observation": "motif drawing or impression photograph only; no reverse, suffix or box-closure support identification"
+        },
+        {
+          "id": 2525631,
+          "url": "https://arachne.dainst.org/data/image/2525631",
+          "observation": "motif drawing or impression photograph only; no reverse, suffix or box-closure support identification"
+        },
+        {
+          "id": 2525632,
+          "url": "https://arachne.dainst.org/data/image/2525632",
+          "observation": "motif drawing or impression photograph only; no reverse, suffix or box-closure support identification"
+        }
+      ]
+    },
+    {
+      "id": "SR-S05",
+      "title": "DAI/Arachne CMS II.5 no.205 design and HMs789 carrier records",
+      "source_type": "public institutional catalogue; derivative of CMS",
+      "urls": [
+        "https://arachne.dainst.org/entity/1152764",
+        "https://arachne.dainst.org/data/entity/1152764",
+        "https://arachne.dainst.org/data/contexts/1152764",
+        "https://arachne.dainst.org/entity/1163899",
+        "https://arachne.dainst.org/data/entity/1163899",
+        "https://arachne.dainst.org/data/contexts/1163899"
+      ],
+      "locators": [
+        "design entity1152764, internalID159948",
+        "carrier entity1163899, internalID171084"
+      ],
+      "object_ids": [
+        "HMs789 (unsuffixed inventory)"
+      ],
+      "catalogue_ids": [
+        "CMSII.5 no.205"
+      ],
+      "supports": [
+        "explicit design-to-inventory link",
+        "carrier labelled Objektplombe, RoomXXV, MMIIB"
+      ],
+      "uncertainty": "Record does not isolate HMΣ-Τ789θ. A generic direct-sealing label cannot classify every object under inventory789. Motif correspondence to Levi167 is a group crosswalk, not an independently identified θ object.",
+      "source_files": [
+        {
+          "path": "raw/Arachne_Siegelabdruck_CMS_II_5_205.json",
+          "sha256": "517c4af164c1bf11300ed5651cdb36d9cdaa181fb5d55b909a4867e9741a5421",
+          "bytes": 5095,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS205_contexts.json",
+          "sha256": "2573242a00eda8adf1f90699ee7dd4df56ca51f27e38747785c8fc61ffd51361",
+          "bytes": 3070,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_HMs789_entity",
+          "sha256": "c17a2acd328327f5ace56ac84d88dadbc5359296a7bfc56d0fe533d1b6fe3795",
+          "bytes": 4637,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_HMs789_contexts",
+          "sha256": "2543980c36aeb02d9f862c660f88ebdef7c472c7293c9f98f455295bd81aa7a2",
+          "bytes": 1831,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS205_2506336.jpg",
+          "sha256": "c7fbdbfbd643a34b709f87eeb1ed31768d61d9f23cc5f9a6039034552a90bd23",
+          "bytes": 157320,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_CMS205_2506337.jpg",
+          "sha256": "9fb351e4e0c7ff98c0da53adb88c104b8f6382423328988ded67a0d2401cd895",
+          "bytes": 227314,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525395.jpg",
+          "sha256": "6523b48a612198fad8370050bc132352db73b1fa68678195d17229b53cc99a75",
+          "bytes": 157234,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525396.jpg",
+          "sha256": "88e007b7542348f8da5c9c2bcae2cb2252bb2d6f583b8cb87a4a27606f8d5bc7",
+          "bytes": 227311,
+          "included_in_final_package": false
+        }
+      ],
+      "images_inspected": [
+        {
+          "id": 2506336,
+          "url": "https://arachne.dainst.org/data/image/2506336",
+          "observation": "ornamental design/impression only; no θ inventory label or reverse support"
+        },
+        {
+          "id": 2506337,
+          "url": "https://arachne.dainst.org/data/image/2506337",
+          "observation": "ornamental design/impression only; no θ inventory label or reverse support"
+        },
+        {
+          "id": 2525395,
+          "url": "https://arachne.dainst.org/data/image/2525395",
+          "observation": "ornamental design/impression only; no θ inventory label or reverse support"
+        },
+        {
+          "id": 2525396,
+          "url": "https://arachne.dainst.org/data/image/2525396",
+          "observation": "ornamental design/impression only; no θ inventory label or reverse support"
+        }
+      ]
+    },
+    {
+      "id": "SR-S06",
+      "title": "Georgia Flouda2024, Agency and materiality entangled, Pasiphae18,117–131",
+      "source_type": "author abstract; full article not acquired",
+      "urls": [
+        "https://www.academia.edu/122500245/Flouda_Georgia_2024_Agency_and_materiality_entangled_new_insights_into_Minoan_clay_sealed_documents_from_Protopalatial_Phaistos_in_L_Godart_and_A_Sacconi_eds_70o_Anniversario_della_decifrazione_della_Linear_B_1953_2023_Pasiphae_XVIII_pp_117_131_PDF_sent_uppon_request_",
+        "https://doi.org/10.19272/202433301008",
+        "https://www.libraweb.net/articoli3.php?articolo=202433301008&chiave=202433301&rivista=333",
+        "https://www.torrossa.com/en/resources/an/5821463"
+      ],
+      "tool_refs": [
+        "turn163view0",
+        "turn163view1",
+        "turn163view2"
+      ],
+      "locators": [
+        "author record: 1page; abstract lines47–50",
+        "publisher: printed117–131;15pages; buy/login route"
+      ],
+      "object_ids": [
+        "HMΣ-Τ789θ"
+      ],
+      "catalogue_ids": [
+        "CMSII.5 no.205"
+      ],
+      "components_read": "Abstract and bibliographic/access records only. Full15-page argument, figures, tables and appendices not inspected.",
+      "supports": [
+        "Abstract links the nodulus to the design on direct sealings and proposes an important palatial administrator",
+        "Abstract mentions an unidentified combination nodule from Room25"
+      ],
+      "uncertainty": "Proposed administrator role is an interpretation, not an externally identified person. Exact direct-sealing inventory suffixes, event sequence and combination-nodule ID absent from inspected abstract.",
+      "source_files": [
+        {
+          "path": "raw/Flouda2024_access_web_extract.json",
+          "sha256": "66612231c3c1b994fe48037fde7badf20ca4fbdcea11d0c6b62f8c605d69cb4f",
+          "bytes": 23555,
+          "included_in_final_package": false
+        }
+      ],
+      "digest_scope": "Saved web-extraction response, not original article bytes.",
+      "access": "bounded public search found author abstract and paid/licensed full article routes; no purchase/contact/bypass"
+    },
+    {
+      "id": "SR-S07",
+      "title": "SAIA1957–1958 official issue page",
+      "source_type": "publisher provenance for Levi full-volume author upload",
+      "urls": [
+        "https://scuoladiatene.it/el/apo-to-1952-eos-to-1960/1957-1958.html"
+      ],
+      "components_read": "HTML issue page and official Academia download link",
+      "supports": [
+        "The Academy-hosted Levi volume is linked from the publishing institution"
+      ],
+      "source_files": [
+        {
+          "path": "raw/SAIA_1957_1958_issue.html",
+          "sha256": "537edd524e033beb91756ff18c733f85cf3b53c1233aa859d4bee73db360f4e2",
+          "bytes": 103849,
+          "included_in_final_package": false
+        }
+      ]
+    },
+    {
+      "id": "SR-S08",
+      "title": "DAI/Arachne CMSII.6 no.068 and linked Hagia Triada carriers",
+      "source_type": "public institutional catalogue; derivative of CMS",
+      "urls": [
+        "https://arachne.dainst.org/data/entity/1152954",
+        "https://arachne.dainst.org/data/contexts/1152954",
+        "https://arachne.dainst.org/data/entity/1163630",
+        "https://arachne.dainst.org/data/entity/1163638",
+        "https://arachne.dainst.org/data/entity/1163667"
+      ],
+      "locators": [
+        "design entity1152954",
+        "carrier1660 entity1163630, inscriptionHTWa1117",
+        "carrier1668 entity1163638, inscriptionHTWa1118",
+        "carrier1715 entity1163667, inscriptionHTWa1031"
+      ],
+      "object_ids": [
+        "HMs1660",
+        "HMs1668",
+        "HMs1715",
+        "HTWa1117",
+        "HTWa1118",
+        "HTWa1031"
+      ],
+      "catalogue_ids": [
+        "CMSII.6 no.068"
+      ],
+      "supports": [
+        "explicit inventory/inscription crosswalks",
+        "1660 and1668: complete conoids;1715: complete pyramid, according to carrier fields",
+        "all carrier origins Aj.Triada; no exact room specified"
+      ],
+      "uncertainty": "Catalogued complete carrier is not evidence that every seal impression is complete. However Montecchi2019p296 explicitly calls HMST1715 itself a fragment, then its impression poorly preserved; a component distinction alone does not reconcile the completeness fields. The third-carrier device assignment remains weaker than the clear pair. A carrier-linked image set includes comparative images and is not one-object-only. Acquired bibliography cites CMSII.6, not an explicit Halbherr1903 col.36no.13 crosswalk. No independent transaction direction or role.",
+      "source_files": [
+        {
+          "path": "raw/Arachne_1152954_entity.json",
+          "sha256": "247c5528364efce608cad1de2bfcc599dc046be6e5e146ecf0fe6f7694801b20",
+          "bytes": 5855,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1152954_contexts.json",
+          "sha256": "7403f4dd4a278618c84c008a26becba6311c1b95b7ce813991a746a5fe40c617",
+          "bytes": 4721,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1163630_entity.json",
+          "sha256": "326afafa25cbd4cc566b6e09a8002279b9ad69cd854363abf6a58c7947e4a66e",
+          "bytes": 4893,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1163630_contexts.json",
+          "sha256": "25ed9af2309b1b32dba18e7aa17991fb677f718ac28080e65e402b49e911bd08",
+          "bytes": 1630,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1163638_entity.json",
+          "sha256": "f7bc51ececebdeb5b364d5f93dd0034385ba0536b4d55fd017d4151c1dcab72e",
+          "bytes": 4893,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1163638_contexts.json",
+          "sha256": "25ed9af2309b1b32dba18e7aa17991fb677f718ac28080e65e402b49e911bd08",
+          "bytes": 1630,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1163667_entity.json",
+          "sha256": "3a5e4a50dab1179ff3700cf822a94c90c0bb24f6de2cb7f0947987cbb2cae681",
+          "bytes": 5332,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1163667_contexts.json",
+          "sha256": "25ed9af2309b1b32dba18e7aa17991fb677f718ac28080e65e402b49e911bd08",
+          "bytes": 1630,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525925.jpg",
+          "sha256": "13614725e8439db78bc0b0f5382bb849f8fdd8015c045f5a74702798bf835464",
+          "bytes": 218015,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525926.jpg",
+          "sha256": "878dd3f0bad6e8524686d907405e386dea1f6d52bd51be26534cb85105f74771",
+          "bytes": 222916,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525927.jpg",
+          "sha256": "bdedbb7b74d39515a56402ff3433d7363c3dea89e756740f118a7c85f1c03fde",
+          "bytes": 247381,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525928.jpg",
+          "sha256": "0d157583a73808d856e28461439fa73f51d601f690f898ff088b76e1f4e5db66",
+          "bytes": 117481,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2525929.jpg",
+          "sha256": "4ba9cbbf4d5315afd0cf577ae04e949444e8718dd82bbcfc64ee3c24d3fda541",
+          "bytes": 207883,
+          "included_in_final_package": false
+        }
+      ],
+      "images_inspected": [
+        {
+          "id": 2525925,
+          "url": "https://arachne.dainst.org/data/image/2525925",
+          "observation": "CMS68 motif drawing"
+        },
+        {
+          "id": 2525926,
+          "url": "https://arachne.dainst.org/data/image/2525926",
+          "observation": "seal impression closeup"
+        },
+        {
+          "id": 2525927,
+          "url": "https://arachne.dainst.org/data/image/2525927",
+          "observation": "seal impression closeup"
+        },
+        {
+          "id": 2525928,
+          "url": "https://arachne.dainst.org/data/image/2525928",
+          "observation": "two-object comparative montage also reproduced in CMS45-associated series"
+        },
+        {
+          "id": 2525929,
+          "url": "https://arachne.dainst.org/data/image/2525929",
+          "observation": "incised face labelled CMSII6-068-Plsz; exact object attribution needs original caption"
+        }
+      ]
+    },
+    {
+      "id": "SR-S09",
+      "title": "DAI/Arachne CMSII.7 no.045 and HMs94 carrier",
+      "source_type": "public institutional catalogue; derivative of CMS",
+      "urls": [
+        "https://arachne.dainst.org/data/entity/1153220",
+        "https://arachne.dainst.org/data/contexts/1153220",
+        "https://arachne.dainst.org/data/entity/1164026",
+        "https://arachne.dainst.org/data/contexts/1164026"
+      ],
+      "locators": [
+        "design entity1153220",
+        "carrier entity1164026, internalID171211",
+        "Herkunft section: KatoZakros, HausA, RaumVII"
+      ],
+      "object_ids": [
+        "HMs94"
+      ],
+      "catalogue_ids": [
+        "CMSII.7 no.045"
+      ],
+      "supports": [
+        "explicit design-to-carrier inventory link",
+        "database records conoid and HouseA/RoomVII provenance without qualification"
+      ],
+      "uncertainty": "Root reports original CMSII.7p56 no45 has a question mark and alternative Aj.Triada provenance. The unqualified derivative fields must not replace the original uncertainty. This branch did not independently acquire/read that original CMSII.7 page.",
+      "source_files": [
+        {
+          "path": "raw/Arachne_1153220_entity.json",
+          "sha256": "53b63b7f44967687b71b94b3c8443a1457cddab146d74254c46b217f10fb3c8b",
+          "bytes": 5725,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1153220_contexts.json",
+          "sha256": "6bda78b2a1357132804418552431c4b770d34db3bc597d7a5f21bc6ff380a90a",
+          "bytes": 3142,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1164026_entity.json",
+          "sha256": "077cafef2b53f5789cb0fb9dfc60b9ee9bfc70a2895869a0feed001a39e27da3",
+          "bytes": 4735,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_1164026_contexts.json",
+          "sha256": "3cf45ff1e4dd9b83c42e95f8a730d3db1e9a57b548da6892e6695705229e851a",
+          "bytes": 1832,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2526706.jpg",
+          "sha256": "1863058dd36b475df7fdbb101ec3ac9fab8a860b7c57542bba190d770784be18",
+          "bytes": 200558,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2526707.jpg",
+          "sha256": "d21bb2e9911e63ec63a066d7520ffa290feb8ad54cdf13a4c91d601394972663",
+          "bytes": 308749,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2526708.jpg",
+          "sha256": "ead1f2f89314e906e17de61f2948ad5a622f3b45b702dd221941f2d69044d4d4",
+          "bytes": 115974,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/Arachne_carrier_2526709.jpg",
+          "sha256": "a8ea8710c869c6a0548c26a824b8e12aa46dea6a3ebd501d60edf32d54a3728a",
+          "bytes": 229207,
+          "included_in_final_package": false
+        }
+      ],
+      "images_inspected": [
+        {
+          "id": 2526706,
+          "url": "https://arachne.dainst.org/data/image/2526706",
+          "observation": "CMS45 motif drawing, corresponding to CMS68 design"
+        },
+        {
+          "id": 2526707,
+          "url": "https://arachne.dainst.org/data/image/2526707",
+          "observation": "seal impression closeup"
+        },
+        {
+          "id": 2526708,
+          "url": "https://arachne.dainst.org/data/image/2526708",
+          "observation": "same two-object comparison arrangement as2525928"
+        },
+        {
+          "id": 2526709,
+          "url": "https://arachne.dainst.org/data/image/2526709",
+          "observation": "incised face labelled CMSII7-045-Plsz; original caption required for attribution"
+        }
+      ]
+    },
+    {
+      "id": "SR-S10",
+      "title": "Godart and Olivier, GORILAII(1979), printedpp10 and15",
+      "source_type": "original critical corpus object plates",
+      "urls": [
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&sp=72&max_image_size=1",
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&sp=77&max_image_size=1",
+        "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-2_1979_072.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-2_1979%2FEtCret_21-2_1979_VolumeBroche",
+        "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-2_1979_077.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-2_1979%2FEtCret_21-2_1979_VolumeBroche"
+      ],
+      "locators": [
+        "printedp10=selector72: HTWa1031, sectionE(a)",
+        "printedp15=selector77: HTWa1117 andHTWa1118"
+      ],
+      "object_ids": [
+        "HTWa1031",
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "components_read": "Original photographs, drawings, grouping headers and labels visually inspected.",
+      "supports": [
+        "HTWa1031 has the one-sided vertical-and-right-branch sign placed inE(a)",
+        "HTWa1117/1118 have the cross-shaped sign, in the continuedE(b) group"
+      ],
+      "uncertainty": "Printedp10 carries an older handwritten HM label; modernHMs1715 crosswalk is supplied separately by Arachne. Reading a corpus classification is not establishing ancient sound or meaning. Images are not new museum/autopsy observations.",
+      "source_files": [
+        {
+          "path": "raw/GORILA_II_selector72.jpg",
+          "sha256": "0450b1e9ab85fcd30fb96393e36a78ca6f4f0660883bc523436e537cdbba791a",
+          "bytes": 204361,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/GORILA_II_selector77.jpg",
+          "sha256": "e3fbbf02445cc6b344ffb762973633c89f7b476c736c35d473eedba95f06a8cd",
+          "bytes": 199872,
+          "included_in_final_package": false
+        }
+      ]
+    },
+    {
+      "id": "SR-S11",
+      "title": "Godart and Olivier, GORILAV(1985), original sign-index entries01 and02",
+      "source_type": "original critical corpus sign index",
+      "urls": [
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=193&max_image_size=1",
+        "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&sp=196&max_image_size=1",
+        "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_193.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche",
+        "https://cefael.efa.gr/apps/library/services/images/?f=EtCret_21-5_1985_196.jpg&p=jpg%2F150%2FEtCret%2FEtCret_21-5_1985%2FEtCret_21-5_1985_VolumeBroche"
+      ],
+      "locators": [
+        "printedp141=selector193: sign01, first isolated-sign entryHTWa1031",
+        "printedp144=selector196: sign02, isolated-sign rangeHTWa1032→1121, including1117/1118",
+        "printedp137=selector189: editorial warning to consult full edition and preserve critical marks"
+      ],
+      "object_ids": [
+        "HTWa1031",
+        "HTWa1117",
+        "HTWa1118"
+      ],
+      "components_read": "Original page images; exact index entries visually inspected; neighbouring sign01 continuations onpp142–143 inspected only for navigation.",
+      "supports": [
+        "HTWa1031 explicitly classified as01",
+        "HTWa1117/1118 explicitly included in02 range"
+      ],
+      "uncertainty": "GORILAII andV are one corpus tradition, not independent archaeological witnesses. DA andRO are conventional labels; these pages establish editorial graphemic classifications, not ancient phonetic values.",
+      "source_files": [
+        {
+          "path": "raw/GORILA_V_selector193.jpg",
+          "sha256": "251c2ceccb96d78ae8c294c4893431346e1d908975fb4418adbe911cca173663",
+          "bytes": 96315,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/GORILA_V_selector196.jpg",
+          "sha256": "d9e1f75267e24ac3b6f3be35e6bb8d81e3abd7b2a095c2efb07a40871979941c",
+          "bytes": 93755,
+          "included_in_final_package": false
+        },
+        {
+          "path": "raw/GORILA_V_selector189.jpg",
+          "sha256": "d82e7716b90b3eef29d4eaac214a734bde0dc5fa6a87be3e33c3c677b34c493d",
+          "bytes": 257221,
+          "included_in_final_package": false
+        }
+      ]
+    },
+    {
+      "id": "SR-S12",
+      "title": "Barbara Montecchi2019, Contare a Haghia Triada, printedpp287 and296",
+      "source_type": "original monograph; inherited full open PDF, newly inspected exact pages",
+      "urls": [
+        "http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf",
+        "http://eprints.bice.rm.cnr.it/23866/"
+      ],
+      "locators": [
+        "printedp287=one-basedPDFp298: AB01/DA onHTWa1031",
+        "printedp296=one-basedPDFp307: HMST1715 fragment and poorly preserved impression; note1188"
+      ],
+      "object_ids": [
+        "HTWa1031",
+        "HMST1715"
+      ],
+      "catalogue_ids": [
+        "CMSII.6.68"
+      ],
+      "components_read": "Relevant text extraction read; both exact original pages rendered and visually inspected in this follow-up.",
+      "supports": [
+        "Author explicitly labels isolatedHTWa1031 signAB01/DA",
+        "Author includes HMST1715 in discussion ofCMSII.6.68 but calls it a fragment with a poorly preserved impression"
+      ],
+      "uncertainty": "Montecchi’s reconstruction of ancient transport and suggested semantic values are not adopted. His explicit fragment wording remains unreconciled with Arachne complete-carrier metadata. Third-object device identification is conditionally retained, not newly established by a clear seal impression.",
+      "source_files": [
+        {
+          "path": "iteration34/agents/archive_context/raw/Montecchi2019_CNR_full.pdf",
+          "sha256": "9377d0dcca5742aa078aed6a0f5a3345d369eaecdd922a6f8858e2fc14ca5762",
+          "bytes": 19763781,
+          "included_in_final_package": false
+        },
+        {
+          "path": "rendered/Montecchi2019_p287.png",
+          "sha256": "8c43d29f7660913e9b4ef47288774be32a6c509bad39ddc587d27153f28db2d7",
+          "bytes": 233442,
+          "included_in_final_package": false
+        },
+        {
+          "path": "rendered/Montecchi2019_p296.png",
+          "sha256": "c1db62aec30e44229163c4efb2cf71dbb4bb38a236aead938677f20041b9a6f0",
+          "bytes": 211427,
+          "included_in_final_package": false
+        }
+      ]
+    }
+  ],
+  "raw_source_policy": "All raw files and rendered images are research-only and excluded from the final package. Authored notes carry source URLs and digests; no new full publication is redistributed.",
+  "followup": "HTWa1031 bounded sign contrast; prospective criteria appended to plan.md before original epigraphic acquisition. Model result remains conditional on weak third-carrier membership."
+}

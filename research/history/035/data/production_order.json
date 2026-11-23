@@ -1,0 +1,26 @@
+{
+  "schema": "source_conditioned_partial_order_v1",
+  "experiment_id": "R35-PRODUCTION-ORDER",
+  "object": "THEZb13",
+  "object_crosswalk": {"Akrotiri_inventory": "A8534", "Karnava2018_catalogue": "I2"},
+  "source": "REV35-S04",
+  "source_page": 219,
+  "selection": "Retrospective source-led candidate; see notes/ANALYSIS_PLAN.md.",
+  "evidence_access": "Original investigators' observations in the full first edition; photographs and drawing inspected; no new object autopsy.",
+  "nodes": ["incision_ensemble", "seal_impressions", "paint_application", "wet_clay_deformation", "firing"],
+  "mandatory_edges": [
+    {"id": "E1", "before": "incision_ensemble", "after": "paint_application", "basis": "Investigators report paint in incision edges and sides.", "scope": "Published ensemble observation; not an independent autopsy of every mark."},
+    {"id": "E2", "before": "seal_impressions", "after": "paint_application", "basis": "Investigators place the impressions before the paint.", "scope": "Published observation; does not order stamping against individual incisions."},
+    {"id": "E3", "before": "paint_application", "after": "wet_clay_deformation", "basis": "Exposed yellow clay in the deepest distortion underlies the investigators' relative-order inference.", "scope": "Source interpretation of the material traces."},
+    {"id": "E4", "before": "wet_clay_deformation", "after": "firing", "basis": "The distortion occurred in plastic clay; the investigators place firing last.", "scope": "Original production sequence of this vessel."}
+  ],
+  "additional_material_observation": "Distortion partly erased affected inscription marks. This independent component observation is retained in the critical overlay, without upgrading affected marks to every mark.",
+  "not_mandatory": [{"before": "incision_ensemble", "after": "seal_impressions", "reason": "The authors' proposed total order is probabilistic; individual additions and interleaving remain possible."}],
+  "rival_orders": [
+    {"id": "POSTFIRING-ADDITION", "before": "firing", "after": "incision_ensemble", "interpretation": "The whole surviving inscription was first created only after this vessel's original firing, for example on receipt of an already fired finished vessel."},
+    {"id": "PREFIRING-ADDITION", "before": "incision_ensemble", "after": "firing", "interpretation": "The inscription has a prefiring execution phase, as reported for the ensemble; this does not independently date every component or identify a participant role."}
+  ],
+  "semantic_result": {"action_meaning": null, "participant_role": null, "complete_designation_stable": false, "quantity_value_assigned": null},
+  "compatible_role_interpretations": ["production or workshop record", "commission or intended recipient designation before firing", "recipient involvement before firing", "contents, capacity, account or classification designation", "successive tally", "later unmarked delivery, acceptance or use"],
+  "limitations": ["Consistency is conditional on the cited material observations.", "Graph nodes summarize production phases; unordered phases can include interleaved component events.", "The published ensemble chronology does not independently date every shallow numerical stroke or rule out every possible later addition.", "Compatibility is not confirmation or a likelihood estimate.", "This is an order constraint on execution, not a translation of an expressed event.", "No second120, 120-to100 stock event, unit conversion, individual seal user or shared writer/sealer is assumed."]
+}

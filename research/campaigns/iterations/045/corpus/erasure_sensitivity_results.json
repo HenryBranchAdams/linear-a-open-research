@@ -1,0 +1,83 @@
+{
+  "external_reported_5_of_6_vs_0_of_8": {
+    "table": [
+      [
+        5,
+        1
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "p_exact_fraction": "3/1001",
+    "p_decimal": 0.002997002997002997
+  },
+  "broad_numeric_line_rule_HT104_and_HT117a_positive": {
+    "table": [
+      [
+        5,
+        1
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    "p_exact_fraction": "4/39",
+    "p_decimal": 0.10256410256410256
+  },
+  "broad_rule_omit_damaged_HT94b_exact_total": {
+    "table": [
+      [
+        5,
+        1
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "p_exact_fraction": "4/39",
+    "p_decimal": 0.10256410256410256
+  },
+  "specific_numeral_modification_excluding_general_palimpsests": {
+    "table": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "p_exact_fraction": "5/91",
+    "p_decimal": 0.054945054945054944
+  },
+  "specific_numeral_modification_include_possible_HT118_unit_deletion": {
+    "table": [
+      [
+        4,
+        2
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "p_exact_fraction": "15/1001",
+    "p_decimal": 0.014985014985014986
+  },
+  "exposure": "Retrospective audit. Rule sensitivities chosen after inspecting author data and original pages.",
+  "sampling_limit": "Fourteen face records include twelve ancient objects; HT9a/b and HT94a/b are paired faces. These nominal Fisher values do not repair selection, dependence or reading uncertainty.",
+  "within_object_descriptive_check": {
+    "discordant_pairs": [
+      "HT9a versus HT9b",
+      "HT94a versus HT94b"
+    ],
+    "direction": "In both pairs the deviating face has reported numeric alteration and the exact face does not.",
+    "two_sided_exact_sign_test": 0.5,
+    "limit": "Two selected pairs, not an independent causal validation."
+  }
+}

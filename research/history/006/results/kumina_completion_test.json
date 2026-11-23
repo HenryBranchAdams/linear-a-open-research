@@ -1,0 +1,86 @@
+{
+  "core": "KU-MI-NA",
+  "prefixes": [
+    "",
+    "A",
+    "A-DU"
+  ],
+  "suffixes": [
+    "",
+    "QE"
+  ],
+  "observed_cells": [
+    [
+      "",
+      "QE"
+    ],
+    [
+      "A",
+      ""
+    ],
+    [
+      "A-DU",
+      ""
+    ]
+  ],
+  "closed_rectangle_present": false,
+  "minimum_additional_cells": 2,
+  "completions": [
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "A",
+        "QE"
+      ]
+    ],
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "A-DU",
+        "QE"
+      ]
+    ],
+    [
+      [
+        "A",
+        "QE"
+      ],
+      [
+        "A-DU",
+        "QE"
+      ]
+    ]
+  ],
+  "minimum_sets_as_word_forms": [
+    [
+      "KU-MI-NA",
+      "A-KU-MI-NA-QE"
+    ],
+    [
+      "KU-MI-NA",
+      "A-DU-KU-MI-NA-QE"
+    ],
+    [
+      "A-KU-MI-NA-QE",
+      "A-DU-KU-MI-NA-QE"
+    ]
+  ],
+  "single_new_cell_suffices": false,
+  "unobserved_in_packaged_index": [
+    "A-DU-KU-MI-NA-QE",
+    "A-KU-MI-NA-QE",
+    "KU-MI-NA"
+  ],
+  "assumptions": [
+    "The modern cross-face KU-MI-NA-QE is provisionally treated as one word.",
+    "The three proposed prefix categories and two ending categories describe comparable formations.",
+    "The criterion is a fully observed 2x2 rectangle, not the only legitimate evidence of morphology."
+  ],
+  "meaning_established": false
+}

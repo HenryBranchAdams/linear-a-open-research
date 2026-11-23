@@ -1,0 +1,143 @@
+{
+  "workstream": "iteration33/accounts",
+  "observations": [
+    {
+      "id": "AC-O01",
+      "evidence_kind": "observed_source_statement",
+      "target": "same_room7_findspot",
+      "source_id": "S1",
+      "location": "p418",
+      "observation": "HT 86 and HT 95 fall within the author-certain HT 85–113 Room 7 range.",
+      "disposition": "same_event_not_established",
+      "limit": "Adds an external comparator boundary; it does not select transactions."
+    },
+    {
+      "id": "AC-O02",
+      "evidence_kind": "source_reconstruction",
+      "target": "possible_original_upstairs_deposit",
+      "source_id": "S1",
+      "location": "p418",
+      "observation": "The author considers all Casa del Lebete tablets possibly to come from one original upstairs shelf.",
+      "disposition": "hypothesis",
+      "limit": "Room 7/Room 9 recovery separation is not secure transaction chronology."
+    },
+    {
+      "id": "AC-O03",
+      "evidence_kind": "original_edition_metadata",
+      "target": "scribe_assignment",
+      "source_id": "S3",
+      "location": "pp83,85",
+      "observation": "HT 86 is assigned 6 HT; HT 95 has a blank scribe field; the column guide identifies L. Godart as responsible.",
+      "disposition": "source_supported",
+      "limit": "Blank means unassigned; no same-hand or categorical different-hand inference."
+    },
+    {
+      "id": "AC-O04",
+      "evidence_kind": "scholarly_palaeographic_judgement",
+      "target": "tentative_different_hands",
+      "source_id": "S4",
+      "location": "p22item4",
+      "observation": "HT 86/95 do not seem to be by the same hand in the author’s comparison.",
+      "disposition": "tentative",
+      "limit": "This is not categorical writer identity; subsequent classification revision is acknowledged."
+    },
+    {
+      "id": "AC-O05",
+      "evidence_kind": "original_edition_metadata",
+      "target": "hand6_comparison_set",
+      "source_id": "S3",
+      "location": "pp85–86",
+      "observation": "HT 86, HT 120 and HT 123 are assigned 6 HT.",
+      "disposition": "source_supported",
+      "limit": "Independent selection for possible comparison, not a common event."
+    },
+    {
+      "id": "AC-O06",
+      "evidence_kind": "original_edition_object_description",
+      "target": "ht95_holes",
+      "source_id": "S2",
+      "location": "p154plate note",
+      "observation": "A lower-edge hole is recorded 1.10 cm from the left; a possible upper-edge hole is recorded 2.10 cm from the left.",
+      "disposition": "source_supported_with_qualification",
+      "limit": "Function is unknown; no physical link to HT 86."
+    },
+    {
+      "id": "AC-O07",
+      "evidence_kind": "original_edition_object_description",
+      "target": "object_measurements",
+      "source_id": "S2",
+      "location": "pp134,154",
+      "observation": "HT 86 = 5.80 × 8.50 × 1.00 cm; HT 95 = 4.50 × 6.90 × 0.90 cm.",
+      "disposition": "source_supported",
+      "limit": "Tablet size does not establish a unit or role."
+    },
+    {
+      "id": "AC-O08",
+      "evidence_kind": "reproduction_source_check",
+      "target": "compound_and_damage_controls",
+      "source_id": "S2",
+      "location": "pp135,155",
+      "observation": "HT 86 has two blocks with differing compounds and a palimpsest reverse; HT 95 has erasures and line-2 sign alternatives.",
+      "disposition": "inherited_reproduction",
+      "limit": "No new numeral calculation; common commodity/unit remains conditional."
+    },
+    {
+      "id": "AC-O09",
+      "evidence_kind": "scholarly_corpus_metadata",
+      "target": "period",
+      "source_id": "S5",
+      "location": "HT86/95documentpages",
+      "observation": "Both are identified as LM IB tablets.",
+      "disposition": "source_supported",
+      "limit": "A coarse period gives no relative order or same-date proof."
+    },
+    {
+      "id": "AC-O10",
+      "evidence_kind": "original_edition_metadata",
+      "target": "distinct_ht154_objects",
+      "source_id": "S3",
+      "location": "p86",
+      "observation": "HT 154 = HM 1370; HT 154A = HM 1322.",
+      "disposition": "source_supported",
+      "limit": "Preserve distinct IDs; these are not faces of one object."
+    },
+    {
+      "id": "AC-O11",
+      "evidence_kind": "source_reconstruction",
+      "target": "granary_office_context",
+      "source_id": "S6",
+      "location": "publicabstract",
+      "observation": "The reconstructed office was concerned with goods moving to and from a granary.",
+      "disposition": "hypothesis_at_abstract_access_level",
+      "limit": "Both directions survive; no direct HT 86/95 transaction reading."
+    },
+    {
+      "id": "AC-O12",
+      "evidence_kind": "bounded_retrieval_result",
+      "target": "role_and_action_gate",
+      "source_id": "S1–S6",
+      "location": "accessed evidence set",
+      "observation": "No source in the accessed set supplies an independently established role or action for HT 86/95.",
+      "disposition": "not_established_within_scope",
+      "limit": "Not a universal absence proof; the full 2019 archaeological chapter and Godart’s comparative argument remain source gates."
+    },
+    {
+      "id": "AC-O13",
+      "evidence_kind": "source_version_conflict",
+      "target": "ht122_room_assignment",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "locations": [
+        "Montecchi 2019 p.418",
+        "Montecchi 2010 p.22 item 1"
+      ],
+      "observation": "The 2010 study places HT 122 in Room 7; the 2019 certain Room 9 range HT 114–123 includes HT 122.",
+      "disposition": "later_source_used_consistently",
+      "limit": "Do not union versions or count the old and new assignments as independent corroboration. Full reasons for revision were not accessed."
+    }
+  ],
+  "predeclared_comparison_frame": "PREDECLARED_DISCRIMINATORS.md",
+  "design_status": "Retrospective selected-target investigation; internal frame recorded before new evidence-bearing retrieval, not external preregistration."
+}

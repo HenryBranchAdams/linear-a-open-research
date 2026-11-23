@@ -1,0 +1,232 @@
+{
+  "packet": "C045 archaeological anchors",
+  "status": "retrospective source-controlled analytical overlay",
+  "baseline_commit": "62064db9a1e07916959930ac7a8bec97434e2cdb",
+  "frozen_snapshot_modified": false,
+  "new_ancient_objects_discovered": 0,
+  "mission_action_and_participant_roles_established": false,
+  "records": [
+    {
+      "corpus_id": "PEZb7",
+      "inventory": [
+        "P89/533",
+        "SM 12069"
+      ],
+      "source": "A045-S1",
+      "locators": [
+        "printed 270, fig.4",
+        "printed 271",
+        "printed 273"
+      ],
+      "carrier": "restored pithos",
+      "findspot": "North Magazines of Petras palatial building",
+      "written_regions": [
+        {
+          "region": "a",
+          "source_reading": "AB08 / A",
+          "reading_qualification": "almost certain",
+          "preceding_oblique_traces": "source identifies three accidental scratches, not an admitted sign",
+          "incision": "light; relatively fine stylus",
+          "manufacturing_stage": "apparently after firing",
+          "stage_qualification": "author's apparent-graffito attribution; no independent material autopsy"
+        },
+        {
+          "region": "b",
+          "source_reading": "AB57-54-100/102 [unidentified] / JA-WA-100/102 [unidentified]",
+          "stable_prefix": [
+            "AB57",
+            "AB54"
+          ],
+          "third_sign": {
+            "preferred": "A100/102",
+            "qualification": "proposed, not certain",
+            "other_source_branches": [
+              "AB21f",
+              "A306"
+            ],
+            "alternative_note": "source finds no good epigraphic parallels for these alternatives; AB21f superscript verified from page pixels"
+          },
+          "terminal_mark": {
+            "admitted_reading": null,
+            "source_label": "unidentified sign",
+            "surface": "mutilated",
+            "spacing": "larger gap before final mark",
+            "possible_AB60": "only if the possible upper horizontal stroke is disregarded",
+            "numeral_1_admitted": false
+          },
+          "incision": "deep; rougher stylus",
+          "manufacturing_stage": "certainly before firing",
+          "stage_qualification": "reported by original editor"
+        }
+      ],
+      "frozen_branch": {
+        "transliteratedWords": [
+          "A",
+          "\n",
+          "JA-WA-PI",
+          "1"
+        ]
+      },
+      "branch_adjudication": "The original edition supplies a materially different suffix and terminal-mark branch. Preserve frozen input; use source branches in analysis. The actual Younger page and any later critical revision were not acquired.",
+      "source_suggested_different_persons": true,
+      "different_persons_established": false,
+      "independently_identified_commodity": null,
+      "independently_identified_participant": null,
+      "independently_established_transfer_direction": null,
+      "semantic_role_of_A": null,
+      "temporal_model_result": "All-marks-before-firing is conditionally inconsistent with the source's apparently post-firing a; source-attributed two-stage marking is retained. This does not determine what either inscription denotes.",
+      "group_context": {
+        "source": "A045-S6",
+        "locator": "printed55",
+        "claim": "36NorthMagazinespithoi probably containedoil; two inscribed",
+        "status": "qualified group interpretation; no target-specific sampleidentification"
+      },
+      "collective_capacity_context": {
+        "source": "A045-S8",
+        "locator": "printed358",
+        "litres_approximate": 20000,
+        "pithoi_count": 36,
+        "individual_capacity_inferred": false
+      }
+    },
+    {
+      "corpus_id": "PEZb8",
+      "inventory": [
+        "SM 11906"
+      ],
+      "source": "A045-S1",
+      "locators": [
+        "printed 272, fig.5",
+        "printed 273"
+      ],
+      "carrier": "complete pithos",
+      "findspot": "North Magazines of Petras palatial building",
+      "source_reading": "AB08 / A",
+      "incision": "light; rough stylus with almost split end; above relief bands",
+      "manufacturing_stage": null,
+      "independently_identified_contents": null,
+      "independently_identified_owner": null,
+      "shared_transaction_with_PEZb7": null,
+      "comparison": "Separate repeated A-bearing vessel; same region/site context does not hold contents, manufacture or transaction constant.",
+      "group_context": {
+        "source": "A045-S6",
+        "locator": "printed55",
+        "claim": "36NorthMagazinespithoi probably containedoil; two inscribed",
+        "status": "qualified group interpretation; no target-specific sampleidentification"
+      },
+      "collective_capacity_context": {
+        "source": "A045-S8",
+        "locator": "printed358",
+        "litres_approximate": 20000,
+        "pithoi_count": 36,
+        "individual_capacity_inferred": false
+      }
+    },
+    {
+      "corpus_id": "PEZg6",
+      "inventory": [
+        "P00/139"
+      ],
+      "source": "A045-S1",
+      "locators": [
+        "printed 267-269, fig.3",
+        "printed 273"
+      ],
+      "frozen_support": "Stone object",
+      "source_support": "terracotta rod",
+      "material_correction_admitted": true,
+      "support_classification_note": "Source explicitly invokes Zg as inscriptions on varied supports. Zg does not entail stone.",
+      "context": "MM III refuse pit in Sector III",
+      "context_source_version": "2012 primary publication",
+      "earlier_abstract_context": {
+        "source": "A045-S2",
+        "text": "House II, MM III pit",
+        "relationship_resolved": false
+      },
+      "source_lines": [
+        {
+          "line": 1,
+          "group": "I-NA-[unidentified]-TE",
+          "terminal_dot": true
+        },
+        {
+          "line": 2,
+          "group": "TA-NA-MA-JE",
+          "terminal_dot": true
+        }
+      ],
+      "third_sign_line1": {
+        "preferred": null,
+        "discussed_possible": "obscure AB81",
+        "adopted": false
+      },
+      "frozen_first_line_tokens": [
+        "I-NA",
+        "𐄁",
+        "TE"
+      ],
+      "word_boundary_control": "Do not treat frozen internal divider/token split as the original edition's word boundary; preserve the unidentified sign within the line1 group.",
+      "intentional_firing": "possible, not established",
+      "ritual_use": "proposed contextual analogy, not independently identified action",
+      "deity_identified": null,
+      "participant_role": null
+    },
+    {
+      "corpus_ids": [
+        "PEWy5",
+        "PEZg5"
+      ],
+      "status": "possible duplicate alias; not adjudicated",
+      "source": "A045-S1",
+      "additional_source": "A045-S5",
+      "locators": [
+        "Hallager printed 267",
+        "Mavroudi printed 227"
+      ],
+      "frozen_supports": {
+        "PEWy5": "Tablet",
+        "PEZg5": "Stone object"
+      },
+      "unicode_serialization_identical": true,
+      "frozen_readings": {
+        "PEWy5": "OLE-*307 1 1/2",
+        "PEZg5": "OLE *307 1 1/2"
+      },
+      "source_context": "An inscribed nodulus(?) without seal impression among the first five Petras inscriptions; House II.1; Mavroudi identifies Room K and cites 1996 fig.15.",
+      "exact_inventory_crosswalk_acquired": false,
+      "alias_collapse_admitted": false,
+      "cross_material_independent_attestation_admitted": false,
+      "needed": "Tsipopoulou-Hallager1996 pp38-39 fig15 and explicit later concordance."
+    },
+    {
+      "corpus_id": "GOWc3",
+      "inventory": [
+        "12.183"
+      ],
+      "source": "A045-S4",
+      "locators": [
+        "printed 446-448, fig.33"
+      ],
+      "findspot": "Gournia palace room16, LMIB context",
+      "carrier": "disk roundel",
+      "impressions": 2,
+      "seal_devices": "one cushion seal, according to reported microscopy",
+      "each_impression_countermark": "short vertical stroke; possible numeral1",
+      "face_mark": "circle with two internal dots",
+      "face_numeral_branches": [
+        "two vertical strokes=2",
+        "two horizontal strokes apparently20"
+      ],
+      "frozen_tokens": [
+        "*809",
+        "𐄑,𐄈"
+      ],
+      "stable_written_commodity_identity": null,
+      "independently_identified_seal_holder": null,
+      "independent_removal_event": null,
+      "source_interpretation": "Two items or twenty in two sets leaving Gournia under one individual; rests on generic roundel-function and device-to-person assumptions.",
+      "mission_result": "No new independently bound action or participant role. Keep separate from GOWc1; no re-promotion of universal impression scale.",
+      "image_pixels_inspected": false
+    }
+  ]
+}

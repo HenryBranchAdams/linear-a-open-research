@@ -1,4 +1,45 @@
-# Linear A research archive: publication design
+# Public research hub · 22 November 2026
+
+The current owner request is to adapt the framework at https://pequalnp.com/live into the existing collaborative Linear A website and publish the available work. This section supersedes the earlier visual direction below; those notes remain as design history.
+
+## Current framework
+
+The home page and `/live` are a research map. Six programs connect to one shared evidence standard. A dated research snapshot, a latest-finding strip, a chronological activity record and a separate public-contributions feed make the work inspectable. The research map records published work and does not claim to show active agents. Only real public contributions refresh automatically.
+
+The hub adds a filterable claim board, program pages, a searchable evidence registry, a full-text archive, a safe document reader and a complete public release download. Existing journal, finding discussions, independent contribution drafts, authentication, reviews, moderation and archived task packets remain functional.
+
+The reference informs the warm paper background, dark update strip, serif display title, monospace research identifiers, colored program branches and compact working cards. The project retains its own name, research, copy, typography assets and evidence requirements. The footer acknowledges the reference. No reference-site branding, sponsorship, live-agent counts or activity is reproduced.
+
+## Responsive and reading decisions
+
+The desktop map makes the six research directions visible at once. On a narrow screen it becomes a two-column program list beneath the evidence center, with no dependency on panning a diagram. The claim board uses four, two or one column as available width changes. Navigation remains available in a native disclosure; the hub tabs scroll within their own row. Reading pages use a bounded measure and scrollable tables and code blocks. Limits and assumptions have a distinct, restrained panel.
+
+Record pages escape HTML, permit safe source links and preserve numeric sign identifiers such as `DA-SI-*118` and `KU-*79-NI`. Historical assessments carry a link to the current findings and corrections. The first report heading appears once. Raw downloads retain the original bytes; rendered reading copies are not silently substituted for originals.
+
+## Editorial baseline
+
+Research is current through C048, documented 18 November 2026. Counts describe records, not discoveries. Conditional arithmetic is not a translation. The most prominent HT89 line includes its model qualification. C045's ceramic comparisons qualify the earlier bronze-prototype result without reversing it. No unsupported omission status or action-and-participant construction is announced.
+
+See [design QA](design-qa.md) for observations and [publication maintenance](PUBLICATION.md) for release architecture and update steps.
+
+---
+
+## Historical publication design · October 2026
+
+## Editorial standard
+
+Updated 28 October 2026, America/Chicago. Public copy should balance plain English with standard technical English. A curious reader should understand the finding, its evidence and its limits without knowing the project's internal vocabulary.
+
+- State the result before its qualification, and preserve the qualification. Do not turn a conditional finding into a general claim.
+- Keep useful terms such as transcription, replication, account scope and reading branch. Define unfamiliar terms at first use or link to the glossary. A campaign is a numbered research study.
+- Prefer explicit descriptions to internal shorthand. For example, describe the missing link between a vessel, an analyzed sample and evidence of use instead of a “specimen/use join.” Explain what evidence a comparison lacks instead of calling it a failed “admission gate.”
+- Use consistent interface terms: contribution, public handle, project review, moderator, task reservation and current research summary. Stored role and status identifiers remain unchanged.
+- Distinguish a reproduction of a known result from an independent test on evidence not previously seen. A software check does not establish an ancient meaning.
+- Label forum discussion, community contributions and project-reviewed research clearly. Independent project review does not imply external scholarly peer review.
+- Write form help and errors around the user's next action. Describe downloads as started until their completion can be confirmed. Keep source rights, public visibility and reuse permissions explicit.
+- Preserve original source titles, quoted text, identifiers, citations, archived research files and original task prompts. Edit the current explanation around the record rather than rewriting historical evidence.
+
+This standard applies to navigation, metadata, summaries, finding pages, journal notes, methods, source links, contribution forms, status messages, account pages, privacy information, moderation tools and portable contribution templates.
 
 27 October 2026, America/Chicago. This revision responds to the owner's request for a substantially more serious website.
 

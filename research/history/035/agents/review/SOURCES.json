@@ -1,0 +1,128 @@
+{
+  "audit_date": "2026-10-17",
+  "scope": "Independent Iteration35 review, authored metadata only; all raw and rendered publication inputs excluded from release.",
+  "sources": [
+    {
+      "id": "REV35-S01",
+      "author": "Artemis Karnava",
+      "year": 2018,
+      "title": "Seals, sealings and seal impressions from Akrotiri in Thera",
+      "series": "CMS Beiheft 10",
+      "record_url": "https://e-book.fwf.ac.at/detail/o:1267",
+      "download_url": "https://e-book.fwf.ac.at/api/object/o%3A1267/download",
+      "access_status": "Complete public PDF downloaded and inspected; FWF record has 2019 deposit/publication metadata, CMS edition is 2018.",
+      "local_file": "raw/Karnava2018_Akrotiri.pdf",
+      "pdf_pages": 428,
+      "printed_to_pdf_one_based_offset": 22,
+      "sha256": "751c5efca673e6a6e94173fc50e56e0678cedc519c421d70e377d4c7b81e6a86",
+      "relevant_printed_pages": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        149,
+        164,
+        165,
+        166,
+        170,
+        171,
+        172,
+        173,
+        176,
+        195,
+        196,
+        326,
+        327,
+        335
+      ],
+      "visually_inspected_printed_pages": [
+        107,
+        164,
+        165,
+        196,
+        326,
+        327
+      ],
+      "not_included_in_release": true
+    },
+    {
+      "id": "REV35-S02",
+      "authors": [
+        "Diamantis Panagiotopoulos",
+        "Yuval Goren"
+      ],
+      "year": 2008,
+      "title": "Die Herren der Ringe. Was gesiegelte Tonplomben über das Herrschaftssystem des minoischen Kreta verraten",
+      "url": "https://www.uni-heidelberg.de/presse/ruca/ruca08-3/dieh.html",
+      "access_status": "Public authors institutional report; complete HTML accessed. No per-object sample table in inspected page.",
+      "local_file": "raw/PanagiotopoulosGoren2008.html",
+      "sha256": "db1e7e0f11cfc87d3bee71a4d22fe1790418667040504f9b2a37685750117439",
+      "not_included_in_release": true
+    },
+    {
+      "id": "REV35-S03",
+      "author": "Erika Notti",
+      "conference_year": 2016,
+      "publication_year_unverified": true,
+      "title": "Writing in Late Bronze Age Thera. An overview of the development of writing practices, stricto sensu and lato sensu, during the Minoan cultural expansion of the 2nd millennium BC",
+      "venue": "Proceedings of the 12th International Congress of Cretan Studies",
+      "url": "https://12iccs.proceedings.gr/uploads/077_A_Notti-Erika_%CF%84.pdf",
+      "access_status": "Complete public proceedings PDF downloaded; firsthand epigraphic reassessment described by author.",
+      "local_file": "raw/Notti2016_TheranOverview.pdf",
+      "pdf_pages": 9,
+      "printed_to_pdf_one_based_offset": 0,
+      "sha256": "9b9ecee53733bd7f778d6cc4c1edf9a98e0b06385f97f6852de519c2082ec863",
+      "relevant_printed_pages": [
+        1,
+        3,
+        5
+      ],
+      "visually_inspected_printed_pages": [
+        3,
+        5
+      ],
+      "not_included_in_release": true
+    },
+    {
+      "id": "REV35-S04",
+      "authors": [
+        "Artemis Karnava",
+        "Irene Nikolakopoulou"
+      ],
+      "year": 2005,
+      "title": "A pithos fragment with a Linear A inscription from Akrotiri, Thera",
+      "venue": "Studi Micenei ed Egeo-Anatolici 47",
+      "printed_page_range": "213–225",
+      "record_url": "https://smea.ispc.cnr.it/?page_id=903",
+      "old_archive_link": "https://smea.isma.cnr.it/wp-content/uploads/2016/02/Karnava-Nikolakopoulou_A-pithos-fragment-with-a-Linear-A-inscription-from-Akrotiri-Thera.pdf",
+      "download_url": "https://smea.ispc.cnr.it/wp-content/uploads/2016/02/Karnava-Nikolakopoulou_A-pithos-fragment-with-a-Linear-A-inscription-from-Akrotiri-Thera.pdf",
+      "access_status": "Complete publisher PDF downloaded from migrated public CNR host, HTTP200. Old isma host timed out/502; no access control bypass.",
+      "local_file": "raw/KarnavaNikolakopoulou2005_Pithos.pdf",
+      "pdf_pages": 13,
+      "printed_to_pdf_one_based_offset": -212,
+      "sha256": "6d17d735c380b3356db5872a3ab6189b8044fe6e9ee317275620d490b5aacf26",
+      "relevant_printed_pages": [
+        214,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225
+      ],
+      "visually_inspected_printed_pages": [
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "not_included_in_release": true
+    }
+  ]
+}

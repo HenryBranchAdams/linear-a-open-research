@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "reviewed_at_utc": "2026-10-17T01:41:28.072133+00:00",
+  "scope": "Current authored working checkpoint continuity; final portable archive contents not yet inspected in this record.",
+  "frozen_snapshot": {
+    "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "records": 1721,
+    "matches_prior_working_snapshot": true,
+    "matches_exact_prior_archive": true
+  },
+  "prior_archive": {
+    "sha256": "60e6c45832030ae400304adf794243283623457d9c541897f923d93f03d0d43c",
+    "bytes": 8880608,
+    "matches_prior_deliverable_bytes": true
+  },
+  "registries": {
+    "claims": {
+      "inherited": 73,
+      "current": 79,
+      "prefix_unchanged": true,
+      "history_matches_exact_prior_archive": true,
+      "unique_ids": true,
+      "current_sha256": "677d571f84a0bc5f451466b4805a40bc0d6fd0335a6c60d57405f161486403a7"
+    },
+    "experiments": {
+      "inherited": 22,
+      "current": 26,
+      "prefix_unchanged": true,
+      "history_matches_exact_prior_archive": true,
+      "unique_ids": true,
+      "current_sha256": "af088f5d4f95323c22046a62089e433b4824e1f7f6a7dd47df641700b8ff3e90"
+    },
+    "sources": {
+      "inherited": 55,
+      "current": 85,
+      "prefix_unchanged": true,
+      "history_matches_exact_prior_archive": true,
+      "unique_ids": true,
+      "current_sha256": "1ef162b8de9f751b80a28e17c1814e7c00e0b394a7c51a4abc610323cd41720d"
+    }
+  },
+  "new_claim_dependencies_resolve": true,
+  "new_claim_evidence_paths_exist": true,
+  "new_claim_action_and_participant_fields_null": true,
+  "new_source_records_count_new_ancient_objects_zero": true,
+  "full_external_source_payloads_in_final_archive_checked": false,
+  "limitations": [
+    "Source and claim review is documented separately; consistency of metadata is not validation of archaeological truth.",
+    "Current registry hashes identify this review snapshot; a final rebuilt archive requires its own content and manifest check."
+  ]
+}

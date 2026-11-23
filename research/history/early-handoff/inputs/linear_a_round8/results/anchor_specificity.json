@@ -1,0 +1,42 @@
+{
+  "target": "TA-NA-TO",
+  "target_status": "Reported Linear B personal name",
+  "rules_are_explicit_assumptions_not_sound_laws": true,
+  "candidate_comparison": [
+    {
+      "form": "TA-NA-TE",
+      "sign_edit_distance_to_TA_NA_TO": 1,
+      "exact": false,
+      "final_vowel": true,
+      "final_vowel_and_optional_A": true
+    },
+    {
+      "form": "TA-NA-TI",
+      "sign_edit_distance_to_TA_NA_TO": 1,
+      "exact": false,
+      "final_vowel": true,
+      "final_vowel_and_optional_A": true
+    },
+    {
+      "form": "A-TA-NA-TE",
+      "sign_edit_distance_to_TA_NA_TO": 2,
+      "exact": false,
+      "final_vowel": false,
+      "final_vowel_and_optional_A": true
+    }
+  ],
+  "index_matches": {
+    "exact": [],
+    "final_vowel": [
+      "TA-NA-TE",
+      "TA-NA-TI"
+    ],
+    "final_vowel_and_optional_A": [
+      "A-TA-NA-TE",
+      "TA-NA-TE",
+      "TA-NA-TI"
+    ]
+  },
+  "TI_uniquely_identified_by_final_vowel_rule": false,
+  "interpretation": "Context, not this matching rule alone, must distinguish the candidates."
+}

@@ -1,0 +1,54 @@
+{
+  "status": "pass",
+  "mode": "portable_logical_only",
+  "scope": "Implementation/source-mapping QA. Abstract graph enumeration is not a count or probability of ancient event sequences.",
+  "code_sha256": "876e16cdf00887318e14e98e545be12541f493776afe007d7e3a70d87f1d8b31",
+  "input_sha256": "d6782fe1b43b5655eb45b5f26d9e7642503039d36d288f343cd0d410936ac5e1",
+  "stored_output_sha256": "c6ef1559c530c02c33d59559363ea3e06978e1cceba5bf7b0f46306ff6fa1307",
+  "stored_output_reproduced": true,
+  "source_page_metadata_verified": true,
+  "source_pdf_hash_verified_this_run": false,
+  "prior_snapshot_direct_bytes_checked_this_run": false,
+  "object_crosswalk_verified": true,
+  "frozen_snapshot_preserved": true,
+  "input_unmodified": true,
+  "actual_rivals_match_enumeration_oracle": true,
+  "omissions": [
+    {
+      "omitted_edge": "E1",
+      "verified_status": "compatible_not_entailed"
+    },
+    {
+      "omitted_edge": "E2",
+      "verified_status": "contradicted_by_source_order"
+    },
+    {
+      "omitted_edge": "E3",
+      "verified_status": "compatible_not_entailed"
+    },
+    {
+      "omitted_edge": "E4",
+      "verified_status": "compatible_not_entailed"
+    }
+  ],
+  "semantic_nulls_verified": true,
+  "abstract_algorithm_graphs_checked": null,
+  "abstract_cyclic_graphs_rejected": null,
+  "abstract_pair_assessments_checked": null,
+  "invalid_graph_fixtures_rejected": [
+    "duplicate_node",
+    "unknown_edge_node",
+    "self_cycle"
+  ],
+  "skipped_checks": [
+    "Original primary PDF bytes and their hash: research inputs excluded from portable release.",
+    "Direct earlier iteration snapshot bytes: portable mode checks the recorded inherited snapshot digest instead.",
+    "Broad abstract-graph sweep: already performed and retained in ORDER_IMPLEMENTATION_REVIEW.json."
+  ],
+  "limits": [
+    "Source observations are reviewed archaeologically in the accompanying audit; the code cannot validate their truth.",
+    "The source-conditioned ensemble node does not independently date every shallow numerical stroke.",
+    "Role compatibility is supplied by the semantic audit, not calculated from graph topology.",
+    "No tests infer an action meaning, participant identity, exact quantity or ancient sequence count."
+  ]
+}

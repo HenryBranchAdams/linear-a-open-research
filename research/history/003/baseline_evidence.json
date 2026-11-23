@@ -1,0 +1,751 @@
+{
+  "metadata": {
+    "title": "Linear A: boundary-aware cross-register counterhypothesis",
+    "research_date": "2026-09-04",
+    "curation": "Manual, selected primary-edition excerpts; not a complete corpus.",
+    "status_legend": {
+      "P": "preserved according to consulted transcription",
+      "D": "doubtful reading",
+      "R": "restored, not surviving",
+      "G": "gap"
+    },
+    "quantity_policy": "Numbers/fraction labels retained as printed strings; no quantities converted into number of named people.",
+    "not_done": [
+      "No full-corpus scan",
+      "No new English sentence deciphered",
+      "No p-values or likelihood estimates",
+      "No blind hold-out experiment",
+      "No object autopsy",
+      "No claim of global research priority"
+    ],
+    "dependency_note": "Different mirrored pages share an editorial tradition; they are not independent editions."
+  },
+  "sources": {
+    "IO16": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/IOZa16.html",
+      "author": "John G. Younger",
+      "edition": "Karetsou/Godart/Olivier 2002–2003, pp. 443–444, cited by the mirror",
+      "access": "Transcription and linked low-resolution facsimile inspected. Original two-page article not retrieved."
+    },
+    "IO16_IMAGE": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/images/IOZa16-Facsimile.jpg",
+      "access": "Rendered in browser; no high-resolution autopsy or fracture measurement."
+    },
+    "IO16_ORIGINAL": {
+      "url": "https://revistas.usal.es/dos/index.php/0544-3733/article/view/16498/17135",
+      "access": "Located, but repeated retrieval timed out; content NOT inspected."
+    },
+    "HT9": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT9.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 18–19",
+      "access": "Transcription and commentary inspected."
+    },
+    "HT39": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT39.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 74–75",
+      "access": "Full mirrored commentary retrieved through Exa."
+    },
+    "HT47": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT47.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 90–91",
+      "access": "Transcription and commentary inspected."
+    },
+    "HT119": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/HT119.html",
+      "author": "John G. Younger",
+      "edition": "GORILA I, pp. 202–203",
+      "access": "Full mirrored commentary retrieved through Exa."
+    },
+    "AP2": {
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/commentary/APZa2.html",
+      "author": "John G. Younger",
+      "edition": "GORILA IV, pp. 4–5",
+      "access": "Transcription and commentary inspected; no new autopsy."
+    },
+    "DV2020": {
+      "url": "https://www.researchgate.net/publication/352343395_Names_and_designations_of_people_in_Linear_A_A_contextual_study_of_tablets_HT_85_and_117",
+      "doi": "10.2307/j.ctv1q26kwq.9",
+      "author": "Brent Davis and Miguel Valério",
+      "title": "Names and Designations of People in Linear A: A Contextual Study of Tablets HT 85 and 117",
+      "year": 2020,
+      "access": "Author-posted full-text HTML extraction inspected. Linear B comparison is this paper’s proposal, not independently collated here."
+    },
+    "MONTI": {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kadmos-2022-0005/html",
+      "author": "Orazio Monti",
+      "title": "Some observations on the language of Linear A",
+      "access": "Publisher abstract/metadata; not full article."
+    },
+    "THOMAS": {
+      "url": "https://www.degruyterbrill.com/de/document/doi/10.1515/kadmos-2020-0001/html",
+      "author": "Rose Thomas",
+      "title": "Some reflections on morphology in the language of the Linear A libation formula",
+      "access": "Publisher abstract/metadata; not full article."
+    },
+    "DAVIS2026": {
+      "url": "https://www.cambridge.org/core/books/abs/undeciphered-aegean-scripts/linear-a-syntax-and-orthography/2A6AFD14486F04532021EBBB3557FA1B",
+      "author": "Brent Davis",
+      "access": "Chapter summary only; detailed current prior-art audit incomplete."
+    }
+  },
+  "lexical_occurrences": [
+    {
+      "id": "HT 9:a.1:SA-RO",
+      "object": "HT 9",
+      "locus": "a.1",
+      "signs": [
+        {
+          "sign": "SA",
+          "status": "P"
+        },
+        {
+          "sign": "RO",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": null,
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.2:PA-DE",
+      "object": "HT 9",
+      "locus": "a.2",
+      "signs": [
+        {
+          "sign": "PA",
+          "status": "P"
+        },
+        {
+          "sign": "DE",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "5JE",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.2–3:*306-TU",
+      "object": "HT 9",
+      "locus": "a.2–3",
+      "signs": [
+        {
+          "sign": "*306",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.3:DI-NA-U",
+      "object": "HT 9",
+      "locus": "a.3",
+      "signs": [
+        {
+          "sign": "DI",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "U",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "4",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.3–4:QE-PU",
+      "object": "HT 9",
+      "locus": "a.3–4",
+      "signs": [
+        {
+          "sign": "QE",
+          "status": "P"
+        },
+        {
+          "sign": "PU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.4:*324-DI-RA",
+      "object": "HT 9",
+      "locus": "a.4",
+      "signs": [
+        {
+          "sign": "*324",
+          "status": "P"
+        },
+        {
+          "sign": "DI",
+          "status": "P"
+        },
+        {
+          "sign": "RA",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2J",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.4–5:TA-I-*123",
+      "object": "HT 9",
+      "locus": "a.4–5",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2J",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.5–6:A-RU",
+      "object": "HT 9",
+      "locus": "a.5–6",
+      "signs": [
+        {
+          "sign": "A",
+          "status": "P"
+        },
+        {
+          "sign": "RU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "4E",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:a.6:KU-RO",
+      "object": "HT 9",
+      "locus": "a.6",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "RO",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "31JE",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 9:b.4:TA-I-*123",
+      "object": "HT 9",
+      "locus": "b.4",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "D"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT9",
+      "quantity_as_edited": "2",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 39:.1:TA-I-*123",
+      "object": "HT 39",
+      "locus": ".1",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT39",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 47:a.1–2:KU-PA3-NA-TU",
+      "object": "HT 47",
+      "locus": "a.1–2",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "PA3",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT47",
+      "quantity_as_edited": "20",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.2:RI-MI-SI",
+      "object": "HT 119",
+      "locus": ".2",
+      "signs": [
+        {
+          "sign": "RI",
+          "status": "P"
+        },
+        {
+          "sign": "MI",
+          "status": "P"
+        },
+        {
+          "sign": "SI",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "13",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.2:KO-JA",
+      "object": "HT 119",
+      "locus": ".2",
+      "signs": [
+        {
+          "sign": "KO",
+          "status": "P"
+        },
+        {
+          "sign": "JA",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.3:KU-PA3-NA-TU",
+      "object": "HT 119",
+      "locus": ".3",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "PA3",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "7",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.4:JA-*345",
+      "object": "HT 119",
+      "locus": ".4",
+      "signs": [
+        {
+          "sign": "JA",
+          "status": "P"
+        },
+        {
+          "sign": "*345",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "10",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.4:*306-TU",
+      "object": "HT 119",
+      "locus": ".4",
+      "signs": [
+        {
+          "sign": "*306",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "2",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.4:*327-JU",
+      "object": "HT 119",
+      "locus": ".4",
+      "signs": [
+        {
+          "sign": "*327",
+          "status": "P"
+        },
+        {
+          "sign": "JU",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "8",
+      "semantic_role": "unassigned"
+    },
+    {
+      "id": "HT 119:.5:KU-RO",
+      "object": "HT 119",
+      "locus": ".5",
+      "signs": [
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "RO",
+          "status": "P"
+        }
+      ],
+      "left_complete": true,
+      "right_complete": true,
+      "source": "HT119",
+      "quantity_as_edited": "160",
+      "semantic_role": "unassigned"
+    }
+  ],
+  "fragments": [
+    {
+      "id": "IO Za 16:a:first_group",
+      "object": "IO Za 16",
+      "source": "IO16",
+      "signs": [
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "left_complete": false,
+      "right_complete": true,
+      "printed_excerpt": "]*123 • JA-SA-SA-RA-ME • U-NA-RU-KA[",
+      "notes": "Left fracture is not a witnessed word boundary. Final NA-SI of the UNA sequence is restored in the mirror and omitted here. This entry does not presume a commodity or personal name."
+    },
+    {
+      "id": "AP Za 2:extended_group",
+      "object": "AP Za 2",
+      "source": "AP2",
+      "signs": [
+        {
+          "sign": "I",
+          "status": "D"
+        },
+        {
+          "sign": "KU",
+          "status": "P"
+        },
+        {
+          "sign": "PA3",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TU",
+          "status": "P"
+        },
+        {
+          "sign": "NA",
+          "status": "P"
+        },
+        {
+          "sign": "TE",
+          "status": "P"
+        }
+      ],
+      "left_complete": false,
+      "right_complete": false,
+      "printed_excerpt": "]I?-KU-PA3-NA-TU-NA-TE[",
+      "notes": "Initial I doubtful. The six following signs survive in the consulted transcription. No surviving final boundary after TE. Proposed reordering of fragments is not recorded as an observation."
+    }
+  ],
+  "countermodels": [
+    {
+      "id": "IO16_LOGOGRAM",
+      "target": "IO Za 16:a:first_group",
+      "signs": [
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "interpretation": "Standalone sign, possibly the logogram conventionally labelled AROM.",
+      "status": "existing interpretation; semantic value not newly established"
+    },
+    {
+      "id": "IO16_TAI123_ENDING",
+      "target": "IO Za 16:a:first_group",
+      "signs": [
+        {
+          "sign": "TA",
+          "status": "P"
+        },
+        {
+          "sign": "I",
+          "status": "P"
+        },
+        {
+          "sign": "*123",
+          "status": "P"
+        }
+      ],
+      "interpretation": "Lost TA-I followed by surviving *123, ending the group attested in HT 9 and HT 39.",
+      "status": "newly investigated counterhypothesis, NOT an attested restoration or priority claim"
+    }
+  ],
+  "linear_b_comparison": {
+    "source": "DV2020",
+    "linear_a": [
+      {
+        "sign": "KU",
+        "status": "P"
+      },
+      {
+        "sign": "PA3",
+        "status": "P"
+      },
+      {
+        "sign": "NA",
+        "status": "P"
+      },
+      {
+        "sign": "TU",
+        "status": "P"
+      }
+    ],
+    "linear_b": [
+      {
+        "sign": "KA",
+        "status": "P"
+      },
+      {
+        "sign": "PA3",
+        "status": "P"
+      },
+      {
+        "sign": "NA",
+        "status": "P"
+      },
+      {
+        "sign": "TO",
+        "status": "P"
+      }
+    ],
+    "linear_b_object": "KN As 1516",
+    "classification": "personal name in cited study",
+    "status": "published proposed correspondence; two sign labels differ; not the same historical person established"
+  },
+  "role_models": [
+    {
+      "id": "GIVE",
+      "english_template": "X gives Y",
+      "layout": [
+        "P",
+        "X",
+        "Y"
+      ],
+      "x_type": "person",
+      "y_type": "material",
+      "x_role": "source",
+      "compatible_x_roles": [
+        "agent",
+        "source"
+      ],
+      "relation": "transfer",
+      "theme_changes_owner": true,
+      "ritual_context_compatible": true,
+      "requires_sacral_status_change": false
+    },
+    {
+      "id": "RECEIVE",
+      "english_template": "X receives Y",
+      "layout": [
+        "P",
+        "X",
+        "Y"
+      ],
+      "x_type": "person",
+      "y_type": "material",
+      "x_role": "goal",
+      "compatible_x_roles": [
+        "goal"
+      ],
+      "relation": "transfer",
+      "theme_changes_owner": true,
+      "ritual_context_compatible": true,
+      "requires_sacral_status_change": false
+    },
+    {
+      "id": "CONSECRATE",
+      "english_template": "X consecrates Y",
+      "layout": [
+        "P",
+        "X",
+        "Y"
+      ],
+      "x_type": "person",
+      "y_type": "material",
+      "x_role": "agent",
+      "compatible_x_roles": [
+        "agent",
+        "source"
+      ],
+      "relation": "sacral_status_change",
+      "theme_changes_owner": null,
+      "ritual_context_compatible": true,
+      "requires_sacral_status_change": true
+    },
+    {
+      "id": "OWN",
+      "english_template": "X owns Y",
+      "layout": [
+        "P",
+        "X",
+        "Y"
+      ],
+      "x_type": "person",
+      "y_type": "material",
+      "x_role": "possessor",
+      "compatible_x_roles": [
+        "possessor"
+      ],
+      "relation": "possession",
+      "theme_changes_owner": false,
+      "ritual_context_compatible": true,
+      "requires_sacral_status_change": false
+    }
+  ],
+  "assumed_observations": {
+    "layout": [
+      "P",
+      "X",
+      "Y"
+    ],
+    "x_type": "person",
+    "y_type": "material",
+    "ritual_context_compatible": true
+  },
+  "assumed_observations_status": "Strong hypothetical grants used for an identifiability check, not verified facts about AP Za 2 or IO Za 16.",
+  "conditional_new_evidence": {
+    "X_independently_identified_as_source": {
+      "independent_x_role": "source"
+    },
+    "X_independently_identified_as_goal": {
+      "independent_x_role": "goal"
+    },
+    "action_independently_identified_as_consecration": {
+      "requires_sacral_status_change": true
+    }
+  },
+  "strict_caveat": "Survival in these small tests means compatibility with encoded constraints, not archaeological truth."
+}

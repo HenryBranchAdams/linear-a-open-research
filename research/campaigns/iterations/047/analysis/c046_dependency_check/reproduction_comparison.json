@@ -1,0 +1,17 @@
+{
+  "account_results_identical_excluding_input_provenance": true,
+  "old_inputs": {
+    "corpus_file": "discovery_snapshot.json",
+    "corpus_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "overlay_file": "account_source_overlay.json",
+    "overlay_sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225"
+  },
+  "new_inputs": {
+    "corpus_file": "working_discovery_snapshot.json",
+    "corpus_sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+    "overlay_file": "account_source_overlay.json",
+    "overlay_sha256": "0d18ae17657d6e706bc98042cacc60b908476e3a058624d3ecbdc33895b11225"
+  },
+  "cause": "Working corrections affect HTWc3024, HT86b, GOWc3 and PH(?)31b; none enters the selected C046 SA-RA2 numerical contrasts.",
+  "fraction_or_zero_assumptions_changed": false
+}

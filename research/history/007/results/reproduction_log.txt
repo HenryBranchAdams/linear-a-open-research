@@ -1,0 +1,30 @@
+Saved 35 selected observation rows and 25 sources.
+
+{
+  "index_rows": 1019,
+  "eligible_distinct_sign_strings": 946,
+  "index_sha256": "9722d073a30d134f333c1f3771e140bc3412f666f6d285545e838feb74bf34f6",
+  "selected_observation_rows": 35,
+  "distinct_document_identifiers": 22,
+  "source_records": 25,
+  "strict_as_edited_observation_rows": 27,
+  "minimum_two_preceding_signs_final_CV_pairs": 7,
+  "pair_audit_status_counts": {
+    "index_only": 2,
+    "complete_written_comparison": 2,
+    "boundary_problem": 2,
+    "partial_source_audit": 1
+  },
+  "default_three_corner_candidates_all_vowels": 3,
+  "default_three_corner_candidates_after_boundary_mask": 1,
+  "default_three_corner_candidates_EI_only": 1,
+  "missing_TANA_square_cells": [
+    "A-TA-NA-TI"
+  ],
+  "semantic_goal_achieved": false,
+  "scope": "Exploratory bounded screen plus selected editorial-text audits. No new visual reading; no corpus-wide absence or publication-priority claim."
+}
+
+Wrote Markdown, standalone HTML and claim ledger.
+
+Data and analytical outputs regenerated; software tests passed. This is not a validation of a decipherment.

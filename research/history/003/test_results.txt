@@ -1,0 +1,40 @@
+test_HT9b_uncertainty_changes_test (test_analysis.AccountsAndIntegration.test_HT9b_uncertainty_changes_test) ... ok
+test_exact_last_group_total (test_analysis.AccountsAndIntegration.test_exact_last_group_total) ... ok
+test_fraction_not_erased (test_analysis.AccountsAndIntegration.test_fraction_not_erased) ... ok
+test_impression_control (test_analysis.AccountsAndIntegration.test_impression_control) ... ok
+test_no_decipherment_claim (test_analysis.AccountsAndIntegration.test_no_decipherment_claim) ... ok
+test_no_full_corpus_claim (test_analysis.AccountsAndIntegration.test_no_full_corpus_claim) ... ok
+test_one_group_two_seals (test_analysis.AccountsAndIntegration.test_one_group_two_seals) ... ok
+test_only_three_additional_order_rows_discriminate (test_analysis.AccountsAndIntegration.test_only_three_additional_order_rows_discriminate) ... ok
+test_personal_name_not_falsified (test_analysis.AccountsAndIntegration.test_personal_name_not_falsified) ... ok
+test_simple_settlement_fails_both_directions (test_analysis.AccountsAndIntegration.test_simple_settlement_fails_both_directions) ... ok
+test_strict_exclusions_retained (test_analysis.AccountsAndIntegration.test_strict_exclusions_retained) ... ok
+test_symmetry_demonstrated (test_analysis.AccountsAndIntegration.test_symmetry_demonstrated) ... ok
+test_two_complete_multisign_candidates (test_analysis.AccountsAndIntegration.test_two_complete_multisign_candidates) ... ok
+test_doubtful_sign_not_promoted (test_analysis.Boundaries.test_doubtful_sign_not_promoted) ... ok
+test_internal_sign_cannot_match (test_analysis.Boundaries.test_internal_sign_cannot_match) ... ok
+test_missing_preceding_divider_is_not_a_divider (test_analysis.Boundaries.test_missing_preceding_divider_is_not_a_divider) ... ok
+test_new_rival (test_analysis.Boundaries.test_new_rival) ... ok
+test_no_global_arom_alias (test_analysis.Boundaries.test_no_global_arom_alias) ... ok
+test_observed_divider_rules_out_longer_word (test_analysis.Boundaries.test_observed_divider_rules_out_longer_word) ... ok
+test_old_candidate (test_analysis.Boundaries.test_old_candidate) ... ok
+test_one_sign_capacity_allows_one_sign (test_analysis.Boundaries.test_one_sign_capacity_allows_one_sign) ... ok
+test_one_sign_capacity_rejects_two_sign_prefix (test_analysis.Boundaries.test_one_sign_capacity_rejects_two_sign_prefix) ... ok
+test_restoration_not_promoted (test_analysis.Boundaries.test_restoration_not_promoted) ... ok
+test_second_internal_control (test_analysis.Boundaries.test_second_internal_control) ... ok
+test_source_specific_alias (test_analysis.Boundaries.test_source_specific_alias) ... ok
+test_standalone (test_analysis.Boundaries.test_standalone) ... ok
+test_unknown_status_rejected (test_analysis.Boundaries.test_unknown_status_rejected) ... ok
+test_all_three_label_orders_fit (test_analysis.OrderAudit.test_all_three_label_orders_fit) ... ok
+test_bad_four_label_permutation (test_analysis.OrderAudit.test_bad_four_label_permutation) ... ok
+test_both_directions (test_analysis.OrderAudit.test_both_directions) ... ok
+test_five_label_order (test_analysis.OrderAudit.test_five_label_order) ... ok
+test_four_label_order_is_informative (test_analysis.OrderAudit.test_four_label_order_is_informative) ... ok
+test_no_multiple_circuits (test_analysis.OrderAudit.test_no_multiple_circuits) ... ok
+test_two_label_return (test_analysis.OrderAudit.test_two_label_return) ... ok
+test_unknown_label (test_analysis.OrderAudit.test_unknown_label) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.163s
+
+OK

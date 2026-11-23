@@ -1,0 +1,441 @@
+{
+  "HT103": {
+    "KIRA_equals_KIRO_sign_sequence": false,
+    "all_post_heading_entries_sum": "27",
+    "candidate_subtraction_residual": "0",
+    "heading_minus_flat_entries": "13",
+    "structural_similarity_is_not_referent_identity": true
+  },
+  "HT34": {
+    "countermodels": [
+      {
+        "K_interpretation": "unfulfilled",
+        "P_interpretation": "fulfilled",
+        "hypothesis": "fulfillment",
+        "lexical_meaning_established": false,
+        "numerical_predictions": {
+          "P_le_reference": true,
+          "partition": true
+        }
+      },
+      {
+        "K_interpretation": "still_open",
+        "P_interpretation": "canceled",
+        "hypothesis": "cancellation",
+        "lexical_meaning_established": false,
+        "numerical_predictions": {
+          "P_le_reference": true,
+          "partition": true
+        }
+      },
+      {
+        "K_interpretation": "unallocated",
+        "P_interpretation": "allocated",
+        "hypothesis": "allocation",
+        "lexical_meaning_established": false,
+        "numerical_predictions": {
+          "P_le_reference": true,
+          "partition": true
+        }
+      }
+    ],
+    "screen": {
+      "blockers": [],
+      "candidate_le_reference": true,
+      "eligible": true,
+      "new_independent_confirmation": false,
+      "semantic_identification": false
+    },
+    "state_sensitivity": [
+      {
+        "associated_with_kiro": null,
+        "closure_residual": "0",
+        "kiro_quantity": "30",
+        "state": "erased"
+      },
+      {
+        "associated_with_kiro": true,
+        "closure_residual": "-7",
+        "kiro_quantity": "37",
+        "state": "written"
+      },
+      {
+        "associated_with_kiro": false,
+        "closure_residual": "0",
+        "kiro_quantity": "30",
+        "state": "written"
+      },
+      {
+        "associated_with_kiro": null,
+        "closure_residual": null,
+        "kiro_quantity": null,
+        "state": "written"
+      },
+      {
+        "associated_with_kiro": true,
+        "closure_residual": null,
+        "kiro_quantity": null,
+        "state": "unknown"
+      }
+    ]
+  },
+  "HT8": {
+    "separate_marker": {
+      "left": "6",
+      "residual": "0",
+      "right": "6",
+      "status": "conditional_on_disputed_segmentation_and_flat_same_account_model"
+    },
+    "word_group": {
+      "left": null,
+      "residual": null,
+      "right": "6",
+      "status": "no_separately_licensed_pa3_quantity"
+    }
+  },
+  "HT9": {
+    "alternative_A_SI_as_A_RU": {
+      "absolute_difference_as_small_or_smaller": 36,
+      "conditional_fraction": "1/140",
+      "distinct_nonincrease_assignments": 3,
+      "distinct_quantity_assignments": 420,
+      "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+      "labeled_permutations": 5040,
+      "nonincrease_assignments": 36,
+      "observed_absolute_difference_sum": "7",
+      "observed_ties": 2,
+      "ties_as_many_or_more": 360,
+      "violation_histogram": {
+        "0": 36,
+        "1": 864,
+        "2": 2592,
+        "3": 1440,
+        "4": 108
+      }
+    },
+    "back_entry_sum": "24",
+    "back_paired_sum": "21",
+    "back_total_minus_entries": "0",
+    "back_written_total": "24",
+    "constant_deduction_exists": false,
+    "correction_candidates": [
+      {
+        "addition_residual": "3/2",
+        "candidate": "3/4",
+        "subtraction_residual": "0"
+      },
+      {
+        "addition_residual": "2",
+        "candidate": "5/4",
+        "subtraction_residual": "-1/2"
+      }
+    ],
+    "declines": 4,
+    "entry_sum_difference": "7",
+    "front_entry_sum": "31",
+    "front_paired_sum": "107/4",
+    "front_total_minus_entries": "3/4",
+    "front_written_total": "127/4",
+    "increases": 0,
+    "independent_object_count": 1,
+    "leave_one_pair_out": [
+      {
+        "absolute_difference_as_small_or_smaller": 6,
+        "conditional_fraction": "1/20",
+        "distinct_nonincrease_assignments": 1,
+        "distinct_quantity_assignments": 20,
+        "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+        "labeled_permutations": 120,
+        "nonincrease_assignments": 6,
+        "observed_absolute_difference_sum": "3",
+        "observed_ties": 2,
+        "omitted_label": "PA-DE",
+        "ties_as_many_or_more": 18,
+        "violation_histogram": {
+          "0": 6,
+          "1": 60,
+          "2": 54
+        }
+      },
+      {
+        "absolute_difference_as_small_or_smaller": 12,
+        "conditional_fraction": "1/10",
+        "distinct_nonincrease_assignments": 2,
+        "distinct_quantity_assignments": 20,
+        "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+        "labeled_permutations": 120,
+        "nonincrease_assignments": 12,
+        "observed_absolute_difference_sum": "15/4",
+        "observed_ties": 2,
+        "omitted_label": "*306-TU",
+        "ties_as_many_or_more": 18,
+        "violation_histogram": {
+          "0": 12,
+          "1": 72,
+          "2": 36
+        }
+      },
+      {
+        "absolute_difference_as_small_or_smaller": 4,
+        "conditional_fraction": "1/30",
+        "distinct_nonincrease_assignments": 2,
+        "distinct_quantity_assignments": 60,
+        "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+        "labeled_permutations": 120,
+        "nonincrease_assignments": 4,
+        "observed_absolute_difference_sum": "21/4",
+        "observed_ties": 2,
+        "omitted_label": "*324-DI-RA",
+        "ties_as_many_or_more": 12,
+        "violation_histogram": {
+          "0": 4,
+          "1": 48,
+          "2": 60,
+          "3": 8
+        }
+      },
+      {
+        "absolute_difference_as_small_or_smaller": 4,
+        "conditional_fraction": "1/30",
+        "distinct_nonincrease_assignments": 2,
+        "distinct_quantity_assignments": 60,
+        "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+        "labeled_permutations": 120,
+        "nonincrease_assignments": 4,
+        "observed_absolute_difference_sum": "23/4",
+        "observed_ties": 1,
+        "omitted_label": "QE-PU",
+        "ties_as_many_or_more": 24,
+        "violation_histogram": {
+          "0": 4,
+          "1": 48,
+          "2": 60,
+          "3": 8
+        }
+      },
+      {
+        "absolute_difference_as_small_or_smaller": 4,
+        "conditional_fraction": "1/30",
+        "distinct_nonincrease_assignments": 2,
+        "distinct_quantity_assignments": 60,
+        "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+        "labeled_permutations": 120,
+        "nonincrease_assignments": 4,
+        "observed_absolute_difference_sum": "21/4",
+        "observed_ties": 2,
+        "omitted_label": "TA-I-*123",
+        "ties_as_many_or_more": 12,
+        "violation_histogram": {
+          "0": 4,
+          "1": 48,
+          "2": 60,
+          "3": 8
+        }
+      },
+      {
+        "absolute_difference_as_small_or_smaller": 6,
+        "conditional_fraction": "1/20",
+        "distinct_nonincrease_assignments": 1,
+        "distinct_quantity_assignments": 20,
+        "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+        "labeled_permutations": 120,
+        "nonincrease_assignments": 6,
+        "observed_absolute_difference_sum": "23/4",
+        "observed_ties": 1,
+        "omitted_label": "DI-NA-U",
+        "ties_as_many_or_more": 72,
+        "violation_histogram": {
+          "0": 6,
+          "1": 60,
+          "2": 54
+        }
+      }
+    ],
+    "pa3_semantic_support": "unresolved_scope_and_observationally_equivalent_interpretations",
+    "paired_reduction": "23/4",
+    "paired_rows": [
+      {
+        "back": "3",
+        "back_front_ratio": "12/23",
+        "front": "23/4",
+        "label": "PA-DE",
+        "reduction": "11/4"
+      },
+      {
+        "back": "8",
+        "back_front_ratio": "4/5",
+        "front": "10",
+        "label": "*306-TU",
+        "reduction": "2"
+      },
+      {
+        "back": "2",
+        "back_front_ratio": "4/5",
+        "front": "5/2",
+        "label": "*324-DI-RA",
+        "reduction": "1/2"
+      },
+      {
+        "back": "2",
+        "back_front_ratio": "1",
+        "front": "2",
+        "label": "QE-PU",
+        "reduction": "0"
+      },
+      {
+        "back": "2",
+        "back_front_ratio": "4/5",
+        "front": "5/2",
+        "label": "TA-I-*123",
+        "reduction": "1/2"
+      },
+      {
+        "back": "4",
+        "back_front_ratio": "1",
+        "front": "4",
+        "label": "DI-NA-U",
+        "reduction": "0"
+      }
+    ],
+    "permutation": {
+      "absolute_difference_as_small_or_smaller": 12,
+      "conditional_fraction": "1/60",
+      "distinct_nonincrease_assignments": 2,
+      "distinct_quantity_assignments": 120,
+      "inference_status": "exploratory_conditional_remapping_not_semantic_probability",
+      "labeled_permutations": 720,
+      "nonincrease_assignments": 12,
+      "observed_absolute_difference_sum": "23/4",
+      "observed_ties": 2,
+      "ties_as_many_or_more": 72,
+      "violation_histogram": {
+        "0": 12,
+        "1": 204,
+        "2": 396,
+        "3": 108
+      }
+    },
+    "prior_independent_sign_fraction": "1/16",
+    "ties": 2,
+    "uniform_scale_exists": false,
+    "written_total_difference": "31/4"
+  },
+  "KI_RA": {
+    "encoded_occurrences": 2,
+    "positions": {
+      "HT 103": "last encoded word",
+      "ZA 8": "first encoded word"
+    },
+    "residual_semantics_disproved": false,
+    "strict_postposed_only_rule_survives": false
+  },
+  "cache_check": {
+    "mismatched_cached_response_accepted": false
+  },
+  "census": {
+    "all_functions_audited": false,
+    "all_physical_objects_collated": false,
+    "combined_document_records": 34,
+    "combined_occurrences": 43,
+    "composite_occurrences": 2,
+    "simple_document_records": 33,
+    "simple_occurrences": 41,
+    "simple_site_counts": {
+      "Arkhanes": 1,
+      "Haghia Triada": 32,
+      "Knossos": 2,
+      "Phaistos": 5,
+      "Syme": 1
+    }
+  },
+  "comparison_screens": {
+    "ARKH1b": {
+      "blockers": [
+        "missing_independent_reference",
+        "missing_exact_candidate_quantity",
+        "reference_not_independently_recorded",
+        "scope_not_established",
+        "commodity_identity_not_established",
+        "standalone_marker_not_established"
+      ],
+      "candidate_le_reference": null,
+      "eligible": false,
+      "new_independent_confirmation": false
+    },
+    "HT103": {
+      "blockers": [
+        "scope_not_established",
+        "commodity_identity_not_established",
+        "standalone_marker_not_established",
+        "candidate_quantity_not_exact"
+      ],
+      "candidate_le_reference": null,
+      "eligible": false,
+      "new_independent_confirmation": false
+    },
+    "HT132": {
+      "blockers": [
+        "missing_exact_candidate_quantity",
+        "scope_not_established",
+        "commodity_identity_not_established",
+        "candidate_quantity_not_exact"
+      ],
+      "candidate_le_reference": null,
+      "eligible": false,
+      "new_independent_confirmation": false
+    },
+    "HT34": {
+      "blockers": [],
+      "candidate_le_reference": true,
+      "eligible": true,
+      "new_independent_confirmation": false,
+      "semantic_identification": false
+    },
+    "HT8b_SigLA_word": {
+      "blockers": [
+        "missing_independent_reference",
+        "missing_exact_candidate_quantity",
+        "reference_not_independently_recorded",
+        "scope_not_established",
+        "commodity_identity_not_established",
+        "standalone_marker_not_established"
+      ],
+      "candidate_le_reference": null,
+      "eligible": false,
+      "new_independent_confirmation": false
+    },
+    "HT8b_Younger_separate": {
+      "blockers": [
+        "missing_independent_reference",
+        "reference_not_independently_recorded",
+        "scope_not_established",
+        "commodity_identity_not_established",
+        "standalone_marker_not_established"
+      ],
+      "candidate_le_reference": null,
+      "eligible": false,
+      "new_independent_confirmation": false
+    },
+    "HT9": {
+      "blockers": [
+        "missing_independent_reference",
+        "missing_exact_candidate_quantity",
+        "scope_not_established",
+        "commodity_identity_not_established"
+      ],
+      "candidate_le_reference": null,
+      "eligible": false,
+      "new_independent_confirmation": false
+    }
+  },
+  "input_representation": "normalized_tool_observations_not_raw_source_snapshots",
+  "iteration": 19,
+  "limitations": [
+    "Not a full contextual audit of all 41 simple occurrences.",
+    "HT9 and HT34 are exposed discovery material.",
+    "No donor/recipient direction or translated action established.",
+    "No repaired legacy-code claim: original iteration 18 ZIP/code unavailable."
+  ],
+  "new_independent_confirmations_in_focused_audit": 0,
+  "schema_version": "1.0"
+}

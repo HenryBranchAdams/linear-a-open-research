@@ -1,0 +1,239 @@
+{
+  "date": "2026-11-11",
+  "scope": "C046 semantic-anchor track",
+  "sources": [
+    {
+      "id": "C046-SEM-S01",
+      "citation": "Godart and Olivier1976, GORILA I, printed158-159,169,204-205",
+      "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "access": "Original edition photographs/facsimiles/normalized text visually inspected; full PDF inherited from C045, not a new acquisition or autopsy.",
+      "full_source_sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+      "full_source_bytes": 43784992,
+      "observations": [
+        "HT97a PA-I-TO6 with final sign underdotted.",
+        "HT120 PA-I-TO3D with I and TO underdotted; cereal compound48 precedes target; no repeated cereal sign between target and amount.",
+        "HT102 nominal marked/unmarked amounts and incomplete total; damaged tail after33."
+      ],
+      "captures": [
+        {
+          "path": "sources/GORILA_I_printed158_detail.png",
+          "bytes": 1193829,
+          "sha256": "03e1db0dac37ec87497a8c3d90ed9b8c7fdc00c4deca85b2a09dbb8b9209fea1"
+        },
+        {
+          "path": "sources/GORILA_I_printed159_detail.png",
+          "bytes": 328103,
+          "sha256": "6f8c9a9f4b4609a961f3e2fb56b9afd09393cf26ce3355e16d74aeb9f6bcf68d"
+        },
+        {
+          "path": "sources/GORILA_I_printed204_detail.png",
+          "bytes": 1170765,
+          "sha256": "fd38fa0ef6fdafbf8ada18fe2f3d80379b25a622ae9debbc26e56cbf7e5738ab"
+        },
+        {
+          "path": "sources/GORILA_I_printed205_detail.png",
+          "bytes": 367656,
+          "sha256": "263059d174f916787e3412d80f58445bb9cdbd070da8acf4c9ea8c5939ac0de0"
+        },
+        {
+          "path": "sources/gorila_p169.png",
+          "bytes": 185479,
+          "sha256": "300ade11e48e7246c84a4914563c5f53cce0271a8efc627b23687093ff3bd182"
+        }
+      ],
+      "lineage": "Same ancient carriers and edition as older discovery indexes; no multiplication of witnesses."
+    },
+    {
+      "id": "C046-SEM-S02",
+      "citation": "Godart and Olivier1985, GORILA V, corrigenda printed73-74",
+      "url": "https://lineara.xyz/papers/GORILA-Vol5.pdf",
+      "access": "C045 captured original edition page pixels visually inspected.",
+      "full_source_sha256": "fbddb2d2edf7ac11f94c72b7b0031132b394b5e04d63b6cf00488ff36e1bcb90",
+      "observations": [
+        "HT97a erasure/appartus line-reference corrections; target certainty not upgraded in these entries.",
+        "HT120 line1 punctuation correction; not a revision to target line6.",
+        "HT102 line4 I-KA graph correction; no complete-total recovery."
+      ],
+      "captures": [
+        {
+          "path": "sources/gorila5_p73.png",
+          "bytes": 376548,
+          "sha256": "611144d899ae5c14f9027ed646b95fea6e45624f75c390a0a81e78d1efa9d923"
+        },
+        {
+          "path": "sources/gorila5_p74.png",
+          "bytes": 380880,
+          "sha256": "b372100e9f92b7507db0f5132ccb90cee8c7d797712cc2f754cab495814299ee"
+        }
+      ]
+    },
+    {
+      "id": "C046-SEM-S03",
+      "citation": "Cline and Stannish2011, Sailing the Great Green Sea? Amenhotep III’s Aegean List from Kom el-Hetan, Once More, JAEI3(2):6-16",
+      "publisher_url": "https://egyptianexpedition.org/articles/sailing-the-great-green-sea-amenhotep-iiis-aegean-list-from-kom-el-hetan-once-more/",
+      "acquisition_url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Cline2011-SailingGreatGreenSea.pdf",
+      "access": "Full published PDF acquired from scholarly mirror; pp6-11 argument and figures1-2 examined. Publisher metadata checked; official download redirect failed in web tool.",
+      "files": [
+        {
+          "path": "sources/Cline_Stannish_2011.pdf",
+          "bytes": 3754848,
+          "sha256": "db38cb1fb55c72f5443bc402b83b583a72fbb76b1d5e4373a3fe815dca99f79d"
+        },
+        {
+          "path": "sources/Cline2011_pdf3.png",
+          "bytes": 1828778,
+          "sha256": "223273bf608f0649e688595e5b0e5a108fafdbcefb62dc839fdd8b3f3e7ae0b8"
+        }
+      ],
+      "observations": [
+        "Monument name enclosures and caption provide independent geographic classification in Egyptian writing.",
+        "Final bySt identified as Phaistos; earlier bySy/Pisaia is proposed recutting state and uncertain.",
+        "Five explicitly matched Cretan names selected for bounded exact-spelling census."
+      ],
+      "limits": [
+        "No newly performed Egyptian autopsy or independent sign decipherment.",
+        "Cross-identification with named Greek/Aegean places depends on comparative scholarship.",
+        "Do not infer a proved voyage, tribute event or relationship to a particular HT account."
+      ],
+      "web_refs": [
+        "turn142view0",
+        "turn137view0",
+        "turn139view0"
+      ]
+    },
+    {
+      "id": "C046-SEM-S04",
+      "citation": "Jiménez Delgado, Mycenaean names in -to: the Minoan component in the 2nd millennium BC through the lens of anthroponymy, Ariadne Supplement 5 (2024 imprint, online 2025):433–448, doi10.26248/ariadne.vi.1866",
+      "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1866/1775/3522",
+      "metadata_url": "https://ejournals.lib.uoc.gr/Ariadne/article/view/1866",
+      "access": "Full primary scholarly paper acquired; pp436-437,442-443,446 inspected in text; p442 rendered for critical qualifiers.",
+      "files": [
+        {
+          "path": "sources/Jimenez_Delgado_2025.pdf",
+          "bytes": 627227,
+          "sha256": "32469948eccfbb03137784fd6b8ab960be36f9871854b2f12a9f47089661ce14"
+        },
+        {
+          "path": "sources/Jimenez_Delgado_2025_p442.png",
+          "bytes": 173277,
+          "sha256": "64725749cad4d38d77c8a0d52aa295010713c7b3f2804fa68888cde90849cb73"
+        }
+      ],
+      "observations": [
+        "B pa-i-to assigned to toponym table; derived pa-i-ti-jo/-ja forms support geographic interpretation within deciphered B.",
+        "A comparison explicitly conditional on value continuity and preserves the original underdots."
+      ],
+      "limits": [
+        "Classification of B sources is source-reported, not a new autopsy of their full corpus.",
+        "A-source qualifications repeat edition lineage; not new independent ancient witnesses."
+      ],
+      "web_refs": [
+        "turn158view1",
+        "turn159view0",
+        "turn161view0"
+      ],
+      "publication_dates": {
+        "volume_imprint": "2024",
+        "online_publication": "2025-03-04",
+        "note": "PDF title page prints Rethymno 2024; journal metadata publishes the item online in 2025. Working filenames retain 2025."
+      }
+    },
+    {
+      "id": "C046-SEM-S05",
+      "citation": "Greco and Flouda2018, The Linear B pa-i-to Epigraphic Project, ASAA95(2017):143-160 (copyright2018)",
+      "url": "https://iris.uniroma1.it/retrieve/e3835321-5d00-15e8-e053-a505fe0a3de9/Greco_%20Linear-B_2018.pdf",
+      "metadata_url": "https://iris.uniroma1.it/handle/11573/1277024",
+      "access": "Publisher-formatted22-page PDF exposed through web tool; selected text pp143-149,152 read. Local byte retrieval returned403; failed body preserved, not labeled PDF. No local full PDF or new B image inspection.",
+      "failed_capture": {
+        "path": "sources/Greco_Flouda_2018_FAILED.html",
+        "bytes": 17,
+        "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+      },
+      "observations": [
+        "Reported71 references divide57 exact toponym,10 ethnic forms,4 incomplete references.",
+        "94-document project selection includes joined/associated documents beyond direct occurrences; not94 independent exact pa-i-to spellings."
+      ],
+      "limits": [
+        "Aggregate counts are source-reported, not independently re-enumerated from a complete B corpus.",
+        "Old campaign024 used project webpage, not this complete paper."
+      ],
+      "web_refs": [
+        "turn139view1",
+        "turn158view0",
+        "turn137view1"
+      ]
+    },
+    {
+      "id": "C046-SEM-S06",
+      "citation": "Uchitel2002-2003, HT94, Minos37-38:81-88",
+      "url": "https://gredos.usal.es/bitstream/handle/10366/133929/HT_94.pdf?sequence=1",
+      "final_url": "https://gredos.usal.es/server/api/core/bitstreams/2a3d201f-c9a7-487f-8d96-7ed786b6809e/content",
+      "access": "Full primary argument acquired; pp81-85 read.",
+      "file": {
+        "path": "sources/Uchitel_HT94.pdf",
+        "bytes": 499949,
+        "sha256": "ef49115541dc27918581691afdbe68a4b85c0a72d367d9ae5849cec490959a04"
+      },
+      "observations": [
+        "Published inference from presence of PA-I-TO to a list of places is a claim to audit, not independent proof of every label type."
+      ],
+      "limits": [
+        "Other translated action/role proposals in this paper are not adopted."
+      ],
+      "web_refs": [
+        "turn128search9"
+      ]
+    },
+    {
+      "id": "C046-SEM-S07",
+      "citation": "Uchitel2016, River and Earth: Two provinces of the Minoan principality of Phaistos-Hagia Triada, Minos39:17-26",
+      "url": "https://revistas.usal.es/dos/index.php/0544-3733/article/download/16605/17238/57298",
+      "access": "Full primary paper acquired; pp17-19 read and relevant table rendered.",
+      "file": {
+        "path": "sources/Uchitel_2016.pdf",
+        "bytes": 123825,
+        "sha256": "dc74f2ffad68e30a792fa3a40c222946b5338dd811db2382483f4f543d60c4d0"
+      },
+      "observations": [
+        "Explicitly acknowledges that position is insufficient to identify all place-names.",
+        "Reports Facchetti objection that PA-I-TO lacks the following grain sign.",
+        "Answers using HT102 nominal summation1070; captured original source retains damaged total/tail."
+      ],
+      "limits": [
+        "Facchetti1996 full article not separately acquired; objection known here through Uchitel’s quotation/report.",
+        "The province translations and proposed Anatolian cognates are not adopted."
+      ],
+      "web_refs": [
+        "turn158view2"
+      ]
+    },
+    {
+      "id": "C046-SEM-D01",
+      "citation": "Frozen campaign discovery index and Navarre-AI/linear-a derivative at e4cb48bce98ba9f0979511774b5fa4338e64be35",
+      "url": "https://github.com/Navarre-AI/linear-a",
+      "access": "Exact inherited bytes copied for reproducibility; parsed locally.",
+      "files": [
+        {
+          "path": "data/discovery_snapshot.json",
+          "bytes": 427041,
+          "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+        },
+        {
+          "path": "data/navarre_corpus_e4cb48b.json",
+          "bytes": 1554764,
+          "sha256": "1fc20814f4030f190704dff1d1ab81a25ee2d75dd1658657c8df56e6600524a8"
+        }
+      ],
+      "limits": [
+        "Derivative and partly dependent data sources, not independent editions or witnesses.",
+        "No full-critical-edition completeness claim."
+      ]
+    }
+  ],
+  "not_acquired": [
+    "Edel-Goerg2005 complete original redaction/collation dossier",
+    "Facchetti1996 full original argument",
+    "Original SigLA rationale or autopsy establishing changed certainty",
+    "Complete Linear B primary corpus for a new independent pa-i-to census"
+  ]
+}

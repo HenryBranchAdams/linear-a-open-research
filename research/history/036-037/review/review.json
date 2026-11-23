@@ -1,0 +1,69 @@
+{
+  "schema": "linear_a.campaign36_37.gate_review.v1",
+  "reviewer": "/root/strategy_review",
+  "date_utc": "2026-10-17",
+  "status": "findings_and_stop_decision_accepted",
+  "prospective_gate": "PROSPECTIVE_GATES.md",
+  "gate_freeze_record": "GATE_FREEZE.json",
+  "root_protocol_alignment": "PROTOCOL_ALIGNMENT.md",
+  "runs": [
+    {
+      "run": 36,
+      "classification": "B_source_object_improvement",
+      "decision": "park_semantic_branch",
+      "source_scope": "Original GORILA IV page images p79 and ppXIX,XXXII,XXXIII; acquired Firth extracted text pp235,246,247; authored report and records",
+      "secure_gain": "Published KNZb34/NM1160 one-compound entry and qualified context source control",
+      "semantic_discriminator": false,
+      "new_meaning": null,
+      "new_role": null,
+      "new_action": null,
+      "serious_rival_rejected": null,
+      "unused_witness_prediction": null,
+      "material_caveats_preserved": [
+        "Published entry is not fresh whole-object autopsy",
+        "Old Third West Magazine field and Firth's exact-findplace uncertainty remain distinct",
+        "AB131 wine background does not assign modifier meaning or independently identify actual contents",
+        "C/P/R families can coexist and are not assigned equal probabilities",
+        "Inherited THEZb13 prefiring phase and cited single-sign parallel are not new findings"
+      ]
+    },
+    {
+      "run": 37,
+      "classification": "A_access_unresolved",
+      "decision": "park_source_limited_branch",
+      "source_scope": "Authored prospective gate and final records; saved one-batch search and two open-result captures; no original Flouda article pages",
+      "secure_gain": "Scope-limited record that the authorized new-copy discovery pass did not acquire the full source",
+      "semantic_experiment_admitted": false,
+      "semantic_discriminator": false,
+      "new_meaning": null,
+      "new_role": null,
+      "new_action": null,
+      "serious_rival_rejected": null,
+      "unused_witness_prediction": null,
+      "material_caveats_preserved": [
+        "No global unavailability claim",
+        "Unread Flouda argument not rejected",
+        "No secure component in inspected evidence does not mean carrier uninscribed",
+        "PHWa52/HMs689 and HMs789theta remain separate",
+        "Recipient designation may precede closure; no trivial post-receipt-only rival",
+        "No repeated prior failed access route or generic box catalogue expansion"
+      ]
+    }
+  ],
+  "campaign": {
+    "qualifying_semantic_gain": false,
+    "qualifying_linguistic_prediction": false,
+    "full_sentence_required_for_intermediate_gain": false,
+    "automatic_third_semantic_run": false,
+    "decision": "enforce_prespecified_stop_and_record_exact_evidence_prerequisites",
+    "claim_update_recommendation": "One narrow KNZb34 source-control claim; no invented Run37 scientific claim",
+    "run_record_recommendation": "Two accurately labeled feasibility/access records, not two linguistic experiments",
+    "does_not_imply": [
+      "Linear A cannot be deciphered",
+      "Flouda's administrator argument is false",
+      "No legitimate full article copy exists elsewhere",
+      "The source-derived category and role families have equal probabilities"
+    ]
+  },
+  "package_review": "accepted; see PACKAGE_REVIEW.md and package_review.json"
+}

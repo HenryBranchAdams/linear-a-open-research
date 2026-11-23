@@ -1,0 +1,53 @@
+{
+  "source_room7_ids": 31,
+  "source_room7_attributed": 18,
+  "source_room7_blank": 13,
+  "assigned_hand_distribution": {
+    "2": 5,
+    "5": 3,
+    "6": 1,
+    "7": 3,
+    "9": 4,
+    "12": 1,
+    "16": 1
+  },
+  "target_known_same_hand": false,
+  "target_same_hand_test_status": "Unavailable: HT95 is unattributed in original table",
+  "raw_files_verified": 23,
+  "retrieval_failures": [
+    {
+      "url": "https://www.people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "url": "http://www.people.ku.edu/~jyounger/LinearA/HTtexts.html",
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ],
+  "verified_files": [
+    "raw/sigla_browse.html",
+    "raw/sigla_about.html",
+    "raw/sigla_database.js",
+    "raw/GORILA_I_p134.jpg",
+    "raw/GORILA_I_p154.jpg",
+    "raw/Montecchi2019_academia.html",
+    "raw/HT_86a_sigla.html",
+    "raw/HT_86b_sigla.html",
+    "raw/HT_95a_sigla.html",
+    "raw/HT_95b_sigla.html",
+    "raw/sigla_help.html",
+    "raw/Militello2011_repository.html",
+    "raw/Schoep2001_persee.html",
+    "raw/Montecchi2010_classification.html",
+    "raw/GORILA_V_scan131_printed_p79.jpg",
+    "raw/GORILA_V_scan132_printed_p80.jpg",
+    "raw/GORILA_V_scan133_printed_p81.jpg",
+    "raw/GORILA_V_scan134_printed_p82.jpg",
+    "raw/GORILA_V_scan135_printed_p83.jpg",
+    "raw/GORILA_V_scan136_printed_p84.jpg",
+    "raw/GORILA_V_scan137_printed_p85.jpg",
+    "raw/GORILA_V_scan138_printed_p86.jpg",
+    "raw/GORILA_V_scan139_printed_p87.jpg"
+  ],
+  "scope": "Metadata coverage and byte integrity only; no numerical account test or semantic validation"
+}

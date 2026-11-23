@@ -1,0 +1,42 @@
+{
+  "selection": "Retrospective source check of a candidate produced by the new bounded census; not independent prediction or discovery priority.",
+  "witnesses": [
+    {
+      "row_id": "HT108:0",
+      "record": "HT108",
+      "label": "KI-RE-TA-NA",
+      "commodity": "VIR+[?]",
+      "raw_label": "𐘸𐘙𐘳𐘅",
+      "raw_commodity": "𐙇",
+      "allowed_graphic_families": [
+        "A100/102_family"
+      ],
+      "sources": [
+        "GORILA_I_175"
+      ],
+      "source_grade": "edition_image_checked_graphic_family",
+      "limits": "Detailed anthropomorphic variant/sex/adjunct unresolved; the raw VIR+[?] convention is not repaired."
+    },
+    {
+      "row_id": "HT120:16",
+      "record": "HT120",
+      "label": "KI-RE-TA-NA",
+      "commodity": "GRA+B",
+      "raw_label": "𐘸𐘙𐘳𐘅",
+      "raw_commodity": "𐛳",
+      "allowed_graphic_families": [
+        "AB120_compound_family"
+      ],
+      "sources": [
+        "GORILA_I_205"
+      ],
+      "source_grade": "edition_image_checked_graphic_family",
+      "limits": "Exact GRA+B form source-checked; no unit, material subtype or role interpretation."
+    }
+  ],
+  "common_allowed_graphic_families": [],
+  "restricted_invariant_graphic_family_model": "rejected_for_KI-RE-TA-NA",
+  "raw_VIR_question_mark_alias_preserved": true,
+  "personal_name_or_actor_role_established": false,
+  "limit": "Source-graded graphic-family contrast; no full resolution of the anthropomorphic variant or of the indexed alias provenance."
+}

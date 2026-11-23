@@ -1,0 +1,1128 @@
+{
+  "experiment_id": "R34-COMMODITY-CONTEXT",
+  "input_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "input_records": 1721,
+  "scanned_HT_tablet_records": 205,
+  "method": "Exact label to exact adjacent commodity-sign category; quantities uninterpreted; no probabilities",
+  "retrospective_seed": [
+    "HT86a DA-ME GRA+B",
+    "HT120 DA-ME GRA+K+L"
+  ],
+  "summary_branches": {
+    "literal/all": {
+      "occurrences": 57,
+      "records": 34,
+      "physical_objects_under_explicit_face_rule": 30,
+      "labels": 41,
+      "colliding_labels": 4,
+      "colliding_labels_outside_operator_control_set": 3,
+      "collisions": [
+        {
+          "label": "DA-ME",
+          "commodities": [
+            "GRA+B",
+            "GRA+K+L"
+          ],
+          "commodity_bases": [
+            "GRA"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT120:3",
+              "record": "HT120",
+              "commodity": "GRA+K+L",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT86a:21",
+              "record": "HT86a",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "KI-RE-TA-NA",
+          "commodities": [
+            "GRA+B",
+            "OLE+U",
+            "VIR+[?]"
+          ],
+          "commodity_bases": [
+            "GRA",
+            "OLE",
+            "VIR"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT108:0",
+              "record": "HT108",
+              "commodity": "VIR+[?]",
+              "tier": "literal",
+              "pair_flag": true,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT120:16",
+              "record": "HT120",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT2:11",
+              "record": "HT2",
+              "commodity": "OLE+U",
+              "tier": "literal",
+              "pair_flag": true,
+              "whole_span_flag": true
+            }
+          ]
+        },
+        {
+          "label": "KU-RO",
+          "commodities": [
+            "GRA",
+            "OLIV"
+          ],
+          "commodity_bases": [
+            "GRA",
+            "OLIV"
+          ],
+          "operator_control": true,
+          "witnesses": [
+            {
+              "id": "HT116b:0",
+              "record": "HT116b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT123+124a:47",
+              "record": "HT123+124a",
+              "commodity": "OLIV",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "SA-RA₂",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE+DI"
+          ],
+          "commodity_bases": [
+            "CYP",
+            "GRA",
+            "OLE"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT100:21",
+              "record": "HT100",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT101:13",
+              "record": "HT101",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT102:2",
+              "record": "HT102",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT114a:2",
+              "record": "HT114a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT121:4",
+              "record": "HT121",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT125a:14",
+              "record": "HT125a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": true,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT18:10",
+              "record": "HT18",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28a:20",
+              "record": "HT28a",
+              "commodity": "OLE+DI",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28b:5",
+              "record": "HT28b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT90:2",
+              "record": "HT90",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT94a:19",
+              "record": "HT94a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT99a:3",
+              "record": "HT99a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            }
+          ]
+        }
+      ]
+    },
+    "literal/pair_index_unflagged": {
+      "occurrences": 47,
+      "records": 29,
+      "physical_objects_under_explicit_face_rule": 26,
+      "labels": 34,
+      "colliding_labels": 3,
+      "colliding_labels_outside_operator_control_set": 2,
+      "collisions": [
+        {
+          "label": "DA-ME",
+          "commodities": [
+            "GRA+B",
+            "GRA+K+L"
+          ],
+          "commodity_bases": [
+            "GRA"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT120:3",
+              "record": "HT120",
+              "commodity": "GRA+K+L",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT86a:21",
+              "record": "HT86a",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "KU-RO",
+          "commodities": [
+            "GRA",
+            "OLIV"
+          ],
+          "commodity_bases": [
+            "GRA",
+            "OLIV"
+          ],
+          "operator_control": true,
+          "witnesses": [
+            {
+              "id": "HT116b:0",
+              "record": "HT116b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT123+124a:47",
+              "record": "HT123+124a",
+              "commodity": "OLIV",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "SA-RA₂",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE+DI"
+          ],
+          "commodity_bases": [
+            "CYP",
+            "GRA",
+            "OLE"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT100:21",
+              "record": "HT100",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT101:13",
+              "record": "HT101",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT102:2",
+              "record": "HT102",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT114a:2",
+              "record": "HT114a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT121:4",
+              "record": "HT121",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT18:10",
+              "record": "HT18",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28a:20",
+              "record": "HT28a",
+              "commodity": "OLE+DI",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28b:5",
+              "record": "HT28b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT90:2",
+              "record": "HT90",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT94a:19",
+              "record": "HT94a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT99a:3",
+              "record": "HT99a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            }
+          ]
+        }
+      ]
+    },
+    "literal/whole_span_index_unflagged": {
+      "occurrences": 41,
+      "records": 24,
+      "physical_objects_under_explicit_face_rule": 22,
+      "labels": 30,
+      "colliding_labels": 2,
+      "colliding_labels_outside_operator_control_set": 2,
+      "collisions": [
+        {
+          "label": "DA-ME",
+          "commodities": [
+            "GRA+B",
+            "GRA+K+L"
+          ],
+          "commodity_bases": [
+            "GRA"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT120:3",
+              "record": "HT120",
+              "commodity": "GRA+K+L",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT86a:21",
+              "record": "HT86a",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "SA-RA₂",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE+DI"
+          ],
+          "commodity_bases": [
+            "CYP",
+            "GRA",
+            "OLE"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT100:21",
+              "record": "HT100",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT101:13",
+              "record": "HT101",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT102:2",
+              "record": "HT102",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT114a:2",
+              "record": "HT114a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT121:4",
+              "record": "HT121",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT18:10",
+              "record": "HT18",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28a:20",
+              "record": "HT28a",
+              "commodity": "OLE+DI",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28b:5",
+              "record": "HT28b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT90:2",
+              "record": "HT90",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT94a:19",
+              "record": "HT94a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        }
+      ]
+    },
+    "literal_plus_newline/all": {
+      "occurrences": 59,
+      "records": 36,
+      "physical_objects_under_explicit_face_rule": 32,
+      "labels": 42,
+      "colliding_labels": 4,
+      "colliding_labels_outside_operator_control_set": 3,
+      "collisions": [
+        {
+          "label": "DA-ME",
+          "commodities": [
+            "GRA+B",
+            "GRA+K+L"
+          ],
+          "commodity_bases": [
+            "GRA"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT120:3",
+              "record": "HT120",
+              "commodity": "GRA+K+L",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT86a:21",
+              "record": "HT86a",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "KI-RE-TA-NA",
+          "commodities": [
+            "GRA+B",
+            "OLE+U",
+            "VIR+[?]"
+          ],
+          "commodity_bases": [
+            "GRA",
+            "OLE",
+            "VIR"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT108:0",
+              "record": "HT108",
+              "commodity": "VIR+[?]",
+              "tier": "literal",
+              "pair_flag": true,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT120:16",
+              "record": "HT120",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT2:11",
+              "record": "HT2",
+              "commodity": "OLE+U",
+              "tier": "literal",
+              "pair_flag": true,
+              "whole_span_flag": true
+            }
+          ]
+        },
+        {
+          "label": "KU-RO",
+          "commodities": [
+            "GRA",
+            "OLIV"
+          ],
+          "commodity_bases": [
+            "GRA",
+            "OLIV"
+          ],
+          "operator_control": true,
+          "witnesses": [
+            {
+              "id": "HT116b:0",
+              "record": "HT116b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT123+124a:47",
+              "record": "HT123+124a",
+              "commodity": "OLIV",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "SA-RA₂",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE+DI"
+          ],
+          "commodity_bases": [
+            "CYP",
+            "GRA",
+            "OLE"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT100:21",
+              "record": "HT100",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT101:13",
+              "record": "HT101",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT102:2",
+              "record": "HT102",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT114a:2",
+              "record": "HT114a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT121:4",
+              "record": "HT121",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT125a:14",
+              "record": "HT125a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": true,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT18:10",
+              "record": "HT18",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28a:20",
+              "record": "HT28a",
+              "commodity": "OLE+DI",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28b:5",
+              "record": "HT28b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT30:3",
+              "record": "HT30",
+              "commodity": "CYP",
+              "tier": "newline_only",
+              "pair_flag": true,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT90:2",
+              "record": "HT90",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT94a:19",
+              "record": "HT94a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT99a:3",
+              "record": "HT99a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            }
+          ]
+        }
+      ]
+    },
+    "literal_plus_newline/pair_index_unflagged": {
+      "occurrences": 47,
+      "records": 29,
+      "physical_objects_under_explicit_face_rule": 26,
+      "labels": 34,
+      "colliding_labels": 3,
+      "colliding_labels_outside_operator_control_set": 2,
+      "collisions": [
+        {
+          "label": "DA-ME",
+          "commodities": [
+            "GRA+B",
+            "GRA+K+L"
+          ],
+          "commodity_bases": [
+            "GRA"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT120:3",
+              "record": "HT120",
+              "commodity": "GRA+K+L",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT86a:21",
+              "record": "HT86a",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "KU-RO",
+          "commodities": [
+            "GRA",
+            "OLIV"
+          ],
+          "commodity_bases": [
+            "GRA",
+            "OLIV"
+          ],
+          "operator_control": true,
+          "witnesses": [
+            {
+              "id": "HT116b:0",
+              "record": "HT116b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            },
+            {
+              "id": "HT123+124a:47",
+              "record": "HT123+124a",
+              "commodity": "OLIV",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "SA-RA₂",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE+DI"
+          ],
+          "commodity_bases": [
+            "CYP",
+            "GRA",
+            "OLE"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT100:21",
+              "record": "HT100",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT101:13",
+              "record": "HT101",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT102:2",
+              "record": "HT102",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT114a:2",
+              "record": "HT114a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT121:4",
+              "record": "HT121",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT18:10",
+              "record": "HT18",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28a:20",
+              "record": "HT28a",
+              "commodity": "OLE+DI",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28b:5",
+              "record": "HT28b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT90:2",
+              "record": "HT90",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT94a:19",
+              "record": "HT94a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT99a:3",
+              "record": "HT99a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": true
+            }
+          ]
+        }
+      ]
+    },
+    "literal_plus_newline/whole_span_index_unflagged": {
+      "occurrences": 41,
+      "records": 24,
+      "physical_objects_under_explicit_face_rule": 22,
+      "labels": 30,
+      "colliding_labels": 2,
+      "colliding_labels_outside_operator_control_set": 2,
+      "collisions": [
+        {
+          "label": "DA-ME",
+          "commodities": [
+            "GRA+B",
+            "GRA+K+L"
+          ],
+          "commodity_bases": [
+            "GRA"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT120:3",
+              "record": "HT120",
+              "commodity": "GRA+K+L",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT86a:21",
+              "record": "HT86a",
+              "commodity": "GRA+B",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        },
+        {
+          "label": "SA-RA₂",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE+DI"
+          ],
+          "commodity_bases": [
+            "CYP",
+            "GRA",
+            "OLE"
+          ],
+          "operator_control": false,
+          "witnesses": [
+            {
+              "id": "HT100:21",
+              "record": "HT100",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT101:13",
+              "record": "HT101",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT102:2",
+              "record": "HT102",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT114a:2",
+              "record": "HT114a",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT121:4",
+              "record": "HT121",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT18:10",
+              "record": "HT18",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28a:20",
+              "record": "HT28a",
+              "commodity": "OLE+DI",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT28b:5",
+              "record": "HT28b",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT90:2",
+              "record": "HT90",
+              "commodity": "GRA",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            },
+            {
+              "id": "HT94a:19",
+              "record": "HT94a",
+              "commodity": "CYP",
+              "tier": "literal",
+              "pair_flag": false,
+              "whole_span_flag": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "verified_direct_result": {
+    "occurrences": 2,
+    "records": 2,
+    "physical_objects_under_explicit_face_rule": 2,
+    "labels": 1,
+    "colliding_labels": 1,
+    "colliding_labels_outside_operator_control_set": 1,
+    "collisions": [
+      {
+        "label": "DA-ME",
+        "commodities": [
+          "GRA+B",
+          "GRA+K+L"
+        ],
+        "commodity_bases": [
+          "GRA"
+        ],
+        "operator_control": false,
+        "witnesses": [
+          {
+            "id": "HT120:3",
+            "record": "HT120",
+            "commodity": "GRA+K+L",
+            "tier": "literal",
+            "pair_flag": false,
+            "whole_span_flag": false
+          },
+          {
+            "id": "HT86a:21",
+            "record": "HT86a",
+            "commodity": "GRA+B",
+            "tier": "literal",
+            "pair_flag": false,
+            "whole_span_flag": false
+          }
+        ]
+      }
+    ]
+  },
+  "omitted_candidate_reasons": {
+    "no_allowed_adjacent_commodity_even_after_newlines": 561,
+    "no_recognized_quantity_cue": 4
+  },
+  "raw_array_length_mismatches": [],
+  "unrecognized_amount_tail_rows": [],
+  "quantity_values_compared": false,
+  "historical_person_identity_established": false,
+  "commodity_material_identity_established": false,
+  "action_or_participant_role_established": false
+}
