@@ -1,0 +1,888 @@
+{
+  "links": {
+    "records": 1721,
+    "core": {
+      "HT123+124a": [
+        {
+          "pos": 0,
+          "alias": "KI-TA-I",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 13,
+          "alias": "PU-VIN",
+          "exact": [
+            [
+              "HT14",
+              0
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 25,
+          "alias": "SA-RU",
+          "exact": [
+            [
+              "HT86a",
+              7
+            ],
+            [
+              "HT86b",
+              7
+            ],
+            [
+              "HT94b",
+              15
+            ],
+            [
+              "HT95a",
+              10
+            ],
+            [
+              "HT95b",
+              3
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 36,
+          "alias": "DA-TU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT123+124b": [
+        {
+          "pos": 7,
+          "alias": "TI-DA-TA",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 10,
+          "alias": "PI-SA",
+          "exact": [],
+          "damaged": [
+            [
+              "KH6",
+              38
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 16,
+          "alias": "*188-DU",
+          "exact": [
+            [
+              "HTWa1021",
+              0
+            ],
+            [
+              "HTWeWc3020",
+              0
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 20,
+          "alias": "TU-PA-DI-DA",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 23,
+          "alias": "KA-NA",
+          "exact": [],
+          "damaged": [
+            [
+              "HT23a",
+              0
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 25,
+          "alias": "SI-DU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 28,
+          "alias": "DU-MA-I-NA",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT1": [
+        {
+          "pos": 0,
+          "alias": "QE-RA₂-U",
+          "exact": [
+            [
+              "HT95a",
+              19
+            ],
+            [
+              "HT95b",
+              22
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 6,
+          "alias": "ZU-SU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 9,
+          "alias": "DI-DI-ZA-KE",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 12,
+          "alias": "KU-PA₃-NU",
+          "exact": [
+            [
+              "HT49a",
+              36
+            ],
+            [
+              "HT88",
+              21
+            ],
+            [
+              "HT117a",
+              19
+            ],
+            [
+              "HT122a",
+              34
+            ],
+            [
+              "HT122a",
+              46
+            ],
+            [
+              "PH(?)31a",
+              18
+            ]
+          ],
+          "damaged": [
+            [
+              "HT3",
+              26
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 15,
+          "alias": "A-RA-NA-RE",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT88": [
+        {
+          "pos": 15,
+          "alias": "KU-PA₃-PA₃",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 18,
+          "alias": "KA-JU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 21,
+          "alias": "KU-PA₃-NU",
+          "exact": [
+            [
+              "HT1",
+              12
+            ],
+            [
+              "HT49a",
+              36
+            ],
+            [
+              "HT117a",
+              19
+            ],
+            [
+              "HT122a",
+              34
+            ],
+            [
+              "HT122a",
+              46
+            ],
+            [
+              "PH(?)31a",
+              18
+            ]
+          ],
+          "damaged": [
+            [
+              "HT3",
+              26
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 24,
+          "alias": "PA-JA-RE",
+          "exact": [
+            [
+              "HT8b",
+              17
+            ],
+            [
+              "HT29",
+              6
+            ],
+            [
+              "ZA10b",
+              28
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 27,
+          "alias": "SA-MA-RO",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 30,
+          "alias": "DA-TA-RE",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT117a": [
+        {
+          "pos": 7,
+          "alias": "U-SU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 10,
+          "alias": "MI-TU",
+          "exact": [],
+          "damaged": [
+            [
+              "HT135a",
+              5
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 13,
+          "alias": "KU-RA-MU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 16,
+          "alias": "MA-RU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 19,
+          "alias": "KU-PA₃-NU",
+          "exact": [
+            [
+              "HT1",
+              12
+            ],
+            [
+              "HT49a",
+              36
+            ],
+            [
+              "HT88",
+              21
+            ],
+            [
+              "HT122a",
+              34
+            ],
+            [
+              "HT122a",
+              46
+            ],
+            [
+              "PH(?)31a",
+              18
+            ]
+          ],
+          "damaged": [
+            [
+              "HT3",
+              26
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 22,
+          "alias": "TU-JU-MA",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 25,
+          "alias": "U-DI-MI",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 28,
+          "alias": "MI-RU-TA-RA-RE",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 31,
+          "alias": "TE-JA-RE",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 34,
+          "alias": "NA-DA-RE",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT94b": [
+        {
+          "pos": 3,
+          "alias": "TU-MA",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 6,
+          "alias": "PA-TA-NE",
+          "exact": [
+            [
+              "HT122a",
+              37
+            ],
+            [
+              "HTWa1019",
+              0
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 9,
+          "alias": "DE-DI",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 12,
+          "alias": "KE-KI-RU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 15,
+          "alias": "SA-RU",
+          "exact": [
+            [
+              "HT86a",
+              7
+            ],
+            [
+              "HT86b",
+              7
+            ],
+            [
+              "HT95a",
+              10
+            ],
+            [
+              "HT95b",
+              3
+            ],
+            [
+              "HT123+124a",
+              25
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT86a": [
+        {
+          "pos": 3,
+          "alias": "KU-NI-SU",
+          "exact": [
+            [
+              "HT10a",
+              0
+            ],
+            [
+              "HT95a",
+              13
+            ],
+            [
+              "HT95b",
+              16
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 7,
+          "alias": "SA-RU",
+          "exact": [
+            [
+              "HT94b",
+              15
+            ],
+            [
+              "HT95a",
+              10
+            ],
+            [
+              "HT95b",
+              3
+            ],
+            [
+              "HT123+124a",
+              25
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 10,
+          "alias": "DI-DE-RU",
+          "exact": [
+            [
+              "HT95a",
+              16
+            ],
+            [
+              "HT95b",
+              19
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 13,
+          "alias": "QA-RA₂-WA",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 21,
+          "alias": "DA-ME",
+          "exact": [
+            [
+              "HT95a",
+              4
+            ],
+            [
+              "HT95b",
+              10
+            ],
+            [
+              "HT120",
+              3
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 25,
+          "alias": "MI-NU-TE",
+          "exact": [
+            [
+              "HT95a",
+              7
+            ],
+            [
+              "HT95b",
+              13
+            ],
+            [
+              "HT106",
+              0
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ],
+      "HT87": [
+        {
+          "pos": 5,
+          "alias": "PI-TA-KE-SI",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 8,
+          "alias": "JA-RE-MI",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 11,
+          "alias": "DI-KI-SE",
+          "exact": [
+            [
+              "HT117b",
+              6
+            ]
+          ],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 14,
+          "alias": "QE-SU-PU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 17,
+          "alias": "KU-RU-KU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 20,
+          "alias": "A-RA",
+          "exact": [],
+          "damaged": [
+            [
+              "KH79+89",
+              4
+            ],
+            [
+              "ARKH1a",
+              10
+            ]
+          ],
+          "split": [],
+          "variant": []
+        },
+        {
+          "pos": 22,
+          "alias": "A-TU",
+          "exact": [],
+          "damaged": [],
+          "split": [],
+          "variant": []
+        }
+      ]
+    },
+    "maximum_per_face": {
+      "HT123+124a": 1,
+      "HT123+124b": 1,
+      "HT1": 1,
+      "HT88": 1,
+      "HT117a": 1,
+      "HT94b": 1,
+      "HT86a": 5,
+      "HT87": 1
+    },
+    "multi": {
+      "HT86 -> HT95": [
+        [
+          "HT86a",
+          3
+        ],
+        [
+          "HT86a",
+          7
+        ],
+        [
+          "HT86a",
+          10
+        ],
+        [
+          "HT86a",
+          21
+        ],
+        [
+          "HT86a",
+          25
+        ]
+      ]
+    },
+    "relaxed_multi": {
+      "HT86 -> HT95": [
+        [
+          "HT86a",
+          3
+        ],
+        [
+          "HT86a",
+          7
+        ],
+        [
+          "HT86a",
+          10
+        ],
+        [
+          "HT86a",
+          21
+        ],
+        [
+          "HT86a",
+          25
+        ]
+      ]
+    },
+    "expanded_multi": {
+      "HT117 -> HT87": [
+        [
+          "HT117a",
+          0
+        ],
+        [
+          "HT117b",
+          0
+        ],
+        [
+          "HT117b",
+          6
+        ]
+      ],
+      "HT86 -> HT95": [
+        [
+          "HT86a",
+          3
+        ],
+        [
+          "HT86a",
+          7
+        ],
+        [
+          "HT86a",
+          10
+        ],
+        [
+          "HT86a",
+          21
+        ],
+        [
+          "HT86a",
+          25
+        ]
+      ],
+      "HT87 -> HT117": [
+        [
+          "HT87",
+          0
+        ],
+        [
+          "HT87",
+          2
+        ],
+        [
+          "HT87",
+          11
+        ]
+      ]
+    }
+  },
+  "olive": {
+    "positions": {
+      "HT14": [
+        16,
+        32
+      ],
+      "HT21": [
+        18
+      ],
+      "HT44a": [
+        13
+      ],
+      "HT50a": [
+        22
+      ],
+      "HT58": [
+        12
+      ],
+      "HT91": [
+        20
+      ],
+      "HT101": [
+        39
+      ],
+      "HT116a": [
+        27
+      ],
+      "HT123+124a": [
+        2,
+        14,
+        26,
+        37,
+        48
+      ],
+      "HT131b": [
+        5
+      ],
+      "HT154a": [
+        2
+      ],
+      "HTW231a": [
+        0
+      ]
+    },
+    "assigned_to_casa": [
+      "HT101",
+      "HT116a",
+      "HT123+124a",
+      "HT131b",
+      "HT154a",
+      "HT91"
+    ],
+    "visible_whole_parts": {
+      "HT101": [
+        1
+      ],
+      "HT116a": [
+        3
+      ],
+      "HT131b": [
+        2
+      ],
+      "HT123+124a": [
+        31,
+        31,
+        16,
+        15,
+        93
+      ],
+      "HT58": [
+        41
+      ],
+      "HT14": [
+        13,
+        14
+      ]
+    },
+    "ceiling_other_visible": {
+      "HT91": 1,
+      "HT101": 2,
+      "HT116a": 3,
+      "HT131b": 2
+    }
+  }
+}

@@ -1,0 +1,1344 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "u j c overflow p h k",
+  "cases": {
+    "one_fill_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "one_fill_yes": {
+      "status": "unsat",
+      "conflict": [
+        "tail",
+        "capacity",
+        "imported",
+        "one_fill"
+      ],
+      "delete_one": {
+        "tail": {
+          "u": "96",
+          "j": "-17855/2",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "capacity": {
+          "u": "96",
+          "j": "0",
+          "c": "8928",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "1/2",
+          "j": "0",
+          "c": "93/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "one_fill": {
+          "u": "96",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "one_fill_no": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "small_scale_base": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "small_scale_yes": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "small_scale_no": {
+      "status": "unsat",
+      "conflict": [
+        "half",
+        "low",
+        "small",
+        "small_scale"
+      ],
+      "delete_one": {
+        "half": {
+          "u": "144/5",
+          "j": "1613/5",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "low": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "0",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "small": {
+          "u": "6002/187",
+          "j": "3001/187",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "small_scale": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "scale_bound_base": {
+      "status": "sat",
+      "values": {
+        "u": "1/2",
+        "j": "1/4",
+        "c": "187/4",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "scale_bound_yes": {
+      "status": "sat",
+      "values": {
+        "u": "1/2",
+        "j": "1/4",
+        "c": "187/4",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "scale_bound_no": {
+      "status": "unsat",
+      "conflict": [
+        "capacity",
+        "half",
+        "full",
+        "scale_bound"
+      ],
+      "delete_one": {
+        "capacity": {
+          "u": "7387/187",
+          "j": "7387/374",
+          "c": "7387/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "half": {
+          "u": "14587/374",
+          "j": "-678202/187",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "full": {
+          "u": "14587/374",
+          "j": "14587/748",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "scale_bound": {
+          "u": "0",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "extra_storage_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "1/2",
+        "overflow": "17951/2",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "extra_storage_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "1/2",
+        "overflow": "17951/2",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "extra_storage_no": {
+      "status": "unsat",
+      "conflict": [
+        "capacity",
+        "imported",
+        "half",
+        "full",
+        "extra_storage"
+      ],
+      "delete_one": {
+        "capacity": {
+          "u": "96",
+          "j": "48",
+          "c": "8976",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "0",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "half": {
+          "u": "96",
+          "j": "-17855/2",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "full": {
+          "u": "96",
+          "j": "48",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "extra_storage": {
+          "u": "96",
+          "j": "48",
+          "c": "1/2",
+          "overflow": "17951/2",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "tight_scale": {
+      "status": "sat",
+      "values": {
+        "u": "7200/187",
+        "j": "3600/187",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "tight_extra": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3600",
+        "overflow": "5376",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "smaller_receipt_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "smaller_receipt_yes": {
+      "status": "unsat",
+      "conflict": [
+        "tail",
+        "capacity",
+        "imported",
+        "short",
+        "smaller_receipt"
+      ],
+      "delete_one": {
+        "tail": {
+          "u": "96",
+          "j": "-16703/2",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "capacity": {
+          "u": "96",
+          "j": "0",
+          "c": "8352",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "1/2",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "short": {
+          "u": "96",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "16703/192"
+        },
+        "smaller_receipt": {
+          "u": "96",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "smaller_receipt_no": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "repacked_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "repacked_yes": {
+      "status": "unsat",
+      "conflict": [
+        "capacity",
+        "imported",
+        "half",
+        "repacked"
+      ],
+      "delete_one": {
+        "capacity": {
+          "u": "96",
+          "j": "48",
+          "c": "523722672/105851",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "0",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "half": {
+          "u": "96",
+          "j": "-1041738181/116694",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "repacked": {
+          "u": "96",
+          "j": "48",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "repacked_no": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "divisible_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "divisible_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "divisible_no": {
+      "status": "unsat",
+      "conflict": [
+        "imported",
+        "half",
+        "low",
+        "divisible"
+      ],
+      "delete_one": {
+        "imported": {
+          "u": "18002/187",
+          "j": "9001/187",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "half": {
+          "u": "96",
+          "j": "73",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "low": {
+          "u": "96",
+          "j": "48",
+          "c": "0",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "divisible": {
+          "u": "96",
+          "j": "48",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "grain_102_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "grain_102_yes": {
+      "status": "unsat",
+      "conflict": [
+        "capacity",
+        "imported",
+        "grain_102"
+      ],
+      "delete_one": {
+        "capacity": {
+          "u": "96",
+          "j": "0",
+          "c": "93696",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "0",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "grain_102": {
+          "u": "96",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "grain_102_no": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "1/2",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_yes": {
+      "status": "unsat",
+      "conflict": [
+        "imported",
+        "half",
+        "low",
+        "intact_at_low"
+      ],
+      "delete_one": {
+        "imported": {
+          "u": "6002/187",
+          "j": "3001/187",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "half": {
+          "u": "96",
+          "j": "0",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "low": {
+          "u": "96",
+          "j": "48",
+          "c": "7536",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "intact_at_low": {
+          "u": "96",
+          "j": "48",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "intact_at_low_no": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_unknown_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_unknown_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_unknown_no": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "25",
+        "c": "3000",
+        "overflow": "0",
+        "p": "0",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_limit_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "3000",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_limit_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "3000",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "intact_at_low_limit_no": {
+      "status": "unsat",
+      "conflict": [
+        "imported",
+        "low",
+        "intact",
+        "intact_at_low_limit"
+      ],
+      "delete_one": {
+        "imported": {
+          "u": "1523/23",
+          "j": "25",
+          "c": "3000",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "low": {
+          "u": "96",
+          "j": "25",
+          "c": "3001",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "intact": {
+          "u": "96",
+          "j": "25",
+          "c": "3000",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "intact_at_low_limit": {
+          "u": "96",
+          "j": "-5928",
+          "c": "3000",
+          "overflow": "0",
+          "p": "1111",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "tight_tail": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "24",
+        "c": "3000",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "only_partition_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "2976",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "only_partition_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "2976",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "only_partition_no": {
+      "status": "unsat",
+      "conflict": [
+        "tail",
+        "capacity",
+        "imported",
+        "intact",
+        "only_partition"
+      ],
+      "delete_one": {
+        "tail": {
+          "u": "96",
+          "j": "-2352",
+          "c": "3600",
+          "overflow": "0",
+          "p": "1222",
+          "h": "0",
+          "k": "0"
+        },
+        "capacity": {
+          "u": "96",
+          "j": "0",
+          "c": "5952",
+          "overflow": "0",
+          "p": "1222",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "1/2",
+          "j": "0",
+          "c": "31",
+          "overflow": "0",
+          "p": "1222",
+          "h": "0",
+          "k": "0"
+        },
+        "intact": {
+          "u": "96",
+          "j": "0",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "only_partition": {
+          "u": "96",
+          "j": "0",
+          "c": "2976",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "minimum_peak_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3024",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "minimum_peak_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3024",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "minimum_peak_no": {
+      "status": "unsat",
+      "conflict": [
+        "imported",
+        "half",
+        "intact",
+        "minimum_peak"
+      ],
+      "delete_one": {
+        "imported": {
+          "u": "1/29",
+          "j": "1/58",
+          "c": "63/58",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "half": {
+          "u": "96",
+          "j": "0",
+          "c": "2976",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "intact": {
+          "u": "96",
+          "j": "48",
+          "c": "0",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "minimum_peak": {
+          "u": "96",
+          "j": "48",
+          "c": "4512",
+          "overflow": "0",
+          "p": "1213",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "tight_peak": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "48",
+        "c": "3024",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "robust_base": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "3120",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "robust_yes": {
+      "status": "sat",
+      "values": {
+        "u": "96",
+        "j": "0",
+        "c": "3120",
+        "overflow": "0",
+        "p": "1233",
+        "h": "0",
+        "k": "0"
+      }
+    },
+    "robust_no": {
+      "status": "unsat",
+      "conflict": [
+        "tail",
+        "imported",
+        "census",
+        "chosen",
+        "robust"
+      ],
+      "delete_one": {
+        "tail": {
+          "u": "96",
+          "j": "145",
+          "c": "3120",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "imported": {
+          "u": "6241/62",
+          "j": "0",
+          "c": "3120",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "census": {
+          "u": "96",
+          "j": "0",
+          "c": "0",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        },
+        "chosen": {
+          "u": "96",
+          "j": "0",
+          "c": "3120",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "0"
+        },
+        "robust": {
+          "u": "96",
+          "j": "0",
+          "c": "3120",
+          "overflow": "0",
+          "p": "1233",
+          "h": "0",
+          "k": "0"
+        }
+      }
+    },
+    "two_3500_base": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3500",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "0"
+      }
+    },
+    "two_3500_yes": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3500",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/4",
+        "k": "0"
+      }
+    },
+    "two_3500_no": {
+      "status": "unsat",
+      "conflict": [
+        "half",
+        "small",
+        "htail",
+        "point",
+        "two_3500"
+      ],
+      "delete_one": {
+        "half": {
+          "u": "144/5",
+          "j": "877/10",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        },
+        "small": {
+          "u": "27661/935",
+          "j": "27661/1870",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        },
+        "htail": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "49/16",
+          "k": "0"
+        },
+        "point": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "0",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/4",
+          "k": "0"
+        },
+        "two_3500": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        }
+      }
+    },
+    "three_3500_base": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3500",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "0"
+      }
+    },
+    "three_3500_yes": {
+      "status": "unsat",
+      "conflict": [
+        "half",
+        "small",
+        "htail",
+        "short",
+        "point",
+        "three_3500"
+      ],
+      "delete_one": {
+        "half": {
+          "u": "144/5",
+          "j": "-428/5",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        },
+        "small": {
+          "u": "0",
+          "j": "0",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        },
+        "htail": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "-107/36",
+          "k": "0"
+        },
+        "short": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "-125/36"
+        },
+        "point": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3600",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        },
+        "three_3500": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "3500",
+          "overflow": "0",
+          "p": "0",
+          "h": "1/2",
+          "k": "0"
+        }
+      }
+    },
+    "three_3500_no": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3500",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/4",
+        "k": "0"
+      }
+    },
+    "three_3600_base": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "0"
+      }
+    },
+    "three_3600_yes": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/4",
+        "k": "0"
+      }
+    },
+    "three_3600_no": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "5/288"
+      }
+    },
+    "three_tail_base": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "0"
+      }
+    },
+    "three_tail_yes": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "0"
+      }
+    },
+    "three_tail_no": {
+      "status": "unsat",
+      "conflict": [
+        "capacity",
+        "half",
+        "small",
+        "full",
+        "three_tail"
+      ],
+      "delete_one": {
+        "capacity": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "18144/5",
+          "overflow": "0",
+          "p": "0",
+          "h": "3/2",
+          "k": "0"
+        },
+        "half": {
+          "u": "144/5",
+          "j": "-71851/20",
+          "c": "1/4",
+          "overflow": "0",
+          "p": "0",
+          "h": "3/4",
+          "k": "0"
+        },
+        "small": {
+          "u": "0",
+          "j": "0",
+          "c": "936",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "3/2"
+        },
+        "full": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "1/4",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "3/4"
+        },
+        "three_tail": {
+          "u": "144/5",
+          "j": "72/5",
+          "c": "1/2",
+          "overflow": "0",
+          "p": "0",
+          "h": "0",
+          "k": "-35851/288"
+        }
+      }
+    },
+    "tight_three": {
+      "status": "sat",
+      "values": {
+        "u": "144/5",
+        "j": "72/5",
+        "c": "3600",
+        "overflow": "0",
+        "p": "0",
+        "h": "1/2",
+        "k": "0"
+      }
+    }
+  }
+}
