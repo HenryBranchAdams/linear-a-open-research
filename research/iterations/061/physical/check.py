@@ -138,3 +138,5 @@ if __name__ == "__main__":
     assert __debug__
     layout()
     measurements()
+    from wrap import ledger
+    ledger()

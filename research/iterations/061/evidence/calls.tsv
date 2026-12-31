@@ -1,0 +1,16 @@
+face	field	indices	reading	inputs	predicted	count	maximum	closing	target	observed_or_prefix	quality	gap	masks_if_exact
+HT88	roster	16 19 22 25 28 31	index	1 1 1 1 1 1	6	6	1	HT88	34	6	integer	0	111111
+HT117a	roster	8 11 14 17 20 23 26 29 32 35	index	1 1 1 1 1 1 1 1 1 1	10	10	1	HT117a	38	10	integer	0	1111111111
+HT94b	roster	4 7 10 13 16	index	1 1 1 1 1	5	5	1	HT94b	19	5	broken	0	11111
+HT1	forward hypothesis	7 10 13 16	index	70 52 109 105	336	4	109	HT1	4	197	integer	-139	-
+HT118	primary	6 12 18 24	index	15 6 4 10	35	4	15	HT118	27	30	integer	-5	-
+HT118	primary	6 12 18 24	primary=5	15 6 5 10	36	4	15	HT118	27	30	integer	-6	1011
+HT118	KI	9 15 21	index	10 4 1	15	3	10	HT118	30	15	broken	0	111
+HT116a	GRA	7 12 19 32 45 52	index	16 40 16 5 12 20	109	6	40	HT116b	2	100	broken	-9	-
+HT116a	*304	48 55	index	12 3	15	2	12	HT116b	5	15	qualified	0	11
+HT116a	*302 family	15 22 25 35 38	index	5 1 6 5 1	18	5	6	HT116b	8	17	variant	-1	10111 11110
+HT116a	*302 family	15 22 25 35 38	a.3=5	5 1 5 5 1	17	5	5	HT116b	8	17	variant	0	11111
+HT89	upper	5 8 11 14 17	index	23 22 24 13 5	87	5	24	HT89	20	87	qualified	0	11111
+HT94a	upper	2 5 8 11 14	index	62 20 7 18 4	111	5	62	HT94a	17	110	integer	-1	-
+HT119	all	1 4 7 10 13 16 19 22 25	index	34 68 13 10 7 7 10 2 8	159	9	68	HT119	28	160	integer	1	-
+HT119	all	1 4 7 10 13 16 19 22 25	earlier=69	34 69 13 10 7 7 10 2 8	160	9	69	HT119	28	160	integer	0	111111111

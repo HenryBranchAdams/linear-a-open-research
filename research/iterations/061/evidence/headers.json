@@ -1,0 +1,2674 @@
+[
+ {
+  "face": "HT2",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "A-KA-RU"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5,
+   8
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6
+   ],
+   [
+    9
+   ]
+  ],
+  "end": "interruption",
+  "after": 11,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT6a",
+  "starts": [
+   0,
+   3,
+   5
+  ],
+  "headings": [
+   "KA-PA",
+   "DA-TA-RA",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   7,
+   10,
+   13,
+   16,
+   19,
+   22
+  ],
+  "amount_indices": [
+   [
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ],
+   [
+    23,
+    24
+   ]
+  ],
+  "end": "interruption",
+  "after": 26,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT6a",
+  "starts": [
+   26
+  ],
+  "headings": [
+   "DA-QE-RA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   29,
+   33
+  ],
+  "amount_indices": [
+   [
+    30,
+    31
+   ],
+   [
+    34,
+    35
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT9b",
+  "starts": [
+   7
+  ],
+  "headings": [
+   "KA-*305"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   10,
+   13,
+   16,
+   19,
+   22,
+   25,
+   28
+  ],
+  "amount_indices": [
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ],
+   [
+    23
+   ],
+   [
+    26
+   ],
+   [
+    29
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 31,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT10a",
+  "starts": [
+   7
+  ],
+  "headings": [
+   "PA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   10,
+   14,
+   17,
+   20,
+   23,
+   27,
+   30
+  ],
+  "amount_indices": [
+   [
+    11,
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    28
+   ],
+   [
+    31
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT12",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "QA-TI-DA-TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6
+   ]
+  ],
+  "end": "interruption",
+  "after": 8,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT12",
+  "starts": [
+   8
+  ],
+  "headings": [
+   "QE-TU-NE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   10,
+   13
+  ],
+  "amount_indices": [
+   [
+    11
+   ],
+   [
+    14
+   ]
+  ],
+  "end": "interruption",
+  "after": 16,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT12",
+  "starts": [
+   16
+  ],
+  "headings": [
+   "*560"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   18,
+   21,
+   24,
+   27,
+   30
+  ],
+  "amount_indices": [
+   [
+    19
+   ],
+   [
+    22
+   ],
+   [
+    25
+   ],
+   [
+    28
+   ],
+   [
+    31
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT13",
+  "starts": [
+   1,
+   3
+  ],
+  "headings": [
+   "VIN",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   6,
+   10,
+   13,
+   17,
+   20,
+   23
+  ],
+  "amount_indices": [
+   [
+    7,
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ],
+   [
+    24
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 26,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT14",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "PU-VIN",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   10,
+   13,
+   16
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ]
+  ],
+  "end": "interruption",
+  "after": 19,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT17",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "RA-󽇫-TI",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   10
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ],
+   [
+    11
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT19",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "RA-*164-TI",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   11
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    12,
+    13
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT20",
+  "starts": [
+   6
+  ],
+  "headings": [
+   "QE-KU-RE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   8,
+   11,
+   14,
+   17,
+   20
+  ],
+  "amount_indices": [
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT21",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "PI-TA-KA-SE",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   10,
+   14,
+   18
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    19,
+    20
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT23a",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "KA-NA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5,
+   8,
+   11,
+   14,
+   17,
+   20,
+   23,
+   26,
+   29,
+   32,
+   35,
+   38,
+   41
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6
+   ],
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ],
+   [
+    24
+   ],
+   [
+    27
+   ],
+   [
+    30
+   ],
+   [
+    33
+   ],
+   [
+    36
+   ],
+   [
+    39
+   ],
+   [
+    42
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT26a",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "*406VAS+KE",
+   "*312-TE-TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   6,
+   9,
+   12
+  ],
+  "amount_indices": [
+   [
+    7
+   ],
+   [
+    10
+   ],
+   [
+    13
+   ]
+  ],
+  "end": "interruption",
+  "after": 15,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT26b",
+  "starts": [
+   1
+  ],
+  "headings": [
+   "*406VAS+KE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   3,
+   6,
+   9,
+   12,
+   15,
+   18
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    7
+   ],
+   [
+    10
+   ],
+   [
+    13
+   ],
+   [
+    16
+   ],
+   [
+    19
+   ]
+  ],
+  "end": "interruption",
+  "after": 21,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT27a",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "TI-NI-TA",
+   "*307"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   10,
+   13,
+   16,
+   19
+  ],
+  "amount_indices": [
+   [
+    6,
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ]
+  ],
+  "end": "interruption",
+  "after": 22,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT27b",
+  "starts": [
+   7,
+   9
+  ],
+  "headings": [
+   "]VIN",
+   "GRA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   11,
+   14
+  ],
+  "amount_indices": [
+   [
+    12
+   ],
+   [
+    15
+   ]
+  ],
+  "end": "interruption",
+  "after": 17,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT27b",
+  "starts": [
+   24,
+   26
+  ],
+  "headings": [
+   "PA-SE",
+   "VIN+WA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   28,
+   31
+  ],
+  "amount_indices": [
+   [
+    29
+   ],
+   [
+    32
+   ]
+  ],
+  "end": "interruption",
+  "after": 34,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT27b",
+  "starts": [
+   34,
+   36
+  ],
+  "headings": [
+   "VIN[",
+   "]GRA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   38,
+   41
+  ],
+  "amount_indices": [
+   [
+    39
+   ],
+   [
+    42
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT28a",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "A-SI-JA-KA",
+   "JA-*21F"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   8,
+   11,
+   14,
+   17
+  ],
+  "amount_indices": [
+   [
+    6
+   ],
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ]
+  ],
+  "end": "interruption",
+  "after": 20,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT30",
+  "starts": [
+   29
+  ],
+  "headings": [
+   "KI-RO"
+  ],
+  "has_KIRO": true,
+  "entry_labels": [
+   31,
+   34,
+   37,
+   40,
+   45
+  ],
+  "amount_indices": [
+   [
+    32
+   ],
+   [
+    35
+   ],
+   [
+    38
+   ],
+   [
+    41,
+    43
+   ],
+   [
+    46
+   ]
+  ],
+  "end": "interruption",
+  "after": 48,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT32",
+  "starts": [
+   2
+  ],
+  "headings": [
+   "SA-RA₂"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   10,
+   14,
+   17
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ]
+  ],
+  "end": "interruption",
+  "after": 20,
+  "damaged": false,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT34",
+  "starts": [
+   13
+  ],
+  "headings": [
+   "E"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   15,
+   18,
+   22,
+   25,
+   28,
+   31,
+   34
+  ],
+  "amount_indices": [
+   [
+    16
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    23
+   ],
+   [
+    26
+   ],
+   [
+    29
+   ],
+   [
+    32
+   ],
+   [
+    35
+   ]
+  ],
+  "end": "interruption",
+  "after": 37,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT37",
+  "starts": [
+   19
+  ],
+  "headings": [
+   "KI-RO"
+  ],
+  "has_KIRO": true,
+  "entry_labels": [
+   22,
+   25
+  ],
+  "amount_indices": [
+   [
+    23
+   ],
+   [
+    26
+   ]
+  ],
+  "end": "interruption",
+  "after": 28,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT42+59",
+  "starts": [
+   0,
+   2,
+   4
+  ],
+  "headings": [
+   "]TA",
+   "SI+SE",
+   "TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   6,
+   9
+  ],
+  "amount_indices": [
+   [
+    7
+   ],
+   [
+    10
+   ]
+  ],
+  "end": "interruption",
+  "after": 12,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT45b",
+  "starts": [
+   15
+  ],
+  "headings": [
+   "*318"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   17,
+   20
+  ],
+  "amount_indices": [
+   [
+    18
+   ],
+   [
+    21
+   ]
+  ],
+  "end": "interruption",
+  "after": 23,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT47a",
+  "starts": [
+   1
+  ],
+  "headings": [
+   "]]TU+RO"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ]
+  ],
+  "end": "interruption",
+  "after": 10,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT55a",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "]KI-RO"
+  ],
+  "has_KIRO": true,
+  "entry_labels": [
+   3,
+   6,
+   9
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    7
+   ],
+   [
+    10
+   ]
+  ],
+  "end": "interruption",
+  "after": 12,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT63",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "*305"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6
+   ]
+  ],
+  "end": "interruption",
+  "after": 8,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT70",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "]NI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5,
+   9
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    10
+   ]
+  ],
+  "end": "interruption",
+  "after": 12,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT85a",
+  "starts": [
+   0,
+   2,
+   4
+  ],
+  "headings": [
+   "A-DU",
+   "*307+*387",
+   "VIR+[?]"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   7,
+   10,
+   13,
+   16,
+   19,
+   22,
+   25
+  ],
+  "amount_indices": [
+   [
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ],
+   [
+    23
+   ],
+   [
+    26
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 28,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT85b",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "KI-KI-RA-JA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   3,
+   6,
+   9,
+   12,
+   15,
+   18,
+   21,
+   24,
+   27,
+   30,
+   33
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    7
+   ],
+   [
+    10
+   ],
+   [
+    13
+   ],
+   [
+    16
+   ],
+   [
+    19
+   ],
+   [
+    22
+   ],
+   [
+    25
+   ],
+   [
+    28
+   ],
+   [
+    31
+   ],
+   [
+    34
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT87",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "*21F-TU-NE",
+   "MA-KA-RI-TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   8,
+   11,
+   14,
+   17
+  ],
+  "amount_indices": [
+   [
+    6
+   ],
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ]
+  ],
+  "end": "interruption",
+  "after": 20,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT88",
+  "starts": [
+   12
+  ],
+  "headings": [
+   "KI-RO"
+  ],
+  "has_KIRO": true,
+  "entry_labels": [
+   15,
+   18,
+   21,
+   24,
+   27,
+   30
+  ],
+  "amount_indices": [
+   [
+    16
+   ],
+   [
+    19
+   ],
+   [
+    22
+   ],
+   [
+    25
+   ],
+   [
+    28
+   ],
+   [
+    31
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 33,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT89",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "A-SA-RA₂",
+   "*307"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   10,
+   13,
+   16
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 19,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT91",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "I-KA",
+   "*326"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ]
+  ],
+  "end": "interruption",
+  "after": 10,
+  "damaged": false,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT91",
+  "starts": [
+   32
+  ],
+  "headings": [
+   "TE-RI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   34,
+   37
+  ],
+  "amount_indices": [
+   [
+    35
+   ],
+   [
+    38
+   ]
+  ],
+  "end": "interruption",
+  "after": 40,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT92",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "TE",
+   "A-DU"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   8
+  ],
+  "amount_indices": [
+   [
+    6
+   ],
+   [
+    9
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT93a",
+  "starts": [
+   7
+  ],
+  "headings": [
+   "DI-RI-NA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   9,
+   13
+  ],
+  "amount_indices": [
+   [
+    10,
+    11
+   ],
+   [
+    14,
+    15
+   ]
+  ],
+  "end": "interruption",
+  "after": 17,
+  "damaged": false,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT93a",
+  "starts": [
+   17
+  ],
+  "headings": [
+   "A-SE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   19,
+   23
+  ],
+  "amount_indices": [
+   [
+    20,
+    21
+   ],
+   [
+    24
+   ]
+  ],
+  "end": "interruption",
+  "after": 26,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT93a",
+  "starts": [
+   26
+  ],
+  "headings": [
+   "QA-QA-RU"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   28,
+   31,
+   34
+  ],
+  "amount_indices": [
+   [
+    29
+   ],
+   [
+    32
+   ],
+   [
+    35,
+    36
+   ]
+  ],
+  "end": "interruption",
+  "after": 38,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT94b",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "KI-RO"
+  ],
+  "has_KIRO": true,
+  "entry_labels": [
+   3,
+   6,
+   9,
+   12,
+   15
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    7
+   ],
+   [
+    10
+   ],
+   [
+    13
+   ],
+   [
+    16
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 18,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT97a",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "KA-RU",
+   "*307+*387"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7,
+   10,
+   13,
+   16,
+   19,
+   22,
+   25,
+   28,
+   31,
+   34
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ],
+   [
+    23
+   ],
+   [
+    26
+   ],
+   [
+    29
+   ],
+   [
+    32
+   ],
+   [
+    35
+   ]
+  ],
+  "end": "interruption",
+  "after": 37,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT104",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "TA-PA",
+   "TE+RO["
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   9,
+   13
+  ],
+  "amount_indices": [
+   [
+    6,
+    7
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    14
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 16,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT115b",
+  "starts": [
+   5,
+   7
+  ],
+  "headings": [
+   "TI-NU-JA",
+   "NU-WI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   9,
+   12
+  ],
+  "amount_indices": [
+   [
+    10
+   ],
+   [
+    13
+   ]
+  ],
+  "end": "interruption",
+  "after": 15,
+  "damaged": false,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT115b",
+  "starts": [
+   15
+  ],
+  "headings": [
+   "KU-RU-MA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   17,
+   20,
+   23,
+   26
+  ],
+  "amount_indices": [
+   [
+    18
+   ],
+   [
+    21
+   ],
+   [
+    24
+   ],
+   [
+    27
+   ]
+  ],
+  "end": "interruption",
+  "after": 29,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT116a",
+  "starts": [
+   9
+  ],
+  "headings": [
+   "PU-RA₂"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   11,
+   14
+  ],
+  "amount_indices": [
+   [
+    12
+   ],
+   [
+    15
+   ]
+  ],
+  "end": "interruption",
+  "after": 17,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT117a",
+  "starts": [
+   0,
+   2,
+   4
+  ],
+  "headings": [
+   "MA-KA-RI-TE",
+   "KI-RO",
+   "U-MI-NA-SI"
+  ],
+  "has_KIRO": true,
+  "entry_labels": [
+   7,
+   10,
+   13,
+   16,
+   19,
+   22,
+   25,
+   28,
+   31,
+   34
+  ],
+  "amount_indices": [
+   [
+    8
+   ],
+   [
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ],
+   [
+    23
+   ],
+   [
+    26
+   ],
+   [
+    29
+   ],
+   [
+    32
+   ],
+   [
+    35
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 37,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT117a",
+  "starts": [
+   42
+  ],
+  "headings": [
+   "SA-TA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   45,
+   48,
+   51,
+   54,
+   57
+  ],
+  "amount_indices": [
+   [
+    46
+   ],
+   [
+    49
+   ],
+   [
+    52
+   ],
+   [
+    55
+   ],
+   [
+    58
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT117b",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "*21F-TU-NE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   3,
+   6
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    7
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": false,
+  "unit_pattern": "all_one",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT118",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "AU",
+   "*516"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   8,
+   11,
+   14,
+   17,
+   20,
+   23
+  ],
+  "amount_indices": [
+   [
+    6
+   ],
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ],
+   [
+    24
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 26,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT122a",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "]RA-RI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   7
+  ],
+  "amount_indices": [
+   [
+    3,
+    5
+   ],
+   [
+    8
+   ]
+  ],
+  "end": "interruption",
+  "after": 10,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": true
+ },
+ {
+  "face": "HT122a",
+  "starts": [
+   10
+  ],
+  "headings": [
+   "PA["
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   13,
+   16,
+   19,
+   22,
+   25,
+   28,
+   31,
+   34,
+   37,
+   40,
+   43,
+   46,
+   49
+  ],
+  "amount_indices": [
+   [
+    14
+   ],
+   [
+    17
+   ],
+   [
+    20
+   ],
+   [
+    23
+   ],
+   [
+    26
+   ],
+   [
+    29
+   ],
+   [
+    32
+   ],
+   [
+    35
+   ],
+   [
+    38
+   ],
+   [
+    41
+   ],
+   [
+    44
+   ],
+   [
+    47
+   ],
+   [
+    50
+   ]
+  ],
+  "end": "KU-RO",
+  "after": 52,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT123+124a",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "KI-TA-I"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "end": "interruption",
+  "after": 9,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "HT123+124b",
+  "starts": [
+   7
+  ],
+  "headings": [
+   "TI-DA-TA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   10,
+   13
+  ],
+  "amount_indices": [
+   [
+    11
+   ],
+   [
+    14
+   ]
+  ],
+  "end": "interruption",
+  "after": 16,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH6",
+  "starts": [
+   30
+  ],
+  "headings": [
+   "]RE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   32,
+   35
+  ],
+  "amount_indices": [
+   [
+    33
+   ],
+   [
+    36
+   ]
+  ],
+  "end": "interruption",
+  "after": 38,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH6",
+  "starts": [
+   43
+  ],
+  "headings": [
+   "AU-RE-TE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   45,
+   50
+  ],
+  "amount_indices": [
+   [
+    46,
+    48
+   ],
+   [
+    51,
+    52
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH7a",
+  "starts": [
+   13
+  ],
+  "headings": [
+   "E-NA-SI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   15,
+   18
+  ],
+  "amount_indices": [
+   [
+    16
+   ],
+   [
+    19
+   ]
+  ],
+  "end": "interruption",
+  "after": 21,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH9",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "A-SI-SU-PO-A"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   6
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    7
+   ]
+  ],
+  "end": "interruption",
+  "after": 9,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH9",
+  "starts": [
+   11
+  ],
+  "headings": [
+   "]I-SI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   13,
+   18
+  ],
+  "amount_indices": [
+   [
+    14,
+    16
+   ],
+   [
+    19
+   ]
+  ],
+  "end": "interruption",
+  "after": 21,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH14",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "]RA",
+   "A-MA-JA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   8,
+   11,
+   14,
+   17,
+   20
+  ],
+  "amount_indices": [
+   [
+    6
+   ],
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ]
+  ],
+  "end": "interruption",
+  "after": 23,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH20",
+  "starts": [
+   10
+  ],
+  "headings": [
+   "]DU-RE-ZA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   12,
+   15
+  ],
+  "amount_indices": [
+   [
+    13
+   ],
+   [
+    16
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH29",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "]RA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   6,
+   10
+  ],
+  "amount_indices": [
+   [
+    4
+   ],
+   [
+    8
+   ],
+   [
+    11
+   ]
+  ],
+  "end": "interruption",
+  "after": 13,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "KH88",
+  "starts": [
+   0,
+   2
+  ],
+  "headings": [
+   "QA-NU-MA",
+   "*21F-*118"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   4,
+   7
+  ],
+  "amount_indices": [
+   [
+    5
+   ],
+   [
+    8
+   ]
+  ],
+  "end": "interruption",
+  "after": 10,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "PH1a",
+  "starts": [
+   5
+  ],
+  "headings": [
+   "]JA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   7,
+   10
+  ],
+  "amount_indices": [
+   [
+    8
+   ],
+   [
+    11
+   ]
+  ],
+  "end": "interruption",
+  "after": 13,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "PK1",
+  "starts": [
+   0
+  ],
+  "headings": [
+   "SI["
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   2,
+   5
+  ],
+  "amount_indices": [
+   [
+    3
+   ],
+   [
+    6
+   ]
+  ],
+  "end": "interruption",
+  "after": 8,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": true
+ },
+ {
+  "face": "ZA1a",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "*516",
+   "KI-RE-ZA"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   9
+  ],
+  "amount_indices": [
+   [
+    6,
+    7
+   ],
+   [
+    10
+   ]
+  ],
+  "end": "interruption",
+  "after": 12,
+  "damaged": false,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "ZA4a",
+  "starts": [
+   6
+  ],
+  "headings": [
+   "]PI["
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   8,
+   11,
+   14,
+   17
+  ],
+  "amount_indices": [
+   [
+    9
+   ],
+   [
+    12
+   ],
+   [
+    15
+   ],
+   [
+    18
+   ]
+  ],
+  "end": "interruption",
+  "after": 20,
+  "damaged": true,
+  "unit_pattern": "counterexample",
+  "simple_label_run": false
+ },
+ {
+  "face": "ZA8",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "KI-RA",
+   "A-TA-RE"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   8,
+   11,
+   15,
+   18,
+   22,
+   26
+  ],
+  "amount_indices": [
+   [
+    6
+   ],
+   [
+    9
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    16
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    27,
+    28
+   ]
+  ],
+  "end": "face",
+  "after": null,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "ZA11b",
+  "starts": [
+   1,
+   4
+  ],
+  "headings": [
+   "*516",
+   "SA-*301-RI"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   6,
+   9
+  ],
+  "amount_indices": [
+   [
+    7
+   ],
+   [
+    10
+   ]
+  ],
+  "end": "interruption",
+  "after": 12,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ },
+ {
+  "face": "ZA18a",
+  "starts": [
+   0,
+   3
+  ],
+  "headings": [
+   "DA-RE-KU[",
+   "KU-*321"
+  ],
+  "has_KIRO": false,
+  "entry_labels": [
+   5,
+   9,
+   13,
+   16
+  ],
+  "amount_indices": [
+   [
+    6,
+    7
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    14
+   ],
+   [
+    17
+   ]
+  ],
+  "end": "interruption",
+  "after": 19,
+  "damaged": true,
+  "unit_pattern": "unresolved",
+  "simple_label_run": false
+ }
+]
