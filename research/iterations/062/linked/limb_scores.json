@@ -1,0 +1,757 @@
+[
+ {
+  "cohort": "trained",
+  "counts": {
+   "ZA": 10,
+   "ME": 10
+  },
+  "carriers": 14,
+  "errors": {
+   "lower": {
+    "signs": [
+     "HT 10a#26",
+     "HT 23a#26",
+     "HT 51b#2",
+     "HT 85b#20"
+    ],
+    "carriers": [
+     "HT 10",
+     "HT 23",
+     "HT 51",
+     "HT 85"
+    ]
+   },
+   "narrow": {
+    "signs": [
+     "HT 10a#26",
+     "HT 23a#26",
+     "HT 51b#2",
+     "HT 85b#20"
+    ],
+    "carriers": [
+     "HT 10",
+     "HT 23",
+     "HT 51",
+     "HT 85"
+    ]
+   },
+   "spread": {
+    "signs": [
+     "HT 10a#26",
+     "HT 23a#26",
+     "HT 51b#2",
+     "HT 85b#20"
+    ],
+    "carriers": [
+     "HT 10",
+     "HT 23",
+     "HT 51",
+     "HT 85"
+    ]
+   },
+   "wide": {
+    "signs": [
+     "HT 10a#26",
+     "HT 23a#26",
+     "HT 51b#2",
+     "HT 85b#20"
+    ],
+    "carriers": [
+     "HT 10",
+     "HT 23",
+     "HT 51",
+     "HT 85"
+    ]
+   }
+  },
+  "cases": [
+   {
+    "id": "HT 1#10",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 10a#12",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 10a#17",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 10a#25",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 10a#26",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 13#8",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 19#10",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 23a#26",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 51b#2",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 85a#12",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 85b#19",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 85b#20",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 86a#19",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 88#6",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 94b#21",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 120#5",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 122a#5",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 122b#14",
+    "entry": "ZA",
+    "cohort": "trained",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA"
+   },
+   {
+    "id": "HT 128a#8",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 154A#2",
+    "entry": "ME",
+    "cohort": "trained",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   }
+  ]
+ },
+ {
+  "cohort": "target",
+  "counts": {
+   "ME": 1,
+   "ZA": 1
+  },
+  "carriers": 1,
+  "errors": {
+   "lower": {
+    "signs": [
+     "HT 95b#7"
+    ],
+    "carriers": [
+     "HT 95"
+    ]
+   },
+   "narrow": {
+    "signs": [
+     "HT 95b#7"
+    ],
+    "carriers": [
+     "HT 95"
+    ]
+   },
+   "spread": {
+    "signs": [],
+    "carriers": []
+   },
+   "wide": {
+    "signs": [
+     "HT 95b#7"
+    ],
+    "carriers": [
+     "HT 95"
+    ]
+   }
+  },
+  "cases": [
+   {
+    "id": "HT 95a#7",
+    "entry": "ME",
+    "cohort": "target",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME"
+   },
+   {
+    "id": "HT 95b#7",
+    "entry": "ZA",
+    "cohort": "target",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ZA"
+   }
+  ]
+ },
+ {
+  "cohort": "holdout",
+  "counts": {
+   "ZA": 21,
+   "ME": 9
+  },
+  "carriers": 23,
+  "errors": {
+   "lower": {
+    "signs": [
+     "KH 13#4",
+     "KH 22#2",
+     "TY 3a#1",
+     "ZA 10b#5",
+     "ZA 14#18"
+    ],
+    "carriers": [
+     "KH 13",
+     "KH 22",
+     "TY 3",
+     "ZA 10",
+     "ZA 14"
+    ]
+   },
+   "narrow": {
+    "signs": [
+     "KH 13#4",
+     "KH 22#2",
+     "TY 3a#1",
+     "ZA 10b#5",
+     "ZA 14#18",
+     "ZA 1a#4"
+    ],
+    "carriers": [
+     "KH 13",
+     "KH 22",
+     "TY 3",
+     "ZA 1",
+     "ZA 10",
+     "ZA 14"
+    ]
+   },
+   "nearest": {
+    "signs": [
+     "KH 22#2",
+     "KH 53#2",
+     "PE 2#13",
+     "ZA 10b#11",
+     "ZA 11a#5",
+     "ZA 21a#2"
+    ],
+    "carriers": [
+     "KH 22",
+     "KH 53",
+     "PE 2",
+     "ZA 10",
+     "ZA 11",
+     "ZA 21"
+    ]
+   },
+   "spread": {
+    "signs": [
+     "KH 13#4",
+     "KH 22#2",
+     "PE 2#13",
+     "SY Za 4#10",
+     "ZA 10b#5",
+     "ZA 10b#11",
+     "ZA 14#1",
+     "ZA 14#18",
+     "ZA 9#4"
+    ],
+    "carriers": [
+     "KH 13",
+     "KH 22",
+     "PE 2",
+     "SY Za 4",
+     "ZA 10",
+     "ZA 14",
+     "ZA 9"
+    ]
+   },
+   "three": {
+    "signs": [
+     "KH 22#2",
+     "KH 53#2",
+     "PE 2#13",
+     "ZA 10b#11",
+     "ZA 21a#2",
+     "ZA 9#4"
+    ],
+    "carriers": [
+     "KH 22",
+     "KH 53",
+     "PE 2",
+     "ZA 10",
+     "ZA 21",
+     "ZA 9"
+    ]
+   },
+   "wide": {
+    "signs": [
+     "KH 13#4",
+     "KH 22#2",
+     "ZA 10b#5",
+     "ZA 14#1",
+     "ZA 14#18"
+    ],
+    "carriers": [
+     "KH 13",
+     "KH 22",
+     "ZA 10",
+     "ZA 14"
+    ]
+   }
+  },
+  "cases": [
+   {
+    "id": "KH 11#4",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "KH 13#4",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "KH 20#8",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "KH 22#2",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "KH 53#2",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "KH 7a#14",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "KH 86#2",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "PE 2#13",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "PE 2#24",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "PK 1a#9",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "PK 1a#19",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "PK 1a#35",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "PS Za 2#13",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "SY Za 4#10",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "TY 3a#1",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 10a#28",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 10b#5",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 10b#11",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "ZA 11a#5",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ME"
+   },
+   {
+    "id": "ZA 14#1",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "ZA 14#18",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 15a#16",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 1a#4",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ME",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 20#4",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 21a#2",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 21b#8",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "ZA 4a#14",
+    "entry": "ME",
+    "cohort": "holdout",
+    "lower": "ME",
+    "narrow": "ME",
+    "wide": "ME",
+    "spread": "ME",
+    "nearest": "ME",
+    "three": "ME"
+   },
+   {
+    "id": "ZA 5a#10",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 6b#13",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ZA",
+    "nearest": "ZA",
+    "three": "ZA"
+   },
+   {
+    "id": "ZA 9#4",
+    "entry": "ZA",
+    "cohort": "holdout",
+    "lower": "ZA",
+    "narrow": "ZA",
+    "wide": "ZA",
+    "spread": "ME",
+    "nearest": "ZA",
+    "three": "ME"
+   }
+  ]
+ }
+]
