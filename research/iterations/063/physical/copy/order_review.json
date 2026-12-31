@@ -1,0 +1,417 @@
+{
+  "hand": {
+    "HT_different": {
+      "changed": 2,
+      "inversions": 2,
+      "pairs": 2,
+      "relations": 2,
+      "reverse": 2
+    },
+    "HT_same": {
+      "changed": 1,
+      "inversions": 1,
+      "pairs": 1,
+      "relations": 1,
+      "reverse": 1
+    },
+    "HT_unknown": {
+      "changed": 4,
+      "inversions": 8,
+      "pairs": 4,
+      "relations": 10,
+      "reverse": 2
+    },
+    "ZA_different": {
+      "changed": 0,
+      "inversions": 0,
+      "pairs": 2,
+      "relations": 4,
+      "reverse": 0
+    },
+    "ZA_same": {
+      "changed": 0,
+      "inversions": 0,
+      "pairs": 1,
+      "relations": 1,
+      "reverse": 0
+    }
+  },
+  "panels": {
+    "cues_added": {
+      "concordances": 6,
+      "inversions": 0,
+      "multi_unique": 6,
+      "pairs": 8
+    },
+    "cues_expanded": {
+      "concordances": 27,
+      "inversions": 9,
+      "multi_unique": 4,
+      "pairs": 4
+    },
+    "multi_HT": {
+      "concordances": 3,
+      "inversions": 10,
+      "multi_unique": 9,
+      "pairs": 9
+    },
+    "multi_ZA": {
+      "concordances": 5,
+      "inversions": 0,
+      "multi_unique": 3,
+      "pairs": 3
+    },
+    "multi_cross-site": {
+      "concordances": 1,
+      "inversions": 0,
+      "multi_unique": 1,
+      "pairs": 1
+    },
+    "multi_overlap": {
+      "concordances": 16,
+      "inversions": 5,
+      "multi_unique": 3,
+      "pairs": 3
+    },
+    "single_cross-site": {
+      "concordances": 14,
+      "inversions": 14,
+      "multi_unique": 26,
+      "pairs": 57
+    },
+    "single_different-support": {
+      "concordances": 2,
+      "inversions": 1,
+      "multi_unique": 3,
+      "pairs": 3
+    },
+    "single_overlap": {
+      "concordances": 7,
+      "inversions": 0,
+      "multi_unique": 2,
+      "pairs": 7
+    },
+    "single_same-support": {
+      "concordances": 179,
+      "inversions": 65,
+      "multi_unique": 130,
+      "pairs": 211
+    }
+  },
+  "restricted": {
+    "HT": {
+      "at_least": [
+        4,
+        4,
+        4
+      ],
+      "at_most": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "HT10b": [
+          "DA-RE",
+          "TA-NA-TI"
+        ],
+        "HT122a": [
+          "*324-DI-RA",
+          "PA-DE"
+        ],
+        "HT7a": [
+          "TA-NA-TI",
+          "DA-RE"
+        ],
+        "HT9a": [
+          "PA-DE",
+          "*324-DI-RA"
+        ]
+      },
+      "limits": [
+        2,
+        2,
+        2
+      ],
+      "observed": [
+        2,
+        2,
+        2
+      ],
+      "orders": {
+        "both": 24,
+        "circle": 24,
+        "fixed": 0,
+        "mirror": 24
+      },
+      "totals": 16
+    },
+    "ZA": null
+  },
+  "segmentation": {
+    "HT122a": [
+      "𐘀𐘤",
+      "𐙈",
+      [
+        7
+      ]
+    ],
+    "HT13": [
+      "𐘀𐘤",
+      "𐙈",
+      [
+        20
+      ]
+    ],
+    "HT85a": [
+      "𐘀𐘤",
+      "𐙈",
+      [
+        16
+      ]
+    ]
+  },
+  "signs": {
+    "HT": {
+      "at_least": [
+        48,
+        60,
+        84
+      ],
+      "at_most": [
+        132,
+        144,
+        132
+      ],
+      "faces": {
+        "HT10b": [
+          "DA-RE",
+          "TA-NA-TI"
+        ],
+        "HT122a": [
+          "*324-DI-RA",
+          "PA-DE",
+          "*306-TU"
+        ],
+        "HT7a": [
+          "TA-NA-TI",
+          "DA-RE"
+        ],
+        "HT9a": [
+          "PA-DE",
+          "*306-TU",
+          "*324-DI-RA"
+        ]
+      },
+      "limits": [
+        4,
+        2,
+        2
+      ],
+      "observed": [
+        3,
+        2,
+        1
+      ],
+      "orders": {
+        "both": 120,
+        "circle": 60,
+        "fixed": 0,
+        "mirror": 0
+      },
+      "totals": 144
+    },
+    "ZA": {
+      "at_least": [
+        24,
+        24,
+        24
+      ],
+      "at_most": [
+        6,
+        6,
+        6
+      ],
+      "faces": {
+        "ZA15a": [
+          "QE-SI-ZU-E",
+          "*28B-NU-MA-RE"
+        ],
+        "ZA4a": [
+          "QE-SI-ZU-E",
+          "*28B-NU-MA-RE",
+          "SI-PI-KI"
+        ],
+        "ZA5b": [
+          "*28B-NU-MA-RE",
+          "SI-PI-KI"
+        ]
+      },
+      "limits": [
+        2,
+        2,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "orders": {
+        "both": 6,
+        "circle": 3,
+        "fixed": 1,
+        "mirror": 2
+      },
+      "totals": 24
+    }
+  },
+  "vessels": {
+    "A-TA-I-*301-WA-JA": {
+      "intact_index": [
+        [
+          "IOZa2",
+          0,
+          "Iouktas",
+          "stone vessel"
+        ],
+        [
+          "IOZa3",
+          1,
+          "Iouktas",
+          "stone vessel"
+        ],
+        [
+          "IOZa7",
+          0,
+          "Iouktas",
+          "stone vessel"
+        ],
+        [
+          "KOZa1",
+          0,
+          "Kophinas",
+          "stone vessel"
+        ],
+        [
+          "PKZa12",
+          0,
+          "Palaikastro",
+          "stone vessel"
+        ],
+        [
+          "SYZa2",
+          0,
+          "Syme",
+          "stone vessel"
+        ],
+        [
+          "SYZa4",
+          0,
+          "Syme",
+          "stone vessel"
+        ],
+        [
+          "TLZa1",
+          0,
+          "Troullos",
+          "stone vessel"
+        ]
+      ],
+      "other_same_alias": [
+        [
+          "SYZa1",
+          0,
+          "Syme",
+          "stone vessel"
+        ],
+        [
+          "SYZa3",
+          0,
+          "Syme",
+          "stone vessel"
+        ],
+        [
+          "SYZa8",
+          0,
+          "Syme",
+          "stone vessel"
+        ]
+      ]
+    },
+    "SI-RU-TE": {
+      "intact_index": [
+        [
+          "IOZa2",
+          11,
+          "Iouktas",
+          "stone vessel"
+        ],
+        [
+          "KOZa1",
+          14,
+          "Kophinas",
+          "stone vessel"
+        ],
+        [
+          "SYZa3",
+          2,
+          "Syme",
+          "stone vessel"
+        ],
+        [
+          "VRYZa1",
+          2,
+          "Vrysinas",
+          "stone vessel"
+        ]
+      ],
+      "other_same_alias": [
+        [
+          "IOZa14",
+          0,
+          "Iouktas",
+          "stone vessel"
+        ],
+        [
+          "IOZa15",
+          2,
+          "Iouktas",
+          "stone vessel"
+        ],
+        [
+          "TLZa1",
+          10,
+          "Troullos",
+          "stone vessel"
+        ]
+      ]
+    }
+  },
+  "withdraw": {
+    "*306-TU": {
+      "both": 2016,
+      "circle": 0,
+      "fixed": 0,
+      "mirror": 0
+    },
+    "DA-RE": {
+      "both": 1440,
+      "circle": 288,
+      "fixed": 0,
+      "mirror": 0
+    },
+    "DA-SI-*118": {
+      "both": 10080,
+      "circle": 0,
+      "fixed": 0,
+      "mirror": 0
+    },
+    "U-*325-ZA": {
+      "both": 2304,
+      "circle": 720,
+      "fixed": 0,
+      "mirror": 0
+    }
+  }
+}

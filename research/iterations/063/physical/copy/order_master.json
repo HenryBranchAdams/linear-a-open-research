@@ -1,0 +1,2698 @@
+{
+ "panels": {
+  "HT": {
+   "both": {
+    "hold": {
+     "HT10a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 3600
+     },
+     "HT10b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 3600
+     },
+     "HT122a": {
+      "actual_included": true,
+      "admissible": 720,
+      "possible": 720,
+      "training_orders": 302400
+     },
+     "HT13": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 3600
+     },
+     "HT7a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 3600
+     },
+     "HT85a": {
+      "actual_included": true,
+      "admissible": 120,
+      "possible": 120,
+      "training_orders": 60480
+     },
+     "HT9a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 3600
+     },
+     "HT9b": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 3600
+     }
+    },
+    "one": [
+     "*306-TU",
+     "DA-RE",
+     "DA-RI-DA",
+     "TA-NA-TI",
+     "U-*325-ZA",
+     "DA-SI-*118",
+     "KU-ZU-NI",
+     "TE-KI",
+     "*324-DI-RA",
+     "PA-DE"
+    ],
+    "total_orders": 3600
+   },
+   "circle": {
+    "hold": {
+     "HT10a": {
+      "actual_included": false,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 900
+     },
+     "HT10b": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 2,
+      "training_orders": 0
+     },
+     "HT122a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 720,
+      "training_orders": 0
+     },
+     "HT13": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT7a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 2,
+      "training_orders": 0
+     },
+     "HT85a": {
+      "actual_included": false,
+      "admissible": 60,
+      "possible": 120,
+      "training_orders": 12600
+     },
+     "HT9a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT9b": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT10a"
+       ],
+       [
+        "HT85a"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "DA-RE"
+       ],
+       [
+        "DA-RI-DA"
+       ],
+       [
+        "U-*325-ZA"
+       ]
+      ]
+     },
+     "positions": {
+      "minimum": 1,
+      "omissions": [
+       [
+        [
+         "HT10a",
+         "DA-RE"
+        ]
+       ],
+       [
+        [
+         "HT10a",
+         "DA-RI-DA"
+        ]
+       ],
+       [
+        [
+         "HT10a",
+         "U-*325-ZA"
+        ]
+       ],
+       [
+        [
+         "HT85a",
+         "DA-RE"
+        ]
+       ],
+       [
+        [
+         "HT85a",
+         "DA-RI-DA"
+        ]
+       ],
+       [
+        [
+         "HT85a",
+         "U-*325-ZA"
+        ]
+       ]
+      ]
+     }
+    },
+    "total_orders": 0
+   },
+   "faces": {
+    "HT10a": [
+     "DA-RE",
+     "U-*325-ZA",
+     "DA-RI-DA"
+    ],
+    "HT10b": [
+     "DA-RE",
+     "TA-NA-TI"
+    ],
+    "HT122a": [
+     "DA-SI-*118",
+     "TE-KI",
+     "*324-DI-RA",
+     "PA-DE",
+     "*306-TU",
+     "DA-RI-DA"
+    ],
+    "HT13": [
+     "TE-KI",
+     "KU-ZU-NI",
+     "DA-SI-*118"
+    ],
+    "HT7a": [
+     "TA-NA-TI",
+     "DA-RE"
+    ],
+    "HT85a": [
+     "DA-RI-DA",
+     "U-*325-ZA",
+     "DA-SI-*118",
+     "KU-ZU-NI",
+     "DA-RE"
+    ],
+    "HT9a": [
+     "PA-DE",
+     "*306-TU",
+     "*324-DI-RA"
+    ],
+    "HT9b": [
+     "PA-DE",
+     "*306-TU",
+     "*324-DI-RA"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "HT10a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT10b": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 2,
+      "training_orders": 0
+     },
+     "HT122a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 720,
+      "training_orders": 0
+     },
+     "HT13": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT7a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 2,
+      "training_orders": 0
+     },
+     "HT85a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 120,
+      "training_orders": 0
+     },
+     "HT9a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT9b": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 3,
+      "omissions": [
+       [
+        "HT10b",
+        "HT122a",
+        "HT85a"
+       ],
+       [
+        "HT122a",
+        "HT7a",
+        "HT85a"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 4,
+      "omissions": [
+       [
+        "*324-DI-RA",
+        "DA-RE",
+        "DA-RI-DA",
+        "DA-SI-*118"
+       ],
+       [
+        "*324-DI-RA",
+        "DA-RE",
+        "DA-SI-*118",
+        "U-*325-ZA"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "mirror": {
+    "hold": {
+     "HT10a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT10b": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 2,
+      "training_orders": 0
+     },
+     "HT122a": {
+      "actual_included": false,
+      "admissible": 80,
+      "possible": 720,
+      "training_orders": 6720
+     },
+     "HT13": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT7a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 2,
+      "training_orders": 0
+     },
+     "HT85a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 120,
+      "training_orders": 0
+     },
+     "HT9a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT9b": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT122a"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 2,
+      "omissions": [
+       [
+        "*306-TU",
+        "DA-RI-DA"
+       ],
+       [
+        "*306-TU",
+        "DA-SI-*118"
+       ],
+       [
+        "*306-TU",
+        "KU-ZU-NI"
+       ],
+       [
+        "*306-TU",
+        "TE-KI"
+       ],
+       [
+        "*324-DI-RA",
+        "DA-RI-DA"
+       ],
+       [
+        "*324-DI-RA",
+        "DA-SI-*118"
+       ],
+       [
+        "*324-DI-RA",
+        "KU-ZU-NI"
+       ],
+       [
+        "*324-DI-RA",
+        "TE-KI"
+       ],
+       [
+        "DA-RI-DA",
+        "PA-DE"
+       ],
+       [
+        "DA-SI-*118",
+        "PA-DE"
+       ],
+       [
+        "KU-ZU-NI",
+        "PA-DE"
+       ],
+       [
+        "PA-DE",
+        "TE-KI"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "names": {
+    "*306-TU": "r1",
+    "*324-DI-RA": "r2",
+    "DA-RE": "r3",
+    "DA-RI-DA": "r4",
+    "DA-SI-*118": "r5",
+    "KU-ZU-NI": "r6",
+    "PA-DE": "r7",
+    "TA-NA-TI": "r8",
+    "TE-KI": "r9",
+    "U-*325-ZA": "r10"
+   }
+  },
+  "HT28": {
+   "both": {
+    "hold": {
+     "HT28a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "HT28b": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     }
+    },
+    "one": [
+     "A-SI-JA-KA",
+     "JA-*21F",
+     "SA-RA₂"
+    ],
+    "total_orders": 6
+   },
+   "circle": {
+    "hold": {
+     "HT28a": {
+      "actual_included": false,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 3
+     },
+     "HT28b": {
+      "actual_included": false,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 3
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT28a"
+       ],
+       [
+        "HT28b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "A-SI-JA-KA"
+       ],
+       [
+        "JA-*21F"
+       ],
+       [
+        "SA-RA₂"
+       ]
+      ]
+     },
+     "positions": {
+      "minimum": 1,
+      "omissions": [
+       [
+        [
+         "HT28a",
+         "A-SI-JA-KA"
+        ]
+       ],
+       [
+        [
+         "HT28a",
+         "JA-*21F"
+        ]
+       ],
+       [
+        [
+         "HT28a",
+         "SA-RA₂"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "A-SI-JA-KA"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "JA-*21F"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "SA-RA₂"
+        ]
+       ]
+      ]
+     }
+    },
+    "total_orders": 0
+   },
+   "faces": {
+    "HT28a": [
+     "A-SI-JA-KA",
+     "JA-*21F",
+     "SA-RA₂"
+    ],
+    "HT28b": [
+     "A-SI-JA-KA",
+     "SA-RA₂",
+     "JA-*21F"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "HT28a": {
+      "actual_included": false,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     },
+     "HT28b": {
+      "actual_included": false,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT28a"
+       ],
+       [
+        "HT28b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "JA-*21F"
+       ],
+       [
+        "SA-RA₂"
+       ]
+      ]
+     },
+     "positions": {
+      "minimum": 1,
+      "omissions": [
+       [
+        [
+         "HT28a",
+         "JA-*21F"
+        ]
+       ],
+       [
+        [
+         "HT28a",
+         "SA-RA₂"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "JA-*21F"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "SA-RA₂"
+        ]
+       ]
+      ]
+     }
+    },
+    "total_orders": 0
+   },
+   "mirror": {
+    "hold": {
+     "HT28a": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     },
+     "HT28b": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT28a"
+       ],
+       [
+        "HT28b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "A-SI-JA-KA"
+       ],
+       [
+        "JA-*21F"
+       ],
+       [
+        "SA-RA₂"
+       ]
+      ]
+     },
+     "positions": {
+      "minimum": 1,
+      "omissions": [
+       [
+        [
+         "HT28a",
+         "A-SI-JA-KA"
+        ]
+       ],
+       [
+        [
+         "HT28a",
+         "JA-*21F"
+        ]
+       ],
+       [
+        [
+         "HT28a",
+         "SA-RA₂"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "A-SI-JA-KA"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "JA-*21F"
+        ]
+       ],
+       [
+        [
+         "HT28b",
+         "SA-RA₂"
+        ]
+       ]
+      ]
+     }
+    },
+    "total_orders": 0
+   },
+   "names": {
+    "A-SI-JA-KA": "r1",
+    "JA-*21F": "r2",
+    "SA-RA₂": "r3"
+   }
+  },
+  "HT86": {
+   "both": {
+    "hold": {
+     "HT86a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "HT86b": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     }
+    },
+    "one": [
+     "A-KA-RU",
+     "KU-NI-SU",
+     "SA-RU"
+    ],
+    "total_orders": 6
+   },
+   "circle": {
+    "hold": {
+     "HT86a": {
+      "actual_included": true,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 3
+     },
+     "HT86b": {
+      "actual_included": true,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 3
+     }
+    },
+    "one": [
+     "A-KA-RU",
+     "KU-NI-SU",
+     "SA-RU"
+    ],
+    "total_orders": 3
+   },
+   "faces": {
+    "HT86a": [
+     "A-KA-RU",
+     "KU-NI-SU",
+     "SA-RU"
+    ],
+    "HT86b": [
+     "A-KA-RU",
+     "KU-NI-SU",
+     "SA-RU"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "HT86a": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     },
+     "HT86b": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     }
+    },
+    "one": [
+     "A-KA-RU",
+     "KU-NI-SU",
+     "SA-RU"
+    ],
+    "total_orders": 1
+   },
+   "mirror": {
+    "hold": {
+     "HT86a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     },
+     "HT86b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     }
+    },
+    "one": [
+     "A-KA-RU",
+     "KU-NI-SU",
+     "SA-RU"
+    ],
+    "total_orders": 2
+   },
+   "names": {
+    "A-KA-RU": "r1",
+    "KU-NI-SU": "r2",
+    "SA-RU": "r3"
+   }
+  },
+  "HT9": {
+   "both": {
+    "hold": {
+     "HT9a": {
+      "actual_included": false,
+      "admissible": 12,
+      "possible": 720,
+      "training_orders": 12
+     },
+     "HT9b": {
+      "actual_included": false,
+      "admissible": 12,
+      "possible": 720,
+      "training_orders": 12
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT9a"
+       ],
+       [
+        "HT9b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 2,
+      "omissions": [
+       [
+        "*306-TU",
+        "TA-I-AROM"
+       ],
+       [
+        "*324-DI-RA",
+        "DI-NA-U"
+       ],
+       [
+        "DI-NA-U",
+        "QE-PU"
+       ],
+       [
+        "PA-DE",
+        "TA-I-AROM"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "circle": {
+    "hold": {
+     "HT9a": {
+      "actual_included": false,
+      "admissible": 6,
+      "possible": 720,
+      "training_orders": 6
+     },
+     "HT9b": {
+      "actual_included": false,
+      "admissible": 6,
+      "possible": 720,
+      "training_orders": 6
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT9a"
+       ],
+       [
+        "HT9b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 2,
+      "omissions": [
+       [
+        "*324-DI-RA",
+        "DI-NA-U"
+       ],
+       [
+        "DI-NA-U",
+        "QE-PU"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "faces": {
+    "HT9a": [
+     "PA-DE",
+     "*306-TU",
+     "DI-NA-U",
+     "QE-PU",
+     "*324-DI-RA",
+     "TA-I-AROM"
+    ],
+    "HT9b": [
+     "PA-DE",
+     "*306-TU",
+     "*324-DI-RA",
+     "QE-PU",
+     "TA-I-AROM",
+     "DI-NA-U"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "HT9a": {
+      "actual_included": false,
+      "admissible": 1,
+      "possible": 720,
+      "training_orders": 1
+     },
+     "HT9b": {
+      "actual_included": false,
+      "admissible": 1,
+      "possible": 720,
+      "training_orders": 1
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT9a"
+       ],
+       [
+        "HT9b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 2,
+      "omissions": [
+       [
+        "*324-DI-RA",
+        "DI-NA-U"
+       ],
+       [
+        "DI-NA-U",
+        "QE-PU"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "mirror": {
+    "hold": {
+     "HT9a": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 720,
+      "training_orders": 2
+     },
+     "HT9b": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 720,
+      "training_orders": 2
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT9a"
+       ],
+       [
+        "HT9b"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 2,
+      "omissions": [
+       [
+        "*324-DI-RA",
+        "DI-NA-U"
+       ],
+       [
+        "DI-NA-U",
+        "QE-PU"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "names": {
+    "*306-TU": "r1",
+    "*324-DI-RA": "r2",
+    "DI-NA-U": "r3",
+    "PA-DE": "r4",
+    "QE-PU": "r5",
+    "TA-I-AROM": "r6"
+   }
+  },
+  "ZA": {
+   "both": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 6
+     }
+    },
+    "one": [
+     "*28B-NU-MA-RE",
+     "QE-SI-ZU-E",
+     "SI-PI-KI"
+    ],
+    "total_orders": 6
+   },
+   "circle": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 3
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 3
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 3
+     }
+    },
+    "one": [
+     "*28B-NU-MA-RE",
+     "SI-PI-KI",
+     "QE-SI-ZU-E"
+    ],
+    "total_orders": 3
+   },
+   "faces": {
+    "ZA15a": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "ZA4a": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "ZA5b": [
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 2,
+      "training_orders": 1
+     }
+    },
+    "one": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "total_orders": 1
+   },
+   "mirror": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     }
+    },
+    "one": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "total_orders": 2
+   },
+   "names": {
+    "*28B-NU-MA-RE": "r1",
+    "QE-SI-ZU-E": "r2",
+    "SI-PI-KI": "r3"
+   }
+  },
+  "ZA_chain": {
+   "both": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 6
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 6
+     }
+    },
+    "one": [
+     "*28B-NU-MA-RE",
+     "QE-SI-ZU-E",
+     "SI-PI-KI"
+    ],
+    "total_orders": 6
+   },
+   "circle": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 3
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 3
+     }
+    },
+    "one": [
+     "*28B-NU-MA-RE",
+     "SI-PI-KI",
+     "QE-SI-ZU-E"
+    ],
+    "total_orders": 3
+   },
+   "faces": {
+    "ZA15a": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE"
+    ],
+    "ZA4a": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "ZA5b": [
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 2,
+      "training_orders": 1
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 6,
+      "training_orders": 1
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 2,
+      "training_orders": 1
+     }
+    },
+    "one": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "total_orders": 1
+   },
+   "mirror": {
+    "hold": {
+     "ZA15a": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     },
+     "ZA4a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 6
+     },
+     "ZA5b": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     }
+    },
+    "one": [
+     "QE-SI-ZU-E",
+     "*28B-NU-MA-RE",
+     "SI-PI-KI"
+    ],
+    "total_orders": 2
+   },
+   "names": {
+    "*28B-NU-MA-RE": "r1",
+    "QE-SI-ZU-E": "r2",
+    "SI-PI-KI": "r3"
+   }
+  },
+  "triangle": {
+   "both": {
+    "hold": {
+     "HT122a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 24
+     },
+     "HT13": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 24
+     },
+     "HT85a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 24
+     }
+    },
+    "one": [
+     "DA-RI-DA",
+     "DA-SI-*118",
+     "KU-ZU-NI",
+     "TE-KI"
+    ],
+    "total_orders": 24
+   },
+   "circle": {
+    "hold": {
+     "HT122a": {
+      "actual_included": true,
+      "admissible": 3,
+      "possible": 6,
+      "training_orders": 4
+     },
+     "HT13": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 8
+     },
+     "HT85a": {
+      "actual_included": true,
+      "admissible": 6,
+      "possible": 6,
+      "training_orders": 8
+     }
+    },
+    "one": [
+     "DA-RI-DA",
+     "DA-SI-*118",
+     "TE-KI",
+     "KU-ZU-NI"
+    ],
+    "total_orders": 4
+   },
+   "faces": {
+    "HT122a": [
+     "DA-SI-*118",
+     "TE-KI",
+     "DA-RI-DA"
+    ],
+    "HT13": [
+     "TE-KI",
+     "KU-ZU-NI",
+     "DA-SI-*118"
+    ],
+    "HT85a": [
+     "DA-RI-DA",
+     "DA-SI-*118",
+     "KU-ZU-NI"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "HT122a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT13": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     },
+     "HT85a": {
+      "actual_included": null,
+      "admissible": 0,
+      "possible": 6,
+      "training_orders": 0
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 2,
+      "omissions": [
+       [
+        "HT122a",
+        "HT13"
+       ],
+       [
+        "HT122a",
+        "HT85a"
+       ],
+       [
+        "HT13",
+        "HT85a"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "DA-SI-*118"
+       ]
+      ]
+     },
+     "positions": {
+      "one_suffices": false
+     }
+    },
+    "total_orders": 0
+   },
+   "mirror": {
+    "hold": {
+     "HT122a": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     },
+     "HT13": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     },
+     "HT85a": {
+      "actual_included": false,
+      "admissible": 2,
+      "possible": 6,
+      "training_orders": 2
+     }
+    },
+    "one": null,
+    "repair": {
+     "faces": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "HT122a"
+       ],
+       [
+        "HT13"
+       ],
+       [
+        "HT85a"
+       ]
+      ]
+     },
+     "groups": {
+      "minimum": 1,
+      "omissions": [
+       [
+        "DA-RI-DA"
+       ],
+       [
+        "DA-SI-*118"
+       ],
+       [
+        "KU-ZU-NI"
+       ],
+       [
+        "TE-KI"
+       ]
+      ]
+     },
+     "positions": {
+      "minimum": 1,
+      "omissions": [
+       [
+        [
+         "HT122a",
+         "DA-RI-DA"
+        ]
+       ],
+       [
+        [
+         "HT122a",
+         "DA-SI-*118"
+        ]
+       ],
+       [
+        [
+         "HT122a",
+         "TE-KI"
+        ]
+       ],
+       [
+        [
+         "HT13",
+         "DA-SI-*118"
+        ]
+       ],
+       [
+        [
+         "HT13",
+         "KU-ZU-NI"
+        ]
+       ],
+       [
+        [
+         "HT13",
+         "TE-KI"
+        ]
+       ],
+       [
+        [
+         "HT85a",
+         "DA-RI-DA"
+        ]
+       ],
+       [
+        [
+         "HT85a",
+         "DA-SI-*118"
+        ]
+       ],
+       [
+        [
+         "HT85a",
+         "KU-ZU-NI"
+        ]
+       ]
+      ]
+     }
+    },
+    "total_orders": 0
+   },
+   "names": {
+    "DA-RI-DA": "r1",
+    "DA-SI-*118": "r2",
+    "KU-ZU-NI": "r3",
+    "TE-KI": "r4"
+   }
+  },
+  "vessel": {
+   "both": {
+    "hold": {
+     "IOZa2": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     },
+     "KOZa1": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     }
+    },
+    "one": [
+     "A-TA-I-*301-WA-JA",
+     "SI-RU-TE"
+    ],
+    "total_orders": 2
+   },
+   "circle": {
+    "hold": {
+     "IOZa2": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     },
+     "KOZa1": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     }
+    },
+    "one": [
+     "A-TA-I-*301-WA-JA",
+     "SI-RU-TE"
+    ],
+    "total_orders": 2
+   },
+   "faces": {
+    "IOZa2": [
+     "A-TA-I-*301-WA-JA",
+     "SI-RU-TE"
+    ],
+    "KOZa1": [
+     "A-TA-I-*301-WA-JA",
+     "SI-RU-TE"
+    ]
+   },
+   "fixed": {
+    "hold": {
+     "IOZa2": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 2,
+      "training_orders": 1
+     },
+     "KOZa1": {
+      "actual_included": true,
+      "admissible": 1,
+      "possible": 2,
+      "training_orders": 1
+     }
+    },
+    "one": [
+     "A-TA-I-*301-WA-JA",
+     "SI-RU-TE"
+    ],
+    "total_orders": 1
+   },
+   "mirror": {
+    "hold": {
+     "IOZa2": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     },
+     "KOZa1": {
+      "actual_included": true,
+      "admissible": 2,
+      "possible": 2,
+      "training_orders": 2
+     }
+    },
+    "one": [
+     "A-TA-I-*301-WA-JA",
+     "SI-RU-TE"
+    ],
+    "total_orders": 2
+   },
+   "names": {
+    "A-TA-I-*301-WA-JA": "r1",
+    "SI-RU-TE": "r2"
+   }
+  }
+ },
+ "queries": {
+  "HT28_base": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "HT28_both": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "HT28_circle": {
+   "core": [
+    "P_HT28a",
+    "P_HT28b"
+   ],
+   "deletions": {
+    "P_HT28a": {
+     "r1": "0",
+     "r2": "-1/4",
+     "r3": "1/4"
+    },
+    "P_HT28b": {
+     "r1": "1/4",
+     "r2": "-1/4",
+     "r3": "0"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT28_fixed": {
+   "core": [
+    "P_HT28a",
+    "P_HT28b"
+   ],
+   "deletions": {
+    "P_HT28a": {
+     "r1": "-1/2",
+     "r2": "1/2",
+     "r3": "0"
+    },
+    "P_HT28b": {
+     "r1": "-1/2",
+     "r2": "0",
+     "r3": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT28_mirror": {
+   "core": [
+    "P_HT28a",
+    "P_HT28b"
+   ],
+   "deletions": {
+    "P_HT28a": {
+     "r1": "1/2",
+     "r2": "-1/2",
+     "r3": "0"
+    },
+    "P_HT28b": {
+     "r1": "1/2",
+     "r2": "0",
+     "r3": "-1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT28_not_both": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "-1/2",
+     "r3": "-1/2"
+    },
+    "N": {
+     "r1": "-1/2",
+     "r2": "1/2",
+     "r3": "0"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT28_not_circle": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/4",
+    "r3": "-1/4"
+   }
+  },
+  "HT28_not_fixed": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "HT28_not_mirror": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/4",
+    "r3": "1/2"
+   }
+  },
+  "HT86_base": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "HT86_both": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "HT86_circle": {
+   "orders": 3,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/4",
+    "r3": "-1/4"
+   }
+  },
+  "HT86_fixed": {
+   "orders": 1,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "0",
+    "r3": "1/2"
+   }
+  },
+  "HT86_mirror": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "0",
+    "r3": "-1/4"
+   }
+  },
+  "HT86_not_both": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "-1/2",
+     "r3": "-1/2"
+    },
+    "N": {
+     "r1": "-1/2",
+     "r2": "1/2",
+     "r3": "0"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT86_not_circle": {
+   "orders": 3,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "HT86_not_fixed": {
+   "orders": 5,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "HT86_not_mirror": {
+   "orders": 4,
+   "status": "sat",
+   "values": {
+    "r1": "-1",
+    "r2": "0",
+    "r3": "-1/2"
+   }
+  },
+  "HT9_base": {
+   "orders": 720,
+   "status": "sat",
+   "values": {
+    "r1": "-5",
+    "r2": "-4",
+    "r3": "-3",
+    "r4": "-2",
+    "r5": "-1",
+    "r6": "0"
+   }
+  },
+  "HT9_both": {
+   "core": [
+    "P_HT9a",
+    "P_HT9b"
+   ],
+   "deletions": {
+    "P_HT9a": {
+     "r1": "0",
+     "r2": "1/8",
+     "r3": "1/2",
+     "r4": "-1/8",
+     "r5": "1/4",
+     "r6": "3/8"
+    },
+    "P_HT9b": {
+     "r1": "0",
+     "r2": "3/8",
+     "r3": "1/8",
+     "r4": "-1/8",
+     "r5": "1/4",
+     "r6": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT9_circle": {
+   "core": [
+    "P_HT9a",
+    "P_HT9b"
+   ],
+   "deletions": {
+    "P_HT9a": {
+     "r1": "0",
+     "r2": "1/8",
+     "r3": "1/2",
+     "r4": "-1/8",
+     "r5": "1/4",
+     "r6": "3/8"
+    },
+    "P_HT9b": {
+     "r1": "0",
+     "r2": "3/8",
+     "r3": "1/8",
+     "r4": "-1/8",
+     "r5": "1/4",
+     "r6": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT9_fixed": {
+   "core": [
+    "P_HT9a",
+    "P_HT9b"
+   ],
+   "deletions": {
+    "P_HT9a": {
+     "r1": "-3/2",
+     "r2": "-1",
+     "r3": "1/2",
+     "r4": "-2",
+     "r5": "-1/2",
+     "r6": "0"
+    },
+    "P_HT9b": {
+     "r1": "-3/2",
+     "r2": "0",
+     "r3": "-1",
+     "r4": "-2",
+     "r5": "-1/2",
+     "r6": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT9_mirror": {
+   "core": [
+    "P_HT9a",
+    "P_HT9b"
+   ],
+   "deletions": {
+    "P_HT9a": {
+     "r1": "-1/4",
+     "r2": "0",
+     "r3": "3/4",
+     "r4": "-1/2",
+     "r5": "1/4",
+     "r6": "1/2"
+    },
+    "P_HT9b": {
+     "r1": "1/2",
+     "r2": "-1/4",
+     "r3": "1/4",
+     "r4": "3/4",
+     "r5": "0",
+     "r6": "-1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT9_not_both": {
+   "orders": 720,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "1/8",
+    "r3": "1/2",
+    "r4": "3/8",
+    "r5": "0",
+    "r6": "-1/8"
+   }
+  },
+  "HT9_not_circle": {
+   "orders": 720,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "3/8",
+    "r3": "0",
+    "r4": "1/8",
+    "r5": "1/2",
+    "r6": "-1/8"
+   }
+  },
+  "HT9_not_fixed": {
+   "orders": 720,
+   "status": "sat",
+   "values": {
+    "r1": "-5",
+    "r2": "-4",
+    "r3": "-3",
+    "r4": "-2",
+    "r5": "-1",
+    "r6": "0"
+   }
+  },
+  "HT9_not_mirror": {
+   "orders": 720,
+   "status": "sat",
+   "values": {
+    "r1": "-1",
+    "r2": "-3/4",
+    "r3": "0",
+    "r4": "-5/4",
+    "r5": "-1/2",
+    "r6": "-1/4"
+   }
+  },
+  "HT_base": {
+   "orders": 3628800,
+   "status": "sat",
+   "values": {
+    "r1": "-2",
+    "r10": "1/4",
+    "r2": "-7/4",
+    "r3": "-3/2",
+    "r4": "-5/4",
+    "r5": "-1",
+    "r6": "0",
+    "r7": "-3/4",
+    "r8": "-1/2",
+    "r9": "-1/4"
+   }
+  },
+  "HT_both": {
+   "orders": 3600,
+   "status": "sat",
+   "values": {
+    "r1": "5/16",
+    "r10": "0",
+    "r2": "3/16",
+    "r3": "-3/16",
+    "r4": "-1/8",
+    "r5": "1/16",
+    "r6": "-1/4",
+    "r7": "1/4",
+    "r8": "-1/16",
+    "r9": "1/8"
+   }
+  },
+  "HT_circle": {
+   "core": [
+    "P_HT10a",
+    "P_HT85a"
+   ],
+   "deletions": {
+    "P_HT10a": {
+     "r1": "0",
+     "r10": "1/4",
+     "r2": "0",
+     "r3": "0",
+     "r4": "1/8",
+     "r5": "-1/4",
+     "r6": "-1/8",
+     "r7": "0",
+     "r8": "0",
+     "r9": "0"
+    },
+    "P_HT85a": {
+     "r1": "0",
+     "r10": "1/4",
+     "r2": "0",
+     "r3": "0",
+     "r4": "-1/4",
+     "r5": "0",
+     "r6": "0",
+     "r7": "0",
+     "r8": "0",
+     "r9": "0"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT_fixed": {
+   "core": [
+    "P_HT13",
+    "P_HT85a"
+   ],
+   "deletions": {
+    "P_HT13": {
+     "r1": "0",
+     "r10": "-1",
+     "r2": "0",
+     "r3": "1/2",
+     "r4": "-3/2",
+     "r5": "-1/2",
+     "r6": "0",
+     "r7": "0",
+     "r8": "0",
+     "r9": "0"
+    },
+    "P_HT85a": {
+     "r1": "0",
+     "r10": "0",
+     "r2": "0",
+     "r3": "0",
+     "r4": "0",
+     "r5": "1/2",
+     "r6": "0",
+     "r7": "0",
+     "r8": "0",
+     "r9": "-1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT_mirror": {
+   "core": [
+    "P_HT122a",
+    "P_HT9b"
+   ],
+   "deletions": {
+    "P_HT122a": {
+     "r1": "0",
+     "r10": "0",
+     "r2": "1/2",
+     "r3": "0",
+     "r4": "0",
+     "r5": "0",
+     "r6": "0",
+     "r7": "-1/2",
+     "r8": "0",
+     "r9": "0"
+    },
+    "P_HT9b": {
+     "r1": "1/2",
+     "r10": "0",
+     "r2": "0",
+     "r3": "0",
+     "r4": "3/4",
+     "r5": "-1/2",
+     "r6": "0",
+     "r7": "1/4",
+     "r8": "0",
+     "r9": "-1/4"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "HT_not_both": {
+   "orders": 3625200,
+   "status": "sat",
+   "values": {
+    "r1": "-7/8",
+    "r10": "-1/4",
+    "r2": "-1",
+    "r3": "0",
+    "r4": "-1/8",
+    "r5": "-1/2",
+    "r6": "-3/8",
+    "r7": "-3/4",
+    "r8": "1/8",
+    "r9": "-5/8"
+   }
+  },
+  "HT_not_circle": {
+   "orders": 3628800,
+   "status": "sat",
+   "values": {
+    "r1": "-5/8",
+    "r10": "-1/8",
+    "r2": "-3/4",
+    "r3": "1/8",
+    "r4": "0",
+    "r5": "-1/2",
+    "r6": "-3/8",
+    "r7": "-1/4",
+    "r8": "1/4",
+    "r9": "3/8"
+   }
+  },
+  "HT_not_fixed": {
+   "orders": 3628800,
+   "status": "sat",
+   "values": {
+    "r1": "-2",
+    "r10": "1/4",
+    "r2": "-7/4",
+    "r3": "-3/2",
+    "r4": "-5/4",
+    "r5": "-1",
+    "r6": "0",
+    "r7": "-3/4",
+    "r8": "-1/2",
+    "r9": "-1/4"
+   }
+  },
+  "HT_not_mirror": {
+   "orders": 3628800,
+   "status": "sat",
+   "values": {
+    "r1": "-3/4",
+    "r10": "0",
+    "r2": "-5/8",
+    "r3": "1/8",
+    "r4": "-1/2",
+    "r5": "-1/4",
+    "r6": "-3/8",
+    "r7": "-1/8",
+    "r8": "1/4",
+    "r9": "3/8"
+   }
+  },
+  "ZA_base": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "ZA_both": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "ZA_chain_base": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "ZA_chain_both": {
+   "orders": 6,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "ZA_chain_circle": {
+   "orders": 3,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "0",
+    "r3": "-1/4"
+   }
+  },
+  "ZA_chain_fixed": {
+   "orders": 1,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "-1/2",
+    "r3": "1/2"
+   }
+  },
+  "ZA_chain_mirror": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "ZA_chain_not_both": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "1/2",
+     "r3": "0"
+    },
+    "N": {
+     "r1": "-1/2",
+     "r2": "1/2",
+     "r3": "0"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "ZA_chain_not_circle": {
+   "orders": 3,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "ZA_chain_not_fixed": {
+   "orders": 5,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "ZA_chain_not_mirror": {
+   "orders": 4,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "ZA_circle": {
+   "orders": 3,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "0",
+    "r3": "-1/4"
+   }
+  },
+  "ZA_fixed": {
+   "orders": 1,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "-1/2",
+    "r3": "1/2"
+   }
+  },
+  "ZA_mirror": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "ZA_not_both": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "1/2",
+     "r2": "0",
+     "r3": "0"
+    },
+    "N": {
+     "r1": "-1/2",
+     "r2": "1/2",
+     "r3": "0"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "ZA_not_circle": {
+   "orders": 3,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "-1/4",
+    "r3": "0"
+   }
+  },
+  "ZA_not_fixed": {
+   "orders": 5,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/2",
+    "r3": "0"
+   }
+  },
+  "ZA_not_mirror": {
+   "orders": 4,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "-1/2",
+    "r3": "-1/4"
+   }
+  },
+  "triangle_base": {
+   "orders": 24,
+   "status": "sat",
+   "values": {
+    "r1": "-1/4",
+    "r2": "0",
+    "r3": "1/4",
+    "r4": "1/2"
+   }
+  },
+  "triangle_both": {
+   "orders": 24,
+   "status": "sat",
+   "values": {
+    "r1": "1/4",
+    "r2": "0",
+    "r3": "-1/4",
+    "r4": "-1/2"
+   }
+  },
+  "triangle_circle": {
+   "orders": 4,
+   "status": "sat",
+   "values": {
+    "r1": "-1/4",
+    "r2": "0",
+    "r3": "1/2",
+    "r4": "1/4"
+   }
+  },
+  "triangle_fixed": {
+   "core": [
+    "P_HT13",
+    "P_HT85a"
+   ],
+   "deletions": {
+    "P_HT13": {
+     "r1": "-1/2",
+     "r2": "0",
+     "r3": "1/2",
+     "r4": "0"
+    },
+    "P_HT85a": {
+     "r1": "0",
+     "r2": "1/2",
+     "r3": "0",
+     "r4": "-1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "triangle_mirror": {
+   "core": [
+    "P_HT122a",
+    "P_HT13",
+    "P_HT85a"
+   ],
+   "deletions": {
+    "P_HT122a": {
+     "r1": "-1/4",
+     "r2": "0",
+     "r3": "1/4",
+     "r4": "1/2"
+    },
+    "P_HT13": {
+     "r1": "-1",
+     "r2": "0",
+     "r3": "1/2",
+     "r4": "-1/2"
+    },
+    "P_HT85a": {
+     "r1": "1/2",
+     "r2": "-1/4",
+     "r3": "0",
+     "r4": "1/4"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "triangle_not_both": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "1/2",
+     "r3": "1/2",
+     "r4": "0"
+    },
+    "N": {
+     "r1": "-1/4",
+     "r2": "0",
+     "r3": "1/4",
+     "r4": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "triangle_not_circle": {
+   "orders": 20,
+   "status": "sat",
+   "values": {
+    "r1": "-1/2",
+    "r2": "1/4",
+    "r3": "0",
+    "r4": "-1/4"
+   }
+  },
+  "triangle_not_fixed": {
+   "orders": 24,
+   "status": "sat",
+   "values": {
+    "r1": "-1/4",
+    "r2": "0",
+    "r3": "1/4",
+    "r4": "1/2"
+   }
+  },
+  "triangle_not_mirror": {
+   "orders": 24,
+   "status": "sat",
+   "values": {
+    "r1": "-1/4",
+    "r2": "0",
+    "r3": "1/2",
+    "r4": "1/4"
+   }
+  },
+  "vessel_base": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/2"
+   }
+  },
+  "vessel_both": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/2"
+   }
+  },
+  "vessel_circle": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/2"
+   }
+  },
+  "vessel_fixed": {
+   "orders": 1,
+   "status": "sat",
+   "values": {
+    "r1": "-1",
+    "r2": "0"
+   }
+  },
+  "vessel_mirror": {
+   "orders": 2,
+   "status": "sat",
+   "values": {
+    "r1": "0",
+    "r2": "1/2"
+   }
+  },
+  "vessel_not_both": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "0"
+    },
+    "N": {
+     "r1": "0",
+     "r2": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "vessel_not_circle": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "0"
+    },
+    "N": {
+     "r1": "0",
+     "r2": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  },
+  "vessel_not_fixed": {
+   "orders": 1,
+   "status": "sat",
+   "values": {
+    "r1": "1/2",
+    "r2": "0"
+   }
+  },
+  "vessel_not_mirror": {
+   "core": [
+    "D",
+    "N"
+   ],
+   "deletions": {
+    "D": {
+     "r1": "0",
+     "r2": "0"
+    },
+    "N": {
+     "r1": "0",
+     "r2": "1/2"
+    }
+   },
+   "orders": 0,
+   "status": "unsat"
+  }
+ }
+}

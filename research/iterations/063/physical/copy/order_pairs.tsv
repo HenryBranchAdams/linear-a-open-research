@@ -1,0 +1,307 @@
+scope	left	right	relation	materials	hands	shared	unique	ranks	concordant	discordant	order	additional
+single	ARKH3a	ARKH5	same-support	tablets	unknown	𐙉 𐙎	𐙎 𐙉	2,1	0	1	reverse	-
+single	ARKH3a	HT101	cross-site	tablets	different	𐙉 𐙋	𐙋 𐙉	2,1	0	1	reverse	-
+single	ARKH3a	HT116a	cross-site	tablets	unknown	𐙉 𐙋	𐙋	-	0	0	-	𐙋/𐙉?
+single	ARKH3a	HT14	cross-site	tablets	different	𐙉 𐙋	-	-	0	0	-	𐙋/𐙉?
+single	ARKH3a	HT21	cross-site	tablets	different	𐙉 𐙋	𐙋 𐙉	2,1	0	1	reverse	-
+single	ARKH3a	HT91	cross-site	tablets	different	𐙉 𐙋	𐙋 𐙉	2,1	0	1	reverse	-
+single	ARKH3a	KNZg57b	cross-site	other-mixed	unknown	𐙉 𐙋	𐙋	-	0	0	-	𐙋/𐙉-
+single	ARKH3b	HT101	cross-site	tablets	different	𐙉 𐙖	𐙖	-	0	0	-	𐙉/𐙖+
+single	ARKH3b	HT114a	cross-site	tablets	different	𐙉 𐙖	𐙖	-	0	0	-	𐙉/𐙖+
+single	ARKH3b	HT116b	cross-site	tablets	unknown	𐙉 𐙖	𐙖	-	0	0	-	𐙉/𐙖+
+single	ARKH3b	HT121	cross-site	tablets	different	𐙉 𐙖	𐙖	-	0	0	-	𐙉/𐙖+
+single	HT101	HT114a	same-support	tablets	different	𐙉 𐙖	𐙉 𐙖	1,2	1	0	same	-
+single	HT101	HT116a	same-support	tablets	unknown	𐙉 𐙋 𐙘 𐛺 𐜓 𐜗	𐙋 𐛺	1,2	1	0	same	𐜗/𐜓- 𐜗/𐙉? 𐜗/𐙘+ 𐜗/𐙋? 𐜗/𐛺+ 𐜓/𐙉? 𐜓/𐙘? 𐜓/𐙋+ 𐜓/𐛺+ 𐙉/𐙘? 𐙉/𐙋? 𐙉/𐛺? 𐙘/𐙋- 𐙘/𐛺-
+single	HT101	HT116b	same-support	tablets	unknown	𐙉 𐙖 𐙘	𐙉 𐙖 𐙘	1,3,2	2	1	reflected-rotation	-
+single	HT101	HT121	same-support	tablets	different	𐙉 𐙖	𐙉 𐙖	1,2	1	0	same	-
+single	HT101	HT129	same-support	tablets	different	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘?
+single	HT101	HT131a	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT101	HT14	same-support	tablets	different	𐙉 𐙋 𐙘 𐜗	-	-	0	0	-	𐜗/𐙉? 𐜗/𐙘? 𐜗/𐙋? 𐙉/𐙘? 𐙉/𐙋? 𐙘/𐙋?
+single	HT101	HT140	same-support	tablets	different	𐜋 𐜓	-	-	0	0	-	𐜋/𐜓-
+single	HT101	HT18	same-support	tablets	different	𐙉 𐙘 𐛱 𐜓	𐛱 𐙉 𐙘	1,3,2	2	1	reflected-rotation	𐛱/𐜓+ 𐜓/𐙉? 𐜓/𐙘?
+single	HT101	HT21	same-support	tablets	different	𐙉 𐙋 𐙘 𐜋	𐜋 𐙉 𐙘 𐙋	2,1,3,4	5	1	other	-
+single	HT101	HT28a	same-support	tablets	different	𐙉 𐙘 𐛱 𐜋 𐜓 𐜗	𐛱 𐜋 𐜗 𐙉 𐙘	1,2,3,4,5	10	0	same	𐛱/𐜓+ 𐜋/𐜓+ 𐜗/𐜓- 𐜓/𐙉? 𐜓/𐙘?
+single	HT101	HT42+59	same-support	tablets	unknown	𐜋 𐜓 𐜗	𐜗	-	0	0	-	𐜋/𐜗+ 𐜋/𐜓? 𐜗/𐜓?
+single	HT101	HT44a	same-support	tablets	unknown	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT101	HT50a	same-support	tablets	unknown	𐙘 𐛺 𐜓 𐜗	𐜗 𐙘 𐛺	1,2,3	3	0	same	𐜗/𐜓- 𐜓/𐙘? 𐜓/𐛺+
+single	HT101	HT58	same-support	tablets	different	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT101	HT90	same-support	tablets	same	𐙉 𐙘 𐜗	𐜗 𐙘	1,2	1	0	same	𐜗/𐙉- 𐙉/𐙘+
+single	HT101	HT91	same-support	tablets	different	𐙉 𐙋 𐙘 𐜋 𐜓 𐜗	𐜋 𐙉 𐙘 𐙋	3,1,2,4	4	2	other	𐜋/𐜗+ 𐜋/𐜓- 𐜗/𐜓- 𐜗/𐙉- 𐜗/𐙘- 𐜗/𐙋? 𐜓/𐙉? 𐜓/𐙘? 𐜓/𐙋+
+single	HT101	HT92	same-support	tablets	same	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT101	HT96b	same-support	tablets	different	𐙉 𐜋	𐜋 𐙉	2,1	0	1	reverse	-
+single	HT101	KNZg57b	cross-site	other-mixed	unknown	𐙉 𐙋	𐙋	-	0	0	-	𐙉/𐙋+
+single	HT101	TY3a	cross-site	tablets	unknown	𐜋 𐜓 𐜗	𐜗	-	0	0	-	𐜋/𐜗+ 𐜋/𐜓? 𐜗/𐜓-
+single	HT101	TY3b	cross-site	tablets	unknown	𐜓 𐜗	-	-	0	0	-	𐜗/𐜓?
+single	HT101	ZA18a	cross-site	tablets	different	𐙋 𐜓	𐙋	-	0	0	-	𐜓/𐙋+
+multi	HT102	HT93a	same-support	tablets	same	𐘆𐘭𐘅 𐘞𐘽	𐘞𐘽 𐘆𐘭𐘅	2,1	0	1	reverse	-
+single	HT102	KNZg57b	cross-site	other-mixed	unknown	𐘣 𐙉	𐘣	-	0	0	-	𐙉/𐘣-
+single	HT106	HT30	same-support	tablets	different	𐘤 𐙗	𐙗	-	0	0	-	𐙗/𐘤-
+multi	HT10a	HT85a	same-support	tablets	unknown	𐘀𐘙 𐘀𐘭𐘀 𐘉𐙱𐘍	𐘀𐘙 𐘀𐘭𐘀	2,1	0	1	reverse	𐘀𐘙/𐘉𐙱𐘍- 𐘉𐙱𐘍/𐘀𐘭𐘀-
+multi	HT10b	HT7a	same-support	tablets	unknown	𐘀𐘙 𐘳𐘅𐘠	𐘀𐘙 𐘳𐘅𐘠	2,1	0	1	reverse	-
+single	HT114a	HT116b	same-support	tablets	unknown	𐙉 𐙖	𐙉 𐙖	1,2	1	0	same	-
+multi	HT114a	HT121	same-support	tablets	same	𐘞𐘽 𐘸𐘭𐘷	𐘸𐘭𐘷 𐘞𐘽	1,2	1	0	same	-
+single	HT114a	HT121	same-support	tablets	same	𐘖 𐘝 𐙉 𐙍 𐙖	𐙉 𐙖 𐘝 𐙍 𐘖	1,2,3,4,5	10	0	same	-
+single	HT114a	HT129	same-support	tablets	different	𐘝 𐙉	𐘝	-	0	0	-	𐙉/𐘝?
+single	HT114a	HT130	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT114a	HT18	same-support	tablets	different	𐘝 𐙉	𐙉 𐘝	1,2	1	0	same	-
+single	HT114a	HT28a	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉 𐘝 𐙍	3,1,2	1	2	rotation	-
+single	HT114a	HT28b	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉	-	0	0	-	𐙉/𐘝+ 𐙉/𐙍+ 𐘝/𐙍?
+single	HT114a	HT30	same-support	tablets	different	𐘖 𐘝 𐙍	-	-	0	0	-	𐘝/𐙍? 𐘝/𐘖? 𐙍/𐘖?
+single	HT114a	HT90	same-support	tablets	different	𐘝 𐙉	-	-	0	0	-	𐙉/𐘝?
+single	HT114a	HT91	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉 𐘝 𐙍	1,2,3	3	0	same	-
+single	HT114a	HT96b	same-support	tablets	different	𐘝 𐙉	𐙉 𐘝	1,2	1	0	same	-
+single	HT114a	HT99a	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT114a	KH103	cross-site	tablets	unknown	𐘝 𐙖	𐙖 𐘝	1,2	1	0	same	-
+single	HT115b	KNZg57b	cross-site	other-mixed	unknown	𐘚 𐙉	𐘚	-	0	0	-	𐙉/𐘚-
+single	HT116a	HT116b	overlap	tablets	unknown	𐙉 𐙘	-	-	0	0	-	𐙉/𐙘?
+single	HT116a	HT12	same-support	tablets	unknown	𐙘 𐜉	𐜉	-	0	0	-	𐜉/𐙘+
+single	HT116a	HT129	same-support	tablets	unknown	𐙉 𐙘 𐜉	𐜉	-	0	0	-	𐙉/𐜉? 𐙉/𐙘? 𐜉/𐙘-
+single	HT116a	HT131a	same-support	tablets	unknown	𐙉 𐙘	-	-	0	0	-	𐙉/𐙘?
+single	HT116a	HT14	same-support	tablets	unknown	𐘃 𐙉 𐙋 𐙘 𐜉 𐜗	𐘃	-	0	0	-	𐘃/𐙉+ 𐘃/𐜉+ 𐘃/𐜗+ 𐘃/𐙋+ 𐘃/𐙘+ 𐙉/𐜉? 𐙉/𐜗? 𐙉/𐙋? 𐙉/𐙘? 𐜉/𐜗? 𐜉/𐙋? 𐜉/𐙘? 𐜗/𐙋? 𐜗/𐙘? 𐙋/𐙘?
+single	HT116a	HT18	same-support	tablets	unknown	𐙉 𐙘 𐜓	𐜓	-	0	0	-	𐙉/𐜓? 𐙉/𐙘? 𐜓/𐙘+
+single	HT116a	HT21	same-support	tablets	unknown	𐘃 𐙉 𐙋 𐙘	𐘃 𐙋	1,2	1	0	same	𐘃/𐙉+ 𐘃/𐙘+ 𐙉/𐙋? 𐙉/𐙘? 𐙋/𐙘-
+single	HT116a	HT28a	same-support	tablets	unknown	𐙉 𐙘 𐜉 𐜓 𐜗	𐜓	-	0	0	-	𐙉/𐜉? 𐙉/𐜓? 𐙉/𐜗? 𐙉/𐙘? 𐜉/𐜓- 𐜉/𐜗- 𐜉/𐙘? 𐜓/𐜗+ 𐜓/𐙘+ 𐜗/𐙘+
+single	HT116a	HT28b	same-support	tablets	unknown	𐙉 𐜉	-	-	0	0	-	𐙉/𐜉?
+single	HT116a	HT40	same-support	tablets	unknown	𐘃 𐙉	𐘃	-	0	0	-	𐘃/𐙉+
+single	HT116a	HT42+59	same-support	tablets	unknown	𐘃 𐛉 𐜓 𐜗	𐘃 𐛉	2,1	0	1	reverse	𐘃/𐜓+ 𐘃/𐜗+ 𐛉/𐜓+ 𐛉/𐜗+ 𐜓/𐜗?
+single	HT116a	HT50a	same-support	tablets	unknown	𐙘 𐛺 𐜓 𐜗	𐜓 𐛺	1,2	1	0	same	𐜓/𐜗+ 𐜓/𐙘+ 𐜗/𐛺+ 𐜗/𐙘+ 𐛺/𐙘-
+single	HT116a	HT62+73	same-support	tablets	unknown	𐘃 𐙉	𐘃	-	0	0	-	𐘃/𐙉+
+single	HT116a	HT90	same-support	tablets	unknown	𐙉 𐙘 𐜉 𐜗	𐜉	-	0	0	-	𐙉/𐜉? 𐙉/𐜗? 𐙉/𐙘? 𐜉/𐜗+ 𐜉/𐙘+ 𐜗/𐙘+
+single	HT116a	HT91	same-support	tablets	unknown	𐙉 𐙋 𐙘 𐜓 𐜗	𐜓 𐙋	1,2	1	0	same	𐙉/𐜓? 𐙉/𐜗? 𐙉/𐙋? 𐙉/𐙘? 𐜓/𐜗+ 𐜓/𐙘- 𐜗/𐙋? 𐜗/𐙘- 𐙋/𐙘-
+single	HT116a	HT92	same-support	tablets	unknown	𐘃 𐙉 𐙘	𐘃	-	0	0	-	𐘃/𐙉+ 𐘃/𐙘+ 𐙉/𐙘?
+single	HT116a	KNZg57b	cross-site	other-mixed	unknown	𐙉 𐙋	𐙋	-	0	0	-	𐙉/𐙋?
+single	HT116a	TY3a	cross-site	tablets	unknown	𐜓 𐜗	-	-	0	0	-	𐜓/𐜗+
+single	HT116a	TY3b	cross-site	tablets	unknown	𐜓 𐜗	𐜓	-	0	0	-	𐜓/𐜗?
+single	HT116a	ZA18a	cross-site	tablets	unknown	𐙋 𐜓	𐜓 𐙋	1,2	1	0	same	-
+single	HT116b	HT121	same-support	tablets	unknown	𐙉 𐙖	𐙉 𐙖	1,2	1	0	same	-
+single	HT116b	HT129	same-support	tablets	unknown	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘?
+single	HT116b	HT131a	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT116b	HT14	same-support	tablets	unknown	𐙉 𐙘	-	-	0	0	-	𐙉/𐙘?
+single	HT116b	HT18	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	2,1	0	1	reverse	-
+single	HT116b	HT21	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT116b	HT28a	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT116b	HT90	same-support	tablets	unknown	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘+
+single	HT116b	HT91	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT116b	HT92	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+cues	HT118	HT122b	same-support	tablets	different	𐘌𐘌𐘘 𐙂𐘁	𐘌𐘌𐘘 𐙂𐘁	1,2	1	0	same	-
+cues	HT118	PH(?)31a	cross-site	tablets	unknown	𐙁𐘆 𐙂𐘁	𐙁𐘆 𐙂𐘁	1,2	1	0	same	-
+cues	HT119	HT122a	same-support	tablets	same	𐙂𐘁 𐙚𐘹	𐙚𐘹 𐙂𐘁	1,2	1	0	same	-
+cues	HT119	HT9a	same-support	tablets	unknown	𐙂𐘁 𐙚𐘹	𐙚𐘹 𐙂𐘁	1,2	1	0	same	-
+cues	HT119	HT9b	same-support	tablets	unknown	𐙂𐘁 𐙚𐘹	𐙚𐘹 𐙂𐘁	1,2	1	0	same	-
+single	HT12	HT125b	same-support	tablets	unknown	𐘝 𐙘	𐙘 𐘝	1,2	1	0	same	-
+single	HT12	HT129	same-support	tablets	different	𐘝 𐙘 𐜉	𐜉 𐙘 𐘝	3,1,2	1	2	rotation	-
+single	HT12	HT14	same-support	tablets	different	𐙘 𐜉	-	-	0	0	-	𐜉/𐙘?
+single	HT12	HT18	same-support	tablets	different	𐘝 𐙘	𐙘 𐘝	1,2	1	0	same	-
+single	HT12	HT28a	same-support	tablets	different	𐘝 𐙘 𐜉	𐙘 𐘝	2,1	0	1	reverse	𐜉/𐙘? 𐜉/𐘝?
+single	HT12	HT28b	same-support	tablets	different	𐘝 𐜉	-	-	0	0	-	𐜉/𐘝?
+single	HT12	HT30	same-support	tablets	different	𐘝 𐚻	𐚻	-	0	0	-	𐚻/𐘝?
+single	HT12	HT34	same-support	tablets	unknown	𐘡 𐚻	𐚻 𐘡	2,1	0	1	reverse	-
+single	HT12	HT35	same-support	tablets	unknown	𐘡 𐚻	𐚻 𐘡	2,1	0	1	reverse	-
+single	HT12	HT90	same-support	tablets	different	𐘝 𐙘 𐜉	𐜉 𐙘	1,2	1	0	same	𐜉/𐘝? 𐙘/𐘝-
+single	HT12	HT91	same-support	tablets	different	𐘝 𐘡 𐙘	𐙘 𐘝	1,2	1	0	same	𐙘/𐘡+ 𐘡/𐘝-
+single	HT12	KH20	cross-site	tablets	different	𐘝 𐜚	𐜚 𐘝	1,2	1	0	same	-
+single	HT12	KH5	cross-site	tablets	different	𐘝 𐜚	𐜚 𐘝	1,2	1	0	same	-
+single	HT12	KH8	cross-site	tablets	different	𐘝 𐙘 𐚻	𐙘 𐚻 𐘝	2,3,1	1	2	rotation	-
+single	HT120	HT86a	same-support	tablets	same	𐛳 𐛷	𐛷 𐛳	1,2	1	0	same	-
+single	HT121	HT129	same-support	tablets	different	𐘝 𐙉	𐘝	-	0	0	-	𐙉/𐘝?
+single	HT121	HT130	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT121	HT18	same-support	tablets	different	𐘝 𐙉	𐙉 𐘝	1,2	1	0	same	-
+single	HT121	HT28a	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉 𐘝 𐙍	3,1,2	1	2	rotation	-
+single	HT121	HT28b	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉	-	0	0	-	𐙉/𐘝+ 𐙉/𐙍+ 𐘝/𐙍?
+single	HT121	HT30	same-support	tablets	different	𐘖 𐘝 𐙍	-	-	0	0	-	𐘝/𐙍? 𐘝/𐘖? 𐙍/𐘖?
+single	HT121	HT90	same-support	tablets	different	𐘝 𐙉	-	-	0	0	-	𐙉/𐘝?
+single	HT121	HT91	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉 𐘝 𐙍	1,2,3	3	0	same	-
+single	HT121	HT96b	same-support	tablets	different	𐘝 𐙉	𐙉 𐘝	1,2	1	0	same	-
+single	HT121	HT99a	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT121	KH103	cross-site	tablets	unknown	𐘝 𐙖	𐙖 𐘝	1,2	1	0	same	-
+multi	HT122a	HT13	same-support	tablets	different	𐘀𐘤𐙈 𐘃𐘸	𐘀𐘤𐙈 𐘃𐘸	2,1	0	1	reverse	-
+cues	HT122a	HT13	same-support	tablets	different	𐘀𐘤𐙈 𐘃𐘸 𐙂𐘁	𐘀𐘤𐙈 𐘃𐘸 𐙂𐘁	2,1,3	2	1	reflected-rotation	-
+multi	HT122a	HT85a	same-support	tablets	same	𐘀𐘤𐙈 𐘀𐘭𐘀	𐘀𐘤𐙈 𐘀𐘭𐘀	2,1	0	1	reverse	-
+multi	HT122a	HT9a	same-support	tablets	unknown	𐘂𐘦 𐙚𐘹 𐙰𐘆𐘴	𐙰𐘆𐘴 𐘂𐘦 𐙚𐘹	3,1,2	1	2	rotation	-
+cues	HT122a	HT9a	same-support	tablets	unknown	𐘂𐘦 𐙂𐘁 𐙚𐘹 𐙰𐘆𐘴	𐙰𐘆𐘴 𐘂𐘦 𐙚𐘹 𐙂𐘁	3,1,2,4	4	2	other	-
+multi	HT122a	HT9b	same-support	tablets	unknown	𐘂𐘦 𐙚𐘹 𐙰𐘆𐘴	𐙰𐘆𐘴 𐘂𐘦 𐙚𐘹	3,1,2	1	2	rotation	-
+cues	HT122a	HT9b	same-support	tablets	unknown	𐘂𐘦 𐙂𐘁 𐙚𐘹 𐙰𐘆𐘴	𐙰𐘆𐘴 𐘂𐘦 𐙚𐘹 𐙂𐘁	3,1,2,4	4	2	other	-
+cues	HT122a	PH(?)31a	cross-site	tablets	unknown	𐙂𐘁 𐙂𐘰𐘯	𐙂𐘁	-	0	0	-	𐙂𐘰𐘯/𐙂𐘁+
+cues	HT123+124a	HT123+124b	overlap	tablets	same	𐘸𐘁 𐙂𐘁	-	-	0	0	-	𐘸𐘁/𐙂𐘁?
+single	HT125b	HT129	same-support	tablets	unknown	𐘝 𐙘	𐙘 𐘝	1,2	1	0	same	-
+single	HT125b	HT18	same-support	tablets	unknown	𐘝 𐙘	𐙘 𐘝	1,2	1	0	same	-
+single	HT125b	HT28a	same-support	tablets	unknown	𐘝 𐙘	𐙘 𐘝	2,1	0	1	reverse	-
+single	HT125b	HT90	same-support	tablets	unknown	𐘝 𐙘	𐙘	-	0	0	-	𐙘/𐘝-
+single	HT125b	HT91	same-support	tablets	unknown	𐘝 𐙘	𐙘 𐘝	1,2	1	0	same	-
+single	HT125b	KH8	cross-site	tablets	unknown	𐘝 𐙘	𐙘 𐘝	2,1	0	1	reverse	-
+single	HT129	HT131a	same-support	tablets	unknown	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘?
+single	HT129	HT14	same-support	tablets	different	𐙉 𐙘 𐜉	-	-	0	0	-	𐙉/𐙘? 𐙉/𐜉? 𐙘/𐜉?
+single	HT129	HT18	same-support	tablets	different	𐘝 𐙉 𐙘	𐙘 𐘝	1,2	1	0	same	𐙉/𐙘? 𐙉/𐘝?
+single	HT129	HT21	same-support	tablets	different	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘?
+single	HT129	HT28a	same-support	tablets	different	𐘝 𐙉 𐙘 𐜉	𐙘 𐘝	2,1	0	1	reverse	𐙉/𐙘? 𐙉/𐘝? 𐙉/𐜉? 𐙘/𐜉? 𐘝/𐜉?
+single	HT129	HT28b	same-support	tablets	different	𐘝 𐙉 𐜉	-	-	0	0	-	𐙉/𐘝? 𐙉/𐜉+ 𐘝/𐜉?
+single	HT129	HT90	same-support	tablets	different	𐘝 𐙉 𐙘 𐜉	𐙘 𐜉	2,1	0	1	reverse	𐙉/𐙘? 𐙉/𐘝? 𐙉/𐜉? 𐙘/𐘝- 𐘝/𐜉?
+single	HT129	HT91	same-support	tablets	same	𐘝 𐙉 𐙘	𐙘 𐘝	1,2	1	0	same	𐙉/𐙘? 𐙉/𐘝?
+single	HT129	HT92	same-support	tablets	different	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘?
+single	HT129	HT96b	same-support	tablets	different	𐘝 𐙉	𐘝	-	0	0	-	𐙉/𐘝?
+single	HT129	KH8	cross-site	tablets	different	𐘝 𐙘	𐙘 𐘝	2,1	0	1	reverse	-
+single	HT13	HT17	same-support	tablets	different	𐘃 𐙍	𐙍 𐘃	2,1	0	1	reverse	-
+single	HT13	HT19	same-support	tablets	different	𐘃 𐙍	𐙍 𐘃	2,1	0	1	reverse	-
+multi	HT13	HT85a	same-support	tablets	different	𐘀𐘤𐙈 𐙂𐙀𐘝	𐙂𐙀𐘝 𐘀𐘤𐙈	2,1	0	1	reverse	-
+single	HT13	HT9a	same-support	tablets	unknown	𐘃 𐙍	𐙍 𐘃	2,1	0	1	reverse	-
+single	HT130	HT28a	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT130	HT28b	same-support	tablets	different	𐘝 𐙍	-	-	0	0	-	𐘝/𐙍?
+single	HT130	HT30	same-support	tablets	different	𐘝 𐙍	-	-	0	0	-	𐘝/𐙍?
+single	HT130	HT91	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT130	HT99a	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT131a	HT14	same-support	tablets	unknown	𐙉 𐙘	-	-	0	0	-	𐙉/𐙘?
+single	HT131a	HT18	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	2,1	0	1	reverse	-
+single	HT131a	HT21	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT131a	HT28a	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT131a	HT90	same-support	tablets	unknown	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘+
+single	HT131a	HT91	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT131a	HT92	same-support	tablets	unknown	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT14	HT18	same-support	tablets	different	𐙉 𐙘	-	-	0	0	-	𐙉/𐙘?
+single	HT14	HT21	same-support	tablets	different	𐘃 𐙉 𐙋 𐙘	𐘃	-	0	0	-	𐘃/𐙉+ 𐘃/𐙘+ 𐘃/𐙋+ 𐙉/𐙘? 𐙉/𐙋? 𐙘/𐙋?
+single	HT14	HT28a	same-support	tablets	different	𐙉 𐙘 𐜉 𐜗	-	-	0	0	-	𐙉/𐜗? 𐙉/𐜉? 𐙉/𐙘? 𐜗/𐜉? 𐜗/𐙘? 𐜉/𐙘?
+single	HT14	HT28b	same-support	tablets	different	𐙉 𐜉	-	-	0	0	-	𐙉/𐜉?
+single	HT14	HT40	same-support	tablets	different	𐘃 𐙉	𐘃	-	0	0	-	𐘃/𐙉+
+single	HT14	HT42+59	same-support	tablets	unknown	𐘃 𐜗	𐘃	-	0	0	-	𐘃/𐜗+
+single	HT14	HT50a	same-support	tablets	unknown	𐙘 𐜗	-	-	0	0	-	𐜗/𐙘?
+single	HT14	HT62+73	same-support	tablets	unknown	𐘃 𐙉	𐘃	-	0	0	-	𐘃/𐙉+
+single	HT14	HT90	same-support	tablets	different	𐙉 𐙘 𐜉 𐜗	-	-	0	0	-	𐙉/𐜗? 𐙉/𐜉? 𐙉/𐙘? 𐜗/𐜉? 𐜗/𐙘? 𐜉/𐙘?
+single	HT14	HT91	same-support	tablets	different	𐙉 𐙋 𐙘 𐜗	-	-	0	0	-	𐙉/𐜗? 𐙉/𐙘? 𐙉/𐙋? 𐜗/𐙘? 𐜗/𐙋? 𐙘/𐙋?
+single	HT14	HT92	same-support	tablets	different	𐘃 𐙉 𐙘	𐘃	-	0	0	-	𐘃/𐙉+ 𐘃/𐙘+ 𐙉/𐙘?
+single	HT14	KNZg57b	cross-site	other-mixed	unknown	𐙉 𐙋	-	-	0	0	-	𐙉/𐙋?
+single	HT140	HT28a	same-support	tablets	different	𐜋 𐜓	𐜓	-	0	0	-	𐜓/𐜋-
+single	HT140	HT42+59	same-support	tablets	unknown	𐜋 𐜓	-	-	0	0	-	𐜓/𐜋?
+single	HT140	HT91	same-support	tablets	different	𐜋 𐜓	𐜓	-	0	0	-	𐜓/𐜋+
+single	HT140	TY3a	cross-site	tablets	unknown	𐜋 𐜓	-	-	0	0	-	𐜓/𐜋?
+single	HT16	HT20	same-support	tablets	same	𐘮 𐜇	𐘮 𐜇	1,2	1	0	same	-
+single	HT17	HT19	same-support	tablets	same	𐘃 𐙍	𐘃 𐙍	1,2	1	0	same	-
+single	HT17	HT9a	same-support	tablets	unknown	𐘃 𐙍	𐘃 𐙍	1,2	1	0	same	-
+single	HT18	HT21	same-support	tablets	different	𐙉 𐙘	𐙘 𐙉	2,1	0	1	reverse	-
+single	HT18	HT28a	same-support	tablets	different	𐘝 𐙉 𐙘 𐛱 𐜓	𐛱 𐜓 𐙘 𐙉 𐘝	1,2,5,4,3	7	3	other	-
+single	HT18	HT28b	same-support	tablets	different	𐘝 𐙉	𐙉	-	0	0	-	𐙉/𐘝+
+single	HT18	HT50a	same-support	tablets	unknown	𐙘 𐜓	𐜓 𐙘	1,2	1	0	same	-
+single	HT18	HT90	same-support	tablets	different	𐘝 𐙉 𐙘	𐙘	-	0	0	-	𐙘/𐙉- 𐙘/𐘝- 𐙉/𐘝?
+single	HT18	HT91	same-support	tablets	different	𐘝 𐙉 𐙘 𐜓	𐜓 𐙘 𐙉 𐘝	3,2,1,4	3	3	reflected-rotation	-
+single	HT18	HT92	same-support	tablets	different	𐙉 𐙘	𐙘 𐙉	2,1	0	1	reverse	-
+single	HT18	HT96b	same-support	tablets	different	𐘝 𐙉	𐙉 𐘝	1,2	1	0	same	-
+single	HT18	HT99a	same-support	tablets	different	𐘝 𐛱	𐛱 𐘝	2,1	0	1	reverse	-
+single	HT18	KH8	cross-site	tablets	different	𐘝 𐙘	𐙘 𐘝	2,1	0	1	reverse	-
+single	HT19	HT9a	same-support	tablets	unknown	𐘃 𐙍	𐘃 𐙍	1,2	1	0	same	-
+single	HT2	HT21	same-support	tablets	unknown	𐜋 𐜎	𐜎	-	0	0	-	𐜋/𐜎?
+single	HT21	HT28a	same-support	tablets	different	𐙉 𐙘 𐜋	𐙉 𐜋 𐙘	2,1,3	2	1	reflected-rotation	-
+single	HT21	HT40	same-support	tablets	different	𐘃 𐙉	𐘃 𐙉	1,2	1	0	same	-
+single	HT21	HT42+59	same-support	tablets	unknown	𐘃 𐜋	𐘃	-	0	0	-	𐘃/𐜋+
+single	HT21	HT44a	same-support	tablets	unknown	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT21	HT50a	same-support	tablets	unknown	𐙘 𐜎	𐜎 𐙘	1,2	1	0	same	-
+single	HT21	HT58	same-support	tablets	different	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT21	HT62+73	same-support	tablets	unknown	𐘃 𐙉	𐘃 𐙉	1,2	1	0	same	-
+single	HT21	HT90	same-support	tablets	different	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘+
+single	HT21	HT91	same-support	tablets	different	𐙉 𐙋 𐙘 𐜋	𐙉 𐜋 𐙘 𐙋	1,3,2,4	5	1	other	-
+single	HT21	HT92	same-support	tablets	different	𐘃 𐙉 𐙘	𐘃 𐙉 𐙘	1,2,3	3	0	same	-
+single	HT21	HT96b	same-support	tablets	different	𐙉 𐜋	𐙉 𐜋	1,2	1	0	same	-
+single	HT21	KNZg57b	cross-site	other-mixed	unknown	𐙉 𐙋	𐙋	-	0	0	-	𐙉/𐙋+
+single	HT23a	HT23b	overlap	tablets	unknown	𐘡 𐙗 𐚹 𐛚	𐙗 𐛚 𐚹 𐘡	1,2,3,4	6	0	same	-
+single	HT23a	HT28a	same-support	tablets	unknown	𐙍 𐜖	𐜖 𐙍	1,2	1	0	same	-
+single	HT23a	HT30	same-support	tablets	unknown	𐙍 𐙗	𐙗	-	0	0	-	𐙗/𐙍?
+single	HT23a	HT32	same-support	tablets	unknown	𐙜 𐚹 𐛚 𐜍	𐙜 𐜍 𐛚 𐚹	1,2,4,3	5	1	other	-
+single	HT23a	HT33	same-support	tablets	unknown	𐚹 𐚺	𐚹 𐚺	2,1	0	1	reverse	-
+single	HT23a	HT34	same-support	tablets	unknown	𐘡 𐚹	𐚹 𐘡	2,1	0	1	reverse	-
+single	HT23a	HT35	same-support	tablets	unknown	𐘡 𐙍 𐙗 𐙜 𐛚 𐜏	𐙗 𐙜 𐜏 𐛚 𐙍 𐘡	1,4,3,2,6,5	11	4	other	-
+single	HT23a	HT91	same-support	tablets	unknown	𐘡 𐙍	𐙍	-	0	0	-	𐙍/𐘡+
+single	HT23a	HT99a	same-support	tablets	unknown	𐙍 𐙗	𐙗 𐙍	1,2	1	0	same	-
+single	HT23a	KH12	cross-site	tablets	unknown	𐙜 𐛚	𐙜 𐛚	1,2	1	0	same	-
+single	HT23b	HT32	same-support	tablets	unknown	𐚹 𐛚	𐛚 𐚹	2,1	0	1	reverse	-
+single	HT23b	HT34	same-support	tablets	unknown	𐘡 𐚹	𐚹 𐘡	2,1	0	1	reverse	-
+single	HT23b	HT35	same-support	tablets	unknown	𐘡 𐙗 𐛚	𐙗 𐛚 𐘡	1,2,3	3	0	same	-
+multi	HT28a	HT28b	overlap	tablets	same	𐘇𐘤𐘱𐘾 𐘞𐘽 𐘱𐘐	𐘇𐘤𐘱𐘾 𐘱𐘐 𐘞𐘽	1,3,2	2	1	reflected-rotation	-
+single	HT28a	HT28b	overlap	tablets	same	𐘝 𐙉 𐙍 𐜉	𐙉	-	0	0	-	𐜉/𐘝? 𐜉/𐙍? 𐜉/𐙉? 𐘝/𐙍? 𐘝/𐙉- 𐙍/𐙉-
+single	HT28a	HT30	same-support	tablets	different	𐘝 𐙍	-	-	0	0	-	𐘝/𐙍?
+single	HT28a	HT42+59	same-support	tablets	unknown	𐜋 𐜓 𐜗	𐜗	-	0	0	-	𐜋/𐜓? 𐜋/𐜗+ 𐜓/𐜗?
+single	HT28a	HT50a	same-support	tablets	unknown	𐙘 𐜓 𐜗	𐜓 𐜗 𐙘	1,2,3	3	0	same	-
+single	HT28a	HT90	same-support	tablets	different	𐘝 𐙉 𐙘 𐜉 𐜗	𐜗 𐙘	1,2	1	0	same	𐜗/𐜉- 𐜗/𐘝- 𐜗/𐙉- 𐜉/𐘝? 𐜉/𐙉? 𐜉/𐙘? 𐘝/𐙉? 𐘝/𐙘+ 𐙉/𐙘+
+single	HT28a	HT91	same-support	tablets	different	𐘝 𐙉 𐙍 𐙘 𐜋 𐜓 𐜗	𐜋 𐜓 𐘝 𐙍 𐙉 𐙘	4,3,5,6,1,2	6	9	other	𐜋/𐜗+ 𐜓/𐜗+ 𐜗/𐘝? 𐜗/𐙍? 𐜗/𐙉- 𐜗/𐙘-
+single	HT28a	HT92	same-support	tablets	different	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT28a	HT96b	same-support	tablets	different	𐘝 𐙉 𐜋	𐜋 𐘝 𐙉	2,3,1	1	2	rotation	-
+single	HT28a	HT99a	same-support	tablets	different	𐘝 𐙍 𐛱	𐛱 𐘝 𐙍	3,1,2	1	2	rotation	-
+single	HT28a	KH8	cross-site	tablets	different	𐘝 𐙘	𐘝 𐙘	1,2	1	0	same	-
+single	HT28a	TY3a	cross-site	tablets	unknown	𐜋 𐜓 𐜖 𐜗	𐜗 𐜖	1,2	1	0	same	𐜋/𐜓? 𐜋/𐜗+ 𐜋/𐜖+ 𐜓/𐜗+ 𐜓/𐜖+
+single	HT28a	TY3b	cross-site	tablets	unknown	𐜓 𐜗	𐜓	-	0	0	-	𐜓/𐜗?
+single	HT28b	HT30	same-support	tablets	different	𐘝 𐙍	-	-	0	0	-	𐘝/𐙍?
+single	HT28b	HT90	same-support	tablets	different	𐘝 𐙉 𐜉	-	-	0	0	-	𐙉/𐜉? 𐙉/𐘝? 𐜉/𐘝?
+single	HT28b	HT91	same-support	tablets	different	𐘝 𐙉 𐙍	𐙉	-	0	0	-	𐙉/𐘝+ 𐙉/𐙍+ 𐘝/𐙍?
+single	HT28b	HT96b	same-support	tablets	different	𐘝 𐙉	𐙉	-	0	0	-	𐙉/𐘝+
+single	HT28b	HT99a	same-support	tablets	different	𐘝 𐙍	-	-	0	0	-	𐘝/𐙍?
+cues	HT30	HT34	same-support	tablets	unknown	𐘞𐘽 𐘸𐘁	𐘞𐘽 𐘸𐘁	1,2	1	0	same	-
+single	HT30	HT35	same-support	tablets	unknown	𐙍 𐙗 𐚻	𐚻 𐙗	2,1	0	1	reverse	𐙍/𐚻? 𐙍/𐙗?
+single	HT30	HT91	same-support	tablets	different	𐘝 𐙍	-	-	0	0	-	𐘝/𐙍?
+single	HT30	HT99a	same-support	tablets	different	𐘝 𐙍 𐙗	𐙗	-	0	0	-	𐘝/𐙍? 𐘝/𐙗? 𐙍/𐙗?
+single	HT30	KH103	cross-site	tablets	unknown	𐘝 𐙗	𐙗	-	0	0	-	𐘝/𐙗?
+single	HT30	KH8	cross-site	tablets	different	𐘝 𐙗 𐚻	𐚻 𐙗	2,1	0	1	reverse	𐘝/𐚻? 𐘝/𐙗?
+single	HT30	KH9	cross-site	tablets	different	𐘝 𐙗	𐙗	-	0	0	-	𐘝/𐙗?
+single	HT32	HT34	same-support	tablets	unknown	𐚹 𐚻	𐚻 𐚹	1,2	1	0	same	-
+single	HT32	HT35	same-support	tablets	unknown	𐙜 𐚻 𐛚	𐙜 𐚻 𐛚	2,3,1	1	2	rotation	-
+single	HT32	KH12	cross-site	tablets	different	𐙜 𐛚	𐙜 𐛚	1,2	1	0	same	-
+single	HT33	HT34	same-support	tablets	unknown	𐚹 𐛆	𐚹 𐛆	1,2	1	0	same	-
+single	HT33	HT45b	same-support	tablets	different	𐙙 𐚺	𐙙	-	0	0	-	𐚺/𐙙?
+single	HT34	HT35	same-support	tablets	unknown	𐘡 𐚻	𐘡 𐚻	1,2	1	0	same	-
+single	HT34	HT91	same-support	tablets	unknown	𐘡 𐙉	𐙉	-	0	0	-	𐘡/𐙉-
+single	HT35	HT91	same-support	tablets	unknown	𐘡 𐙍 𐙲	𐙲 𐙍	1,2	1	0	same	𐙲/𐘡+ 𐘡/𐙍-
+single	HT35	HT99a	same-support	tablets	unknown	𐙍 𐙗	𐙗 𐙍	1,2	1	0	same	-
+single	HT35	KH12	cross-site	tablets	unknown	𐙜 𐛚	𐛚 𐙜	2,1	0	1	reverse	-
+single	HT35	KH8	cross-site	tablets	unknown	𐙗 𐚻	𐙗 𐚻	1,2	1	0	same	-
+single	HT40	HT62+73	same-support	tablets	unknown	𐘃 𐙉	𐘃 𐙉	1,2	1	0	same	-
+single	HT40	HT92	same-support	tablets	same	𐘃 𐙉	𐘃 𐙉	1,2	1	0	same	-
+single	HT42+59	HT50a	same-support	tablets	unknown	𐜓 𐜗	𐜗	-	0	0	-	𐜓/𐜗?
+single	HT42+59	HT91	same-support	tablets	unknown	𐜋 𐜓 𐜗	-	-	0	0	-	𐜓/𐜋? 𐜓/𐜗? 𐜋/𐜗+
+single	HT42+59	TY3a	cross-site	tablets	unknown	𐜋 𐜓 𐜗	𐜗	-	0	0	-	𐜓/𐜋? 𐜓/𐜗? 𐜋/𐜗+
+single	HT42+59	TY3b	cross-site	tablets	unknown	𐜓 𐜗	-	-	0	0	-	𐜓/𐜗?
+single	HT44a	HT58	same-support	tablets	unknown	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT44a	HT91	same-support	tablets	unknown	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT50a	HT90	same-support	tablets	unknown	𐙘 𐜗	𐜗 𐙘	1,2	1	0	same	-
+single	HT50a	HT91	same-support	tablets	unknown	𐙘 𐜓 𐜗	𐜓 𐙘	2,1	0	1	reverse	𐜓/𐜗+ 𐜗/𐙘-
+single	HT50a	TY3a	cross-site	tablets	unknown	𐜓 𐜗	𐜗	-	0	0	-	𐜓/𐜗+
+single	HT50a	TY3b	cross-site	tablets	unknown	𐜓 𐜗	𐜓	-	0	0	-	𐜓/𐜗?
+single	HT51a	HT6a	same-support	tablets	unknown	𐘃 𐘝	𐘃	-	0	0	-	𐘝/𐘃-
+single	HT58	HT91	same-support	tablets	different	𐙋 𐜋	𐜋 𐙋	1,2	1	0	same	-
+single	HT62+73	HT92	same-support	tablets	unknown	𐘃 𐙉	𐘃 𐙉	1,2	1	0	same	-
+multi	HT86a	HT86b	overlap	tablets	same	𐘇𐘾𐘘 𐘞𐘘 𐙂𐘝𐘲	𐘇𐘾𐘘 𐙂𐘝𐘲 𐘞𐘘	1,2,3	3	0	same	-
+single	HT90	HT91	same-support	tablets	different	𐘝 𐙉 𐙘 𐜗	𐙘	-	0	0	-	𐙉/𐘝? 𐙉/𐜗+ 𐙉/𐙘+ 𐘝/𐜗? 𐘝/𐙘- 𐜗/𐙘-
+single	HT90	HT92	same-support	tablets	same	𐙉 𐙘	𐙘	-	0	0	-	𐙉/𐙘+
+single	HT90	HT96b	same-support	tablets	different	𐘝 𐙉	-	-	0	0	-	𐙉/𐘝?
+single	HT90	KH8	cross-site	tablets	different	𐘝 𐙘	𐙘	-	0	0	-	𐘝/𐙘+
+single	HT91	HT92	same-support	tablets	different	𐙉 𐙘	𐙉 𐙘	1,2	1	0	same	-
+single	HT91	HT96b	same-support	tablets	different	𐘝 𐙉 𐜋	𐙉 𐜋 𐘝	1,2,3	3	0	same	-
+single	HT91	HT99a	same-support	tablets	different	𐘝 𐙍	𐘝 𐙍	1,2	1	0	same	-
+single	HT91	KH8	cross-site	tablets	different	𐘝 𐙘	𐙘 𐘝	2,1	0	1	reverse	-
+single	HT91	KNZg57b	cross-site	other-mixed	unknown	𐙉 𐙋	𐙋	-	0	0	-	𐙉/𐙋+
+single	HT91	TY3a	cross-site	tablets	unknown	𐜋 𐜓 𐜗	-	-	0	0	-	𐜓/𐜋? 𐜓/𐜗+ 𐜋/𐜗+
+single	HT91	TY3b	cross-site	tablets	unknown	𐜓 𐜗	𐜓	-	0	0	-	𐜓/𐜗?
+single	HT91	ZA18a	cross-site	tablets	different	𐙋 𐜓	𐜓 𐙋	1,2	1	0	same	-
+single	HT96b	ZA1a	cross-site	tablets	unknown	𐘝 𐛀	𐛀 𐘝	1,2	1	0	same	-
+single	HT99a	KH103	cross-site	tablets	unknown	𐘝 𐙗	𐙗 𐘝	2,1	0	1	reverse	-
+single	HT99a	KH8	cross-site	tablets	different	𐘝 𐙗	𐙗 𐘝	2,1	0	1	reverse	-
+single	HT99a	KH9	cross-site	tablets	different	𐘝 𐙗	𐙗 𐘝	2,1	0	1	reverse	-
+multi	HT9a	HT9b	overlap	tablets	unknown	𐘂𐘦 𐘆𐘅𐘉 𐘳𐘚𐙌 𐘿𐘫 𐙚𐘹 𐙰𐘆𐘴	𐘂𐘦 𐙚𐘹 𐘆𐘅𐘉 𐘿𐘫 𐙰𐘆𐘴 𐘳𐘚𐙌	1,2,6,4,3,5	11	4	other	-
+cues	HT9a	HT9b	overlap	tablets	unknown	𐘂𐘦 𐘆𐘅𐘉 𐘳𐘚𐙌 𐘿𐘫 𐙂𐘁 𐙚𐘹 𐙰𐘆𐘴	𐘂𐘦 𐙚𐘹 𐘆𐘅𐘉 𐘿𐘫 𐙰𐘆𐘴 𐘳𐘚𐙌 𐙂𐘁	1,2,6,4,3,5,7	17	4	other	-
+single	HTWa1021bis	HTWc3016	different-support	other-mixed	unknown	𐜙 𐜝	𐜝 𐜙	1,2	1	0	same	-
+single	HTWa1021bis	HTWc3017	different-support	other-mixed	unknown	𐜙 𐜝	𐜝 𐜙	2,1	0	1	reverse	-
+single	HTWa1021bis	HTWeWc3020	different-support	other-mixed	unknown	𐜙 𐜝	𐜝 𐜙	1,2	1	0	same	-
+single	HTWc3016	HTWc3017	same-support	other-same	unknown	𐜙 𐜝	𐜝 𐜙	2,1	0	1	reverse	-
+single	HTWc3016	HTWeWc3020	same-support	other-same	same	𐜙 𐜝	𐜝 𐜙	1,2	1	0	same	-
+single	HTWc3017	HTWeWc3020	same-support	other-same	unknown	𐜙 𐜝	𐜙 𐜝	2,1	0	1	reverse	-
+multi	IOZa2	KOZa1	cross-site	vessels	unknown	𐘇𐘳𐘚𐙕𐘮𐘱 𐘤𐘘𐘃	𐘇𐘳𐘚𐙕𐘮𐘱 𐘤𐘘𐘃	1,2	1	0	same	-
+single	KH103	KH8	same-support	tablets	unknown	𐘝 𐙗	𐘝 𐙗	1,2	1	0	same	-
+single	KH103	KH9	same-support	tablets	unknown	𐘝 𐙗	𐘝 𐙗	1,2	1	0	same	-
+single	KH12	KNZg57a	cross-site	other-mixed	unknown	𐜩 𐜫	𐜫 𐜩	1,2	1	0	same	-
+single	KH20	KH5	same-support	tablets	different	𐘝 𐜚	𐜚 𐘝	1,2	1	0	same	-
+single	KH6	KH8	same-support	tablets	different	𐙗 𐜙	𐙗	-	0	0	-	𐜙/𐙗+
+single	KH6	KH9	same-support	tablets	different	𐙗 𐜙	𐙗	-	0	0	-	𐜙/𐙗+
+single	KH8	KH9	same-support	tablets	same	𐘝 𐙗 𐜙	𐜙 𐘝 𐙗	2,1,3	2	1	reflected-rotation	-
+single	KHWa1001	KHWa1002	same-support	other-same	unknown	𐚳 𐜡	𐜡 𐚳	1,2	1	0	same	-
+single	PH(?)31a	PH(?)31b	overlap	tablets	unknown	𐘐 𐘑	𐘐	-	0	0	-	𐘑/𐘐-
+single	PH(?)31b	ZA22	cross-site	tablets	unknown	𐘓 𐘔	-	-	0	0	-	𐘔/𐘓?
+single	TY3a	TY3b	overlap	tablets	unknown	𐜓 𐜗	-	-	0	0	-	𐜓/𐜗?
+single	ZA11a	ZA11b	overlap	tablets	same	𐛀 𐛭	𐛀	-	0	0	-	𐛀/𐛭+
+single	ZA12a	ZA12b	overlap	tablets	unknown	𐘘 𐘠	𐘠 𐘘	1,2	1	0	same	-
+multi	ZA15a	ZA4a	same-support	tablets	different	𐘛𐘯𐙁𐘙 𐘤𐘢𐘸 𐘿𐘤𐙀𐘡	𐘿𐘤𐙀𐘡 𐘛𐘯𐙁𐘙 𐘤𐘢𐘸	1,2,3	3	0	same	-
+multi	ZA15a	ZA5b	same-support	tablets	different	𐘛𐘯𐙁𐘙 𐘤𐘢𐘸	𐘛𐘯𐙁𐘙 𐘤𐘢𐘸	1,2	1	0	same	-
+multi	ZA4a	ZA5b	same-support	tablets	same	𐘛𐘯𐙁𐘙 𐘤𐘢𐘸	𐘛𐘯𐙁𐘙 𐘤𐘢𐘸	1,2	1	0	same	-
