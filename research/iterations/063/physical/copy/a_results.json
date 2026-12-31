@@ -1,0 +1,171 @@
+{
+  "basket": {
+    "HT114a": {
+      "𐘖": "𐄉",
+      "𐘝": "𐄇",
+      "𐙉": "𐄐",
+      "𐙍": "𐄇",
+      "𐙖": "𐄍"
+    },
+    "HT121": {
+      "𐘖": "𐄉",
+      "𐘝": "𐄈",
+      "𐙉": "𐄋",
+      "𐙍": "𐄉",
+      "𐙖": "𐄊"
+    },
+    "same_amount": {
+      "𐘖": "𐄉"
+    },
+    "same_order": true
+  },
+  "pairs": {
+    "HT10a/HT85a": {
+      "any_permutation": 1,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        3,
+        2,
+        1
+      ],
+      "reverse": 0,
+      "slots": 3
+    },
+    "HT10b/HT7a": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        2,
+        1
+      ],
+      "reverse": 0,
+      "slots": 2
+    },
+    "HT122a/HT13": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        2,
+        1
+      ],
+      "reverse": 0,
+      "slots": 2
+    },
+    "HT122a/HT85a": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        2,
+        1
+      ],
+      "reverse": 0,
+      "slots": 2
+    },
+    "HT122a/HT9a": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        3,
+        1,
+        2
+      ],
+      "reverse": 0,
+      "slots": 3
+    },
+    "HT122a/HT9b": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        3,
+        1,
+        2
+      ],
+      "reverse": 0,
+      "slots": 3
+    },
+    "HT13/HT85a": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        2,
+        1
+      ],
+      "reverse": 0,
+      "slots": 2
+    },
+    "ZA15a/ZA4a": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        1,
+        2,
+        3
+      ],
+      "reverse": 0,
+      "slots": 3
+    },
+    "ZA15a/ZA5b": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        1,
+        2
+      ],
+      "reverse": 0,
+      "slots": 2
+    },
+    "ZA4a/ZA5b": {
+      "any_permutation": 0,
+      "name": 0,
+      "order": 0,
+      "positions": [
+        1,
+        2
+      ],
+      "reverse": 0,
+      "slots": 2
+    }
+  },
+  "restricted": {
+    "HT10a/HT85a": {
+      "DA-RI-DA": false
+    },
+    "HT10b/HT7a": {
+      "DA-RE": false,
+      "TA-NA-TI": false
+    },
+    "HT122a/HT13": {
+      "TE-KI": false
+    },
+    "HT122a/HT85a": {
+      "DA-RI-DA": false
+    },
+    "HT122a/HT9a": {
+      "*324-DI-RA": false,
+      "PA-DE": false
+    },
+    "HT122a/HT9b": {},
+    "HT13/HT85a": {},
+    "ZA15a/ZA4a": {
+      "QE-SI-ZU-E": false
+    },
+    "ZA15a/ZA5b": {},
+    "ZA4a/ZA5b": {}
+  },
+  "totals": {
+    "any_permutation": 1,
+    "name": 0,
+    "order": 0,
+    "reverse": 0,
+    "slots": 24
+  }
+}

@@ -1,0 +1,36 @@
+record	position	label	gorila	locator	amount	status	observations
+HT7a	10	TA-NA-TI	I.15	4	1	core	No qualification used
+HT7a	13	DA-RE	I.15	4-5	1	core	Group spans line break
+HT9a	7	PA-DE	I.19	2	5 JE	core	Separator before amount
+HT9a	12	*306-TU	I.19	2-3	10	revision	Second sign over erasure
+HT9a	21	*324-DI-RA	I.19	4	2 J	core	No qualification used
+HT9b	10	PA-DE	I.19	2	3	dot	Qualified spelling
+HT9b	16	*306-TU	I.19	3	8	dot	Qualified second sign
+HT9b	19	*324-DI-RA	I.19	3	2	dot	Qualified initial sign
+HT10a	10	DA-RE	I.21	2	16 J	core	Precedes superscripted insertion in tabulation
+HT10a	14	U-*325-ZA	I.21	2a	4	repeated	Superscripted after DA-RE. Same label again at .3 with 10 and erased 4
+HT10a	27	DA-RI-DA	I.21	4	8	core	No qualification used
+HT10b	3	DA-RE	I.21	1	2	core	No qualification used
+HT10b	16	TA-NA-TI	I.21	4	9 E	core	No qualification used
+HT13	13	TE-KI	I.27	3-4	27 J	core	Precedes KU-ZU-NI
+HT13	17	KU-ZU-NI	I.27	4	18	dot	Final count digit qualified
+HT13	20	DA-SI-*118	I.27	5	19	segment	First sign qualified. Status of final component disputed
+HT85a	7	DA-RI-DA	I.131	2	12	core	First listed after heading
+HT85a	13	U-*325-ZA	I.131	3	6	core	No qualification used
+HT85a	16	DA-SI-*118	I.131	3-4	24	segment	Designated chunk. Status of final component disputed
+HT85a	19	KU-ZU-NI	I.131	4	5	core	No qualification used
+HT85a	25	DA-RE	I.131	5	4	dot	Qualified initial sign
+HT122a	7	DA-SI-*118	I.207	2	2	segment	Designated chunk. Status of final component disputed
+HT122a	16	TE-KI	I.207	3	2	core	In damaged upper part
+HT122a	28	*324-DI-RA	I.207	5	1	core	Precedes PA-DE
+HT122a	31	PA-DE	I.207	5	1	core	No qualification used
+HT122a	40	*306-TU	I.207	6	1[	break	Bracket after the unit in table
+HT122a	49	DA-RI-DA	I.207	7	1	core	Precedes KU-RO
+ZA4a	24	QE-SI-ZU-E	III.149	5	4	core	V.79 regularizes ZU
+ZA4a	27	*28B-NU-MA-RE	III.149	5-6	13	revision	Part of first sign written over erasure
+ZA4a	30	SI-PI-KI	III.149	6-7	5	core	No qualification used
+ZA5b	0	*28B-NU-MA-RE	III.155	1	20	revision	First sign written over erasure
+ZA5b	3	SI-PI-KI	III.155	2	1 J	dot	Dot and qualified J in table
+ZA15a	3	QE-SI-ZU-E	III.183	2	57	core	V.79 regularizes ZU
+ZA15a	14	*28B-NU-MA-RE	III.183	4-5	6	core	Ends on new line
+ZA15a	17	SI-PI-KI	III.183	5	2 J	punctuation	PI qualified. J could be a divider per apparatus
