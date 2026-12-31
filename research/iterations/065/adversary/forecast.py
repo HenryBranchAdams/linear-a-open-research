@@ -176,7 +176,7 @@ def tsv(data):
     w=csv.DictWriter(f,fieldnames=list(data[0]),delimiter="\t",lineterminator="\n")
     w.writeheader()
     w.writerows(data)
-    return f.getvalue()
+    return f.getvalue().replace('\t\n','\t""\n')
 
 
 def report():

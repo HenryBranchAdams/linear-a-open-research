@@ -1,0 +1,23 @@
+face	product_slot	sign	amount	mode	alternatives	larger_integer	sum_integers	sum_exceeds
+HT18	11	AB120	10	whole_family	1 A578 20	1	20	1
+HT28a	21	A608	1	whole_family	8 A610 2 | 11 A618 J | 14 A622 1 | 17 A621 L2 | 40 A608 3 | 44 A608 10	1	16	1
+HT28a	21	A608	1	exact_form	40 A608 3 | 44 A608 10	1	13	1
+HT28b	9	A608	5	whole_family	27 A608 3	0	3	0
+HT28b	9	A608	5	exact_form	27 A608 3	0	3	0
+HT28b	12	AB030	2	whole_family	19 AB030 6	1	6	1
+HT28b	12	AB030	2	exact_form	19 AB030 6	1	6	1
+HT28b	15	AB131A	4	whole_family	23 AB131A 6 | 30 AB131A 3 E	1	9	1
+HT28b	15	AB131A	4	exact_form	23 AB131A 6 | 30 AB131A 3 E	1	9	1
+HT90	3	AB120	20	whole_family	13 AB120 1	0	1	0
+HT90	3	AB120	20	exact_form	13 AB120 1	0	1	0
+HT90	6	AB030	10	whole_family	16 AB030 1	0	1	0
+HT90	6	AB030	10	exact_form	16 AB030 1	0	1	0
+HT90	9	A608	3	whole_family	19 A622 1	0	1	0
+HT94a	20	A303	5	whole_family	32 A303 DD	0	0	0
+HT94a	20	A303	5	exact_form	32 A303 DD	0	0	0
+HT94a	23	AB030	3 H	whole_family	35 AB030 DD | 41 AB030 D	0	0	0
+HT94a	23	AB030	3 H	exact_form	35 AB030 DD | 41 AB030 D	0	0	0
+HT101	14	AB120	41	whole_family	1 A578 40	0	40	0
+HT101	17	A302	10	whole_family	4 A610 8 | 7 A622 8 | 10 A618 2	0	18	1
+HT102	3	AB120	976	whole_family	11 A574 33	0	33	0
+HT121	8	A302	4	whole_family	1 A623 10	1	10	1
