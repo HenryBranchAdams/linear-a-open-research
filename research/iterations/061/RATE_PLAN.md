@@ -1,0 +1,7 @@
+# Does the fixed-rate model need the last figure at all?
+
+31 December 2026 UTC · Supplementary retrospective test. [Main design](SCOPE.md). The ambiguity in the last field motivates eliminating it. C057 already excludes both proportional correction signs if the four KI-RO quantities reach six. C049 excluded narrower shared-sign rules. The row comparisons below were developed after seeing those results and both edited readings.
+
+Use the C057 model aO = M ± bK, positive fixed a and b, either arithmetic sign. Remove the KI-RO closing entirely. Test J = ½, 0 < E < ½, E + J in the second goods tail and J + E in the last two KI-RO tails. Allow the third goods tail to differ from every KI-RO tail. Only the first KI-RO amount is bounded to [1,2), the second stays positive and otherwise free. Determine whether the magnitude of the second amount is forced between one and two by the goods balance alone. Include no shared X or chosen A. The proposed new bound came from algebra and an exploratory grid on J for the equal-tail special case. A sign count on a.4 could falsify the resulting model independently of a.9.
+
+Use exact constraints in the original variables and check rational witnesses, both signs, alternative V = E, no *308 closure, new quantities or offsets, released calibration and tail identities. A companion check tests X shared across just the two early KI-RO fields and arbitrary whole count. Independent derivation requested. Store the outcome even if the proposed bound fails. This is a test of the model. Never restore the missing amount from it.

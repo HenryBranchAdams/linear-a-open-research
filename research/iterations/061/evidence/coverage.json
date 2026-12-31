@@ -1,0 +1,138 @@
+{
+  "reader_records": 1721,
+  "sigla_records": 802,
+  "sigla_sha256": "0512f28f757d9330b4fe13e213da6dd583b3562466b459ee77f9558a095a9f4b",
+  "raw_pairs_by_group": {
+    "KI-RO": {
+      "tokens": 16,
+      "faces": 12,
+      "object_keys": 11,
+      "sites": {
+        "Haghia Triada": 12
+      },
+      "hand_index_faces": {
+        "?": 4,
+        "HT Scribe 1": 1,
+        "HT Scribe 21": 1,
+        "HT Scribe 5": 1,
+        "HT Scribe 6": 2,
+        "HT Scribe 7": 1,
+        "HT Scribe 9": 2
+      }
+    },
+    "KU-RO": {
+      "tokens": 37,
+      "faces": 34,
+      "object_keys": 29,
+      "sites": {
+        "Haghia Triada": 32,
+        "Phaistos": 1,
+        "Zakros": 1
+      },
+      "hand_index_faces": {
+        "?": 9,
+        "HT Scribe 11": 1,
+        "HT Scribe 12": 1,
+        "HT Scribe 19": 1,
+        "HT Scribe 2": 2,
+        "HT Scribe 23": 1,
+        "HT Scribe 24": 3,
+        "HT Scribe 3": 1,
+        "HT Scribe 5": 2,
+        "HT Scribe 6": 2,
+        "HT Scribe 7": 2,
+        "HT Scribe 8": 1,
+        "HT Scribe 9": 7,
+        "ZA Scribe 5": 1
+      }
+    }
+  },
+  "reader_only_or_different": [
+    [
+      "HT130",
+      "KU-RO",
+      1,
+      0,
+      true
+    ],
+    [
+      "HT67",
+      "KU-RO",
+      1,
+      0,
+      false
+    ],
+    [
+      "HT9a",
+      "KU-RO",
+      1,
+      0,
+      true
+    ]
+  ],
+  "difference_columns": [
+    "face",
+    "group",
+    "reader",
+    "sigla",
+    "sigla_face_present"
+  ],
+  "reader_strata": {
+    "KI_edge": 9,
+    "KU_edge": 13,
+    "RO_edge": 3,
+    "bare": 10,
+    "edge": 10,
+    "embedded": 3,
+    "exact": 43,
+    "long_left": 10,
+    "long_right": 2
+  },
+  "sigla_strata": {
+    "embedded": 4,
+    "long_left": 5,
+    "long_right": 1,
+    "pair": 50,
+    "single": 27,
+    "split_index": 1
+  },
+  "other_single_controls_no_gap": [
+    [
+      "Nodule",
+      "KU",
+      152
+    ],
+    [
+      "Nodule",
+      "RO",
+      89
+    ],
+    [
+      "Roundel",
+      "KU",
+      1
+    ],
+    [
+      "Roundel",
+      "RO",
+      1
+    ],
+    [
+      "Sealing",
+      "RO",
+      2
+    ],
+    [
+      "Tablet",
+      "KU",
+      4
+    ],
+    [
+      "ivory object",
+      "KU",
+      1
+    ]
+  ],
+  "edition_faces": 45,
+  "edition_object_keys": 40
+}
