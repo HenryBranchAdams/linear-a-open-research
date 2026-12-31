@@ -1,0 +1,810 @@
+{
+ "attribution": "DĀMOS, F. Aurora, University of Oslo, https://damos.hf.uio.no/, CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/. Selected, normalized, pseudonymized and annotated.",
+ "objects": {
+  "D0394788": {
+   "coverage": [],
+   "labels": [],
+   "mirror": null,
+   "population": null,
+   "reverse": null,
+   "role": {
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [],
+    "I2444870": [],
+    "I6303994": [],
+    "W2903487": [],
+    "W6197183": [
+     {
+      "amount": null,
+      "form": "",
+      "values": [],
+      "weak": true
+     }
+    ]
+   }
+  },
+  "D1159462": {
+   "coverage": [
+    "I2444870",
+    "W6197183",
+    "W2903487"
+   ],
+   "labels": [],
+   "mirror": 111,
+   "population": {
+    "adult2": 74,
+    "adult3": 111,
+    "double": 130,
+    "single": 65,
+    "standard": 102
+   },
+   "reverse": 111,
+   "role": {
+    "I1550063": "grain",
+    "I6303994": "figs",
+    "U2872818": "tenth",
+    "W2903487": "boys",
+    "W3518097": "place",
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 111,
+      "form": "nun",
+      "values": [
+       11,
+       "U2872818",
+       1
+      ],
+      "weak": true
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 37,
+      "form": "implicit",
+      "values": [
+       37
+      ],
+      "weak": true
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 111,
+      "form": "nun",
+      "values": [
+       11,
+       "U2872818",
+       1
+      ],
+      "weak": false
+     }
+    ],
+    "W2903487": [
+     {
+      "amount": 15,
+      "form": "n",
+      "values": [
+       15
+      ],
+      "weak": false
+     }
+    ],
+    "W6197183": [
+     {
+      "amount": 13,
+      "form": "n",
+      "values": [
+       13
+      ],
+      "weak": false
+     }
+    ]
+   }
+  },
+  "D1492202": {
+   "coverage": [
+    "I2444870",
+    "W6197183",
+    "W2903487"
+   ],
+   "labels": [
+    [
+     ".B",
+     "W8113922",
+     []
+    ]
+   ],
+   "mirror": 51,
+   "population": {
+    "adult2": 32,
+    "adult3": 48,
+    "double": 52,
+    "single": 26,
+    "standard": 42
+   },
+   "reverse": 51,
+   "role": {
+    "I1550063": "grain",
+    "I2444870": "women",
+    "I6303994": "figs",
+    "U2872818": "tenth",
+    "W2903487": "boys",
+    "W3518097": "place",
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 51,
+      "form": "nun",
+      "values": [
+       5,
+       "U2872818",
+       1
+      ],
+      "weak": false
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 16,
+      "form": "n",
+      "values": [
+       16
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 51,
+      "form": "nn",
+      "values": [
+       5,
+       1
+      ],
+      "weak": true
+     }
+    ],
+    "W2903487": [
+     {
+      "amount": 7,
+      "form": "n",
+      "values": [
+       7
+      ],
+      "weak": false
+     }
+    ],
+    "W6197183": [
+     {
+      "amount": 3,
+      "form": "n",
+      "values": [
+       3
+      ],
+      "weak": false
+     }
+    ]
+   }
+  },
+  "D2344703": {
+   "coverage": [],
+   "labels": [],
+   "mirror": null,
+   "population": null,
+   "reverse": null,
+   "role": {},
+   "source": {
+    "I1550063": [],
+    "I2444870": [],
+    "I6303994": [],
+    "W2903487": [],
+    "W6197183": []
+   }
+  },
+  "D2684727": {
+   "coverage": [
+    "I2444870",
+    "W6197183"
+   ],
+   "labels": [
+    [
+     ".B",
+     "W7626451",
+     []
+    ]
+   ],
+   "mirror": 5,
+   "population": {
+    "adult2": 4,
+    "adult3": 6,
+    "double": 6,
+    "single": 3,
+    "standard": 5
+   },
+   "reverse": 5,
+   "role": {
+    "I1550063": "grain",
+    "I2444870": "women",
+    "I6303994": "figs",
+    "U2872818": "tenth",
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 5,
+      "form": "un",
+      "values": [
+       "U2872818",
+       5
+      ],
+      "weak": false
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 2,
+      "form": "n",
+      "values": [
+       2
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 5,
+      "form": "un",
+      "values": [
+       "U2872818",
+       5
+      ],
+      "weak": true
+     }
+    ],
+    "W2903487": [],
+    "W6197183": [
+     {
+      "amount": 1,
+      "form": "n",
+      "values": [
+       1
+      ],
+      "weak": false
+     }
+    ]
+   }
+  },
+  "D3782890": {
+   "coverage": [],
+   "labels": [],
+   "mirror": 50,
+   "population": null,
+   "reverse": 50,
+   "role": {
+    "I1550063": "grain",
+    "I6303994": "figs"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 50,
+      "form": "n",
+      "values": [
+       5
+      ],
+      "weak": true
+     }
+    ],
+    "I2444870": [],
+    "I6303994": [
+     {
+      "amount": 50,
+      "form": "n",
+      "values": [
+       5
+      ],
+      "weak": false
+     }
+    ],
+    "W2903487": [],
+    "W6197183": []
+   }
+  },
+  "D4085520": {
+   "coverage": [],
+   "labels": [
+    [
+     "edge1",
+     "W6216752",
+     []
+    ]
+   ],
+   "mirror": null,
+   "population": null,
+   "reverse": null,
+   "role": {
+    "I2444870": "women",
+    "W3518097": "place"
+   },
+   "source": {
+    "I1550063": [],
+    "I2444870": [
+     {
+      "amount": null,
+      "form": "",
+      "values": [],
+      "weak": true
+     }
+    ],
+    "I6303994": [],
+    "W2903487": [],
+    "W6197183": []
+   }
+  },
+  "D5152004": {
+   "coverage": [],
+   "labels": [],
+   "mirror": null,
+   "population": null,
+   "reverse": null,
+   "role": {},
+   "source": {
+    "I1550063": [],
+    "I2444870": [],
+    "I6303994": [],
+    "W2903487": [],
+    "W6197183": []
+   }
+  },
+  "D6107011": {
+   "coverage": [
+    "I2444870",
+    "W6197183",
+    "W2903487"
+   ],
+   "labels": [
+    [
+     ".B",
+     "W4378199",
+     []
+    ]
+   ],
+   "mirror": 160,
+   "population": {
+    "adult2": 76,
+    "adult3": 114,
+    "double": 154,
+    "single": 77,
+    "standard": 115
+   },
+   "reverse": 160,
+   "role": {
+    "I1550063": "grain",
+    "I2444870": "women",
+    "I6303994": "figs",
+    "W2903487": "boys",
+    "W3518097": "place",
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 160,
+      "form": "n",
+      "values": [
+       16
+      ],
+      "weak": true
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 38,
+      "form": "n",
+      "values": [
+       38
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 160,
+      "form": "n",
+      "values": [
+       16
+      ],
+      "weak": true
+     }
+    ],
+    "W2903487": [
+     {
+      "amount": 19,
+      "form": "n",
+      "values": [
+       19
+      ],
+      "weak": false
+     }
+    ],
+    "W6197183": [
+     {
+      "amount": 20,
+      "form": "n",
+      "values": [
+       20
+      ],
+      "weak": false
+     }
+    ]
+   }
+  },
+  "D6261570": {
+   "coverage": [
+    "I2444870",
+    "W6197183",
+    "W2903487"
+   ],
+   "labels": [
+    [
+     ".B",
+     "W7177580",
+     []
+    ]
+   ],
+   "mirror": 20,
+   "population": {
+    "adult2": 14,
+    "adult3": 21,
+    "double": 34,
+    "single": 17,
+    "standard": 24
+   },
+   "reverse": null,
+   "role": {
+    "I1550063": "grain",
+    "I2444870": "women",
+    "I6303994": "figs",
+    "U2872818": "tenth",
+    "W2903487": "boys",
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": null,
+      "form": "nu",
+      "values": [
+       2,
+       "U2872818"
+      ],
+      "weak": true
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 7,
+      "form": "n",
+      "values": [
+       7
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 20,
+      "form": "n",
+      "values": [
+       2
+      ],
+      "weak": true
+     }
+    ],
+    "W2903487": [
+     {
+      "amount": 5,
+      "form": "n",
+      "values": [
+       5
+      ],
+      "weak": true
+     }
+    ],
+    "W6197183": [
+     {
+      "amount": 5,
+      "form": "n",
+      "values": [
+       5
+      ],
+      "weak": false
+     }
+    ]
+   }
+  },
+  "D6351180": {
+   "coverage": [],
+   "labels": [],
+   "mirror": 102,
+   "population": null,
+   "reverse": 102,
+   "role": {
+    "I1550063": "grain",
+    "I6303994": "figs",
+    "U2872818": "tenth"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 102,
+      "form": "nun",
+      "values": [
+       10,
+       "U2872818",
+       2
+      ],
+      "weak": true
+     }
+    ],
+    "I2444870": [],
+    "I6303994": [
+     {
+      "amount": 102,
+      "form": "nun",
+      "values": [
+       10,
+       "U2872818",
+       2
+      ],
+      "weak": true
+     }
+    ],
+    "W2903487": [],
+    "W6197183": []
+   }
+  },
+  "D6550623": {
+   "coverage": [
+    "I2444870",
+    "W6197183"
+   ],
+   "labels": [
+    [
+     ".B",
+     "W9953069",
+     []
+    ]
+   ],
+   "mirror": 27,
+   "population": {
+    "adult2": 18,
+    "adult3": 27,
+    "double": 22,
+    "single": 11,
+    "standard": 20
+   },
+   "reverse": 27,
+   "role": {
+    "I1550063": "grain",
+    "I2444870": "women",
+    "I6303994": "figs",
+    "U2872818": "tenth",
+    "W3518097": "place",
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 27,
+      "form": "nun",
+      "values": [
+       2,
+       "U2872818",
+       7
+      ],
+      "weak": false
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 9,
+      "form": "n",
+      "values": [
+       9
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 27,
+      "form": "nun",
+      "values": [
+       2,
+       "U2872818",
+       7
+      ],
+      "weak": false
+     }
+    ],
+    "W2903487": [],
+    "W6197183": [
+     {
+      "amount": 2,
+      "form": "n",
+      "values": [
+       2
+      ],
+      "weak": false
+     }
+    ]
+   }
+  },
+  "D6713595": {
+   "coverage": [
+    "I2444870"
+   ],
+   "labels": [
+    [
+     "edge1",
+     "W9112874",
+     []
+    ]
+   ],
+   "mirror": null,
+   "population": {
+    "adult2": 2,
+    "adult3": 3,
+    "double": 2,
+    "single": 1,
+    "standard": 2
+   },
+   "reverse": null,
+   "role": {
+    "I2444870": "women",
+    "W2903487": "boys",
+    "W3518097": "place"
+   },
+   "source": {
+    "I1550063": [],
+    "I2444870": [
+     {
+      "amount": 1,
+      "form": "n",
+      "values": [
+       1
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [],
+    "W2903487": [
+     {
+      "amount": null,
+      "form": "",
+      "values": [],
+      "weak": true
+     }
+    ],
+    "W6197183": []
+   }
+  },
+  "D8547447": {
+   "coverage": [],
+   "labels": [],
+   "mirror": null,
+   "population": null,
+   "reverse": null,
+   "role": {
+    "W6197183": "girls"
+   },
+   "source": {
+    "I1550063": [],
+    "I2444870": [],
+    "I6303994": [],
+    "W2903487": [],
+    "W6197183": [
+     {
+      "amount": null,
+      "form": "",
+      "values": [],
+      "weak": true
+     }
+    ]
+   }
+  },
+  "D8822647": {
+   "coverage": [
+    "I2444870"
+   ],
+   "labels": [
+    [
+     ".B",
+     "W1686450",
+     []
+    ]
+   ],
+   "mirror": 60,
+   "population": {
+    "adult2": 42,
+    "adult3": 63,
+    "double": 42,
+    "single": 21,
+    "standard": 42
+   },
+   "reverse": 60,
+   "role": {
+    "I1550063": "grain",
+    "I2444870": "women",
+    "I6303994": "figs",
+    "W2903487": "boys",
+    "W3518097": "place"
+   },
+   "source": {
+    "I1550063": [
+     {
+      "amount": 60,
+      "form": "n",
+      "values": [
+       6
+      ],
+      "weak": true
+     }
+    ],
+    "I2444870": [
+     {
+      "amount": 21,
+      "form": "n",
+      "values": [
+       21
+      ],
+      "weak": false
+     }
+    ],
+    "I6303994": [
+     {
+      "amount": 60,
+      "form": "n",
+      "values": [
+       6
+      ],
+      "weak": true
+     }
+    ],
+    "W2903487": [
+     {
+      "amount": null,
+      "form": "",
+      "values": [],
+      "weak": true
+     }
+    ],
+    "W6197183": []
+   }
+  },
+  "D9760214": {
+   "coverage": [],
+   "labels": [],
+   "mirror": null,
+   "population": null,
+   "reverse": null,
+   "role": {},
+   "source": {
+    "I1550063": [],
+    "I2444870": [],
+    "I6303994": [],
+    "W2903487": [],
+    "W6197183": []
+   }
+  }
+ }
+}
