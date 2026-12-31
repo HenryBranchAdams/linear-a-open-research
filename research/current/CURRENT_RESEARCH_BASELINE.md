@@ -1,10 +1,14 @@
 # Where the Linear A research stands
 
-**Research through C060 · 31 December 2026.**
+**Research through C061 · 31 December 2026.**
 
 The project is trying to establish one construction whose action and relevant participant roles have independent support. That goal remains unmet. The omission studies ask whether the deliberate absence of expected writing marks a recognizable administrative state. No investigated absence has yet been independently identified as paid, exempt, unavailable or another such state.
 
 The work has produced useful constraints. It has corrected source readings, separated genuine written differences from modern transcription gaps, and shown which accounting explanations can and cannot fit selected records. Recovering what must count under a model is distinct from knowing what the ancient account meant.
+
+## C061 decision
+
+[HT 123a](../iterations/061/REPORT.md) repeats OLIV, *308 and KI-RO in a closing field. The reverse carries the same order with no written antecedents. In the fixed proportional model with the additive-tail premises, the PU-*131a KI-RO quantity on a.4 lies strictly between one and two even with the closing figure masked. An exhaustive direct sum reaching six under the proper-tail conditions requires at least two whole units there. Both readings remain conditional. [A reversed account](../iterations/061/REVIEW.md) preserves every written quantity. There is still no independently linked event that fixes direction.
 
 ## C056–060 decisions
 

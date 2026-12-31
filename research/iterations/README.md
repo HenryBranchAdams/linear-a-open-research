@@ -1,4 +1,4 @@
-# Linear A research through C060
+# Linear A research through C061
 
 **31 December 2026.** The project is seeking a construction whose action and participants can be identified from independent evidence. Linear A remains undeciphered. Begin with [the current assessment](../../CURRENT_STATE.md), [the Z3 workflow](SMT.md) and [the next research brief](../current/CURRENT_RESEARCH_BRIEF.md). The machine-readable handoff is [state.json](state.json).
 
@@ -15,6 +15,9 @@
 | [058](058/REPORT.md) | Two Knossos spellings survive the six-group test. The jar comparison requires a decision about prefix length. | [Enumeration and Z3](058/study.py) |
 | [059](059/REPORT.md) | Keep 18, 28 and 38. The KH 7 reverse challenges a common rate cap across different sign combinations. | [Boundary and counterexamples](059/results.json) |
 | [060](060/REPORT.md) | Outside the selected objects, first-position counts favor the conventional pairing in a two-choice test. The wider control does not single out SU. | [Position profiles](060/profiles.json) |
+| [061](061/REPORT.md) | Layout supports a closing field on HT 123a. Fixed rates and a direct total predict different counts at a.4 under the specified premises. Reversal of economic direction preserves all the recorded quantities. | [Evidence](061/evidence/README.md), [bounds](061/RATES.md), [rivals](061/REVIEW.md) |
+
+In progress with preserved predictions · [062 masked administrative readings](062/RESUME.md) · [063 independent sign evidence](063/RESUME.md).
 
 The [C048 release](../campaigns/PUBLIC_RELEASE.md) remains frozen. Its references to the next campaign describe that checkpoint. Follow the later decisions here when a claim has been revised. The current research record is maintained separately from the live site.
 
@@ -33,6 +36,14 @@ python3 -B scripts/verify-public-research.py
 ```
 
 The quick C055 check regenerates the model families and replays the archived queries. The C049–055 check includes that test, verifies the 954 entries in [SHA256SUMS](SHA256SUMS), rebuilds the reader, reruns selected C049 and C051–054 calculations, checks derived tables and runs the starter. The [C056–060 verifier](check_056_060.py) checks five individual manifests and replays 247 further queries with 55 reduced conflicts and 365 deletion witnesses. The last command separately checks the older public release through C048. These tests use temporary directories and need no network after dependencies are installed. The reference run used Python 3.12 and the native Z3 4.13.3.0 library. NumPy 2.3.5 was used for optional graphic comparisons.
+
+After installing dependencies, **one command** runs these checks and the additional campaigns through the last registered decision.
+
+```sh
+python3 -B research/iterations/replay.py --all
+```
+
+Omit `--all` for C061 onward only. C061 verifies 556 related queries, 122 reduced conflicts and 1,324 deletion witnesses. The legacy manifests stay frozen. New completed campaigns carry their own manifests.
 
 ## Rebuild and inspect the evidence
 

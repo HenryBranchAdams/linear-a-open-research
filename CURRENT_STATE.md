@@ -1,8 +1,14 @@
 # Current research state
 
-**Research through C060 · 31 December 2026 · next available campaign C061.**
+**Research through C061 · 31 December 2026 · C062 and C063 in progress.**
 
 **Linear A remains undeciphered.** Our goal is a construction whose action and participant roles have independent support. KU-RO is a useful local aggregation cue with exceptions. The direction of transfer, the meaning of KI-RO and the status of unmarked entries remain open.
+
+## An independent prediction for HT 123a
+
+Read the final KI-RO provisionally as the third field of the closing. Whether it adds exactly four entries remains open. The disputed quantity after PU-*131a on line 4 could decide between two accounts. Fixed proportional rates in either direction require one whole unit and a positive remainder under the [additive-tail and goods premises](research/iterations/061/RATES.md). An exhaustive sum reaching six requires two whole units if there are at most two and the stated remainders are proper. Earlier balances, separate accounts, different sign values and rounded figures remain possible. [C061 passage and alternatives](research/iterations/061/REPORT.md)
+
+[Run all checks](research/iterations/README.md) with `python3 -B research/iterations/replay.py --all`. Active work on [masked administrative roles](research/iterations/062/RESUME.md) and [sign incidence](research/iterations/063/RESUME.md) is provisional.
 
 ## What changed in C056–060
 
@@ -34,7 +40,7 @@ At Zakros, the 50 attached to E-*82 on ZA 4 cannot be the sole silently carried 
 
 [Campaign index](research/iterations/README.md) · [Machine-readable state](research/iterations/state.json) · [SMT with Z3](research/iterations/SMT.md) · [Next research brief](research/current/CURRENT_RESEARCH_BRIEF.md) · [Source guide](research/current/SOURCE_GUIDE.md)
 
-The next priority is to establish account scope independently of arithmetic and sign choices. See [the current brief](research/current/CURRENT_RESEARCH_BRIEF.md). The [C048 register](research/campaigns/registry/current_status.json) records only the historical checkpoint.
+The next priority is to test role and obligation readings against independently interpreted comparison records. See [the current brief](research/current/CURRENT_RESEARCH_BRIEF.md). The [C048 register](research/campaigns/registry/current_status.json) records only the historical checkpoint.
 
 The [C048 synthesis](research/campaigns/context/CURRENT_STATE.md) remains available for historical context.
 

@@ -1,11 +1,12 @@
 # Sources, evidence and reproduction
 
-**Research through C060 · 31 December 2026.** C056–060 re-examined published reproductions. No autopsy of ancient objects is claimed.
+**Research through C061 · 31 December 2026.** C056–061 re-examined published reproductions. No autopsy of ancient objects is claimed.
 
 ## Controlling reports
 
 | Record | Argument | Evidence or review |
 |---|---|---|
+| C061 closing and rates | [Passage and rivals](../iterations/061/REPORT.md), [physical checks](../iterations/061/physical/REVIEW.md) | [Occurrence ledger](../iterations/061/evidence/README.md), [archaeological sources](../iterations/061/administration/SOURCES.md), [proof](../iterations/061/RATES.md) |
 | C056 HT 123a | [Reading correction](../iterations/056/evidence/READING.md) and [balance](../iterations/056/REPORT.md) | [Quota model](../iterations/056/evidence/QUOTAS.md), [measurement code](../iterations/056/evidence/measure.py) |
 | C057 adjustment rules | [Proof](../iterations/057/REPORT.md) | [Scaled amount tests](../iterations/057/prices/results.json) and [rank tests](../iterations/057/rank/results.json) |
 | C058 and C060 sign candidates | [Nodule and jar](../iterations/058/REPORT.md) and [position diagnostic](../iterations/060/REPORT.md) | [Finite joins](../iterations/058/results.json) and [control counts](../iterations/060/profiles.json) |
@@ -43,7 +44,7 @@ Third-party corpus data retain their licenses. The retained Navarre data include
 
 ## Reproduce the public calculations
 
-Run `python3 -B research/iterations/check_056_060.py` to replay the latest 247 cases. It checks each manifest and the recorded witnesses in addition to rerunning the generators. The optional plate measurement needs the local PDF specified in the reading review.
+Run `python3 -B research/iterations/replay.py --all` for the completed campaigns including C061. Run `python3 -B research/iterations/check_056_060.py` for the earlier 247 cases. It checks each manifest and the recorded witnesses in addition to rerunning the generators. The optional plate measurement needs the local PDF specified in the reading review.
 
 Use the [research setup](../iterations/README.md) and run `python3 -B research/iterations/verify.py`. It verifies the [new manifest](../iterations/SHA256SUMS), rebuilds working inputs and replays selected computations, including the 427 archived SMT queries. The public reader excludes continuous source copies. See [licensing and credits](../../LICENSES.md).
 

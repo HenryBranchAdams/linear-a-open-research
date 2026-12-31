@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-31",
-  "completed_through": "060",
-  "next_available": "061",
+  "completed_through": "061",
+  "next_available": "064",
   "deciphered": false,
   "goal": "Establish a construction whose action and relevant participant roles have independent support.",
   "path_base": "repository root",
@@ -50,6 +50,11 @@
       "id": "060",
       "report": "research/iterations/060/REPORT.md",
       "manifest": "research/iterations/060/SHA256SUMS"
+    },
+    {
+      "id": "061",
+      "report": "research/iterations/061/REPORT.md",
+      "manifest": "research/iterations/061/SHA256SUMS"
     }
   ],
   "reference": {
@@ -146,10 +151,15 @@
       "object": "PH Wa 32",
       "result": "AB058 to SU favored within a two-candidate order test only. A-KI-WA-TA remains an exact structural rival.",
       "source": "research/iterations/060/REPORT.md"
+    },
+    {
+      "object": "HT 123a",
+      "result": "Retain KI-RO as the third closing field. Exhaustive addition and direction are open. Fixed positive proportional rates with additive EJ and the C061 goods and tail premises require one whole unit plus a positive proper remainder at a.4 without using a.9. A four-row sum of at least six under q ≤ 2 instead requires q = 2.",
+      "source": "research/iterations/061/REPORT.md"
     }
   ],
   "priorities": [
-    "Independently establish whether the last KI-RO figure belongs to the preceding four entries. Count the second entry without using model fit.",
+    "Score payment, party and change predictions on masked Linear B and transfer only features that beat economical rivals. Seek the a.4 stroke independently.",
     "Test a new administrative link with externally grounded unit, action or participant. Keep repairs and arithmetic distinct.",
     "Compare the same modifier and label on KH 11 and KH 22 before pooling unlike categories.",
     "Seek an independent first-sign correspondence or diagnostic image on PH Wa 32 without imposing a shared jar stem.",
@@ -164,5 +174,26 @@
     "minimal_conflicts": 55,
     "deletion_witnesses": 365,
     "scope": "Retrospective, overlapping tests. No new object or translation."
-  }
+  },
+  "active": [
+    {
+      "id": "062",
+      "checkpoint": "research/iterations/062/RESUME.md"
+    },
+    {
+      "id": "063",
+      "checkpoint": "research/iterations/063/RESUME.md"
+    }
+  ],
+  "series_061": {
+    "parent": "0da636eed76ab958e4779a55647e3af508d6b1fa",
+    "check": "python3 -B research/iterations/061/check.py",
+    "files": 556,
+    "sat": 434,
+    "unsat": 122,
+    "minimal_conflicts": 122,
+    "deletion_witnesses": 1324,
+    "scope": "Exposed observations. Conditional scope, fixed rates, opposed histories, storage and observation tests."
+  },
+  "all_checks": "python3 -B research/iterations/replay.py --all"
 }

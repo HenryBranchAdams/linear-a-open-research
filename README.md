@@ -4,11 +4,11 @@ An open, AI-assisted Linear A investigation by Henry Adams and contributors. Thi
 
 ## Research state
 
-**The repository is current through C060, 31 December 2026.** Linear A remains undeciphered. The latest HT 123a tests rule out a uniform proportional correction in either direction under a specific reading of KI-RO scope. A seal comparison leaves two Knossos spellings, and the damaged Khania counts remain open.
+**The repository is current through C061, 31 December 2026.** Linear A remains undeciphered. On HT 123a, a fixed proportional rule and an exhaustive closing predict different whole counts on line 4 under explicit assumptions. A seal comparison leaves two Knossos spellings, and the damaged Khania counts remain open.
 
-Start with [the campaign index](research/iterations/README.md) and [the HT 123a findings](research/iterations/057/REPORT.md). For a new investigation, read [AGENTS.md](AGENTS.md), [the machine-readable checkpoint](research/iterations/state.json) and [the SMT and Z3 guide](research/iterations/SMT.md). The guide includes a working example and tests for competing readings.
+Start with [the campaign index](research/iterations/README.md) and [the HT 123a findings](research/iterations/061/REPORT.md). For a new investigation, read [AGENTS.md](AGENTS.md), [the machine-readable checkpoint](research/iterations/state.json) and [the SMT and Z3 guide](research/iterations/SMT.md). The guide includes a working example and tests for competing readings.
 
-After [installing the pinned solver](research/iterations/README.md), run `python3 -B research/iterations/check_056_060.py` to check the latest 247 cases and `python3 -B research/iterations/verify.py` to reproduce the earlier archive including 427 C055 cases. The historical site release has separate checks below.
+After [installing the pinned solver](research/iterations/README.md), run `python3 -B research/iterations/replay.py --all` for all completed research checks, including 556 C061 queries and the earlier suites.
 
 Live site: https://linear-a-open-research.madebyhenry.chatgpt.site
 

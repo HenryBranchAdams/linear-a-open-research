@@ -41,3 +41,7 @@ The reader builds on the C047 overlay derived from [lineara.xyz](https://github.
 ## C056–060 research release · 31 December 2026
 
 The original analyses and code follow the existing project terms. The derived comparisons in C058 and C060 include filtered counts, alignment tests and sensitivity checks from the C055 data. Preserve the attribution and CC BY-NC-SA 4.0 terms for the SigLA and DĀMOS derivatives. Credit [Ester Salgarella and Simon Castellan](https://sigla.phis.me/about.html) for SigLA and [F. Aurora, University of Oslo](https://damos.hf.uio.no/) for DĀMOS. Original plates, catalogue pages, drawings and photographs remain with their rights holders. This release supplies locators, measurements and code for a lawful local scan.
+
+## C061 and comparison work · 31 December 2026
+
+The existing software and prose grants cover original work only. Derived observations, filters, position sequences, anonymized comparisons and alignment results retain [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) where based on SigLA (Ester Salgarella and Simon Castellan) and DĀMOS (Federico Aurora, University of Oslo). See the [C061 ledger](research/iterations/061/evidence/README.md) and [C062 protocol](research/iterations/062/benchmark/PROTOCOL.md). Preserve the earlier reader credits. Scholarly editions and photographs remain with their rights holders. Citations, coded observations, measurements and original analysis are provided here. No source scans are included.

@@ -1,0 +1,1507 @@
+{
+ "free": {
+  "a4_whole": {
+   "guaranteed_removed": 1,
+   "survive": {
+    "2": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "3": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "0": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "1": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a9_fraction": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "0": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "b6_fraction": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "0": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "b3_ten": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "0": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a4_whole a9_fraction": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "20": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "21": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "30": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "31": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "00": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "01": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "10": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a4_whole b6_fraction": {
+   "guaranteed_removed": 1,
+   "survive": {
+    "20": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "21": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "30": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "31": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "00": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "01": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "10": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a4_whole b3_ten": {
+   "guaranteed_removed": 1,
+   "survive": {
+    "20": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "21": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "30": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "31": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "00": [
+     "independent",
+     "opening",
+     "credit_individual"
+    ],
+    "01": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "10": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a9_fraction b6_fraction": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "00": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "01": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "10": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "11": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a9_fraction b3_ten": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "00": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "01": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "10": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "11": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "b6_fraction b3_ten": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "00": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "01": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "10": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "11": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a4_whole a9_fraction b6_fraction": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "200": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "201": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "210": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "211": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "300": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "301": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "310": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "311": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "000": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "001": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "010": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "011": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "100": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "101": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "110": [
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a4_whole a9_fraction b3_ten": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "200": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "201": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "210": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "211": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "300": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "301": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "310": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "311": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "000": [
+     "independent",
+     "opening",
+     "credit_individual"
+    ],
+    "001": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "010": [
+     "independent",
+     "opening"
+    ],
+    "011": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "100": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "101": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "110": [
+     "independent",
+     "opening"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a4_whole b6_fraction b3_ten": {
+   "guaranteed_removed": 1,
+   "survive": {
+    "200": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "201": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "210": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "211": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "300": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "301": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "310": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "311": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "000": [
+     "independent",
+     "opening",
+     "credit_individual"
+    ],
+    "001": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "010": [
+     "independent",
+     "opening",
+     "credit_individual"
+    ],
+    "011": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "100": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "101": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "110": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a9_fraction b6_fraction b3_ten": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "000": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "001": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "010": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "011": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "100": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "101": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "110": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "111": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a4_whole a9_fraction b6_fraction b3_ten": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "2000": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "2001": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "2010": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "2011": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "2100": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "2101": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "2110": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "2111": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "3000": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3001": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3010": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3011": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3100": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3101": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3110": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3111": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "0000": [
+     "independent",
+     "opening",
+     "credit_individual"
+    ],
+    "0001": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "0010": [
+     "independent",
+     "opening",
+     "credit_individual"
+    ],
+    "0011": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual"
+    ],
+    "0100": [
+     "independent",
+     "opening"
+    ],
+    "0101": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "0110": [
+     "independent",
+     "opening"
+    ],
+    "0111": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ],
+    "1000": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1001": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1010": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1011": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1100": [
+     "independent",
+     "opening"
+    ],
+    "1101": [
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "1110": [
+     "independent",
+     "opening"
+    ],
+    "1111": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  }
+ },
+ "linked": {
+  "a4_whole": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "3": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "0": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "1": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "ceil_each"
+    ],
+    "2": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a9_fraction": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "0": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "b6_fraction": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "1": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "b3_ten": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "0": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "1": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a4_whole a9_fraction": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "30": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "00": [
+     "independent",
+     "opening"
+    ],
+    "01": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "10": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "20": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "21": [
+     "independent",
+     "opening"
+    ],
+    "31": [
+     "independent",
+     "opening"
+    ]
+   }
+  },
+  "a4_whole b6_fraction": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "31": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "01": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "ceil_each"
+    ],
+    "21": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a4_whole b3_ten": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "30": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "31": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "00": [
+     "independent",
+     "opening"
+    ],
+    "01": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "10": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "ceil_each"
+    ],
+    "20": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "21": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a9_fraction b6_fraction": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "01": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a9_fraction b3_ten": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "00": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "01": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "10": [
+     "independent",
+     "opening"
+    ],
+    "11": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "b6_fraction b3_ten": {
+   "guaranteed_removed": 0,
+   "survive": {
+    "10": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "11": [
+     "direct",
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a4_whole a9_fraction b6_fraction": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "301": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "001": [
+     "independent",
+     "opening"
+    ],
+    "011": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "101": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "201": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "211": [
+     "independent",
+     "opening"
+    ],
+    "311": [
+     "independent",
+     "opening"
+    ]
+   }
+  },
+  "a4_whole a9_fraction b3_ten": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "300": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "301": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "000": [
+     "independent",
+     "opening"
+    ],
+    "001": [
+     "independent",
+     "opening"
+    ],
+    "010": [
+     "independent",
+     "opening"
+    ],
+    "011": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "100": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "101": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "110": [
+     "independent",
+     "opening"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "200": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "201": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "210": [
+     "independent",
+     "opening"
+    ],
+    "211": [
+     "independent",
+     "opening"
+    ],
+    "310": [
+     "independent",
+     "opening"
+    ],
+    "311": [
+     "independent",
+     "opening"
+    ]
+   }
+  },
+  "a4_whole b6_fraction b3_ten": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "310": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "311": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "010": [
+     "independent",
+     "opening"
+    ],
+    "011": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "110": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_short",
+     "ceil_each"
+    ],
+    "210": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "211": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ]
+   }
+  },
+  "a9_fraction b6_fraction b3_ten": {
+   "guaranteed_removed": 2,
+   "survive": {
+    "010": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "011": [
+     "direct",
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_each",
+     "ceil_pairs"
+    ],
+    "110": [
+     "independent",
+     "opening"
+    ],
+    "111": [
+     "independent",
+     "opening",
+     "reverse_full",
+     "reverse_short"
+    ]
+   }
+  },
+  "a4_whole a9_fraction b6_fraction b3_ten": {
+   "guaranteed_removed": 4,
+   "survive": {
+    "3010": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "3011": [
+     "direct",
+     "independent",
+     "opening"
+    ],
+    "0010": [
+     "independent",
+     "opening"
+    ],
+    "0011": [
+     "independent",
+     "opening"
+    ],
+    "0110": [
+     "independent",
+     "opening"
+    ],
+    "0111": [
+     "independent",
+     "opening",
+     "reverse_full"
+    ],
+    "1010": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "1011": [
+     "independent",
+     "opening",
+     "ceil_each"
+    ],
+    "1110": [
+     "independent",
+     "opening"
+    ],
+    "1111": [
+     "independent",
+     "opening",
+     "reverse_short"
+    ],
+    "2010": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "2011": [
+     "independent",
+     "opening",
+     "credit_individual",
+     "ceil_pairs"
+    ],
+    "2110": [
+     "independent",
+     "opening"
+    ],
+    "2111": [
+     "independent",
+     "opening"
+    ],
+    "3110": [
+     "independent",
+     "opening"
+    ],
+    "3111": [
+     "independent",
+     "opening"
+    ]
+   }
+  }
+ }
+}
