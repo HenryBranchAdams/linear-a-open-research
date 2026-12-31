@@ -1,0 +1,3 @@
+# One sensitivity before opening the tablet
+
+31 December 2026, 23:58 UTC. [Prediction](MA7_CALL.md). The investigator reports that HM ΣT 1401 no. 370 is described with both six and five impressions. Retain six as primary and five as a sensitivity alongside the one-matrix rival. The reader points to MA 4b and broken MA 6. The ledger must grade each separately, irrespective of which number would count as a match. No tablet reading has been returned to the investigator responsible for integration in this test. Wait for the source locator and any provenience corrections before treating an amount as scoreable.
