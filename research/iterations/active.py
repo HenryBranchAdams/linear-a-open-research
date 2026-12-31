@@ -1,0 +1,75 @@
+"""Replay verified increments of the open campaigns without opening new keys."""
+import argparse
+import json
+from concurrent.futures import ThreadPoolExecutor
+from replay import run, HERE
+
+# Each line names an offline verifier. No image extraction or network access.
+STEPS = """
+062/baskets/four.py
+062/baskets/intervals.py
+062/baskets/reviewer/audit.py
+062/benchmark/verify_benchmark.py
+062/extension/independent/seals/grain.py
+062/extension/independent/seals/kh.py
+062/extension/independent/seals/kh_score.py
+062/extension/independent/seals/order.py
+062/extension/independent/seals/transfer.py
+062/extension/independent/seals/wu_score.py
+062/extension/independent/test_coverage.py
+062/extension/liability.py
+062/flocks/review.py
+062/linked/verify_linked.py
+062/mask_test.py --held
+062/predict.py --held
+062/rations/forecast.py
+062/rations/forecast.py --held
+062/rations/verify_rations.py
+062/rosters/verify_rosters.py
+062/score.py
+062/transfer/frames.py
+063/incidence/verify.py
+063/physical/check.py
+063/physical/control/review.py
+063/physical/copy/a_select.py
+063/physical/copy/check.py
+063/physical/copy/order_check.py
+064/challenge/check_edges.py
+064/challenge/incidence.py
+064/challenge/units.py
+064/surface/check.py
+064/syntax/registers.py
+065/accounts.py
+065/adversary/ledger.py
+066/surfaces/selection.py
+""".strip().splitlines()
+
+
+def invoke(step):
+    rel, *args = step.split()
+    out = run(HERE / rel, *args).strip().splitlines()
+    print("PASS", step, out[-1][:150] if out else "", flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--all", action="store_true", help="include historical and released campaigns")
+    ap.add_argument("--jobs", type=int, choices=(1, 2, 3, 4), default=2)
+    ap.add_argument("campaigns", nargs="*", help="open campaign ids, e.g. 065")
+    args = ap.parse_args()
+    completed = int(json.loads((HERE/"state.json").read_text())["completed_through"])
+    live = [s for s in STEPS if int(s.split("/")[0]) > completed]
+    ids = {s.split("/")[0] for s in live}
+    if not set(args.campaigns) <= ids:
+        ap.error(f"Available ids {sorted(ids)}")
+    steps = [s for s in live if not args.campaigns or s.split("/")[0] in args.campaigns]
+    assert steps and len(steps) == len(set(steps))
+    if args.all:
+        print(run(HERE/"replay.py", "--all").strip(), flush=True)
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        list(pool.map(invoke, steps))
+    print(f"Passed {len(steps)} open-campaign checks. Research judgments remain provisional.")
+
+
+if __name__ == "__main__":
+    main()
