@@ -1,0 +1,7 @@
+# Development and holdout split
+
+Supplement to [the protocol](PROTOCOL.md), frozen before computing the split. Each DĀMOS document includes all its recorded joins. A checked fragment duplicate would first be grouped with its parent, using the lowest numeric document ID as representative. Preserve uncertain joins within the catalogued document. Distinct tablets of one writing operation can share a hand or template. They are object holdouts, never independent workshops or sites.
+
+Within each selected series, sort objects by the ascending hexadecimal SHA-256 digest of the UTF-8 string `C062-PY-v1/` followed by the representative decimal DĀMOS ID without leading zeroes. Break any tie by numeric ID. Assign the first `floor((n + 1) / 3)` to the holdout and the remaining objects to development. If an entire series has fewer than six independent components, keep it together for a separate blind test. No resampling, stratification by role or replacement for damage. Keep the token map fixed across both sets and introduce no signal about which identifiers are absent from either part.
+
+Release masked development only, plus digests for the withheld file, role key and transformation. Release the masked holdout after the executable prediction procedure is committed. Release the key and script after committed holdout predictions. Compare strict and uncertain readings separately. DĀMOS derivatives retain the [protocol attribution and terms](PROTOCOL.md).
