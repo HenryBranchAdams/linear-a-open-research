@@ -1,0 +1,238 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "x y z h",
+  "cases": {
+    "open": {
+      "status": "sat",
+      "values": {
+        "x": "7",
+        "y": "0",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "closed": {
+      "status": "sat",
+      "values": {
+        "x": "8",
+        "y": "116",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "no_closure": {
+      "status": "sat",
+      "values": {
+        "x": "8",
+        "y": "0",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "closed_4": {
+      "status": "sat",
+      "values": {
+        "x": "4",
+        "y": "120",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "closed_7": {
+      "status": "sat",
+      "values": {
+        "x": "7",
+        "y": "117",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "closed_8": {
+      "status": "sat",
+      "values": {
+        "x": "8",
+        "y": "116",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "block_all": {
+      "status": "unsat",
+      "conflict": [
+        "Df1325_pe_examples",
+        "total_517_all",
+        "outside"
+      ],
+      "delete_one": {
+        "Df1325_pe_examples": {
+          "x": "6",
+          "y": "118",
+          "z": "0",
+          "h": "0"
+        },
+        "total_517_all": {
+          "x": "4",
+          "y": "121",
+          "z": "0",
+          "h": "0"
+        },
+        "outside": {
+          "x": "4",
+          "y": "120",
+          "z": "0",
+          "h": "0"
+        }
+      }
+    },
+    "unknown_pe": {
+      "status": "sat",
+      "values": {
+        "x": "17",
+        "y": "107",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "other_entries": {
+      "status": "sat",
+      "values": {
+        "x": "8",
+        "y": "100",
+        "z": "0",
+        "h": "16"
+      }
+    },
+    "exclude_pe": {
+      "status": "sat",
+      "values": {
+        "x": "0",
+        "y": "124",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "exclude_pe_blocked": {
+      "status": "unsat",
+      "conflict": [
+        "other_membership",
+        "outside"
+      ],
+      "delete_one": {
+        "other_membership": {
+          "x": "0",
+          "y": "0",
+          "z": "0",
+          "h": "0"
+        },
+        "outside": {
+          "x": "0",
+          "y": "124",
+          "z": "0",
+          "h": "0"
+        }
+      }
+    },
+    "male": {
+      "status": "sat",
+      "values": {
+        "x": "0",
+        "y": "236",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "male_blocked": {
+      "status": "unsat",
+      "conflict": [
+        "other_membership",
+        "outside"
+      ],
+      "delete_one": {
+        "other_membership": {
+          "x": "0",
+          "y": "0",
+          "z": "0",
+          "h": "0"
+        },
+        "outside": {
+          "x": "0",
+          "y": "236",
+          "z": "0",
+          "h": "0"
+        }
+      }
+    },
+    "puna_pool": {
+      "status": "unsat",
+      "conflict": [
+        "Da5234",
+        "Dd1376",
+        "De1381",
+        "Dn1096_capacity"
+      ],
+      "delete_one": {
+        "Da5234": {
+          "x": "0",
+          "y": "70",
+          "z": "192",
+          "h": "0"
+        },
+        "Dd1376": {
+          "x": "80",
+          "y": "0",
+          "z": "192",
+          "h": "0"
+        },
+        "De1381": {
+          "x": "80",
+          "y": "70",
+          "z": "0",
+          "h": "0"
+        },
+        "Dn1096_capacity": {
+          "x": "80",
+          "y": "70",
+          "z": "192",
+          "h": "0"
+        }
+      }
+    },
+    "puna_no_upper": {
+      "status": "sat",
+      "values": {
+        "x": "322",
+        "y": "0",
+        "z": "0",
+        "h": "0"
+      }
+    },
+    "puna_no_upper_high": {
+      "status": "unsat",
+      "conflict": [
+        "visible_others",
+        "Dn1096_capacity",
+        "nine_more"
+      ],
+      "delete_one": {
+        "visible_others": {
+          "x": "0",
+          "y": "0",
+          "z": "0",
+          "h": "9"
+        },
+        "Dn1096_capacity": {
+          "x": "322",
+          "y": "0",
+          "z": "0",
+          "h": "9"
+        },
+        "nine_more": {
+          "x": "322",
+          "y": "0",
+          "z": "0",
+          "h": "0"
+        }
+      }
+    }
+  }
+}

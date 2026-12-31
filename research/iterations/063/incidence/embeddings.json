@@ -1,0 +1,403 @@
+{
+ "tablet_types": 314,
+ "summary": {
+  "non_tablet_clean": {
+   "tokens": 160,
+   "summary": {
+    "3": {
+     "start": {
+      "slots": 224,
+      "hits": 1,
+      "carriers": 1,
+      "cores": 1
+     },
+     "internal": {
+      "slots": 387,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "end": {
+      "slots": 224,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    },
+    "4": {
+     "start": {
+      "slots": 130,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "internal": {
+      "slots": 257,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "end": {
+      "slots": 130,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    }
+   }
+  },
+  "non_tablet_edge": {
+   "tokens": 58,
+   "summary": {
+    "3": {
+     "start": {
+      "slots": 54,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "internal": {
+      "slots": 36,
+      "hits": 1,
+      "carriers": 1,
+      "cores": 1
+     },
+     "end": {
+      "slots": 54,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    },
+    "4": {
+     "start": {
+      "slots": 22,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "internal": {
+      "slots": 14,
+      "hits": 1,
+      "carriers": 1,
+      "cores": 1
+     },
+     "end": {
+      "slots": 22,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    }
+   }
+  },
+  "tablet_clean": {
+   "tokens": 395,
+   "summary": {
+    "3": {
+     "start": {
+      "slots": 164,
+      "hits": 3,
+      "carriers": 3,
+      "cores": 3
+     },
+     "internal": {
+      "slots": 43,
+      "hits": 1,
+      "carriers": 1,
+      "cores": 1
+     },
+     "end": {
+      "slots": 164,
+      "hits": 3,
+      "carriers": 2,
+      "cores": 2
+     }
+    },
+    "4": {
+     "start": {
+      "slots": 35,
+      "hits": 1,
+      "carriers": 1,
+      "cores": 1
+     },
+     "internal": {
+      "slots": 8,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "end": {
+      "slots": 35,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    }
+   }
+  },
+  "tablet_edge": {
+   "tokens": 106,
+   "summary": {
+    "3": {
+     "start": {
+      "slots": 34,
+      "hits": 1,
+      "carriers": 1,
+      "cores": 1
+     },
+     "internal": {
+      "slots": 6,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "end": {
+      "slots": 34,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    },
+    "4": {
+     "start": {
+      "slots": 5,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "internal": {
+      "slots": 1,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     },
+     "end": {
+      "slots": 5,
+      "hits": 0,
+      "carriers": 0,
+      "cores": 0
+     }
+    }
+   }
+  }
+ },
+ "non_tablet_NATE": [
+  [
+   "APZa2",
+   4,
+   "𐝫𐘚𐙂𐘰𐘅𐘹𐘅𐘃𐝫",
+   false
+  ],
+  [
+   "APZa2",
+   6,
+   "𐝫𐘢𐘻𐘅𐘃",
+   false
+  ]
+ ],
+ "tests": {
+  "i_and_nate": [
+   [
+    "APZa2",
+    4,
+    "𐘚",
+    "AB081 AB056 AB006 AB069",
+    "𐘅𐘃"
+   ]
+  ],
+  "i_and_te": [],
+  "prefix_i": [
+   [
+    "APZa2",
+    4,
+    "𐘚",
+    "AB081 AB056 AB006 AB069",
+    "𐘅𐘃"
+   ]
+  ],
+  "suffix_te": [],
+  "suffix_nate": [
+   [
+    "APZa2",
+    4,
+    "𐘚",
+    "AB081 AB056 AB006 AB069",
+    "𐘅𐘃"
+   ]
+  ],
+  "length_1_and_2": [
+   [
+    "APZa2",
+    4,
+    "𐘚",
+    "AB081 AB056 AB006 AB069",
+    "𐘅𐘃"
+   ]
+  ]
+ },
+ "AP_edges": {
+  "AB028": {
+   "incomplete_edges": true,
+   "supports_exact_template": true,
+   "longer_if_te_alone": [],
+   "other_cores": []
+  },
+  "absent": {
+   "incomplete_edges": true,
+   "supports_exact_template": false,
+   "longer_if_te_alone": [],
+   "other_cores": []
+  },
+  "AB008": {
+   "incomplete_edges": true,
+   "supports_exact_template": false,
+   "longer_if_te_alone": [],
+   "other_cores": []
+  }
+ },
+ "hits": [
+  {
+   "corpus": "tablet_clean",
+   "where": "internal",
+   "core": "AB037 AB037 AB081",
+   "size": 3,
+   "tablets": [
+    "HT35"
+   ],
+   "face": "HT96a",
+   "position": 0,
+   "token": "𐘚𐘠𐘠𐙂𐘝",
+   "prefix": "𐘚",
+   "suffix": "𐘝"
+  },
+  {
+   "corpus": "tablet_clean",
+   "where": "end",
+   "core": "AB003 AB060 AB024",
+   "size": 3,
+   "tablets": [
+    "HT115"
+   ],
+   "face": "HT96a",
+   "position": 2,
+   "token": "𐘇𐘂𐘴𐘗",
+   "prefix": "𐘇",
+   "suffix": ""
+  },
+  {
+   "corpus": "tablet_clean",
+   "where": "end",
+   "core": "AB003 AB060 AB024",
+   "size": 3,
+   "tablets": [
+    "HT115"
+   ],
+   "face": "HT96b",
+   "position": 0,
+   "token": "𐘇𐘂𐘴𐘗",
+   "prefix": "𐘇",
+   "suffix": ""
+  },
+  {
+   "corpus": "tablet_clean",
+   "where": "start",
+   "core": "AB001 AB081 AB009 AB024",
+   "size": 4,
+   "tablets": [
+    "HT103"
+   ],
+   "face": "HT104",
+   "position": 5,
+   "token": "𐘀𐙂𐘈𐘗𐘠",
+   "prefix": "",
+   "suffix": "𐘠"
+  },
+  {
+   "corpus": "tablet_edge",
+   "where": "start",
+   "core": "AB008 AB060 AB065",
+   "size": 3,
+   "tablets": [
+    "HT109"
+   ],
+   "face": "HT122b",
+   "position": 9,
+   "token": "𐝫𐘇𐘴𐘶𐘉𐘦𐘍",
+   "prefix": "",
+   "suffix": "𐘉𐘦𐘍"
+  },
+  {
+   "corpus": "non_tablet_clean",
+   "where": "start",
+   "core": "AB008 AB060 AB069",
+   "size": 3,
+   "tablets": [
+    "ZA7"
+   ],
+   "face": "HTWc3024",
+   "position": 0,
+   "token": "𐘇𐘴𐘹𐘋",
+   "prefix": "",
+   "suffix": "𐘋"
+  },
+  {
+   "corpus": "tablet_clean",
+   "where": "end",
+   "core": "AB041 AB067 AB060",
+   "size": 3,
+   "tablets": [
+    "HT8"
+   ],
+   "face": "KH20",
+   "position": 4,
+   "token": "𐘇𐘤𐘸𐘴",
+   "prefix": "𐘇",
+   "suffix": ""
+  },
+  {
+   "corpus": "tablet_clean",
+   "where": "start",
+   "core": "AB053 AB026 AB080",
+   "size": 3,
+   "tablets": [
+    "HT118"
+   ],
+   "face": "PH(?)31b",
+   "position": 25,
+   "token": "𐘭𐘘𐙁𐘠",
+   "prefix": "",
+   "suffix": "𐘠"
+  },
+  {
+   "corpus": "tablet_clean",
+   "where": "start",
+   "core": "AB026 AB080 AB059",
+   "size": 3,
+   "tablets": [
+    "HT29",
+    "HT99"
+   ],
+   "face": "ZA20",
+   "position": 17,
+   "token": "𐘘𐙁𐘳𐘈",
+   "prefix": "",
+   "suffix": "𐘈"
+  },
+  {
+   "corpus": "non_tablet_edge",
+   "where": "internal",
+   "core": "AB081 AB056 AB006 AB069",
+   "size": 4,
+   "tablets": [
+    "HT119",
+    "HT47"
+   ],
+   "face": "APZa2",
+   "position": 4,
+   "token": "𐝫𐘚𐙂𐘰𐘅𐘹𐘅𐘃𐝫",
+   "prefix": "𐘚",
+   "suffix": "𐘅𐘃"
+  }
+ ]
+}

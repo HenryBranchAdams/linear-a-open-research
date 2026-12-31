@@ -1,0 +1,1780 @@
+{
+ "transfer": [
+  {
+   "minimum": 3,
+   "seed": {
+    "types": 13,
+    "carriers": 3,
+    "n": 14,
+    "observed": {
+     "one": 14
+    }
+   },
+   "other": {
+    "types": 3,
+    "carriers": 9,
+    "n": 11,
+    "observed": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 1,
+     "one": 7,
+     "other": 1
+    }
+   },
+   "outside_all_three": {
+    "types": 3,
+    "carriers": 7,
+    "n": 9,
+    "observed": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 1,
+     "one": 5,
+     "other": 1
+    }
+   },
+   "outside_without_HT86b_or_HT122a_PA": {
+    "types": 2,
+    "carriers": 7,
+    "n": 8,
+    "observed": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 1,
+     "one": 4,
+     "other": 1
+    }
+   }
+  },
+  {
+   "minimum": 2,
+   "seed": {
+    "types": 20,
+    "carriers": 3,
+    "n": 21,
+    "observed": {
+     "one": 21
+    }
+   },
+   "other": {
+    "types": 4,
+    "carriers": 12,
+    "n": 16,
+    "observed": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 5,
+     "one": 7,
+     "other": 1,
+     "single_sign_and_amount": 1
+    }
+   },
+   "outside_all_three": {
+    "types": 4,
+    "carriers": 10,
+    "n": 14,
+    "observed": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 5,
+     "one": 5,
+     "other": 1,
+     "single_sign_and_amount": 1
+    }
+   },
+   "outside_without_HT86b_or_HT122a_PA": {
+    "types": 3,
+    "carriers": 10,
+    "n": 12,
+    "observed": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 4,
+     "one": 4,
+     "other": 1,
+     "single_sign_and_amount": 1
+    }
+   }
+  }
+ ],
+ "site_types": {
+  "HT": 201,
+  "ZA": 45
+ },
+ "shared": [
+  "AB003 AB057 AB027",
+  "AB008 AB053 AB030 AB059"
+ ],
+ "path": [
+  {
+   "id": "HT8b",
+   "object": "HT8",
+   "pos": 17,
+   "signs": "AB003 AB057 AB027",
+   "glyphs": "𐘂𐘱𐘙",
+   "reading": "PA-JA-RE",
+   "initial": true,
+   "tail": [
+    "𐄇",
+    "𐝄"
+   ],
+   "role": "fraction_sign",
+   "hand": "HT Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=52"
+  },
+  {
+   "id": "HT25a",
+   "object": "HT25",
+   "pos": 15,
+   "signs": "AB008 AB053 AB030 AB059",
+   "glyphs": "𐘇𐘭𐘝𐘳",
+   "reading": "A-RI-NI-TA",
+   "initial": true,
+   "tail": [
+    "𐄇"
+   ],
+   "role": "one",
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=80"
+  },
+  {
+   "id": "HT29",
+   "object": "HT29",
+   "pos": 6,
+   "signs": "AB003 AB057 AB027",
+   "glyphs": "𐘂𐘱𐘙",
+   "reading": "PA-JA-RE",
+   "initial": true,
+   "tail": [
+    "𐄈𐝫"
+   ],
+   "role": "damaged_amount",
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=90"
+  },
+  {
+   "id": "HT88",
+   "object": "HT88",
+   "pos": 24,
+   "signs": "AB003 AB057 AB027",
+   "glyphs": "𐘂𐘱𐘙",
+   "reading": "PA-JA-RE",
+   "initial": true,
+   "tail": [
+    "𐄇"
+   ],
+   "role": "one",
+   "hand": "HT Scribe 7",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+  },
+  {
+   "id": "ZA8",
+   "object": "ZA8",
+   "pos": 11,
+   "signs": "AB008 AB053 AB030 AB059",
+   "glyphs": "𐘇𐘭𐘝𐘳",
+   "reading": "A-RI-NI-TA",
+   "initial": true,
+   "tail": [
+    "𐄇𐝫",
+    "𐝁𐝁"
+   ],
+   "role": "damaged_amount",
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=188"
+  },
+  {
+   "id": "ZA8",
+   "object": "ZA8",
+   "pos": 22,
+   "signs": "AB001 AB028 AB039 AB059",
+   "glyphs": "𐘀𐘚𐘢𐘳",
+   "reading": "DA-I-PI-TA",
+   "initial": true,
+   "tail": [
+    "𐄈",
+    "𐝆"
+   ],
+   "role": "fraction_sign",
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=188"
+  },
+  {
+   "id": "ZA10a",
+   "object": "ZA10",
+   "pos": 18,
+   "signs": "AB001 AB028 AB039 AB059",
+   "glyphs": "𐘀𐘚𐘢𐘳",
+   "reading": "DA-I-PI-TA",
+   "initial": true,
+   "tail": [
+    "𐄇"
+   ],
+   "role": "one",
+   "hand": "ZA Scribe 4",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=192"
+  },
+  {
+   "id": "ZA10a",
+   "object": "ZA10",
+   "pos": 21,
+   "signs": "AB051 AB027 AB017 AB009",
+   "glyphs": "𐘬𐘙𐘍𐘈",
+   "reading": "DU-RE-ZA-SE",
+   "initial": true,
+   "tail": [
+    "𐄈"
+   ],
+   "role": "higher_integer",
+   "hand": "ZA Scribe 4",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=192"
+  },
+  {
+   "id": "ZA10b",
+   "object": "ZA10",
+   "pos": 3,
+   "signs": "AB051 AB027 AB017 AB009",
+   "glyphs": "𐘬𐘙𐘍𐘈",
+   "reading": "DU-RE-ZA-SE",
+   "initial": true,
+   "tail": [
+    "𐙎",
+    "𐄋"
+   ],
+   "role": "single_sign_and_amount",
+   "hand": "ZA Scribe 4",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=192"
+  },
+  {
+   "id": "ZA10b",
+   "object": "ZA10",
+   "pos": 28,
+   "signs": "AB003 AB057 AB027",
+   "glyphs": "𐘂𐘱𐘙",
+   "reading": "PA-JA-RE",
+   "initial": true,
+   "tail": [
+    "𐄇"
+   ],
+   "role": "one",
+   "hand": "ZA Scribe 4",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=192"
+  }
+ ],
+ "main": {
+  "entries": [
+   {
+    "id": "HT1",
+    "object": "HT1",
+    "pos": 12,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄙𐄏"
+    ],
+    "role": "higher_integer",
+    "hand": "HT Scribe 21",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=38"
+   },
+   {
+    "id": "HT8b",
+    "object": "HT8",
+    "pos": 17,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇",
+     "𐝄"
+    ],
+    "role": "fraction_sign",
+    "hand": "HT Scribe 2",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=52"
+   },
+   {
+    "id": "HT28b",
+    "object": "HT28",
+    "pos": 2,
+    "signs": "AB010 AB073 AB006 AB041",
+    "glyphs": "𐘉𐘻𐘅𐘤",
+    "reading": "U-MI-NA-SI",
+    "initial": false,
+    "tail": [
+     "𐄁"
+    ],
+    "role": "other",
+    "hand": "HT Scribe 13",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=88"
+   },
+   {
+    "id": "HT29",
+    "object": "HT29",
+    "pos": 6,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄈𐝫"
+    ],
+    "role": "damaged_amount",
+    "hand": "",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=90"
+   },
+   {
+    "id": "HT49a",
+    "object": "HT49",
+    "pos": 36,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=128"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 15,
+    "signs": "AB081 AB056 AB056",
+    "glyphs": "𐙂𐘰𐘰",
+    "reading": "KU-PA₃-PA₃",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 21,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 24,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 27,
+    "signs": "AB031 AB080 AB002",
+    "glyphs": "𐘞𐙁𐘁",
+    "reading": "SA-MA-RO",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 30,
+    "signs": "AB001 AB059 AB027",
+    "glyphs": "𐘀𐘳𐘙",
+    "reading": "DA-TA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 6,
+    "signs": "AB003 AB059 AB024",
+    "glyphs": "𐘂𐘳𐘗",
+    "reading": "PA-TA-NE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 12,
+    "signs": "AB044 AB067 AB026",
+    "glyphs": "𐘥𐘸𐘘",
+    "reading": "KE-KI-RU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 4,
+    "signs": "AB010 AB073 AB006 AB041",
+    "glyphs": "𐘉𐘻𐘅𐘤",
+    "reading": "U-MI-NA-SI",
+    "initial": false,
+    "tail": [
+     "𐄁"
+    ],
+    "role": "other",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 13,
+    "signs": "AB081 AB060 AB023",
+    "glyphs": "𐙂𐘴𐘕",
+    "reading": "KU-RA-MU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 19,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 22,
+    "signs": "AB069 AB065 AB080",
+    "glyphs": "𐘹𐘶𐙁",
+    "reading": "TU-JU-MA",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 25,
+    "signs": "AB010 AB007 AB073",
+    "glyphs": "𐘉𐘆𐘻",
+    "reading": "U-DI-MI",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 28,
+    "signs": "AB073 AB026 AB059 AB060 AB027",
+    "glyphs": "𐘻𐘘𐘳𐘴𐘙",
+    "reading": "MI-RU-TA-RA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 31,
+    "signs": "AB004 AB057 AB027",
+    "glyphs": "𐘃𐘱𐘙",
+    "reading": "TE-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 34,
+    "signs": "AB006 AB001 AB027",
+    "glyphs": "𐘅𐘀𐘙",
+    "reading": "NA-DA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT122a",
+    "object": "HT122",
+    "pos": 34,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=242"
+   },
+   {
+    "id": "HT122a",
+    "object": "HT122",
+    "pos": 37,
+    "signs": "AB003 AB059 AB024",
+    "glyphs": "𐘂𐘳𐘗",
+    "reading": "PA-TA-NE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=242"
+   },
+   {
+    "id": "HT122a",
+    "object": "HT122",
+    "pos": 46,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=242"
+   },
+   {
+    "id": "PH(?)31a",
+    "object": "PH(?)31",
+    "pos": 18,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐙄𐘤𐘙",
+     "𐄇"
+    ],
+    "role": "other",
+    "hand": "",
+    "source": "C047 LinearAInscriptions.js PH(?)31a"
+   },
+   {
+    "id": "ZA10b",
+    "object": "ZA10",
+    "pos": 28,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "ZA Scribe 4",
+    "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=192"
+   }
+  ],
+  "types": {
+   "AB001 AB059 AB027": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB003 AB057 AB027": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": [
+     [
+      "HT8b",
+      17,
+      "fraction_sign"
+     ],
+     [
+      "HT29",
+      6,
+      "damaged_amount"
+     ],
+     [
+      "ZA10b",
+      28,
+      "one"
+     ]
+    ]
+   },
+   "AB003 AB059 AB024": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": [
+     [
+      "HT122a",
+      37,
+      "one"
+     ]
+    ]
+   },
+   "AB004 AB057 AB027": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB006 AB001 AB027": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB010 AB007 AB073": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB010 AB073 AB006 AB041": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": [
+     [
+      "HT28b",
+      2,
+      "other"
+     ]
+    ]
+   },
+   "AB031 AB080 AB002": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB044 AB067 AB026": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": []
+   },
+   "AB069 AB065 AB080": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB073 AB026 AB059 AB060 AB027": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB081 AB056 AB055": {
+    "seeds": [
+     "HT88",
+     "HT117a"
+    ],
+    "new": [
+     [
+      "HT1",
+      12,
+      "higher_integer"
+     ],
+     [
+      "HT49a",
+      36,
+      "one"
+     ],
+     [
+      "HT88",
+      21,
+      "one"
+     ],
+     [
+      "HT117a",
+      19,
+      "one"
+     ],
+     [
+      "HT122a",
+      34,
+      "one"
+     ],
+     [
+      "HT122a",
+      46,
+      "one"
+     ],
+     [
+      "PH(?)31a",
+      18,
+      "other"
+     ]
+    ]
+   },
+   "AB081 AB056 AB056": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB081 AB060 AB023": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   }
+  },
+  "one": {
+   "eligible": {
+    "groups": 53,
+    "objects": 18,
+    "tokens": 59,
+    "distribution": {
+     "one": 59
+    }
+   },
+   "follow": {
+    "groups": 15,
+    "objects": 21,
+    "tokens": 34,
+    "distribution": {
+     "damaged_amount": 3,
+     "fraction_sign": 8,
+     "higher_integer": 8,
+     "one": 10,
+     "other": 3,
+     "single_sign_and_amount": 2
+    }
+   },
+   "in_seed_groups": {
+    "groups": 3,
+    "objects": 10,
+    "tokens": 12,
+    "distribution": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 1,
+     "one": 8,
+     "other": 1
+    }
+   },
+   "outside_seed_groups": {
+    "groups": 12,
+    "objects": 15,
+    "tokens": 22,
+    "distribution": {
+     "damaged_amount": 2,
+     "fraction_sign": 7,
+     "higher_integer": 7,
+     "one": 2,
+     "other": 2,
+     "single_sign_and_amount": 2
+    }
+   }
+  },
+  "integer": {
+   "eligible": {
+    "groups": 100,
+    "objects": 39,
+    "tokens": 127,
+    "distribution": {
+     "higher_integer": 68,
+     "one": 59
+    }
+   },
+   "follow": {
+    "groups": 28,
+    "objects": 32,
+    "tokens": 67,
+    "distribution": {
+     "damaged_amount": 8,
+     "fraction_sign": 9,
+     "higher_integer": 24,
+     "one": 15,
+     "other": 7,
+     "single_sign_and_amount": 4
+    }
+   },
+   "in_seed_groups": {
+    "groups": 3,
+    "objects": 10,
+    "tokens": 12,
+    "distribution": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 1,
+     "one": 8,
+     "other": 1
+    }
+   },
+   "outside_seed_groups": {
+    "groups": 25,
+    "objects": 27,
+    "tokens": 55,
+    "distribution": {
+     "damaged_amount": 7,
+     "fraction_sign": 8,
+     "higher_integer": 23,
+     "one": 7,
+     "other": 6,
+     "single_sign_and_amount": 4
+    }
+   }
+  }
+ },
+ "including_two": {
+  "entries": [
+   {
+    "id": "HT1",
+    "object": "HT1",
+    "pos": 12,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄙𐄏"
+    ],
+    "role": "higher_integer",
+    "hand": "HT Scribe 21",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=38"
+   },
+   {
+    "id": "HT8b",
+    "object": "HT8",
+    "pos": 17,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇",
+     "𐝄"
+    ],
+    "role": "fraction_sign",
+    "hand": "HT Scribe 2",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=52"
+   },
+   {
+    "id": "HT28b",
+    "object": "HT28",
+    "pos": 2,
+    "signs": "AB010 AB073 AB006 AB041",
+    "glyphs": "𐘉𐘻𐘅𐘤",
+    "reading": "U-MI-NA-SI",
+    "initial": false,
+    "tail": [
+     "𐄁"
+    ],
+    "role": "other",
+    "hand": "HT Scribe 13",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=88"
+   },
+   {
+    "id": "HT29",
+    "object": "HT29",
+    "pos": 6,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄈𐝫"
+    ],
+    "role": "damaged_amount",
+    "hand": "",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=90"
+   },
+   {
+    "id": "HT49a",
+    "object": "HT49",
+    "pos": 36,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=128"
+   },
+   {
+    "id": "HT86a",
+    "object": "HT86",
+    "pos": 7,
+    "signs": "AB031 AB026",
+    "glyphs": "𐘞𐘘",
+    "reading": "SA-RU",
+    "initial": true,
+    "tail": [
+     "𐄑"
+    ],
+    "role": "higher_integer",
+    "hand": "HT Scribe 6",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=170"
+   },
+   {
+    "id": "HT86b",
+    "object": "HT86",
+    "pos": 7,
+    "signs": "AB031 AB026",
+    "glyphs": "𐘞𐘘",
+    "reading": "SA-RU",
+    "initial": true,
+    "tail": [
+     "𐄑"
+    ],
+    "role": "higher_integer",
+    "hand": "HT Scribe 6",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=170"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 15,
+    "signs": "AB081 AB056 AB056",
+    "glyphs": "𐙂𐘰𐘰",
+    "reading": "KU-PA₃-PA₃",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 18,
+    "signs": "AB077 AB065",
+    "glyphs": "𐘾𐘶",
+    "reading": "KA-JU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 21,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 24,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 27,
+    "signs": "AB031 AB080 AB002",
+    "glyphs": "𐘞𐙁𐘁",
+    "reading": "SA-MA-RO",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT88",
+    "object": "HT88",
+    "pos": 30,
+    "signs": "AB001 AB059 AB027",
+    "glyphs": "𐘀𐘳𐘙",
+    "reading": "DA-TA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 7",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=174"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 3,
+    "signs": "AB069 AB080",
+    "glyphs": "𐘹𐙁",
+    "reading": "TU-MA",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 6,
+    "signs": "AB003 AB059 AB024",
+    "glyphs": "𐘂𐘳𐘗",
+    "reading": "PA-TA-NE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 9,
+    "signs": "AB045 AB007",
+    "glyphs": "𐘦𐘆",
+    "reading": "DE-DI",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 12,
+    "signs": "AB044 AB067 AB026",
+    "glyphs": "𐘥𐘸𐘘",
+    "reading": "KE-KI-RU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT94b",
+    "object": "HT94",
+    "pos": 15,
+    "signs": "AB031 AB026",
+    "glyphs": "𐘞𐘘",
+    "reading": "SA-RU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186"
+   },
+   {
+    "id": "HT95a",
+    "object": "HT95",
+    "pos": 10,
+    "signs": "AB031 AB026",
+    "glyphs": "𐘞𐘘",
+    "reading": "SA-RU",
+    "initial": true,
+    "tail": [
+     "𐄑"
+    ],
+    "role": "higher_integer",
+    "hand": "",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=190"
+   },
+   {
+    "id": "HT95b",
+    "object": "HT95",
+    "pos": 3,
+    "signs": "AB031 AB026",
+    "glyphs": "𐘞𐘘",
+    "reading": "SA-RU",
+    "initial": true,
+    "tail": [
+     "𐄐"
+    ],
+    "role": "higher_integer",
+    "hand": "",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=190"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 4,
+    "signs": "AB010 AB073 AB006 AB041",
+    "glyphs": "𐘉𐘻𐘅𐘤",
+    "reading": "U-MI-NA-SI",
+    "initial": false,
+    "tail": [
+     "𐄁"
+    ],
+    "role": "other",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 7,
+    "signs": "AB010 AB058",
+    "glyphs": "𐘉𐘲",
+    "reading": "U-SU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 10,
+    "signs": "AB073 AB069",
+    "glyphs": "𐘻𐘹",
+    "reading": "MI-TU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 13,
+    "signs": "AB081 AB060 AB023",
+    "glyphs": "𐙂𐘴𐘕",
+    "reading": "KU-RA-MU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 16,
+    "signs": "AB080 AB026",
+    "glyphs": "𐙁𐘘",
+    "reading": "MA-RU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 19,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 22,
+    "signs": "AB069 AB065 AB080",
+    "glyphs": "𐘹𐘶𐙁",
+    "reading": "TU-JU-MA",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 25,
+    "signs": "AB010 AB007 AB073",
+    "glyphs": "𐘉𐘆𐘻",
+    "reading": "U-DI-MI",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 28,
+    "signs": "AB073 AB026 AB059 AB060 AB027",
+    "glyphs": "𐘻𐘘𐘳𐘴𐘙",
+    "reading": "MI-RU-TA-RA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 31,
+    "signs": "AB004 AB057 AB027",
+    "glyphs": "𐘃𐘱𐘙",
+    "reading": "TE-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT117a",
+    "object": "HT117",
+    "pos": 34,
+    "signs": "AB006 AB001 AB027",
+    "glyphs": "𐘅𐘀𐘙",
+    "reading": "NA-DA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=232"
+   },
+   {
+    "id": "HT122a",
+    "object": "HT122",
+    "pos": 34,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=242"
+   },
+   {
+    "id": "HT122a",
+    "object": "HT122",
+    "pos": 37,
+    "signs": "AB003 AB059 AB024",
+    "glyphs": "𐘂𐘳𐘗",
+    "reading": "PA-TA-NE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=242"
+   },
+   {
+    "id": "HT122a",
+    "object": "HT122",
+    "pos": 46,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "HT Scribe 9",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=242"
+   },
+   {
+    "id": "HT123+124a",
+    "object": "HT123+124",
+    "pos": 25,
+    "signs": "AB031 AB026",
+    "glyphs": "𐘞𐘘",
+    "reading": "SA-RU",
+    "initial": true,
+    "tail": [
+     "𐙋",
+     "𐄐𐄌"
+    ],
+    "role": "single_sign_and_amount",
+    "hand": "HT Scribe 6",
+    "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=246"
+   },
+   {
+    "id": "PH(?)31a",
+    "object": "PH(?)31",
+    "pos": 18,
+    "signs": "AB081 AB056 AB055",
+    "glyphs": "𐙂𐘰𐘯",
+    "reading": "KU-PA₃-NU",
+    "initial": true,
+    "tail": [
+     "𐙄𐘤𐘙",
+     "𐄇"
+    ],
+    "role": "other",
+    "hand": "",
+    "source": "C047 LinearAInscriptions.js PH(?)31a"
+   },
+   {
+    "id": "ZA10b",
+    "object": "ZA10",
+    "pos": 28,
+    "signs": "AB003 AB057 AB027",
+    "glyphs": "𐘂𐘱𐘙",
+    "reading": "PA-JA-RE",
+    "initial": true,
+    "tail": [
+     "𐄇"
+    ],
+    "role": "one",
+    "hand": "ZA Scribe 4",
+    "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=192"
+   }
+  ],
+  "types": {
+   "AB001 AB059 AB027": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB003 AB057 AB027": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": [
+     [
+      "HT8b",
+      17,
+      "fraction_sign"
+     ],
+     [
+      "HT29",
+      6,
+      "damaged_amount"
+     ],
+     [
+      "ZA10b",
+      28,
+      "one"
+     ]
+    ]
+   },
+   "AB003 AB059 AB024": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": [
+     [
+      "HT122a",
+      37,
+      "one"
+     ]
+    ]
+   },
+   "AB004 AB057 AB027": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB006 AB001 AB027": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB010 AB007 AB073": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB010 AB058": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB010 AB073 AB006 AB041": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": [
+     [
+      "HT28b",
+      2,
+      "other"
+     ]
+    ]
+   },
+   "AB031 AB026": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": [
+     [
+      "HT86a",
+      7,
+      "higher_integer"
+     ],
+     [
+      "HT86b",
+      7,
+      "higher_integer"
+     ],
+     [
+      "HT95a",
+      10,
+      "higher_integer"
+     ],
+     [
+      "HT95b",
+      3,
+      "higher_integer"
+     ],
+     [
+      "HT123+124a",
+      25,
+      "single_sign_and_amount"
+     ]
+    ]
+   },
+   "AB031 AB080 AB002": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB044 AB067 AB026": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": []
+   },
+   "AB045 AB007": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": []
+   },
+   "AB069 AB065 AB080": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB069 AB080": {
+    "seeds": [
+     "HT94b"
+    ],
+    "new": []
+   },
+   "AB073 AB026 AB059 AB060 AB027": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB073 AB069": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB077 AB065": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB080 AB026": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   },
+   "AB081 AB056 AB055": {
+    "seeds": [
+     "HT88",
+     "HT117a"
+    ],
+    "new": [
+     [
+      "HT1",
+      12,
+      "higher_integer"
+     ],
+     [
+      "HT49a",
+      36,
+      "one"
+     ],
+     [
+      "HT88",
+      21,
+      "one"
+     ],
+     [
+      "HT117a",
+      19,
+      "one"
+     ],
+     [
+      "HT122a",
+      34,
+      "one"
+     ],
+     [
+      "HT122a",
+      46,
+      "one"
+     ],
+     [
+      "PH(?)31a",
+      18,
+      "other"
+     ]
+    ]
+   },
+   "AB081 AB056 AB056": {
+    "seeds": [
+     "HT88"
+    ],
+    "new": []
+   },
+   "AB081 AB060 AB023": {
+    "seeds": [
+     "HT117a"
+    ],
+    "new": []
+   }
+  },
+  "one": {
+   "eligible": {
+    "groups": 80,
+    "objects": 26,
+    "tokens": 86,
+    "distribution": {
+     "one": 86
+    }
+   },
+   "follow": {
+    "groups": 24,
+    "objects": 30,
+    "tokens": 57,
+    "distribution": {
+     "damaged_amount": 4,
+     "fraction_sign": 10,
+     "higher_integer": 23,
+     "one": 10,
+     "other": 6,
+     "single_sign_and_amount": 4
+    }
+   },
+   "in_seed_groups": {
+    "groups": 4,
+    "objects": 13,
+    "tokens": 17,
+    "distribution": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 5,
+     "one": 8,
+     "other": 1,
+     "single_sign_and_amount": 1
+    }
+   },
+   "outside_seed_groups": {
+    "groups": 20,
+    "objects": 22,
+    "tokens": 40,
+    "distribution": {
+     "damaged_amount": 3,
+     "fraction_sign": 9,
+     "higher_integer": 18,
+     "one": 2,
+     "other": 5,
+     "single_sign_and_amount": 3
+    }
+   }
+  },
+  "integer": {
+   "eligible": {
+    "groups": 168,
+    "objects": 55,
+    "tokens": 237,
+    "distribution": {
+     "higher_integer": 151,
+     "one": 86
+    }
+   },
+   "follow": {
+    "groups": 53,
+    "objects": 69,
+    "tokens": 181,
+    "distribution": {
+     "damaged_amount": 17,
+     "damaged_other": 3,
+     "end_cell": 2,
+     "fraction_sign": 21,
+     "higher_integer": 71,
+     "one": 22,
+     "other": 22,
+     "several_integers": 1,
+     "single_sign_and_amount": 22
+    }
+   },
+   "in_seed_groups": {
+    "groups": 4,
+    "objects": 13,
+    "tokens": 18,
+    "distribution": {
+     "damaged_amount": 1,
+     "fraction_sign": 1,
+     "higher_integer": 5,
+     "one": 9,
+     "other": 1,
+     "single_sign_and_amount": 1
+    }
+   },
+   "outside_seed_groups": {
+    "groups": 49,
+    "objects": 68,
+    "tokens": 163,
+    "distribution": {
+     "damaged_amount": 16,
+     "damaged_other": 3,
+     "end_cell": 2,
+     "fraction_sign": 20,
+     "higher_integer": 66,
+     "one": 13,
+     "other": 21,
+     "several_integers": 1,
+     "single_sign_and_amount": 21
+    }
+   }
+  }
+ }
+}

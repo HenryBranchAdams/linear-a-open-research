@@ -1,0 +1,17 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const a1 Real)
+(declare-const a2 Real)
+(declare-const a8 Real)
+(declare-const a10 Real)
+(declare-const a30 Real)
+(declare-const a53 Real)
+(declare-const a58 Real)
+(declare-const a59 Real)
+(declare-const a60 Real)
+(declare-const a67 Real)
+; injective
+(assert (and (not (= a1 a2)) (not (= a1 a8)) (not (= a1 a10)) (not (= a1 a30)) (not (= a1 a53)) (not (= a1 a58)) (not (= a1 a59)) (not (= a1 a67)) (not (= a2 a8)) (not (= a2 a10)) (not (= a2 a30)) (not (= a2 a53)) (not (= a2 a58)) (not (= a2 a59)) (not (= a2 a67)) (not (= a8 a10)) (not (= a8 a30)) (not (= a8 a53)) (not (= a8 a58)) (not (= a8 a59)) (not (= a8 a67)) (not (= a10 a30)) (not (= a10 a53)) (not (= a10 a58)) (not (= a10 a59)) (not (= a10 a67)) (not (= a30 a53)) (not (= a30 a58)) (not (= a30 a59)) (not (= a30 a67)) (not (= a53 a58)) (not (= a53 a59)) (not (= a53 a67)) (not (= a58 a59)) (not (= a58 a67)) (not (= a59 a67))))
+; budget
+(assert (< (+ (ite (= a58 1) 0 1) (ite (= a67 3) 0 1) (ite (= a53 4) 0 1) (ite (= a59 7) 0 1) (ite (= a8 2) 0 1) (ite (= a53 3) 0 1) (ite (= a30 5) 0 1) (ite (= a59 7) 0 1) (ite (= a67 3) 0 1) (ite (= a1 8) 0 1) (ite (= a2 6) 0 1) (ite (= a53 3) 0 1) (ite (= a1 8) 0 1) (ite (= a10 6) 0 1)) 3))
+(check-sat)

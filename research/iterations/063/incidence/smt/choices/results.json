@@ -1,0 +1,333 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "p b a",
+  "cases": {
+    "free_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "0",
+        "a": "1"
+      }
+    },
+    "free_000": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "0",
+        "a": "0"
+      }
+    },
+    "free_001": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "0",
+        "a": "1"
+      }
+    },
+    "free_010": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "1",
+        "a": "0"
+      }
+    },
+    "free_011": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "free_100": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "0",
+        "a": "0"
+      }
+    },
+    "free_101": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "0",
+        "a": "1"
+      }
+    },
+    "free_110": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "1",
+        "a": "0"
+      }
+    },
+    "free_111": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "free_blocked": {
+      "status": "unsat",
+      "conflict": [
+        "p",
+        "b",
+        "a",
+        "outside_projection"
+      ],
+      "delete_one": {
+        "p": {
+          "p": "-1",
+          "b": "0",
+          "a": "0"
+        },
+        "b": {
+          "p": "0",
+          "b": "-1",
+          "a": "0"
+        },
+        "a": {
+          "p": "0",
+          "b": "0",
+          "a": "-1"
+        },
+        "outside_projection": {
+          "p": "0",
+          "b": "0",
+          "a": "1"
+        }
+      }
+    },
+    "transfer_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "0",
+        "a": "0"
+      }
+    },
+    "transfer_000": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "0",
+        "a": "0"
+      }
+    },
+    "transfer_001": {
+      "status": "unsat"
+    },
+    "transfer_010": {
+      "status": "unsat"
+    },
+    "transfer_011": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "transfer_100": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "0",
+        "a": "0"
+      }
+    },
+    "transfer_101": {
+      "status": "unsat"
+    },
+    "transfer_110": {
+      "status": "unsat"
+    },
+    "transfer_111": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "transfer_blocked": {
+      "status": "unsat",
+      "conflict": [
+        "p",
+        "a",
+        "role_preserved",
+        "outside_projection"
+      ],
+      "delete_one": {
+        "p": {
+          "p": "-1",
+          "b": "1",
+          "a": "1"
+        },
+        "a": {
+          "p": "0",
+          "b": "-1",
+          "a": "-1"
+        },
+        "role_preserved": {
+          "p": "0",
+          "b": "-1",
+          "a": "0"
+        },
+        "outside_projection": {
+          "p": "0",
+          "b": "0",
+          "a": "0"
+        }
+      }
+    },
+    "localized_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "localized_000": {
+      "status": "unsat"
+    },
+    "localized_001": {
+      "status": "unsat"
+    },
+    "localized_010": {
+      "status": "unsat"
+    },
+    "localized_011": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "localized_100": {
+      "status": "unsat"
+    },
+    "localized_101": {
+      "status": "unsat"
+    },
+    "localized_110": {
+      "status": "unsat"
+    },
+    "localized_111": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "localized_blocked": {
+      "status": "unsat",
+      "conflict": [
+        "p",
+        "role_preserved",
+        "place_in_A",
+        "outside_projection"
+      ],
+      "delete_one": {
+        "p": {
+          "p": "-1",
+          "b": "1",
+          "a": "1"
+        },
+        "role_preserved": {
+          "p": "0",
+          "b": "0",
+          "a": "1"
+        },
+        "place_in_A": {
+          "p": "0",
+          "b": "0",
+          "a": "0"
+        },
+        "outside_projection": {
+          "p": "0",
+          "b": "1",
+          "a": "1"
+        }
+      }
+    },
+    "localized_PH_base": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "localized_PH_000": {
+      "status": "unsat"
+    },
+    "localized_PH_001": {
+      "status": "unsat"
+    },
+    "localized_PH_010": {
+      "status": "unsat"
+    },
+    "localized_PH_011": {
+      "status": "unsat"
+    },
+    "localized_PH_100": {
+      "status": "unsat"
+    },
+    "localized_PH_101": {
+      "status": "unsat"
+    },
+    "localized_PH_110": {
+      "status": "unsat"
+    },
+    "localized_PH_111": {
+      "status": "sat",
+      "values": {
+        "p": "1",
+        "b": "1",
+        "a": "1"
+      }
+    },
+    "localized_PH_blocked": {
+      "status": "unsat",
+      "conflict": [
+        "role_preserved",
+        "place_in_A",
+        "PH_required",
+        "outside_projection"
+      ],
+      "delete_one": {
+        "role_preserved": {
+          "p": "1",
+          "b": "2",
+          "a": "1"
+        },
+        "place_in_A": {
+          "p": "1",
+          "b": "2",
+          "a": "2"
+        },
+        "PH_required": {
+          "p": "2",
+          "b": "1",
+          "a": "1"
+        },
+        "outside_projection": {
+          "p": "1",
+          "b": "1",
+          "a": "1"
+        }
+      }
+    }
+  }
+}

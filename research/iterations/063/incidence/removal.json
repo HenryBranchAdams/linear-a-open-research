@@ -1,0 +1,1247 @@
+{
+ "attribution": "Derived from DAMOS — Database of Mycenaean at Oslo (F. Aurora, University of Oslo), https://damos.hf.uio.no, pyaegean v2, 2026-06-11. CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ Derived incidence, sign positions, flags and conditional counts, C063.",
+ "removal": {
+  "groups": {
+   "da-*22-to": {
+    "gross": {
+     "raw": 1564,
+     "kept": 704,
+     "n": 15,
+     "retained": 8,
+     "consistent": 6435,
+     "sets": 6435,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1453,
+     "kept": 704,
+     "n": 15,
+     "retained": 8,
+     "consistent": 6435,
+     "sets": 6435,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1331,
+     "kept": 634,
+     "n": 15,
+     "retained": 8,
+     "consistent": 6435,
+     "sets": 6435,
+     "tail": "1"
+    }
+   },
+   "da-wo": {
+    "gross": {
+     "raw": 1419,
+     "kept": 700,
+     "n": 20,
+     "retained": 10,
+     "consistent": 184756,
+     "sets": 184756,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1387,
+     "kept": 700,
+     "n": 20,
+     "retained": 10,
+     "consistent": 184756,
+     "sets": 184756,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1173,
+     "kept": 650,
+     "n": 20,
+     "retained": 10,
+     "consistent": 184756,
+     "sets": 184756,
+     "tail": "1"
+    }
+   },
+   "pa-i-to": {
+    "gross": {
+     "raw": 1822,
+     "kept": 858,
+     "n": 24,
+     "retained": 10,
+     "consistent": 1961256,
+     "sets": 1961256,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1810,
+     "kept": 858,
+     "n": 24,
+     "retained": 10,
+     "consistent": 1961256,
+     "sets": 1961256,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1541,
+     "kept": 772,
+     "n": 24,
+     "retained": 10,
+     "consistent": 1961256,
+     "sets": 1961256,
+     "tail": "1"
+    }
+   },
+   "pu-na-so": {
+    "gross": {
+     "raw": 500,
+     "kept": 250,
+     "n": 5,
+     "retained": 3,
+     "consistent": 6,
+     "sets": 10,
+     "tail": "3/5"
+    },
+    "no_o": {
+     "raw": 450,
+     "kept": 250,
+     "n": 5,
+     "retained": 3,
+     "consistent": 7,
+     "sets": 10,
+     "tail": "7/10"
+    },
+    "plain_males": {
+     "raw": 442,
+     "kept": 250,
+     "n": 5,
+     "retained": 3,
+     "consistent": 7,
+     "sets": 10,
+     "tail": "7/10"
+    }
+   },
+   "qa-ra": {
+    "gross": {
+     "raw": 1472,
+     "kept": 1472,
+     "n": 16,
+     "retained": 16,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1429,
+     "kept": 1429,
+     "n": 16,
+     "retained": 16,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1247,
+     "kept": 1247,
+     "n": 16,
+     "retained": 16,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    }
+   },
+   "ra-ja": {
+    "gross": {
+     "raw": 609,
+     "kept": 609,
+     "n": 8,
+     "retained": 8,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 609,
+     "kept": 609,
+     "n": 8,
+     "retained": 8,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 518,
+     "kept": 518,
+     "n": 8,
+     "retained": 8,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    }
+   },
+   "su-ki-ri-ta": {
+    "gross": {
+     "raw": 393,
+     "kept": 393,
+     "n": 4,
+     "retained": 4,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 393,
+     "kept": 393,
+     "n": 4,
+     "retained": 4,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 281,
+     "kept": 281,
+     "n": 4,
+     "retained": 4,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    }
+   }
+  },
+  "joint_no_overshoot": {
+   "gross": "3/5",
+   "no_o": "7/10",
+   "plain_males": "7/10"
+  }
+ },
+ "upper_multisign": {
+  "groups": {
+   "da-*22-to": {
+    "gross": {
+     "raw": 1564,
+     "kept": 804,
+     "n": 15,
+     "retained": 9,
+     "consistent": 5005,
+     "sets": 5005,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1453,
+     "kept": 804,
+     "n": 15,
+     "retained": 9,
+     "consistent": 5005,
+     "sets": 5005,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1331,
+     "kept": 729,
+     "n": 15,
+     "retained": 9,
+     "consistent": 5005,
+     "sets": 5005,
+     "tail": "1"
+    }
+   },
+   "da-wo": {
+    "gross": {
+     "raw": 1419,
+     "kept": 702,
+     "n": 20,
+     "retained": 11,
+     "consistent": 167960,
+     "sets": 167960,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1387,
+     "kept": 700,
+     "n": 20,
+     "retained": 11,
+     "consistent": 167960,
+     "sets": 167960,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1173,
+     "kept": 650,
+     "n": 20,
+     "retained": 11,
+     "consistent": 167960,
+     "sets": 167960,
+     "tail": "1"
+    }
+   },
+   "pa-i-to": {
+    "gross": {
+     "raw": 1822,
+     "kept": 858,
+     "n": 24,
+     "retained": 10,
+     "consistent": 1961256,
+     "sets": 1961256,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1810,
+     "kept": 858,
+     "n": 24,
+     "retained": 10,
+     "consistent": 1961256,
+     "sets": 1961256,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1541,
+     "kept": 772,
+     "n": 24,
+     "retained": 10,
+     "consistent": 1961256,
+     "sets": 1961256,
+     "tail": "1"
+    }
+   },
+   "pu-na-so": {
+    "gross": {
+     "raw": 500,
+     "kept": 250,
+     "n": 5,
+     "retained": 3,
+     "consistent": 6,
+     "sets": 10,
+     "tail": "3/5"
+    },
+    "no_o": {
+     "raw": 450,
+     "kept": 250,
+     "n": 5,
+     "retained": 3,
+     "consistent": 7,
+     "sets": 10,
+     "tail": "7/10"
+    },
+    "plain_males": {
+     "raw": 442,
+     "kept": 250,
+     "n": 5,
+     "retained": 3,
+     "consistent": 7,
+     "sets": 10,
+     "tail": "7/10"
+    }
+   },
+   "qa-ra": {
+    "gross": {
+     "raw": 1472,
+     "kept": 1472,
+     "n": 16,
+     "retained": 16,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 1429,
+     "kept": 1429,
+     "n": 16,
+     "retained": 16,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 1247,
+     "kept": 1247,
+     "n": 16,
+     "retained": 16,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    }
+   },
+   "ra-ja": {
+    "gross": {
+     "raw": 609,
+     "kept": 609,
+     "n": 8,
+     "retained": 8,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 609,
+     "kept": 609,
+     "n": 8,
+     "retained": 8,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 518,
+     "kept": 518,
+     "n": 8,
+     "retained": 8,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    }
+   },
+   "su-ki-ri-ta": {
+    "gross": {
+     "raw": 393,
+     "kept": 393,
+     "n": 4,
+     "retained": 4,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "no_o": {
+     "raw": 393,
+     "kept": 393,
+     "n": 4,
+     "retained": 4,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    },
+    "plain_males": {
+     "raw": 281,
+     "kept": 281,
+     "n": 4,
+     "retained": 4,
+     "consistent": 1,
+     "sets": 1,
+     "tail": "1"
+    }
+   }
+  },
+  "joint_no_overshoot": {
+   "gross": "3/5",
+   "no_o": "7/10",
+   "plain_males": "7/10"
+  }
+ },
+ "remaining": {
+  "Dh": {
+   "objects": 7,
+   "slash": 4,
+   "upper_word": 3,
+   "left": 3,
+   "right": 4,
+   "Dn_right": 1
+  },
+  "Dm": {
+   "objects": 15,
+   "slash": 15,
+   "upper_word": 10,
+   "left": 10,
+   "Dn_left": 7,
+   "right": 11
+  },
+  "Do": {
+   "objects": 26,
+   "slash": 8,
+   "upper_word": 5,
+   "left": 6,
+   "right": 6
+  },
+  "Dp": {
+   "objects": 12,
+   "slash": 3,
+   "upper_word": 1,
+   "right": 2
+  },
+  "Dq": {
+   "objects": 33,
+   "slash": 14,
+   "upper_word": 7,
+   "right": 11,
+   "Dn_right": 1,
+   "left": 1
+  }
+ },
+ "intersections": [
+  {
+   "head": "KN Dq(3) 45",
+   "line": ".b",
+   "word": "e-ra",
+   "key": "other_upper",
+   "counts": [],
+   "by_right": [
+    8,
+    411,
+    210
+   ],
+   "by_upper": [
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(3) 46",
+   "line": ".B",
+   "word": "e-ko-so",
+   "key": "Dn",
+   "counts": [],
+   "by_right": [
+    18,
+    1263,
+    892
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 439",
+   "line": ".A",
+   "word": "da-*22-to",
+   "key": "Dn",
+   "counts": [
+    50
+   ],
+   "by_right": [
+    15,
+    1564,
+    704
+   ],
+   "by_upper": [
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 439",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [
+    50
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 440",
+   "line": ".A",
+   "word": "e-ra",
+   "key": "other_upper",
+   "counts": [],
+   "by_right": [
+    8,
+    411,
+    210
+   ],
+   "by_upper": [
+    1,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 440",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 447",
+   "line": ".A",
+   "word": "da-mi-ni-jo",
+   "key": "other_upper",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    8,
+    566,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 447",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 672",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [
+    10
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 919",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 923",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 924",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 924",
+   "line": ".A",
+   "word": "o",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 927",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [
+    19
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 927",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [
+    31
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 929",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [
+    80
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 929",
+   "line": ".A",
+   "word": "o",
+   "key": "category",
+   "counts": [
+    80
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 1174",
+   "line": ".B",
+   "word": "ri-jo-no",
+   "key": "Dn",
+   "counts": [
+    20
+   ],
+   "by_right": [
+    18,
+    1611,
+    1511
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 1175",
+   "line": ".b",
+   "word": "ra-su-to",
+   "key": "Dn",
+   "counts": [
+    10
+   ],
+   "by_right": [
+    12,
+    843,
+    643
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 1177",
+   "line": ".B",
+   "word": "ru-ki-to",
+   "key": "Dn",
+   "counts": [
+    24
+   ],
+   "by_right": [
+    24,
+    2118,
+    1858
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 1180",
+   "line": ".B",
+   "word": "pa-i-to",
+   "key": "Dn",
+   "counts": [
+    20
+   ],
+   "by_right": [
+    24,
+    1822,
+    858
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 1181",
+   "line": ".B",
+   "word": "do-ti-ja",
+   "key": "Dn",
+   "counts": [],
+   "by_right": [
+    13,
+    955,
+    655
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(2) 1234",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Dh(1) 1240",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [
+    18
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(2) 1603",
+   "line": ".B",
+   "word": "pa",
+   "key": "category",
+   "counts": [
+    10
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    199,
+    null
+   ]
+  },
+  {
+   "head": "KN Dh(2) 1646",
+   "line": "",
+   "word": "e-ko-so",
+   "key": "Dn",
+   "counts": [],
+   "by_right": [
+    18,
+    1263,
+    892
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 5010",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [
+    10,
+    30
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 5010",
+   "line": ".A",
+   "word": "o",
+   "key": "category",
+   "counts": [
+    30
+   ],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 5181",
+   "line": "",
+   "word": "*56-ko-we-i",
+   "key": "Dn",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Dm(-) 5226",
+   "line": "",
+   "word": "e-ko-so",
+   "key": "Dn",
+   "counts": [
+    10
+   ],
+   "by_right": [
+    18,
+    1263,
+    892
+   ],
+   "by_upper": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "head": "KN Do(-) 5720",
+   "line": ".A",
+   "word": "pe",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    5,
+    392,
+    null
+   ]
+  },
+  {
+   "head": "KN Dq(1) 8208",
+   "line": ".B",
+   "word": "o",
+   "key": "category",
+   "counts": [],
+   "by_right": [
+    0,
+    null,
+    null
+   ],
+   "by_upper": [
+    2,
+    51,
+    null
+   ]
+  }
+ ],
+ "extension": {
+  "heading": [
+   "KN Dn(-) 1093",
+   ".2",
+   2003,
+   []
+  ],
+  "base": "*56-ko-we",
+  "base_records": [
+   {
+    "head": "KN Da(-) 1134",
+    "complete": false,
+    "extra": true,
+    "clear": null
+   },
+   {
+    "head": "KN Da(-) 1135",
+    "complete": true,
+    "extra": true,
+    "clear": [
+     100,
+     100,
+     100
+    ]
+   },
+   {
+    "head": "KN Dd(-) 1218",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     48
+    ]
+   },
+   {
+    "head": "KN Df(-) 1219",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     50,
+     50,
+     8
+    ]
+   },
+   {
+    "head": "KN Dc(-) 1220",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     89
+    ]
+   },
+   {
+    "head": "KN Da(-) 1221",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     200,
+     200,
+     200
+    ]
+   },
+   {
+    "head": "KN Df(-) 1222",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     75,
+     75,
+     0
+    ]
+   },
+   {
+    "head": "KN Df(-) 1223",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     49,
+     49,
+     37
+    ]
+   },
+   {
+    "head": "KN Db(-) 1225",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     90
+    ]
+   },
+   {
+    "head": "KN Dg(-) 1226",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     90
+    ]
+   },
+   {
+    "head": "KN Db(-) 1227",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     50
+    ]
+   },
+   {
+    "head": "KN Dc(-) 1228",
+    "complete": true,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     71
+    ]
+   },
+   {
+    "head": "KN Df(-) 1229",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     25,
+     25,
+     25
+    ]
+   },
+   {
+    "head": "KN Df(-) 1230",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     62,
+     62,
+     62
+    ]
+   },
+   {
+    "head": "KN Dc(-) 1403",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     93
+    ]
+   },
+   {
+    "head": "KN Dc(-) 5190",
+    "complete": false,
+    "extra": false,
+    "clear": [
+     100,
+     100,
+     80
+    ]
+   },
+   {
+    "head": "KN Da(-) 7080",
+    "complete": false,
+    "extra": false,
+    "clear": null
+   }
+  ],
+  "tests": [
+   {
+    "raw": 1361,
+    "kept": 1261,
+    "n": 17,
+    "retained": 15,
+    "consistent": 136,
+    "sets": 136,
+    "tail": "1"
+   },
+   {
+    "raw": 1361,
+    "kept": 1261,
+    "n": 17,
+    "retained": 15,
+    "consistent": 136,
+    "sets": 136,
+    "tail": "1"
+   },
+   {
+    "raw": 1043,
+    "kept": 943,
+    "n": 17,
+    "retained": 15,
+    "consistent": 136,
+    "sets": 136,
+    "tail": "1"
+   }
+  ]
+ }
+}
