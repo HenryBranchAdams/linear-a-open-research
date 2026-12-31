@@ -1,0 +1,1514 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "B O E L F M D",
+  "cases": {
+    "free_mixed_base": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_projection0": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection1": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection2": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection3": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection4": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "-1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection5": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection6": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection7": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "-1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_mixed_projection8": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_mixed_exhausted": {
+      "status": "unsat",
+      "conflict": [
+        "phase_E",
+        "phase_L",
+        "phase_F",
+        "phase_M",
+        "first_last_2035",
+        "first_last_2002",
+        "block_0",
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6",
+        "block_7",
+        "block_8"
+      ],
+      "delete_one": {
+        "phase_E": {
+          "B": "0",
+          "O": "0",
+          "E": "-2",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_L": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "2",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_F": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "1",
+          "F": "-3/2",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_M": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "-1",
+          "M": "2",
+          "D": "0"
+        },
+        "first_last_2035": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "-1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "first_last_2002": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_0": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_1": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_2": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_3": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_4": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_5": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_6": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_7": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_8": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "free_mixed_all_before_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_all_before_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_all_after_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_all_after_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_same_procedure_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_same_procedure_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_opposed_batches_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_opposed_batches_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_mixed_inward_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_mixed_inward_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_single_base": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_single_projection0": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_single_projection1": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_single_projection2": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_single_projection3": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_single_exhausted": {
+      "status": "unsat",
+      "conflict": [
+        "phase_L",
+        "phase_M",
+        "single_batch_2035",
+        "single_batch_2002",
+        "block_0",
+        "block_1",
+        "block_2",
+        "block_3"
+      ],
+      "delete_one": {
+        "phase_L": {
+          "B": "0",
+          "O": "0",
+          "E": "2",
+          "L": "2",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_M": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "-2",
+          "M": "-2",
+          "D": "0"
+        },
+        "single_batch_2035": {
+          "B": "0",
+          "O": "0",
+          "E": "2",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "single_batch_2002": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "-2",
+          "M": "1",
+          "D": "0"
+        },
+        "block_0": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_1": {
+          "B": "0",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_2": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_3": {
+          "B": "0",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "free_single_all_before_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "free_single_all_before_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_single_all_after_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_single_all_after_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_single_same_procedure_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_single_same_procedure_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "free_single_opposed_batches_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_single_opposed_batches_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "free_single_inward_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "free_single_inward_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_base": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_projection0": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_mixed_projection1": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_mixed_projection2": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "-1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_mixed_projection3": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_mixed_exhausted": {
+      "status": "unsat",
+      "conflict": [
+        "phase_E",
+        "phase_L",
+        "phase_F",
+        "phase_M",
+        "p126_2035_below",
+        "T6_2002_over",
+        "contact_2035_from_stamping",
+        "contact_2002_from_stamping",
+        "block_0",
+        "block_1",
+        "block_2",
+        "block_3"
+      ],
+      "delete_one": {
+        "phase_E": {
+          "B": "-1",
+          "O": "1",
+          "E": "-2",
+          "L": "-1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_L": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "0",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_F": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "-2",
+          "M": "1",
+          "D": "0"
+        },
+        "phase_M": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "1",
+          "F": "-1",
+          "M": "2",
+          "D": "0"
+        },
+        "p126_2035_below": {
+          "B": "1",
+          "O": "1",
+          "E": "1",
+          "L": "1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "T6_2002_over": {
+          "B": "-1",
+          "O": "-1",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "contact_2035_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "1",
+          "L": "-1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "contact_2002_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "block_0": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_1": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_2": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "block_3": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "grip_mixed_all_before_yes": {
+      "status": "unsat",
+      "conflict": [
+        "T6_2002_over",
+        "contact_2002_from_stamping",
+        "claim"
+      ],
+      "delete_one": {
+        "T6_2002_over": {
+          "B": "0",
+          "O": "-1",
+          "E": "0",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "contact_2002_from_stamping": {
+          "B": "0",
+          "O": "1",
+          "E": "0",
+          "L": "-1",
+          "F": "0",
+          "M": "-1",
+          "D": "0"
+        },
+        "claim": {
+          "B": "0",
+          "O": "1",
+          "E": "0",
+          "L": "0",
+          "F": "0",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "grip_mixed_all_before_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_all_after_yes": {
+      "status": "unsat",
+      "conflict": [
+        "p126_2035_below",
+        "contact_2035_from_stamping",
+        "claim"
+      ],
+      "delete_one": {
+        "p126_2035_below": {
+          "B": "1",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "1",
+          "M": "0",
+          "D": "0"
+        },
+        "contact_2035_from_stamping": {
+          "B": "-1",
+          "O": "0",
+          "E": "1",
+          "L": "0",
+          "F": "1",
+          "M": "0",
+          "D": "0"
+        },
+        "claim": {
+          "B": "-1",
+          "O": "0",
+          "E": "-1",
+          "L": "0",
+          "F": "0",
+          "M": "0",
+          "D": "0"
+        }
+      }
+    },
+    "grip_mixed_all_after_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_same_procedure_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_same_procedure_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_opposed_batches_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_opposed_batches_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_inward_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_mixed_inward_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_release_contact_2035_from_stamping_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_release_contact_2035_from_stamping_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_release_contact_2002_from_stamping_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "grip_mixed_release_contact_2002_from_stamping_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "1",
+        "F": "-1",
+        "M": "-1",
+        "D": "-1"
+      }
+    },
+    "grip_single_base": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_single_projection0": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_single_exhausted": {
+      "status": "unsat",
+      "conflict": [
+        "p126_2035_below",
+        "T6_2002_over",
+        "contact_2035_from_stamping",
+        "contact_2002_from_stamping",
+        "single_batch_2035",
+        "single_batch_2002",
+        "block_0"
+      ],
+      "delete_one": {
+        "p126_2035_below": {
+          "B": "-2",
+          "O": "1",
+          "E": "-2",
+          "L": "-2",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "T6_2002_over": {
+          "B": "-1",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "0",
+          "M": "0",
+          "D": "0"
+        },
+        "contact_2035_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "-2",
+          "L": "-2",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "contact_2002_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "0",
+          "M": "0",
+          "D": "0"
+        },
+        "single_batch_2035": {
+          "B": "-1",
+          "O": "1",
+          "E": "-2",
+          "L": "0",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "single_batch_2002": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "0",
+          "M": "2",
+          "D": "0"
+        },
+        "block_0": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "grip_single_all_before_yes": {
+      "status": "unsat",
+      "conflict": [
+        "T6_2002_over",
+        "contact_2002_from_stamping",
+        "claim"
+      ],
+      "delete_one": {
+        "T6_2002_over": {
+          "B": "0",
+          "O": "-1",
+          "E": "0",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "contact_2002_from_stamping": {
+          "B": "0",
+          "O": "1",
+          "E": "0",
+          "L": "-1",
+          "F": "0",
+          "M": "-1",
+          "D": "0"
+        },
+        "claim": {
+          "B": "0",
+          "O": "1",
+          "E": "0",
+          "L": "0",
+          "F": "0",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "grip_single_all_before_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_single_all_after_yes": {
+      "status": "unsat",
+      "conflict": [
+        "p126_2035_below",
+        "contact_2035_from_stamping",
+        "claim"
+      ],
+      "delete_one": {
+        "p126_2035_below": {
+          "B": "1",
+          "O": "0",
+          "E": "1",
+          "L": "1",
+          "F": "1",
+          "M": "0",
+          "D": "0"
+        },
+        "contact_2035_from_stamping": {
+          "B": "-1",
+          "O": "0",
+          "E": "1",
+          "L": "0",
+          "F": "1",
+          "M": "0",
+          "D": "0"
+        },
+        "claim": {
+          "B": "-1",
+          "O": "0",
+          "E": "-1",
+          "L": "0",
+          "F": "0",
+          "M": "0",
+          "D": "0"
+        }
+      }
+    },
+    "grip_single_all_after_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_single_same_procedure_yes": {
+      "status": "unsat",
+      "conflict": [
+        "p126_2035_below",
+        "T6_2002_over",
+        "contact_2035_from_stamping",
+        "contact_2002_from_stamping",
+        "single_batch_2002",
+        "claim"
+      ],
+      "delete_one": {
+        "p126_2035_below": {
+          "B": "1",
+          "O": "1",
+          "E": "1",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "T6_2002_over": {
+          "B": "-1",
+          "O": "-1",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "contact_2035_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "1",
+          "L": "1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "contact_2002_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "-1",
+          "M": "-1",
+          "D": "0"
+        },
+        "single_batch_2002": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "1",
+          "F": "-1",
+          "M": "1",
+          "D": "0"
+        },
+        "claim": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "0",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "grip_single_same_procedure_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_single_opposed_batches_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_single_opposed_batches_no": {
+      "status": "unsat",
+      "conflict": [
+        "p126_2035_below",
+        "T6_2002_over",
+        "contact_2035_from_stamping",
+        "contact_2002_from_stamping",
+        "single_batch_2035",
+        "single_batch_2002",
+        "contrary"
+      ],
+      "delete_one": {
+        "p126_2035_below": {
+          "B": "-2",
+          "O": "1",
+          "E": "-2",
+          "L": "-2",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "T6_2002_over": {
+          "B": "-1",
+          "O": "0",
+          "E": "-1",
+          "L": "-1",
+          "F": "0",
+          "M": "0",
+          "D": "0"
+        },
+        "contact_2035_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "-2",
+          "L": "-2",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "contact_2002_from_stamping": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "0",
+          "M": "0",
+          "D": "0"
+        },
+        "single_batch_2035": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "0",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        },
+        "single_batch_2002": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "0",
+          "M": "1",
+          "D": "0"
+        },
+        "contrary": {
+          "B": "-1",
+          "O": "1",
+          "E": "-1",
+          "L": "-1",
+          "F": "1",
+          "M": "1",
+          "D": "0"
+        }
+      }
+    },
+    "grip_single_inward_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_single_inward_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_single_release_contact_2035_from_stamping_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "1",
+        "L": "1",
+        "F": "1",
+        "M": "1",
+        "D": "1"
+      }
+    },
+    "grip_single_release_contact_2035_from_stamping_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    },
+    "grip_single_release_contact_2002_from_stamping_yes": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "-1",
+        "M": "-1",
+        "D": "1"
+      }
+    },
+    "grip_single_release_contact_2002_from_stamping_no": {
+      "status": "sat",
+      "values": {
+        "B": "-1",
+        "O": "1",
+        "E": "-1",
+        "L": "-1",
+        "F": "1",
+        "M": "1",
+        "D": "-1"
+      }
+    }
+  }
+}

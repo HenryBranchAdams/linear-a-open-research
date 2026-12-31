@@ -1,0 +1,88 @@
+{
+ "initial_final": {
+  "schedule": [
+   10,
+   10,
+   10,
+   20
+  ],
+  "receipt": [
+   10,
+   20,
+   10,
+   10
+  ],
+  "issue": [
+   10,
+   0,
+   10,
+   10
+  ],
+  "inventory": [
+   10,
+   10,
+   10,
+   10
+  ],
+  "payment": [
+   10,
+   20,
+   10,
+   0
+  ],
+  "plan": [
+   10,
+   10,
+   10,
+   10
+  ]
+ },
+ "partitions": {
+  "stock": {
+   "0": [
+    "schedule",
+    "inventory",
+    "plan"
+   ],
+   "10": [
+    "receipt",
+    "payment"
+   ],
+   "-10": [
+    "issue"
+   ]
+  },
+  "debt": {
+   "10": [
+    "schedule"
+   ],
+   "0": [
+    "receipt",
+    "issue",
+    "inventory",
+    "plan"
+   ],
+   "-10": [
+    "payment"
+   ]
+  },
+  "both": {
+   "0/10": [
+    "schedule"
+   ],
+   "10/0": [
+    "receipt"
+   ],
+   "-10/0": [
+    "issue"
+   ],
+   "0/0": [
+    "inventory",
+    "plan"
+   ],
+   "10/-10": [
+    "payment"
+   ]
+  }
+ }
+}
