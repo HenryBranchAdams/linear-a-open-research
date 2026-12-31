@@ -1,0 +1,1820 @@
+{
+  "claims": [
+    {
+      "id": "LA-049-001",
+      "updated_date": "2026-12-12",
+      "claim": "Direct pooling of the preferred five A302 quantities on HT116 yields 17. Matching registration scope forces A304 15 and GRA 109.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/pairs/NOTES.md",
+      "additional_evidence_paths": [
+        "iterations/049/pairs/results.json",
+        "iterations/049/challenge/02-assessment.md"
+      ],
+      "dependencies": [
+        "C049-HT116"
+      ],
+      "basis_and_limits": "The GRA units remain lost. Direction, substance and scope are not independently established.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-002",
+      "updated_date": "2026-12-12",
+      "claim": "A closed additive HT123a cannot reach KI-RO six on the shared X branch if the associated JH group on HT93a adds to at most one.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/CHAIN.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/results.json",
+        "iterations/049/transfer/NOTES.md",
+        "iterations/049/crosscheck/NOTES.md"
+      ],
+      "dependencies": [
+        "C049-JOINT"
+      ],
+      "basis_and_limits": "Assumptions include the proposed sign IDs, proper X, stable additive tails and exhaustive KI-RO rows. The plate establishes grouping only.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-003",
+      "updated_date": "2026-12-12",
+      "claim": "Ordinary whole rounding by row fails to give six on the calibrated branch. Whole-unit credit and grouped ceilings provide distinct countermodels.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/rival/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/049/htcrit/NOTES.md",
+        "iterations/049/crosscheck/relaxations.json"
+      ],
+      "dependencies": [
+        "C049-ROUND"
+      ],
+      "basis_and_limits": "No matched event establishes these accounting procedures. A fractional continuation would reject the integer-credit models.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-004",
+      "updated_date": "2026-12-12",
+      "claim": "Strict integer prefix sums match three of seven eligible KU-RO positions. Generic divider and KI-RO reset tie at four.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/reader/README.md",
+      "additional_evidence_paths": [
+        "iterations/049/reader/KU-RO.csv",
+        "iterations/049/analysis/scope.json",
+        "iterations/049/reader/coverage.csv"
+      ],
+      "dependencies": [
+        "C049-SCOPE"
+      ],
+      "basis_and_limits": "HT94b ends 5[. Index scores are retrospective, one archive. No action established.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-005",
+      "updated_date": "2026-12-12",
+      "claim": "An independently selected indexed numeral at PK1 was recovered along with its separate ruled placement.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/pi/PRE09.md",
+      "additional_evidence_paths": [
+        "iterations/049/trial/outcome.json",
+        "iterations/049/pi/LEDGER.md"
+      ],
+      "dependencies": [
+        "C049-PK1"
+      ],
+      "basis_and_limits": "The within-tablet mode predicts the same 1. Labels and function unresolved.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-006",
+      "updated_date": "2026-12-12",
+      "claim": "The RU insertion predicted PK Za 12 placement, but length tied and KO Za 1 defeats unrestricted reverse transfer.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/pi/LEDGER.md",
+      "additional_evidence_paths": [
+        "iterations/049/pi/join_results.json",
+        "iterations/049/internal/Masked_study.md"
+      ],
+      "dependencies": [
+        "C049-STONE"
+      ],
+      "basis_and_limits": "Not an independent semantic identification. Supplied material destroys a putative agreement contrast.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-007",
+      "updated_date": "2026-12-12",
+      "claim": "The two-mark pyramid forecast succeeds on 704 of 746 typed HT objects. Targeted device and form revisions leave zero favorable cross-class pairs within the originally informative blocks.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/pi/LEDGER.md",
+      "additional_evidence_paths": [
+        "iterations/049/pi/nine.csv",
+        "iterations/049/pi/identity.json",
+        "iterations/049/seals/revisions.csv"
+      ],
+      "dependencies": [
+        "C049-SHAPE"
+      ],
+      "basis_and_limits": "Provisional census and targeted remapping. Contrast counts reuse objects. No commodity meaning or direct transfer.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-008",
+      "updated_date": "2026-12-12",
+      "claim": "The two compatible four-sign partitions tie 3 to 3 on seven informative attributed seals. Published elite preference follows from margins.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/replicate/notes.md",
+      "additional_evidence_paths": [
+        "iterations/049/replicate/occupancy_all.csv",
+        "iterations/049/replicate/finlayson_links.csv"
+      ],
+      "dependencies": [
+        "C049-PAIRS"
+      ],
+      "basis_and_limits": "Incidence ignores frequency. Seal interval and sign columns disputed. No personal identification.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-009",
+      "updated_date": "2026-12-12",
+      "claim": "Four long spellings coincide at Knossos, all pre-exposed. No further exact overlaps after exclusion.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/comparison/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/049/comparison/result.json",
+        "iterations/049/comparison/heldout.json"
+      ],
+      "dependencies": [
+        "C049-SPELL"
+      ],
+      "basis_and_limits": "No identification of language or roles. Transfer failed to generalize in the later test.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-010",
+      "updated_date": "2026-12-12",
+      "claim": "KN Zg 58 fraction order depends on linking faces. Adjacent inventory evidence does not identify PH Wg 45 or the capacity of ZA Zb 3.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/epigraphy/FINDINGS.md",
+      "additional_evidence_paths": [
+        "iterations/049/epigraphy/KNZG58_RESULTS.json"
+      ],
+      "dependencies": [
+        "C049-MATERIAL"
+      ],
+      "basis_and_limits": "Conditional physical constraints. No previously unseen sign identity claimed.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-011",
+      "updated_date": "2026-12-12",
+      "claim": "The two texts on HM 3915 reportedly precede firing. Recorded wheat and lentils belong to a different jar. Only the initial SU-KI overlap with PH Wa 32 survives both readings.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/vessel/REPORT.md",
+      "additional_evidence_paths": [],
+      "dependencies": [
+        "C049-VESSEL"
+      ],
+      "basis_and_limits": "Intent, provenance, cargo and identity are open. This cross-carrier comparison is with 158b.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-012",
+      "updated_date": "2026-12-12",
+      "claim": "The direct sum conflict requires just one shared KI-RO tail with the third sign 308 tail.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/FOLLOWUP.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/weak.json",
+        "iterations/049/pi/PRE11.md"
+      ],
+      "dependencies": [
+        "C049-WEAK"
+      ],
+      "basis_and_limits": "Dropping the uncertain J from the second sign 308 tail allows counterexamples. Catalogue absence cannot resolve J.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-013",
+      "updated_date": "2026-12-12",
+      "claim": "AB08 on PE Zb 8 is reported pre-firing. A similar 08 on 7a is probably post-firing.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/vessel/CONTROLS.md",
+      "additional_evidence_paths": [
+        "iterations/049/vessel/controls.json",
+        "iterations/049/analysis/onset.json"
+      ],
+      "dependencies": [
+        "C049-PETRAS"
+      ],
+      "basis_and_limits": "A single potmark need not be writing. No independent test of left versus right succeeded.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-014",
+      "updated_date": "2026-12-12",
+      "claim": "Two preceding syllabograms 78-37 alone do not predict AB08 versus AB57. PK Za 8 and 14 allow one group to span a corner.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/FORMS.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/forms.json",
+        "iterations/049/pi/PRE13.md",
+        "iterations/049/pi/PRE14.md"
+      ],
+      "dependencies": [
+        "C049-ONSET"
+      ],
+      "basis_and_limits": "The divider and medium differ. Extending to PK Za 28 is inconclusive.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-015",
+      "updated_date": "2026-12-12",
+      "claim": "SA We 3 bears a motif and separate cuts. It cannot support a JA-SA-SA-RA quantity construction.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/sam/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/049/sam/frozen.tsv"
+      ],
+      "dependencies": [
+        "C049-SAM"
+      ],
+      "basis_and_limits": "Alias combines two surfaces and supplies an expansion.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-016",
+      "updated_date": "2026-12-12",
+      "claim": "One scale under one adjustment model favors replacement over addition at PH Wc 41 and GO Wc 3.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/roundels/TEST.md",
+      "additional_evidence_paths": [
+        "iterations/049/roundels/results.json"
+      ],
+      "dependencies": [
+        "C049-RIM"
+      ],
+      "basis_and_limits": "Per-ration and tick interpretations remain. No independent relative amount for HT 3001 and 3002.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-017",
+      "updated_date": "2026-12-12",
+      "claim": "The four-term rational progression on HT Zd 156 and whole closure of HT 8 fractional tails force just one effective terminal J.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/further/REPORT.md",
+      "additional_evidence_paths": [
+        "iterations/049/further/results.json",
+        "iterations/049/ht8audit/NOTES.md",
+        "iterations/049/ht8audit/results.json",
+        "iterations/049/analysis/repeat.json"
+      ],
+      "dependencies": [
+        "C049-CARRY"
+      ],
+      "basis_and_limits": "Two matched pairs admit zero, one or two. An edge repeat or appendix need not mark a transfer.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-018",
+      "updated_date": "2026-12-12",
+      "claim": "Under the stated cross-record reconstruction, a common atomic JE and EJ still cannot close six when both KI-RO tails are bounded by twice the other tail.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/ATOMIC.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/atomic.json"
+      ],
+      "dependencies": [
+        "C049-ATOMIC"
+      ],
+      "basis_and_limits": "Assumes a last-E carry, HT 8 scope, H bound and reading of J. Explicit exceptions preserved.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-019",
+      "updated_date": "2026-12-12",
+      "claim": "A relative footprint comparison favors punctuation at HT 123b.3 in 16 of 24 settings and abstains in eight.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/REVERSE.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/marks.json",
+        "iterations/049/analysis/patches.json",
+        "iterations/049/analysis/CONTROLS.md",
+        "iterations/049/analysis/profile.json"
+      ],
+      "dependencies": [
+        "C049-DOT"
+      ],
+      "basis_and_limits": "One scanned halftone photograph, no depth. Older correspondence with HT We 1021 conditional.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-020",
+      "updated_date": "2026-12-12",
+      "claim": "Two full signed partitions of HT 123b at 20 and bare five require A minus L2 to equal one eighth.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/p20audit/NOTES.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/REVERSE.md",
+        "iterations/049/analysis/continuous.json",
+        "iterations/049/analysis/robust.json",
+        "iterations/049/analysis/ledgers.json",
+        "iterations/049/analysis/faces.json"
+      ],
+      "dependencies": [
+        "C049-SIGNED"
+      ],
+      "basis_and_limits": "Requires the disputed ten, no omission and signed operators not independently established. Dropping one item reverses the contrast.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-021",
+      "updated_date": "2026-12-12",
+      "claim": "A restricted paired-face search returns the published 1E restoration and requires A less than F.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/REVERSE.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/open_gap.json",
+        "iterations/049/analysis/domain.json",
+        "iterations/049/analysis/beyond.json",
+        "iterations/049/analysis/restoration.json"
+      ],
+      "dependencies": [
+        "C049-GAP"
+      ],
+      "basis_and_limits": "Restoration, common scope, finite grid and tail are assumptions. The values lose uniqueness in a wider rational domain.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-022",
+      "updated_date": "2026-12-12",
+      "claim": "A two-pair plaster model and direct six with double A make D the sole surviving one-sign addition to 1 in the HT 123b gap.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/CONTROLS.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/gap_pairs.json",
+        "iterations/049/analysis/attest.json"
+      ],
+      "dependencies": [
+        "C049-PAIRED"
+      ],
+      "basis_and_limits": "Requires the positive 20, paired sequence and common scales. Either 1 D or 1 E has spelling parallels.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-023",
+      "updated_date": "2026-12-12",
+      "claim": "Two fixed systems allow each of 18, 28 and 38 under the ordered two-share assumptions.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/KHANIA.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/kh_rates.json",
+        "iterations/049/khcheck/results.json",
+        "iterations/049/khcheck/NOTES.md",
+        "iterations/049/khcritic/NOTES.md",
+        "iterations/049/khcritic/LOCATORS.md"
+      ],
+      "dependencies": [
+        "C049-KH7"
+      ],
+      "basis_and_limits": "A counterexample to uniqueness. Exact category, direction and end of line are uncertain.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-024",
+      "updated_date": "2026-12-12",
+      "claim": "If SU 3 on KH 11 shares the KH 7 interpretation then K equals twice L2. Four of five clean index entries fit one rate on the reference scale.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/KHANIA.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/transfer_kh.json",
+        "iterations/049/khcheck/EXTEND.md",
+        "iterations/049/analysis/rate_control.json"
+      ],
+      "dependencies": [
+        "C049-KHTRANSFER"
+      ],
+      "basis_and_limits": "One of four document-conditioned arrangements fits as well. The KH 22 amount is lost and a mixed inventory remains possible.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-025",
+      "updated_date": "2026-12-12",
+      "claim": "One exact cross-site bundle A626 3 AB30 1 in the strict window search. Its continuation fails.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/ORDER.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/compose.json",
+        "iterations/049/newtest/forecast.md",
+        "iterations/049/newtest/PAIR.md"
+      ],
+      "dependencies": [
+        "C049-COPIED"
+      ],
+      "basis_and_limits": "Only one predictive symbol recovered at another position under masking. The frequency baseline ties.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-026",
+      "updated_date": "2026-12-12",
+      "claim": "AB30 then AB131 are adjacent in all 11 intact runs containing both. Eight HT objects predict the ordering on KH11.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/ORDER.md",
+      "additional_evidence_paths": [
+        "iterations/049/analysis/sorting.json",
+        "iterations/049/analysis/phrases.json",
+        "iterations/049/analysis/triples.json",
+        "iterations/049/newtest/bcontrol/CHECK.md",
+        "iterations/049/newtest/bcontrol/data.json"
+      ],
+      "dependencies": [
+        "C049-ORDER"
+      ],
+      "basis_and_limits": "Presence only 11 of 26 in the forward setting. Sorting rival, damaged exclusions and Pylos reversal.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-027",
+      "updated_date": "2026-12-12",
+      "claim": "On the V correction, additive DD and terminal D at one sixth give equal mixed sums of two thirds.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/ELEVEN.md",
+      "additional_evidence_paths": [
+        "iterations/049/newtest/HT94.md",
+        "iterations/049/analysis/eleven.json"
+      ],
+      "dependencies": [
+        "C049-ELEVEN"
+      ],
+      "basis_and_limits": "The signs, continuation and units matter. A pooled interpretation with equal proportions instead requires D greater than a sixth.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "LA-049-028",
+      "updated_date": "2026-12-12",
+      "claim": "At J one half and D one sixth, three groups imply rates of 1/18 and 1/36, and 38 at KH7a if each group shares one two-rate system.",
+      "disposition": "source_qualified_constraint",
+      "evidence_kind": "Conditional comparison",
+      "evidence_path": "iterations/049/analysis/ELEVEN.md",
+      "additional_evidence_paths": [
+        "iterations/049/newtest/JOINT.md",
+        "iterations/049/newtest/joint.json",
+        "iterations/049/analysis/mixes.json",
+        "iterations/049/analysis/outward.json",
+        "iterations/049/analysis/stress.json",
+        "iterations/049/analysis/robust_kh.json"
+      ],
+      "dependencies": [
+        "C049-SHARES"
+      ],
+      "basis_and_limits": "The sites and attached signs differ. A role within whole groups fails on HT89. Dropping both disputed constraints permits every count.",
+      "action_meaning": null,
+      "participant_role": null,
+      "new_to_scholarship": false,
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    }
+  ],
+  "experiments": [
+    {
+      "id": "C049-HT116",
+      "status": "completed_reviewed",
+      "title": "HT116",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S08"
+      ],
+      "outputs": [
+        "iterations/049/pairs/NOTES.md",
+        "iterations/049/pairs/results.json",
+        "iterations/049/challenge/02-assessment.md"
+      ],
+      "finding": "Direct pooling of the preferred five A302 quantities on HT116 yields 17. Matching registration scope forces A304 15 and GRA 109.",
+      "limitations": "The GRA units remain lost. Direction, substance and scope are not independently established.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-JOINT",
+      "status": "completed_reviewed",
+      "title": "JOINT",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S09"
+      ],
+      "outputs": [
+        "iterations/049/analysis/CHAIN.md",
+        "iterations/049/analysis/results.json",
+        "iterations/049/transfer/NOTES.md",
+        "iterations/049/crosscheck/NOTES.md"
+      ],
+      "finding": "A closed additive HT123a cannot reach KI-RO six on the shared X branch if the associated JH group on HT93a adds to at most one.",
+      "limitations": "Assumptions include the proposed sign IDs, proper X, stable additive tails and exhaustive KI-RO rows. The plate establishes grouping only.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-ROUND",
+      "status": "completed_reviewed",
+      "title": "ROUND",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S09"
+      ],
+      "outputs": [
+        "iterations/049/rival/REPORT.md",
+        "iterations/049/htcrit/NOTES.md",
+        "iterations/049/crosscheck/relaxations.json"
+      ],
+      "finding": "Ordinary whole rounding by row fails to give six on the calibrated branch. Whole-unit credit and grouped ceilings provide distinct countermodels.",
+      "limitations": "No matched event establishes these accounting procedures. A fractional continuation would reject the integer-credit models.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-SCOPE",
+      "status": "completed_reviewed",
+      "title": "SCOPE",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S08"
+      ],
+      "outputs": [
+        "iterations/049/reader/README.md",
+        "iterations/049/reader/KU-RO.csv",
+        "iterations/049/analysis/scope.json",
+        "iterations/049/reader/coverage.csv"
+      ],
+      "finding": "Strict integer prefix sums match three of seven eligible KU-RO positions. Generic divider and KI-RO reset tie at four.",
+      "limitations": "HT94b ends 5[. Index scores are retrospective, one archive. No action established.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-PK1",
+      "status": "completed_reviewed",
+      "title": "PK1",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S08"
+      ],
+      "outputs": [
+        "iterations/049/pi/PRE09.md",
+        "iterations/049/trial/outcome.json",
+        "iterations/049/pi/LEDGER.md"
+      ],
+      "finding": "An independently selected indexed numeral at PK1 was recovered along with its separate ruled placement.",
+      "limitations": "The within-tablet mode predicts the same 1. Labels and function unresolved.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-STONE",
+      "status": "completed_reviewed",
+      "title": "STONE",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S06",
+        "C049-S08"
+      ],
+      "outputs": [
+        "iterations/049/pi/LEDGER.md",
+        "iterations/049/pi/join_results.json",
+        "iterations/049/internal/Masked_study.md"
+      ],
+      "finding": "The RU insertion predicted PK Za 12 placement, but length tied and KO Za 1 defeats unrestricted reverse transfer.",
+      "limitations": "Not an independent semantic identification. Supplied material destroys a putative agreement contrast.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-SHAPE",
+      "status": "completed_reviewed",
+      "title": "SHAPE",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S03",
+        "C049-S04",
+        "C049-S12"
+      ],
+      "outputs": [
+        "iterations/049/pi/LEDGER.md",
+        "iterations/049/pi/nine.csv",
+        "iterations/049/pi/identity.json",
+        "iterations/049/seals/revisions.csv"
+      ],
+      "finding": "The two-mark pyramid forecast succeeds on 704 of 746 typed HT objects. Targeted device and form revisions leave zero favorable cross-class pairs within the originally informative blocks.",
+      "limitations": "Provisional census and targeted remapping. Contrast counts reuse objects. No commodity meaning or direct transfer.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-PAIRS",
+      "status": "completed_reviewed",
+      "title": "PAIRS",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S03",
+        "C049-S04",
+        "C049-S05",
+        "C049-S12"
+      ],
+      "outputs": [
+        "iterations/049/replicate/notes.md",
+        "iterations/049/replicate/occupancy_all.csv",
+        "iterations/049/replicate/finlayson_links.csv"
+      ],
+      "finding": "The two compatible four-sign partitions tie 3 to 3 on seven informative attributed seals. Published elite preference follows from margins.",
+      "limitations": "Incidence ignores frequency. Seal interval and sign columns disputed. No personal identification.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-SPELL",
+      "status": "completed_reviewed",
+      "title": "SPELL",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S07",
+        "C049-S08"
+      ],
+      "outputs": [
+        "iterations/049/comparison/REPORT.md",
+        "iterations/049/comparison/result.json",
+        "iterations/049/comparison/heldout.json"
+      ],
+      "finding": "Four long spellings coincide at Knossos, all pre-exposed. No further exact overlaps after exclusion.",
+      "limitations": "No identification of language or roles. Transfer failed to generalize in the later test.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-MATERIAL",
+      "status": "completed_reviewed",
+      "title": "MATERIAL",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S10"
+      ],
+      "outputs": [
+        "iterations/049/epigraphy/FINDINGS.md",
+        "iterations/049/epigraphy/KNZG58_RESULTS.json"
+      ],
+      "finding": "KN Zg 58 fraction order depends on linking faces. Adjacent inventory evidence does not identify PH Wg 45 or the capacity of ZA Zb 3.",
+      "limitations": "Conditional physical constraints. No previously unseen sign identity claimed.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-VESSEL",
+      "status": "completed_reviewed",
+      "title": "VESSEL",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S03",
+        "C049-S06",
+        "C049-S11"
+      ],
+      "outputs": [
+        "iterations/049/vessel/REPORT.md"
+      ],
+      "finding": "The two texts on HM 3915 reportedly precede firing. Recorded wheat and lentils belong to a different jar. Only the initial SU-KI overlap with PH Wa 32 survives both readings.",
+      "limitations": "Intent, provenance, cargo and identity are open. This cross-carrier comparison is with 158b.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-WEAK",
+      "status": "completed_reviewed",
+      "title": "WEAK",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S13"
+      ],
+      "outputs": [
+        "iterations/049/analysis/FOLLOWUP.md",
+        "iterations/049/analysis/weak.json",
+        "iterations/049/pi/PRE11.md"
+      ],
+      "finding": "The direct sum conflict requires just one shared KI-RO tail with the third sign 308 tail.",
+      "limitations": "Dropping the uncertain J from the second sign 308 tail allows counterexamples. Catalogue absence cannot resolve J.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-PETRAS",
+      "status": "completed_reviewed",
+      "title": "PETRAS",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S08",
+        "C049-S14"
+      ],
+      "outputs": [
+        "iterations/049/vessel/CONTROLS.md",
+        "iterations/049/vessel/controls.json",
+        "iterations/049/analysis/onset.json"
+      ],
+      "finding": "AB08 on PE Zb 8 is reported pre-firing. A similar 08 on 7a is probably post-firing.",
+      "limitations": "A single potmark need not be writing. No independent test of left versus right succeeded.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-ONSET",
+      "status": "completed_reviewed",
+      "title": "ONSET",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S06",
+        "C049-S08",
+        "C049-S15",
+        "C049-S16"
+      ],
+      "outputs": [
+        "iterations/049/analysis/FORMS.md",
+        "iterations/049/analysis/forms.json",
+        "iterations/049/pi/PRE13.md",
+        "iterations/049/pi/PRE14.md"
+      ],
+      "finding": "Two preceding syllabograms 78-37 alone do not predict AB08 versus AB57. PK Za 8 and 14 allow one group to span a corner.",
+      "limitations": "The divider and medium differ. Extending to PK Za 28 is inconclusive.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-SAM",
+      "status": "completed_reviewed",
+      "title": "SAM",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S08",
+        "C049-S17"
+      ],
+      "outputs": [
+        "iterations/049/sam/REPORT.md",
+        "iterations/049/sam/frozen.tsv"
+      ],
+      "finding": "SA We 3 bears a motif and separate cuts. It cannot support a JA-SA-SA-RA quantity construction.",
+      "limitations": "Alias combines two surfaces and supplies an expansion.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-RIM",
+      "status": "completed_reviewed",
+      "title": "RIM",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S02",
+        "C049-S03",
+        "C049-S18"
+      ],
+      "outputs": [
+        "iterations/049/roundels/TEST.md",
+        "iterations/049/roundels/results.json"
+      ],
+      "finding": "One scale under one adjustment model favors replacement over addition at PH Wc 41 and GO Wc 3.",
+      "limitations": "Per-ration and tick interpretations remain. No independent relative amount for HT 3001 and 3002.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-CARRY",
+      "status": "completed_reviewed",
+      "title": "CARRY",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S06",
+        "C049-S19",
+        "C049-S20"
+      ],
+      "outputs": [
+        "iterations/049/further/REPORT.md",
+        "iterations/049/further/results.json",
+        "iterations/049/ht8audit/NOTES.md",
+        "iterations/049/ht8audit/results.json",
+        "iterations/049/analysis/repeat.json"
+      ],
+      "finding": "The four-term rational progression on HT Zd 156 and whole closure of HT 8 fractional tails force just one effective terminal J.",
+      "limitations": "Two matched pairs admit zero, one or two. An edge repeat or appendix need not mark a transfer.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-ATOMIC",
+      "status": "completed_reviewed",
+      "title": "ATOMIC",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S19"
+      ],
+      "outputs": [
+        "iterations/049/analysis/ATOMIC.md",
+        "iterations/049/analysis/atomic.json"
+      ],
+      "finding": "Under the stated cross-record reconstruction, a common atomic JE and EJ still cannot close six when both KI-RO tails are bounded by twice the other tail.",
+      "limitations": "Assumes a last-E carry, HT 8 scope, H bound and reading of J. Explicit exceptions preserved.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-DOT",
+      "status": "completed_reviewed",
+      "title": "DOT",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S19",
+        "C049-S21"
+      ],
+      "outputs": [
+        "iterations/049/analysis/REVERSE.md",
+        "iterations/049/analysis/marks.json",
+        "iterations/049/analysis/patches.json",
+        "iterations/049/analysis/CONTROLS.md",
+        "iterations/049/analysis/profile.json"
+      ],
+      "finding": "A relative footprint comparison favors punctuation at HT 123b.3 in 16 of 24 settings and abstains in eight.",
+      "limitations": "One scanned halftone photograph, no depth. Older correspondence with HT We 1021 conditional.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-SIGNED",
+      "status": "completed_reviewed",
+      "title": "SIGNED",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S19",
+        "C049-S21"
+      ],
+      "outputs": [
+        "iterations/049/p20audit/NOTES.md",
+        "iterations/049/analysis/REVERSE.md",
+        "iterations/049/analysis/continuous.json",
+        "iterations/049/analysis/robust.json",
+        "iterations/049/analysis/ledgers.json",
+        "iterations/049/analysis/faces.json"
+      ],
+      "finding": "Two full signed partitions of HT 123b at 20 and bare five require A minus L2 to equal one eighth.",
+      "limitations": "Requires the disputed ten, no omission and signed operators not independently established. Dropping one item reverses the contrast.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-GAP",
+      "status": "completed_reviewed",
+      "title": "GAP",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S02",
+        "C049-S09",
+        "C049-S19",
+        "C049-S21"
+      ],
+      "outputs": [
+        "iterations/049/analysis/REVERSE.md",
+        "iterations/049/analysis/open_gap.json",
+        "iterations/049/analysis/domain.json",
+        "iterations/049/analysis/beyond.json",
+        "iterations/049/analysis/restoration.json"
+      ],
+      "finding": "A restricted paired-face search returns the published 1E restoration and requires A less than F.",
+      "limitations": "Restoration, common scope, finite grid and tail are assumptions. The values lose uniqueness in a wider rational domain.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-PAIRED",
+      "status": "completed_reviewed",
+      "title": "PAIRED",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S09",
+        "C049-S19",
+        "C049-S21"
+      ],
+      "outputs": [
+        "iterations/049/analysis/CONTROLS.md",
+        "iterations/049/analysis/gap_pairs.json",
+        "iterations/049/analysis/attest.json"
+      ],
+      "finding": "A two-pair plaster model and direct six with double A make D the sole surviving one-sign addition to 1 in the HT 123b gap.",
+      "limitations": "Requires the positive 20, paired sequence and common scales. Either 1 D or 1 E has spelling parallels.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-KH7",
+      "status": "completed_reviewed",
+      "title": "KH7",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S09",
+        "C049-S22",
+        "C049-S23",
+        "C049-S24"
+      ],
+      "outputs": [
+        "iterations/049/analysis/KHANIA.md",
+        "iterations/049/analysis/kh_rates.json",
+        "iterations/049/khcheck/results.json",
+        "iterations/049/khcheck/NOTES.md",
+        "iterations/049/khcritic/NOTES.md",
+        "iterations/049/khcritic/LOCATORS.md"
+      ],
+      "finding": "Two fixed systems allow each of 18, 28 and 38 under the ordered two-share assumptions.",
+      "limitations": "A counterexample to uniqueness. Exact category, direction and end of line are uncertain.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-KHTRANSFER",
+      "status": "completed_reviewed",
+      "title": "KHTRANSFER",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S09",
+        "C049-S22",
+        "C049-S24"
+      ],
+      "outputs": [
+        "iterations/049/analysis/KHANIA.md",
+        "iterations/049/analysis/transfer_kh.json",
+        "iterations/049/khcheck/EXTEND.md",
+        "iterations/049/analysis/rate_control.json"
+      ],
+      "finding": "If SU 3 on KH 11 shares the KH 7 interpretation then K equals twice L2. Four of five clean index entries fit one rate on the reference scale.",
+      "limitations": "One of four document-conditioned arrangements fits as well. The KH 22 amount is lost and a mixed inventory remains possible.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-COPIED",
+      "status": "completed_reviewed",
+      "title": "COPIED",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S08",
+        "C049-S22",
+        "C049-S28"
+      ],
+      "outputs": [
+        "iterations/049/analysis/ORDER.md",
+        "iterations/049/analysis/compose.json",
+        "iterations/049/newtest/forecast.md",
+        "iterations/049/newtest/PAIR.md"
+      ],
+      "finding": "One exact cross-site bundle A626 3 AB30 1 in the strict window search. Its continuation fails.",
+      "limitations": "Only one predictive symbol recovered at another position under masking. The frequency baseline ties.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-ORDER",
+      "status": "completed_reviewed",
+      "title": "ORDER",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S08",
+        "C049-S22",
+        "C049-S27",
+        "C049-S28"
+      ],
+      "outputs": [
+        "iterations/049/analysis/ORDER.md",
+        "iterations/049/analysis/sorting.json",
+        "iterations/049/analysis/phrases.json",
+        "iterations/049/analysis/triples.json",
+        "iterations/049/newtest/bcontrol/CHECK.md",
+        "iterations/049/newtest/bcontrol/data.json"
+      ],
+      "finding": "AB30 then AB131 are adjacent in all 11 intact runs containing both. Eight HT objects predict the ordering on KH11.",
+      "limitations": "Presence only 11 of 26 in the forward setting. Sorting rival, damaged exclusions and Pylos reversal.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-ELEVEN",
+      "status": "completed_reviewed",
+      "title": "ELEVEN",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S09",
+        "C049-S24",
+        "C049-S25",
+        "C049-S26"
+      ],
+      "outputs": [
+        "iterations/049/analysis/ELEVEN.md",
+        "iterations/049/newtest/HT94.md",
+        "iterations/049/analysis/eleven.json"
+      ],
+      "finding": "On the V correction, additive DD and terminal D at one sixth give equal mixed sums of two thirds.",
+      "limitations": "The signs, continuation and units matter. A pooled interpretation with equal proportions instead requires D greater than a sixth.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    },
+    {
+      "id": "C049-SHARES",
+      "status": "completed_reviewed",
+      "title": "SHARES",
+      "kind": "Retrospective or masked source comparison",
+      "input": [
+        "C049-S01",
+        "C049-S09",
+        "C049-S22",
+        "C049-S23",
+        "C049-S24",
+        "C049-S25",
+        "C049-S26"
+      ],
+      "outputs": [
+        "iterations/049/analysis/ELEVEN.md",
+        "iterations/049/newtest/JOINT.md",
+        "iterations/049/newtest/joint.json",
+        "iterations/049/analysis/mixes.json",
+        "iterations/049/analysis/outward.json",
+        "iterations/049/analysis/stress.json",
+        "iterations/049/analysis/robust_kh.json"
+      ],
+      "finding": "At J one half and D one sixth, three groups imply rates of 1/18 and 1/36, and 38 at KH7a if each group shares one two-rate system.",
+      "limitations": "The sites and attached signs differ. A role within whole groups fails on HT89. Dropping both disputed constraints permits every count.",
+      "iteration": 49,
+      "semantic_experiment_admitted": false,
+      "new_semantic_relationship": false,
+      "unused_validation": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "C049-S01",
+      "iteration": 49,
+      "title": "GORILA I, III and V primary editions, corrections, fractional signage",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/crosscheck/evidence.tsv",
+      "evidence_paths": [
+        "iterations/049/crosscheck/evidence.tsv"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S02",
+      "iteration": 49,
+      "title": "Montecchi 2019 microscope observation and HT 123a",
+      "source_url": "http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/pairs/SOURCES.md",
+      "evidence_paths": [
+        "iterations/049/pairs/SOURCES.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S03",
+      "iteration": 49,
+      "title": "GORILA II nodules and V hand assignments",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/replicate/notes.md",
+      "evidence_paths": [
+        "iterations/049/replicate/notes.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S04",
+      "iteration": 49,
+      "title": "MUSINT II and object catalogue changes, Rome and Florence",
+      "source_url": "https://www.aegean-museum.it/musint2/en/crete/documents.inc.php",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/seals/README.md",
+      "evidence_paths": [
+        "iterations/049/seals/README.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S05",
+      "iteration": 49,
+      "title": "Finlayson et al. 2021, seal impression comparison and Table 1",
+      "source_url": "https://doi.org/10.1016/j.jas.2021.105490",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/replicate/finlayson_objects.csv",
+      "evidence_paths": [
+        "iterations/049/replicate/finlayson_objects.csv"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S06",
+      "iteration": 49,
+      "title": "GORILA IV, stone inscriptions, physical states and later publications",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol4.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/material/sources.csv",
+      "evidence_paths": [
+        "iterations/049/material/sources.csv"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S07",
+      "iteration": 49,
+      "title": "DĀMOS, LiBER, GORILA and the comparison corpus",
+      "source_url": "https://liber.cnr.it/tablet/view/2656",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/comparison/REPORT.md",
+      "evidence_paths": [
+        "iterations/049/comparison/REPORT.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S08",
+      "iteration": 49,
+      "title": "Navarre snapshot and C047 overlays, Younger archive",
+      "source_url": "https://lineara.xyz/",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/reader/README.md",
+      "evidence_paths": [
+        "iterations/049/reader/README.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S09",
+      "iteration": 49,
+      "title": "Corazza et al. 2021 and C045 restricted feasibility audit",
+      "source_url": "https://doi.org/10.1016/j.jas.2020.105214",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/crosscheck/NOTES.md",
+      "evidence_paths": [
+        "iterations/049/crosscheck/NOTES.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S10",
+      "iteration": 49,
+      "title": "Post-corpus fractional, vessel and inventory evidence",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol4.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/epigraphy/SOURCES.json",
+      "evidence_paths": [
+        "iterations/049/epigraphy/SOURCES.json"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S11",
+      "iteration": 49,
+      "title": "Pithos HM 3915, excavation account and sealing PH Wa 32",
+      "source_url": "https://ca.heraklionmuseum.gr/ca/pawtucket/index.php/Detail/objects/744",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/vessel/REPORT.md",
+      "evidence_paths": [
+        "iterations/049/vessel/REPORT.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S12",
+      "iteration": 49,
+      "title": "Weingarten and Palaima seal group proposals",
+      "source_url": "https://doi.org/10.1515/kadmos-1987-0102",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/replicate/notes.md",
+      "evidence_paths": [
+        "iterations/049/replicate/notes.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S13",
+      "iteration": 49,
+      "title": "SigLA HT 123a tracing and individual drawings",
+      "source_url": "https://sigla.phis.me/document/HT%20123a/",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/analysis/FOLLOWUP.md",
+      "evidence_paths": [
+        "iterations/049/analysis/FOLLOWUP.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S14",
+      "iteration": 49,
+      "title": "Del Freo, Rapport 2011–2015, §2.2.1.4 and §2.2.6.1",
+      "source_url": "https://www.academia.edu/17580940/",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/vessel/CONTROLS.md",
+      "evidence_paths": [
+        "iterations/049/vessel/CONTROLS.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S15",
+      "iteration": 49,
+      "title": "Dimopoulou, Olivier and Réthémiotakis 1993, Poros and Platanos, pp. 510–517",
+      "source_url": "https://doi.org/10.3406/bch.1993.4657",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/analysis/FORMS.md",
+      "evidence_paths": [
+        "iterations/049/analysis/FORMS.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S16",
+      "iteration": 49,
+      "title": "Del Freo, Zurbach and Knappett 2022, PK Za 28, pp. 129–131",
+      "source_url": "https://iris.cnr.it/retrieve/1c882417-6344-4b1d-9da7-8887f0096386/prod_468917-doc_189696.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/analysis/FORMS.md",
+      "evidence_paths": [
+        "iterations/049/analysis/FORMS.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S17",
+      "iteration": 49,
+      "title": "Matsas 1995 pl. XXXVII, Samothrace and subsequent sign reviews",
+      "source_url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/GreeceIslands/MinoanTrade-Matsas1995.pdf",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/sam/REPORT.md",
+      "evidence_paths": [
+        "iterations/049/sam/REPORT.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S18",
+      "iteration": 49,
+      "title": "HT Wc group, Perna, Montecchi, Younger",
+      "source_url": "https://www.academia.edu/2115721/The_Roundels_of_Haghia_Triada_Kadmos_33_1994",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/roundels/TEST.md",
+      "evidence_paths": [
+        "iterations/049/roundels/TEST.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S19",
+      "iteration": 49,
+      "title": "Schrijver on HT 8 and both HT 123 faces, §§2.2.2 and 2.3.3",
+      "source_url": "https://www.academia.edu/38399897/Fractions_and_food_rations_in_Linear_A",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/p20audit/NOTES.md",
+      "evidence_paths": [
+        "iterations/049/p20audit/NOTES.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S20",
+      "iteration": 49,
+      "title": "HT Zd 156, Pope via Younger and Stieglitz",
+      "source_url": "https://www.academia.edu/36180679/A_MINOAN_CAPACITY_RECKONER_FROM_HAGIA_TRIADA",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/further/REPORT.md",
+      "evidence_paths": [
+        "iterations/049/further/REPORT.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S21",
+      "iteration": 49,
+      "title": "GORILA I 212–213, V 74 and SigLA HT 123b",
+      "source_url": "https://sigla.phis.me/document/HT%20123b/",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/analysis/REVERSE.md",
+      "evidence_paths": [
+        "iterations/049/analysis/REVERSE.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S22",
+      "iteration": 49,
+      "title": "GORILA III 24–45, 54–57, 84–85, 92–93 and V 78, 105, 294",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/analysis/KHANIA.md",
+      "evidence_paths": [
+        "iterations/049/analysis/KHANIA.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S23",
+      "iteration": 49,
+      "title": "Chania museum guide 2023, fig. 30 and 31, two faces of M. 7",
+      "source_url": "https://amch.gr/wp-content/uploads/2025/01/amch_catalogue_en.pdf#page=77",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/khcritic/LOCATORS.md",
+      "evidence_paths": [
+        "iterations/049/khcritic/LOCATORS.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S24",
+      "iteration": 49,
+      "title": "Schrijver 2014 pp. 30–32, KH 7 rates",
+      "source_url": "https://www.academia.edu/38399897/Fractions_and_food_rations_in_Linear_A",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/khcritic/NOTES.md",
+      "evidence_paths": [
+        "iterations/049/khcritic/NOTES.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S25",
+      "iteration": 49,
+      "title": "Uchitel, HT 94 pp. 81–86, and GORILA V 73, 194, 286, 317, 320",
+      "source_url": "https://www.academia.edu/44324865/HT_94",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/newtest/HT94.md",
+      "evidence_paths": [
+        "iterations/049/newtest/HT94.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S26",
+      "iteration": 49,
+      "title": "Montecchi 2019 pp.175–179 and color fig.21",
+      "source_url": "http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf#page=187",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/analysis/ELEVEN.md",
+      "evidence_paths": [
+        "iterations/049/analysis/ELEVEN.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S27",
+      "iteration": 49,
+      "title": "DĀMOS and LiBER, NI and VIN, PY An 35 and KN Fs set",
+      "source_url": "https://liber.cnr.it/tablet/view/4698",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/newtest/bcontrol/CHECK.md",
+      "evidence_paths": [
+        "iterations/049/newtest/bcontrol/CHECK.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    },
+    {
+      "id": "C049-S28",
+      "iteration": 49,
+      "title": "HT 12.5 and KH 11.4–5, V 286 and comparative scholarship",
+      "source_url": "https://lineara.xyz/papers/GORILA-Vol5.pdf#page=339",
+      "retrieval_date": "2026-12-12",
+      "authored_record": "iterations/049/newtest/PAIR.md",
+      "evidence_paths": [
+        "iterations/049/newtest/PAIR.md"
+      ],
+      "source_independence": "Access or recheck. Multiple editions of one object remain one ancient witness. See branch record for basis and limits."
+    }
+  ],
+  "queue": [
+    {
+      "id": "C049-Q1",
+      "topic": "Share sizes on HT 94 and KH 7",
+      "status": "evidence_limited",
+      "priority_if_changed": 1,
+      "blocker": "The sites and attached signs differ. A role within whole groups fails on HT89. Dropping both disputed constraints permits every count.",
+      "first_step": "Independently link the unit of plain and modified *303. Test HT94a.5 against an unannotated image and KH7a.5 against surviving edges.",
+      "reopening_condition": "Independently link the unit of plain and modified *303. Test HT94a.5 against an unannotated image and KH7a.5 against surviving edges.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/analysis/ELEVEN.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-028"
+      ]
+    },
+    {
+      "id": "C049-Q2",
+      "topic": "NI and VIN",
+      "status": "evidence_limited",
+      "priority_if_changed": 2,
+      "blocker": "Presence only 11 of 26 in the forward setting. Sorting rival, damaged exclusions and Pylos reversal.",
+      "first_step": "Test ordering outside HT and KH on a clean independently chosen list, controlling for ordinary sorting.",
+      "reopening_condition": "Test ordering outside HT and KH on a clean independently chosen list, controlling for ordinary sorting.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/analysis/ORDER.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-026"
+      ]
+    },
+    {
+      "id": "C049-Q3",
+      "topic": "KH 7a and KH 22",
+      "status": "evidence_limited",
+      "priority_if_changed": 3,
+      "blocker": "A counterexample to uniqueness. Exact category, direction and end of line are uncertain.",
+      "first_step": "Obtain an independent full-resolution image or physical right join. Compare KH 11 pooling to mixed inventory first.",
+      "reopening_condition": "Obtain an independent full-resolution image or physical right join. Compare KH 11 pooling to mixed inventory first.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/analysis/KHANIA.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-023"
+      ]
+    },
+    {
+      "id": "C049-Q4",
+      "topic": "HT 123b two face test",
+      "status": "evidence_limited",
+      "priority_if_changed": 4,
+      "blocker": "One scanned halftone photograph, no depth. Older correspondence with HT We 1021 conditional.",
+      "first_step": "Seek independent dot profiles or same-unit A versus F comparison. Carry both ten and divider readings.",
+      "reopening_condition": "Seek independent dot profiles or same-unit A versus F comparison. Carry both ten and divider readings.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/analysis/REVERSE.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-019"
+      ]
+    },
+    {
+      "id": "C049-Q5",
+      "topic": "HT 8 and HT Zd 156",
+      "status": "evidence_limited",
+      "priority_if_changed": 5,
+      "blocker": "Two matched pairs admit zero, one or two. An edge repeat or appendix need not mark a transfer.",
+      "first_step": "Test the middle multiplication with another independently attested ratio across the two sign forms.",
+      "reopening_condition": "Test the middle multiplication with another independently attested ratio across the two sign forms.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/further/REPORT.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-017"
+      ]
+    },
+    {
+      "id": "C049-Q6",
+      "topic": "HT 123a terminal amount and shared X",
+      "status": "evidence_limited",
+      "priority_if_changed": 6,
+      "blocker": "Assumptions include the proposed sign IDs, proper X, stable additive tails and exhaustive KI-RO rows. The plate establishes grouping only.",
+      "first_step": "Identify surviving continuation of six or an independent account with a fractional carry.",
+      "reopening_condition": "Identify surviving continuation of six or an independent account with a fractional carry.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/analysis/CHAIN.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-002"
+      ]
+    },
+    {
+      "id": "C049-Q7",
+      "topic": "Within-interval marking",
+      "status": "evidence_limited",
+      "priority_if_changed": 7,
+      "blocker": "Incidence ignores frequency. Seal interval and sign columns disputed. No personal identification.",
+      "first_step": "Obtain new independent photographs of both sides, HMs 452/5 and /30. GORILA II checked.",
+      "reopening_condition": "Obtain new independent photographs of both sides, HMs 452/5 and /30. GORILA II checked.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/replicate/notes.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-008"
+      ]
+    },
+    {
+      "id": "C049-Q8",
+      "topic": "HM 3915 origin",
+      "status": "evidence_limited",
+      "priority_if_changed": 8,
+      "blocker": "Intent, provenance, cargo and identity are open. This cross-carrier comparison is with 158b.",
+      "first_step": "Seek an exact sample link to ceramic fabric evidence and third graph at PH Wa 32.",
+      "reopening_condition": "Seek an exact sample link to ceramic fabric evidence and third graph at PH Wa 32.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/vessel/REPORT.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-011"
+      ]
+    },
+    {
+      "id": "C049-Q9",
+      "topic": "Ritual transfer",
+      "status": "evidence_limited",
+      "priority_if_changed": 9,
+      "blocker": "Not an independent semantic identification. Supplied material destroys a putative agreement contrast.",
+      "first_step": "Use genuinely new well-preserved strings and mapped surfaces outside the 53 records.",
+      "reopening_condition": "Use genuinely new well-preserved strings and mapped surfaces outside the 53 records.",
+      "active": false,
+      "semantic_test_admitted": false,
+      "evidence_paths": [
+        "iterations/049/pi/LEDGER.md"
+      ],
+      "related_claim_ids": [
+        "LA-049-006"
+      ]
+    }
+  ],
+  "status": {
+    "highest_value_conditional_dependency": "Independently link the unit of plain and modified *303. Test HT94a.5 against an unannotated image and KH7a.5 against surviving edges.",
+    "publication": {
+      "github_inspected_on": "2026-12-12",
+      "github_commit_observed": "b04c56c9b5bbab6823be718909e53db9ed7943bf",
+      "site_metadata_scope": "C049 checked the public research repository read-only. Site metadata is historical. No release."
+    },
+    "canonical_paths": {
+      "restart": "iterations/049/RESTART.md",
+      "reader": "iterations/049/reader/read.py",
+      "prediction_ledger": "iterations/049/pi/LEDGER.md"
+    }
+  }
+}

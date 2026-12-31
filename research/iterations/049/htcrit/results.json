@@ -1,0 +1,252 @@
+{
+  "assumed_fractions": {
+    "J": "1/2",
+    "E": "1/4",
+    "X": "1/12",
+    "H": "1/3"
+  },
+  "exact": {
+    "HT123a_OLIV": {
+      "rows": [
+        "31",
+        "63/2",
+        "16",
+        "15"
+      ],
+      "sum": "187/2"
+    },
+    "HT123a_308": {
+      "rows": [
+        "33/4",
+        "35/4",
+        "49/12",
+        "17/4"
+      ],
+      "sum": "76/3"
+    },
+    "HT123a_KI": {
+      "rows": [
+        "13/12",
+        "25/12",
+        "3/4",
+        "3/4"
+      ],
+      "sum": "14/3"
+    },
+    "HT104": {
+      "rows": [
+        "91/2",
+        "41/2",
+        "29"
+      ],
+      "sum": "95"
+    }
+  },
+  "whole": {
+    "HT123a_OLIV": {
+      "floor": {
+        "row_sum": "93",
+        "round_total": "93"
+      },
+      "nearest_half_down": {
+        "row_sum": "93",
+        "round_total": "93"
+      },
+      "nearest_half_up": {
+        "row_sum": "94",
+        "round_total": "94"
+      },
+      "nearest_half_even": {
+        "row_sum": "94",
+        "round_total": "94"
+      },
+      "ceiling": {
+        "row_sum": "94",
+        "round_total": "94"
+      }
+    },
+    "HT123a_308": {
+      "floor": {
+        "row_sum": "24",
+        "round_total": "25"
+      },
+      "nearest_half_down": {
+        "row_sum": "25",
+        "round_total": "25"
+      },
+      "nearest_half_up": {
+        "row_sum": "25",
+        "round_total": "25"
+      },
+      "nearest_half_even": {
+        "row_sum": "25",
+        "round_total": "25"
+      },
+      "ceiling": {
+        "row_sum": "28",
+        "round_total": "26"
+      }
+    },
+    "HT123a_KI": {
+      "floor": {
+        "row_sum": "3",
+        "round_total": "4"
+      },
+      "nearest_half_down": {
+        "row_sum": "5",
+        "round_total": "5"
+      },
+      "nearest_half_up": {
+        "row_sum": "5",
+        "round_total": "5"
+      },
+      "nearest_half_even": {
+        "row_sum": "5",
+        "round_total": "5"
+      },
+      "ceiling": {
+        "row_sum": "7",
+        "round_total": "5"
+      }
+    },
+    "HT104": {
+      "floor": {
+        "row_sum": "94",
+        "round_total": "95"
+      },
+      "nearest_half_down": {
+        "row_sum": "94",
+        "round_total": "95"
+      },
+      "nearest_half_up": {
+        "row_sum": "96",
+        "round_total": "95"
+      },
+      "nearest_half_even": {
+        "row_sum": "95",
+        "round_total": "95"
+      },
+      "ceiling": {
+        "row_sum": "96",
+        "round_total": "95"
+      }
+    }
+  },
+  "half": {
+    "HT123a_OLIV": {
+      "floor": {
+        "row_sum": "187/2",
+        "round_total": "187/2"
+      },
+      "nearest_half_down": {
+        "row_sum": "187/2",
+        "round_total": "187/2"
+      },
+      "nearest_half_up": {
+        "row_sum": "187/2",
+        "round_total": "187/2"
+      },
+      "nearest_half_even": {
+        "row_sum": "187/2",
+        "round_total": "187/2"
+      },
+      "ceiling": {
+        "row_sum": "187/2",
+        "round_total": "187/2"
+      }
+    },
+    "HT123a_308": {
+      "floor": {
+        "row_sum": "49/2",
+        "round_total": "25"
+      },
+      "nearest_half_down": {
+        "row_sum": "49/2",
+        "round_total": "51/2"
+      },
+      "nearest_half_up": {
+        "row_sum": "26",
+        "round_total": "51/2"
+      },
+      "nearest_half_even": {
+        "row_sum": "25",
+        "round_total": "51/2"
+      },
+      "ceiling": {
+        "row_sum": "53/2",
+        "round_total": "51/2"
+      }
+    },
+    "HT123a_KI": {
+      "floor": {
+        "row_sum": "4",
+        "round_total": "9/2"
+      },
+      "nearest_half_down": {
+        "row_sum": "4",
+        "round_total": "9/2"
+      },
+      "nearest_half_up": {
+        "row_sum": "5",
+        "round_total": "9/2"
+      },
+      "nearest_half_even": {
+        "row_sum": "5",
+        "round_total": "9/2"
+      },
+      "ceiling": {
+        "row_sum": "6",
+        "round_total": "5"
+      }
+    },
+    "HT104": {
+      "floor": {
+        "row_sum": "95",
+        "round_total": "95"
+      },
+      "nearest_half_down": {
+        "row_sum": "95",
+        "round_total": "95"
+      },
+      "nearest_half_up": {
+        "row_sum": "95",
+        "round_total": "95"
+      },
+      "nearest_half_even": {
+        "row_sum": "95",
+        "round_total": "95"
+      },
+      "ceiling": {
+        "row_sum": "95",
+        "round_total": "95"
+      }
+    }
+  },
+  "strict_row_error_bound_for_n_at_least_3": "<4/n <= 4/3",
+  "KI_ceiling_by_partition_of_rows": {
+    "1|2|3|4": 7,
+    "14|2|3": 6,
+    "1|24|3": 6,
+    "1|2|34": 7,
+    "13|2|4": 6,
+    "134|2": 6,
+    "13|24": 5,
+    "1|23|4": 6,
+    "14|23": 5,
+    "1|234": 6,
+    "12|3|4": 6,
+    "124|3": 5,
+    "12|34": 6,
+    "123|4": 5,
+    "1234": 5
+  },
+  "ceil_by_shared_tail": {
+    "HT123a_OLIV": 94,
+    "HT123a_308": 27,
+    "HT123a_KI": 6,
+    "HT104": 95
+  },
+  "OLIV_sum_over_3_minus_308_sum": "35/6",
+  "KI_gap_to_six": "4/3",
+  "DA_TU_OLIV_plus_KI_minus_4_times_308": "-5/4"
+}

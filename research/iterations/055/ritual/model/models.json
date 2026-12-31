@@ -1,0 +1,732 @@
+{
+  "WEDJTU": {
+    "common_anchored": [
+      "*301",
+      "I-*301"
+    ],
+    "models": [
+      {
+        "cuts": [
+          1,
+          2
+        ],
+        "inventory": [
+          3,
+          2,
+          6
+        ],
+        "lexicon_signs": 29,
+        "forms": 36,
+        "extra": 30,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          3
+        ],
+        "inventory": [
+          3,
+          2,
+          6
+        ],
+        "lexicon_signs": 25,
+        "forms": 36,
+        "extra": 30,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          4
+        ],
+        "inventory": [
+          3,
+          2,
+          6
+        ],
+        "lexicon_signs": 21,
+        "forms": 36,
+        "extra": 30,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          2,
+          3
+        ],
+        "inventory": [
+          3,
+          1,
+          6
+        ],
+        "lexicon_signs": 25,
+        "forms": 18,
+        "extra": 12,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          2,
+          4
+        ],
+        "inventory": [
+          3,
+          1,
+          6
+        ],
+        "lexicon_signs": 20,
+        "forms": 18,
+        "extra": 12,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          3,
+          4
+        ],
+        "inventory": [
+          3,
+          1,
+          6
+        ],
+        "lexicon_signs": 22,
+        "forms": 18,
+        "extra": 12,
+        "recovered": []
+      }
+    ],
+    "equivalence": [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    ],
+    "flanks": {
+      "left": 3,
+      "right": 6,
+      "edges": 6,
+      "squares": 0,
+      "three_corner_trials": 0
+    }
+  },
+  "WEDJTUR": {
+    "common_anchored": [
+      "*301",
+      "I-*301"
+    ],
+    "models": [
+      {
+        "cuts": [
+          1,
+          2
+        ],
+        "inventory": [
+          3,
+          2,
+          7
+        ],
+        "lexicon_signs": 34,
+        "forms": 42,
+        "extra": 35,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          3
+        ],
+        "inventory": [
+          3,
+          3,
+          7
+        ],
+        "lexicon_signs": 31,
+        "forms": 63,
+        "extra": 56,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          4
+        ],
+        "inventory": [
+          3,
+          3,
+          6
+        ],
+        "lexicon_signs": 24,
+        "forms": 54,
+        "extra": 47,
+        "recovered": [
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          2,
+          3
+        ],
+        "inventory": [
+          3,
+          2,
+          7
+        ],
+        "lexicon_signs": 30,
+        "forms": 42,
+        "extra": 35,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          2,
+          4
+        ],
+        "inventory": [
+          3,
+          2,
+          6
+        ],
+        "lexicon_signs": 22,
+        "forms": 36,
+        "extra": 29,
+        "recovered": [
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          3,
+          4
+        ],
+        "inventory": [
+          4,
+          2,
+          6
+        ],
+        "lexicon_signs": 26,
+        "forms": 48,
+        "extra": 41,
+        "recovered": [
+          "U"
+        ]
+      }
+    ],
+    "equivalence": [
+      [
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        [
+          3,
+          4
+        ]
+      ]
+    ],
+    "flanks": {
+      "left": 3,
+      "right": 6,
+      "edges": 6,
+      "squares": 0,
+      "three_corner_trials": 0
+    }
+  },
+  "WETUR": {
+    "common_anchored": [
+      "*301",
+      "I-*301"
+    ],
+    "models": [
+      {
+        "cuts": [
+          1,
+          2
+        ],
+        "inventory": [
+          2,
+          2,
+          5
+        ],
+        "lexicon_signs": 25,
+        "forms": 20,
+        "extra": 15,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          3
+        ],
+        "inventory": [
+          2,
+          3,
+          5
+        ],
+        "lexicon_signs": 24,
+        "forms": 30,
+        "extra": 25,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          4
+        ],
+        "inventory": [
+          2,
+          3,
+          4
+        ],
+        "lexicon_signs": 19,
+        "forms": 24,
+        "extra": 19,
+        "recovered": [
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          2,
+          3
+        ],
+        "inventory": [
+          2,
+          2,
+          5
+        ],
+        "lexicon_signs": 22,
+        "forms": 20,
+        "extra": 15,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          2,
+          4
+        ],
+        "inventory": [
+          2,
+          2,
+          4
+        ],
+        "lexicon_signs": 16,
+        "forms": 16,
+        "extra": 11,
+        "recovered": [
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          3,
+          4
+        ],
+        "inventory": [
+          3,
+          2,
+          4
+        ],
+        "lexicon_signs": 19,
+        "forms": 24,
+        "extra": 19,
+        "recovered": [
+          "U"
+        ]
+      }
+    ],
+    "equivalence": [
+      [
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        [
+          3,
+          4
+        ]
+      ]
+    ],
+    "flanks": {
+      "left": 2,
+      "right": 4,
+      "edges": 4,
+      "squares": 0,
+      "three_corner_trials": 0
+    }
+  },
+  "WTUR": {
+    "common_anchored": [
+      "*301",
+      "I-*301"
+    ],
+    "models": [
+      {
+        "cuts": [
+          1,
+          2
+        ],
+        "inventory": [
+          2,
+          2,
+          4
+        ],
+        "lexicon_signs": 21,
+        "forms": 16,
+        "extra": 12,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          3
+        ],
+        "inventory": [
+          2,
+          3,
+          4
+        ],
+        "lexicon_signs": 21,
+        "forms": 24,
+        "extra": 20,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          4
+        ],
+        "inventory": [
+          2,
+          3,
+          3
+        ],
+        "lexicon_signs": 17,
+        "forms": 18,
+        "extra": 14,
+        "recovered": [
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          2,
+          3
+        ],
+        "inventory": [
+          2,
+          2,
+          4
+        ],
+        "lexicon_signs": 19,
+        "forms": 16,
+        "extra": 12,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          2,
+          4
+        ],
+        "inventory": [
+          2,
+          2,
+          3
+        ],
+        "lexicon_signs": 14,
+        "forms": 12,
+        "extra": 8,
+        "recovered": [
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          3,
+          4
+        ],
+        "inventory": [
+          3,
+          2,
+          3
+        ],
+        "lexicon_signs": 17,
+        "forms": 18,
+        "extra": 14,
+        "recovered": [
+          "U"
+        ]
+      }
+    ],
+    "equivalence": [
+      [
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        [
+          3,
+          4
+        ]
+      ]
+    ],
+    "flanks": {
+      "left": 2,
+      "right": 3,
+      "edges": 3,
+      "squares": 0,
+      "three_corner_trials": 0
+    }
+  },
+  "WEDJTURV": {
+    "common_anchored": [
+      "*301"
+    ],
+    "models": [
+      {
+        "cuts": [
+          1,
+          2
+        ],
+        "inventory": [
+          3,
+          2,
+          8
+        ],
+        "lexicon_signs": 38,
+        "forms": 48,
+        "extra": 40,
+        "recovered": []
+      },
+      {
+        "cuts": [
+          1,
+          3
+        ],
+        "inventory": [
+          3,
+          4,
+          7
+        ],
+        "lexicon_signs": 33,
+        "forms": 84,
+        "extra": 76,
+        "recovered": [
+          "W"
+        ]
+      },
+      {
+        "cuts": [
+          1,
+          4
+        ],
+        "inventory": [
+          3,
+          4,
+          6
+        ],
+        "lexicon_signs": 27,
+        "forms": 72,
+        "extra": 64,
+        "recovered": [
+          "W",
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          2,
+          3
+        ],
+        "inventory": [
+          4,
+          3,
+          7
+        ],
+        "lexicon_signs": 33,
+        "forms": 84,
+        "extra": 76,
+        "recovered": [
+          "W"
+        ]
+      },
+      {
+        "cuts": [
+          2,
+          4
+        ],
+        "inventory": [
+          4,
+          3,
+          6
+        ],
+        "lexicon_signs": 26,
+        "forms": 72,
+        "extra": 64,
+        "recovered": [
+          "W",
+          "U"
+        ]
+      },
+      {
+        "cuts": [
+          3,
+          4
+        ],
+        "inventory": [
+          5,
+          2,
+          6
+        ],
+        "lexicon_signs": 29,
+        "forms": 60,
+        "extra": 52,
+        "recovered": [
+          "W",
+          "U"
+        ]
+      }
+    ],
+    "equivalence": [
+      [
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        [
+          3,
+          4
+        ]
+      ]
+    ]
+  }
+}

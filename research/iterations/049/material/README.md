@@ -1,0 +1,30 @@
+# Physical evidence inventory for stone supports
+
+The unit is a catalogued object. Separate pieces with a shared inscription ID count once. No linguistic sign, reading, value, length or proposed translation enters the coding. The physical researcher saw incidental transcriptions and published interpretations during catalogue searches. Electronic filtering of later extracts reduced exposure but could not eliminate it. The researcher supplied the analysis lead with candidate IDs, general fields and bibliographic leads before release. No row values were sent until the analysis lead reported that the test was locked. This is a separation of roles, with incomplete blinding of the physical researcher.
+
+## Files
+
+- outcomes.csv records 55 objects. The 49 entries in the Davis catalogue index include bracketed IO Za <1>, retained as unresolved. Two later Petsofas tables and four audit-only objects supplement that list.
+- sources.csv gives URLs, access status and locator rules. A locator such as Y IV 24–27 means the description in Younger's entry for this ID, which cites GORILA IV, pp. 24–27. Most labels have one secondary source. A locator does not imply that the underlying plate was inspected.
+- controls.csv gives archaeological comparisons. Without independently identified texts these cannot enter a text–form test as negatives. Absence of an inscription ID in one account does not establish that the object was uninscribed.
+
+## Dictionary
+
+- id and key identify the same object with and without spaces. IO Za 1 represents the bracketed catalogue entry only. NO Za 1 is a possible alias of NE Za 1. KAN Za 1 also appears as GR Za 1 or GR Z 1.
+- frame is catalogue for 48 usable Davis entries and supplement for the two later published Petsofas pieces. The remaining labels denote an unresolved ID, a disputed inscription, a base of uncertain association or a provisional object. These five are retained for audit. The 50-object frame precedes any join to a text corpus.
+- museum contains the reported inventory number when available. HM denotes Heraklion, AM the Ashmolean and AN Agios Nikolaos. A plus sign joins fragments. Empty cells throughout mean unknown, contested, unavailable or inapplicable.
+- form gives the published physical designation. table is 1 for a conventionally classed offering table, including the Psychro table or kernos, and 0 for another reported form. IO Za 5 has an unresolved subtype but is clearly separated from tables by I n. 17. No use, substance, ritual or dedication follows from these labels.
+- plan records outer table shape. Square or rectangular is rectilinear. Round is circular. A curved inner lip alone does not determine the outer shape. Non-tables have no plan classification.
+- surface is top for an inscription explicitly on the upper face or horizontal rim and lateral for an exterior wall, side or vertical shoulder. This identifies the reported writing position. It need not be exclusive across a multi-part inscription. For KY Za 2 only the start is explicitly located in Y's comparison at TL Za 1. Exterior rim for SY Za 4 and the comparison to figure 19 for PK Za 11 are weaker grounds for lateral than explicit vertical-wall descriptions. Remove these three in a conservative sensitivity check. Reading direction, number of editorial sides and sign orientation were not converted to surface labels.
+- material is the published stone designation, without mineralogical reanalysis. Serpentine and steatite are retained separately.
+- context is broad provenance. Peak denotes a peak-sanctuary attribution, sanctuary denotes Kato Syme, and settlement includes houses and villas. Cave denotes the Psychro cave shelter. Slope separates the two lower Petsofas finds. Context is strongly tied to site, often revealed by the siglum, and does not demonstrate an object's use. PK Za 11 and 12 are attributed to the peak by K, with reservations in Y.
+- cavities records only explicitly counted primary receptacles. Just PS Za 2 has a secure count here. Do not impute one to all other objects. Decoration holes, corner perforations and fragments of central hollows are insufficient. A cavity-count contrast cannot be tested.
+- references points to sources.csv. notes records qualifications, context and some reported measurements. Measurements of fragments and complete objects are not directly comparable.
+
+## Disagreements and limits
+
+Y labels PK Za 10, 12, 15 and 20 round. K p. 73 reports only three round examples in the earlier set of eleven. P p. 128 independently confirms 20. The group total cannot identify the erroneous member. The first inventory left 12 unclassified, retained 10 and 15 from Y and withheld 18 because Y questions its plan. The choice of 12 alone lacks independent support. A conservative analysis should drop 10, 12 and 15 for plan, or run the purely Y-based alternative with 12 circular. Do not count the group total as independent verification of 10 or 15. F p. 166 appears to include PK Za 15 among top inscriptions whereas P p. 128 says only PK Za 20 among the round tables has top writing. The first inventory leaves the surface of 15 unknown.
+
+F p. 166 prints PS Za 1 in a top-surface list. K n. 5 independently identifies PS Za 2, the Davis entry. No distinct PS Za 1 is created. Y describes TL Za 1 as marble, F as alabaster. The material is missing even though both would fall outside a serpentine group. SY Za 1, called a bowl in an older transcription, is a pedestal table in Y. PR Za 1 is a limestone box in Y. Check results without SY Za 1, PR Za 1 and the uncertain IO Za 5 where the definition of a table matters.
+
+The frame is a documented convenience sample of inscribed stone vessels. It is neither a complete current corpus nor an independent excavation sample. Three further doubtful stone-vessel records are indexed in R, including one at Nerokourou. The list does not support merging the Vrysinas doubtful item with VRY Za 1. No object lacking a defensible join is added as a text observation. Negative controls cannot be inferred from blank text fields, and damage or omission is not proof of absence.

@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-31",
+  "completed_through": "055",
+  "next_available": "056",
+  "deciphered": false,
+  "goal": "Establish a construction whose action and relevant participant roles have independent support.",
+  "path_base": "repository root",
+  "workflow": "research/iterations/SMT.md",
+  "next_brief": "research/current/CURRENT_RESEARCH_BRIEF.md",
+  "frozen_through_048": "research/campaigns/PUBLISHED_FILES.json",
+  "archive_manifest_049_to_055": "research/iterations/SHA256SUMS",
+  "campaigns": [
+    {"id":"049","report":"research/iterations/049/REPORT.md"},
+    {"id":"050","report":"research/iterations/050-054/PRIOR_050.md"},
+    {"id":"051-054","report":"research/iterations/050-054/REPORT.md"},
+    {"id":"055","report":"research/iterations/055/README.md"}
+  ],
+  "reference": {
+    "method":"SMT-LIB 2",
+    "engine":"Z3",
+    "version":"4.13.3.0",
+    "logic":"QF_LRA",
+    "core_files":425,
+    "additional_jar_files":2,
+    "all_files":{"sat":176,"unsat":251},
+    "matrix_rows":{"sat":158,"unsat":226},
+    "checked_minimal_conflicts":21,
+    "checked_deletion_witnesses":138,
+    "quick_check":"python3 -B research/iterations/055/check.py",
+    "campaign_check":"python3 -B research/iterations/verify.py",
+    "legacy_check":"python3 -B scripts/verify-public-research.py"
+  },
+  "decisions": [
+    {"object":"KH 7a","retain":[18,28,38],"superseded":"Preference for 38 from the shared-rate model","source":"research/iterations/050-054/REPORT.md"},
+    {"object":"HT 123a","exclude":"Exact rowwise 4:1 adjustment with a proper additive tail. Exact pooled adjustment under shared J from HT 104, additive EJ, exact 25 + H and exhaustive KI-RO.","rival":"E without the disputed J or changed accounting scope can restore consistency.","source":"research/iterations/055/formal/REPORT.md"},
+    {"object":"PH Wa 32","retain":["RI","RA"],"limit":"The selected Knossos sign matches are retrospective.","source":"research/iterations/055/formal/SIGNS.md"},
+    {"object":"IO Za 6 and IO Za 2","retain":"I–*301 as candidate unit","limit":"Action and grammatical function unestablished.","source":"research/iterations/055/ritual/REPORT.md"}
+  ],
+  "priorities": [
+    "Evaluate the HT 123a line break independently of the predicted sum.",
+    "Resolve RI versus RA on PH Wa 32 independently of the proposed jar match.",
+    "Freeze any new object or genuinely new reading before using it for prediction. Track prior exposure."
+  ]
+}

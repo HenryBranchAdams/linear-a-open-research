@@ -1,0 +1,54 @@
+0 EJ proportional rank rows short
+0 EJ affine rank rows short
+0 EJ concave rank rows short
+0 EJ increasing rank rows short
+0 EJ increasing rank rows over
+0 E proportional rank rows over
+0 E proportional rank bounded over
+0 E affine rank rows over
+0 E affine rank bounded over
+0 E concave rank rows over
+0 E concave rank bounded over
+0 E increasing rank rows over
+0 E increasing rank bounded over
+1 EJ proportional rank rows short
+1 EJ proportional rank rows over
+1 EJ affine rank rows short
+1 EJ affine rank rows over
+1 EJ concave rank rows short
+1 EJ concave rank rows over
+1 EJ increasing rank rows short
+1 EJ increasing rank rows over
+1 E proportional rank rows short
+1 E proportional rank rows over
+1 E proportional rank bounded short
+1 E proportional rank bounded over
+1 E affine rank rows short
+1 E affine rank rows over
+1 E affine rank bounded short
+1 E affine rank bounded over
+1 E concave rank rows short
+1 E concave rank rows over
+1 E concave rank bounded short
+1 E concave rank bounded over
+1 E increasing rank rows short
+1 E increasing rank rows over
+1 E increasing rank bounded short
+1 E increasing rank bounded over
+2 EJ proportional rank rows over
+2 EJ affine rank rows over
+2 EJ concave rank rows over
+2 EJ increasing rank rows short
+2 EJ increasing rank rows over
+2 E proportional rank rows short
+2 E proportional rank bounded short
+2 E affine rank rows short
+2 E affine rank bounded short
+2 E concave rank rows short
+2 E concave rank bounded short
+2 E increasing rank rows short
+2 E increasing rank bounded short
+SMT 3 [{'DA': 'AB001', 'I': 'AB028', 'JA': 'AB057', 'PI': 'AB039', 'SE': 'AB009', 'TA': 'AB059', 'TO': 'AB005'}]
+SMT 4 [{'DA': 'AB001', 'I': 'AB028', 'JA': 'AB057', 'PA': 'AB003', 'PI': 'AB039', 'SE': 'AB009', 'TA': 'AB059', 'TO': 'AB005'}]
+SMT 6 [{'DA': 'AB001', 'I': 'AB028', 'JA': 'AB057', 'KI': 'AB067', 'PA': 'AB003', 'PI': 'AB039', 'RI': 'AB053', 'RO': 'AB002', 'SE': 'AB009', 'SU': 'AB058', 'TA': 'AB059', 'TO': 'AB005'}, {'DA': 'AB001', 'I': 'AB028', 'JA': 'AB057', 'KI': 'AB053', 'PA': 'AB003', 'PI': 'AB039', 'RI': 'AB030', 'RO': 'AB010', 'SE': 'AB009', 'SU': 'AB008', 'TA': 'AB059', 'TO': 'AB005'}]
+Z3 4.13.3.0 Counter({'unsat': 250, 'sat': 175}) including internal tests 774

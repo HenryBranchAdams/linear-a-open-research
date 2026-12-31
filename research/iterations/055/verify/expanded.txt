@@ -1,0 +1,10 @@
+lb 750 97 75
+primary [4, 6, 4, 6] ['a-ra-na', 'a-ti', 'di-de', 'ka-sa', 'pa-ja', 'qa-qa'] [(6, 're', 'ru', 'ro'), (5, 'ru', 'tu', 'ro'), (5, 'ru', 'ta', 'ro')] ['a-ra-na-ro', 'a-ti-ro', 'di-de-ro', 'ka-sa-ro', 'pa-ja-ro', 'qa-qa-ro']
+broad [4, 7, 4, 7] ['a-ra-na', 'a-ti', 'di-de', 'ka-sa', 'pa-ja', 'qa-qa', 'te-ja'] [(7, 're', 'ru', 'ro'), (6, 'ja', 'ru', 'ro'), (5, 'ru', 'tu', 'ro')] ['a-ra-na-ro', 'a-ti-ro', 'di-de-ro', 'ka-sa-ro', 'pa-ja-ro', 'qa-qa-ro']
+[['a-ka-ru', False, True], ['ka-sa-ru', True, True]]
+{'a-ka-ru': ['to'], 'a-ra-na-re': ['ro'], 'a-ta-re': ['qe'], 'a-ti-ru': ['ka', 'ro'], 'da-ta-re': [], 'di-de-ru': ['ro'], 'ja-mi-da-re': [], 'ka-po-ru': [], 'ka-sa-ru': ['ro', 'to'], 'ke-ki-ru': [], 'ku-tu-ko-re': [], 'mi-ru-ta-ra-re': [], 'na-da-re': [], 'pa-da-ru': [], 'pa-ja-re': ['ni', 'ro'], 'qa-qa-ru': ['ro'], 'qe-ku-re': [], 'si-da-re': [], 'wa-tu-ma-re': []}
+lb2 853 103 75
+primary [4, 6, 4, 6] ['a-ra-na', 'a-ti', 'di-de', 'ka-sa', 'pa-ja', 'qa-qa'] [(6, 're', 'ru', 'ro'), (5, 'ru', 'tu', 'ro'), (5, 'ru', 'ta', 'ro')] ['a-ra-na-ro', 'di-de-ro', 'ka-sa-ro', 'pa-ja-ro', 'qa-qa-ro']
+broad [4, 7, 4, 7] ['a-ra-na', 'a-ti', 'di-de', 'ka-sa', 'pa-ja', 'qa-qa', 'te-ja'] [(7, 're', 'ru', 'ro'), (6, 'ja', 'ru', 'ro'), (5, 'ru', 'tu', 'ro')] ['a-ra-na-ro', 'di-de-ro', 'ka-sa-ro', 'pa-ja-ro', 'qa-qa-ro', 'te-ja-ro']
+[['a-ka-ru', False, True], ['ka-sa-ru', True, True]]
+{'a-ka-ru': ['de', 'to'], 'a-ra-na-re': ['ro'], 'a-ta-re': ['qe'], 'a-ti-ru': ['ka', 'ro'], 'da-ta-re': [], 'di-de-ru': ['ro'], 'ja-mi-da-re': [], 'ka-po-ru': [], 'ka-sa-ru': ['ro', 'to'], 'ke-ki-ru': [], 'ku-tu-ko-re': [], 'mi-ru-ta-ra-re': [], 'na-da-re': [], 'pa-da-ru': [], 'pa-ja-re': ['ni', 'ro'], 'qa-qa-ru': ['ro'], 'qe-ku-re': [], 'si-da-re': [], 'wa-tu-ma-re': []}

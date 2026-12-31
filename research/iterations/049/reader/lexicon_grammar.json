@@ -1,0 +1,31 @@
+{
+ "version": "049.5",
+ "conventional_icon_proxies": {
+  "𐙉": "grain?",
+  "𐙋": "olives?",
+  "𐙖": "oil family?",
+  "𐙍": "wine?",
+  "𐙇": "person?"
+ },
+ "structural": {
+  "𐙂𐘁": "aggregate cue?",
+  "𐘸𐘁": "separate field or list heading?"
+ },
+ "exact_formula_proxies": [
+  "𐘉𐘅𐘾𐘅𐘤",
+  "𐘉𐘅𐘘𐘾𐘅𐘤",
+  "𐘇𐘳𐘚𐙕𐘮𐘱"
+ ],
+ "new_sound_values": {},
+ "new_content_words": {},
+ "roles": {},
+ "secure_names": {},
+ "rule": "See PRE08. Structural evaluation uses original C047 index. No imputation inside a gap.",
+ "columns": [
+  "zero-based position",
+  "indexed Unicode",
+  "index alias (including speculative values)",
+  "class",
+  "minimal interpretation or ?"
+ ]
+}

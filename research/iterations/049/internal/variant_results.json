@@ -1,0 +1,405 @@
+{
+ "counts": [
+  {
+   "contrast": "PY",
+   "counts00_01_10_11": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "fisher_two_sided": 1.0,
+   "leave_out_score_covered_n": [
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     3
+    ]
+   ],
+   "n": 3,
+   "rows": [
+    "M015",
+    "M036",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "PZ",
+   "counts00_01_10_11": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "fisher_two_sided": 0.3333333333333333,
+   "leave_out_score_covered_n": [
+    [
+     2.0,
+     2,
+     3
+    ],
+    [
+     2.0,
+     2,
+     3
+    ]
+   ],
+   "n": 3,
+   "rows": [
+    "M036",
+    "M044",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "PA",
+   "counts00_01_10_11": [
+    3,
+    1,
+    0,
+    1
+   ],
+   "fisher_two_sided": 0.4,
+   "leave_out_score_covered_n": [
+    [
+     3.0,
+     4,
+     5
+    ],
+    [
+     3.0,
+     5,
+     5
+    ]
+   ],
+   "n": 5,
+   "rows": [
+    "M001",
+    "M015",
+    "M036",
+    "M044",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "PB",
+   "counts00_01_10_11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "fisher_two_sided": 1.0,
+   "leave_out_score_covered_n": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "n": 2,
+   "rows": [
+    "M036",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "YZ",
+   "counts00_01_10_11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "fisher_two_sided": 1.0,
+   "leave_out_score_covered_n": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "n": 2,
+   "rows": [
+    "M036",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "YA",
+   "counts00_01_10_11": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "fisher_two_sided": 0.3333333333333333,
+   "leave_out_score_covered_n": [
+    [
+     4.0,
+     4,
+     4
+    ],
+    [
+     4.0,
+     4,
+     4
+    ]
+   ],
+   "n": 4,
+   "rows": [
+    "M015",
+    "M036",
+    "M043",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "YB",
+   "counts00_01_10_11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "fisher_two_sided": 1.0,
+   "leave_out_score_covered_n": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "n": 2,
+   "rows": [
+    "M036",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "ZA",
+   "counts00_01_10_11": [
+    3,
+    1,
+    0,
+    1
+   ],
+   "fisher_two_sided": 0.4,
+   "leave_out_score_covered_n": [
+    [
+     3.0,
+     4,
+     5
+    ],
+    [
+     3.0,
+     5,
+     5
+    ]
+   ],
+   "n": 5,
+   "rows": [
+    "M012",
+    "M035",
+    "M036",
+    "M044",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "ZB",
+   "counts00_01_10_11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "fisher_two_sided": 1.0,
+   "leave_out_score_covered_n": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "n": 2,
+   "rows": [
+    "M036",
+    "M050"
+   ]
+  },
+  {
+   "contrast": "AB",
+   "counts00_01_10_11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "fisher_two_sided": 1.0,
+   "leave_out_score_covered_n": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "n": 2,
+   "rows": [
+    "M036",
+    "M050"
+   ]
+  }
+ ],
+ "join_across_bars": {
+  "composed_bits": 2.1450323291426834,
+  "composed_hit": 0.45,
+  "copy_bits": 2.2599974316796363,
+  "copy_hit": 0.325,
+  "gain_vs_copy": 0.11496510253695291,
+  "gain_vs_independent": 0.3103301228635198,
+  "independent_bits": 2.455362452006203,
+  "independent_hit": 0.45,
+  "n_masks": 26,
+  "n_rows": 4,
+  "pair_unseen": 0.5416666666666666
+ },
+ "joint": {
+  "composed_bits": 2.1450323291426834,
+  "composed_hit": 0.45,
+  "copy_bits": 2.2599974316796363,
+  "copy_hit": 0.325,
+  "gain_vs_copy": 0.11496510253695291,
+  "gain_vs_independent": 0.3103301228635198,
+  "independent_bits": 2.455362452006203,
+  "independent_hit": 0.45,
+  "n_masks": 26,
+  "n_rows": 4,
+  "pair_unseen": 0.5416666666666666
+ },
+ "leave_two_out_without_M036": {
+  "composed_bits": 1.8584031797804161,
+  "composed_hit": 0.6,
+  "copy_bits": 1.8921603256289383,
+  "copy_hit": 0.43333333333333335,
+  "gain_vs_copy": 0.033757145848522185,
+  "gain_vs_independent": -0.14403306833142326,
+  "independent_bits": 1.7143701114489929,
+  "independent_hit": 0.6666666666666666,
+  "n_masks": 16,
+  "n_rows": 3,
+  "pair_unseen": 0.5333333333333333
+ },
+ "leave_two_out_without_M050": {
+  "composed_bits": 2.396222038486228,
+  "composed_hit": 0.2222222222222222,
+  "copy_bits": 2.466839729098215,
+  "copy_hit": 0.1111111111111111,
+  "gain_vs_copy": 0.07061769061198708,
+  "gain_vs_independent": 0.2689137695338921,
+  "independent_bits": 2.66513580802012,
+  "independent_hit": 0.3333333333333333,
+  "n_masks": 16,
+  "n_rows": 3,
+  "pair_unseen": 0.6333333333333333
+ },
+ "null": {
+  "all": {
+   "movable_strata": 5,
+   "results": {
+    "composed_hit": {
+     "mean": 0.373079247957312,
+     "p_high": 0.3135
+    },
+    "gain_vs_copy": {
+     "mean": 0.05728546018194044,
+     "p_high": 0.4055
+    },
+    "gain_vs_independent": {
+     "mean": -0.1897293582469617,
+     "p_high": 0.0655
+    }
+   }
+  },
+  "coverage": {
+   "movable_strata": 8,
+   "results": {
+    "composed_hit": {
+     "mean": 0.2523470068367517,
+     "p_high": 0.0675
+    },
+    "gain_vs_copy": {
+     "mean": 0.07792093407209061,
+     "p_high": 0.496
+    },
+    "gain_vs_independent": {
+     "mean": -0.03014386359519328,
+     "p_high": 0.37
+    }
+   }
+  },
+  "richness": {
+   "movable_strata": 9,
+   "results": {
+    "composed_hit": {
+     "mean": 0.24079122894780722,
+     "p_high": 0.073
+    },
+    "gain_vs_copy": {
+     "mean": 0.031287542852983165,
+     "p_high": 0.302
+    },
+    "gain_vs_independent": {
+     "mean": -0.0762473270709793,
+     "p_high": 0.202
+    }
+   }
+  }
+ },
+ "replicates": 1999,
+ "seed": 17041,
+ "selection": "post hoc",
+ "split_at_lines": {
+  "composed_bits": 2.0909335533399362,
+  "composed_hit": 0.45,
+  "copy_bits": 2.195373369161607,
+  "copy_hit": 0.325,
+  "gain_vs_copy": 0.10443981582167083,
+  "gain_vs_independent": 0.3076106794945428,
+  "independent_bits": 2.398544232834479,
+  "independent_hit": 0.45,
+  "n_masks": 22,
+  "n_rows": 4,
+  "pair_unseen": 0.525
+ }
+}

@@ -1,0 +1,673 @@
+{
+  "scope": "Conditional model space only. No ancient sign identifications or probabilities.",
+  "within_face_ordered_pairs": 7,
+  "cross_face_pairs": 8,
+  "descending_ranks_compatible_with_separate_faces": 15,
+  "counts": {
+    "n2_proper": {
+      "both": 66
+    },
+    "n2_collision": {
+      "both": 60,
+      "neither": 6
+    },
+    "n4_proper": {
+      "neither": 8,
+      "both": 485,
+      "H_1_9_only": 2
+    },
+    "n4_collision": {
+      "neither": 18,
+      "both": 475,
+      "H_1_9_only": 2
+    },
+    "n6_proper": {
+      "neither": 242,
+      "both": 660,
+      "H_1_9_only": 22
+    },
+    "n6_collision": {
+      "neither": 248,
+      "both": 654,
+      "H_1_9_only": 22
+    },
+    "two_amounts_proper": {
+      "neither": 224,
+      "both": 13580,
+      "H_1_9_only": 56
+    },
+    "two_amounts_collision": {
+      "neither": 1712,
+      "both": 12101,
+      "H_1_9_only": 47
+    }
+  },
+  "diagnostic_sets": {
+    "n2_proper": [],
+    "n2_collision": [],
+    "n4_proper": [
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "F",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "D",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      }
+    ],
+    "n4_collision": [
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "F",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "D",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      }
+    ],
+    "n6_proper": [
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "A",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "A",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "A",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "L3",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "A",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "L3",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "L3",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "L4",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L2",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L2",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L2",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "A",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "A",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "A",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L3",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "A",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "A",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "A",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "K",
+          "L2",
+          "A",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      }
+    ],
+    "n6_collision": [
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "A",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "A",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "A",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "E",
+          "L2",
+          "L3",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "A",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "L3",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "L3",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "F",
+          "L4",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L2",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L2",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L2",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "A",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "A",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "A",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "B",
+          "K",
+          "L3",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "A",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "431/420",
+        "sum_if_1_9": "179/180"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "57/56",
+        "sum_if_1_9": "71/72"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "L2",
+          "L6",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "A",
+          "L3",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "106/105",
+        "sum_if_1_9": "44/45"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "F",
+          "A",
+          "L4",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      },
+      {
+        "sign_set": [
+          "J",
+          "D",
+          "K",
+          "L2",
+          "A",
+          "H"
+        ],
+        "pass": "H_1_9_only",
+        "sum_if_1_7": "841/840",
+        "sum_if_1_9": "349/360"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+# Linear A research through C055
+
+**31 December 2026.** The project is seeking a construction whose action and participants can be identified from independent evidence. Linear A remains undeciphered. Begin with [the current assessment](../../CURRENT_STATE.md), [the Z3 workflow](SMT.md) and [the next research brief](../current/CURRENT_RESEARCH_BRIEF.md). The machine-readable handoff is [state.json](state.json).
+
+## What changed
+
+| Campaign | What to retain | Where to check |
+|---|---|---|
+| [049](049/REPORT.md) | A model predicts 38 on KH 7a. Its shared-rate premise faces a counterexample on HT 89. | [Decision log](049/pi/LEDGER.md), [campaign records](049/REGISTRY_APPEND.json), [reader](049/reader/read.py) |
+| [050](050-054/PRIOR_050.md) | The conditions needed to single out 38 remain unconfirmed. The surviving work for 050 is the report. | [Later tests](050-054/challenge/REPORT.md) |
+| [051–054](050-054/REPORT.md) | Keep 18, 28 and 38 open. Withdraw the previous preference for 38. Preserve B as a variable and treat ⅕ as a working hypothesis. Separate account sections until a common unit and scope are justified. | [Calculations](050-054/README.md), [totals](050-054/totals/REPORT.md), [HT 16](050-054/literature.md) |
+| [055](055/README.md) | Test exact row and pooled ratios separately. The reading at the line break changes which models survive. Sign matches remain retrospective. | [Formal results](055/formal/REPORT.md), [sign tests](055/formal/SIGNS.md), [offline report](055/Linear_A_055.html) |
+
+The [C048 release](../campaigns/PUBLIC_RELEASE.md) remains frozen. Its references to the next campaign describe that checkpoint. Follow the later decisions here when a claim has been revised. The current research record is maintained separately from the live site.
+
+## Check a clean checkout
+
+Use Python 3.12 with assertions enabled. From the repository root on Linux or macOS, run the following commands. A compatible installed Z3 shared library also works without pip. Set `Z3_LIB` to its absolute path if needed.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r research/iterations/requirements.txt
+python3 -B research/iterations/055/check.py
+python3 -B research/iterations/verify.py
+python3 -B scripts/verify-public-research.py
+```
+
+The quick C055 check regenerates the model families and replays the archived queries. The broader check includes that test, verifies the 954 entries in [SHA256SUMS](SHA256SUMS), rebuilds the reader, reruns selected C049 and C051–054 calculations, checks derived tables and runs the starter. The last command separately checks the older public release through C048. These tests use temporary directories and need no network after dependencies are installed. The reference run used Python 3.12 and the native Z3 4.13.3.0 library. NumPy 2.3.5 was used for optional graphic comparisons.
+
+## Rebuild and inspect the evidence
+
+For exploratory runs, use a disposable checkout. Some original scripts overwrite derived files. Run `python3 -B research/iterations/build_reader.py` from the root to materialize the three ignored `annotated.jsonl` working inputs. It preserves differing local inputs by stopping. Then try these commands.
+
+```sh
+python3 -B research/iterations/049/reader/read.py HT94a
+python3 -B research/iterations/049/reader/order.py KH11
+python3 -B research/iterations/055/material/ht12.py research/iterations/055/prior
+```
+
+The public reader combines the [C047 token overlay](../campaigns/iterations/047/analysis/overlays/working_discovery_snapshot.json) with [C049 metadata](049/reader/metadata.json). Each metadata row contains site, indexed hand, locator, presence of AB28 followed by A301, presence of A520 and short local matches around U+10719. These measurements replace the continuous source copy. The token lists, flags, annotations and locators were checked against all 1,721 original reader records. They include fragments, overlaps, different faces and derivative reports. Count independent objects explicitly.
+
+The original reader file had SHA-256 `830b52d4eb9ad88a28fa940ae3018042e45e7f32a18e618eb9fe9c5b41b3e0ee`. The public projection has SHA-256 `10415d9b857c8852c66da0b8b5136c67b5f3979d6ca93ec41d8918e9f10f4d06`. Public adaptations cover the C049 reader and sign audit, the C051 totals input, the C055 ritual screen and the HT 12 digest check. The numeric conclusions and 427 original solver queries are unchanged.
+
+## Scope and credits
+
+This edition includes authored reports, reviews, models, tables, negative results, source locators and checks. The historical restart notes and verification receipts refer to the original working layout. Those receipts document earlier runs. The public checks above define the reproducible subset. Original nested backups, duplicate earlier state, archive assembly scripts, account identifiers, full scholarly caches, plate images and pixel arrays are excluded.
+
+For direct remeasurement of GORILA I, supply a lawful local copy and follow [the C049 extraction code](049/analysis/extract.py), [additional samples](049/analysis/profile_extract.py) and [C055 measurement notes](055/verify/REPORT.md). Earlier image commitments refer to the corresponding original inputs. Other optional comparisons require the specific secondary corpora described in [the C049 comparison](049/comparison/REPORT.md) and [the C055 name study](055/names/README.md). No original photographs or complete third-party source editions are required for the regression suite.
+
+See [licensing and attribution](../../LICENSES.md) and [the source guide](../current/SOURCE_GUIDE.md). Preserve the attribution and noncommercial share-alike terms of the SigLA and DĀMOS derivatives when reusing data.

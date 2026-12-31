@@ -1,0 +1,1753 @@
+{
+ "object": {
+  "n": 11,
+  "selected": 11,
+  "order": 11,
+  "rank_forces_adjacency": 5,
+  "rank_never_adjacent": 0,
+  "rank_expected": 7.785714285714286,
+  "forecasts": [
+   {
+    "source": "HT27a",
+    "offset": 31,
+    "hand": "HT Scribe 11",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT28a",
+    "offset": 21,
+    "hand": "HT Scribe 13",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 1,
+    "rank_order": 3,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT28b",
+    "offset": 6,
+    "hand": "HT Scribe 13",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 2,
+    "rank_adjacent": 1,
+    "rank_order": 2,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT30",
+    "offset": 9,
+    "hand": "HT Scribe 1",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 7,
+    "rank_adjacent": 2,
+    "rank_order": 7,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT30",
+    "offset": 31,
+    "hand": "HT Scribe 1",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT91",
+    "offset": 11,
+    "hand": "HT Scribe 15",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT100",
+    "offset": 22,
+    "hand": "",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 1,
+    "rank_order": 3,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT114a",
+    "offset": 3,
+    "hand": "HT Scribe 4",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT121",
+    "offset": 5,
+    "hand": "HT Scribe 4",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT130",
+    "offset": 16,
+    "hand": "HT Scribe 19",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "KH11",
+    "offset": 25,
+    "hand": "KH Scribe 2",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   }
+  ]
+ },
+ "hand": {
+  "n": 10,
+  "selected": 10,
+  "order": 10,
+  "rank_forces_adjacency": 3,
+  "rank_never_adjacent": 0,
+  "rank_expected": 6.483333333333333,
+  "forecasts": [
+   {
+    "source": "HT27a",
+    "offset": 31,
+    "hand": "HT Scribe 11",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT28a",
+    "offset": 21,
+    "hand": "HT Scribe 13",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 1,
+    "rank_order": 3,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT28b",
+    "offset": 6,
+    "hand": "HT Scribe 13",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 2,
+    "rank_adjacent": 1,
+    "rank_order": 2,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT30",
+    "offset": 9,
+    "hand": "HT Scribe 1",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 10,
+    "rank_adjacent": 4,
+    "rank_order": 10,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT30",
+    "offset": 31,
+    "hand": "HT Scribe 1",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT91",
+    "offset": 11,
+    "hand": "HT Scribe 15",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 4,
+    "rank_adjacent": 1,
+    "rank_order": 4,
+    "rank_actual_in_best": false,
+    "observed": true
+   },
+   {
+    "source": "HT114a",
+    "offset": 3,
+    "hand": "HT Scribe 4",
+    "training_max": 6,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 6,
+    "witnesses": [
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT121",
+    "offset": 5,
+    "hand": "HT Scribe 4",
+    "training_max": 6,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 6,
+    "witnesses": [
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT130",
+    "offset": 16,
+    "hand": "HT Scribe 19",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91",
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "KH11",
+    "offset": 25,
+    "hand": "KH Scribe 2",
+    "training_max": 7,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 7,
+    "witnesses": [
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   }
+  ]
+ },
+ "site": {
+  "n": 11,
+  "selected": 1,
+  "order": 11,
+  "rank_forces_adjacency": 1,
+  "rank_never_adjacent": 0,
+  "rank_expected": 5.485714285714286,
+  "forecasts": [
+   {
+    "source": "HT27a",
+    "offset": 31,
+    "hand": "HT Scribe 11",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 10,
+    "rank_adjacent": 4,
+    "rank_order": 10,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT28a",
+    "offset": 21,
+    "hand": "HT Scribe 13",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 6,
+    "rank_adjacent": 3,
+    "rank_order": 6,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT28b",
+    "offset": 6,
+    "hand": "HT Scribe 13",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 6,
+    "rank_adjacent": 3,
+    "rank_order": 6,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT30",
+    "offset": 9,
+    "hand": "HT Scribe 1",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 15,
+    "rank_adjacent": 5,
+    "rank_order": 15,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT30",
+    "offset": 31,
+    "hand": "HT Scribe 1",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT91",
+    "offset": 11,
+    "hand": "HT Scribe 15",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 21,
+    "rank_adjacent": 6,
+    "rank_order": 21,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT100",
+    "offset": 22,
+    "hand": "",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 15,
+    "rank_adjacent": 5,
+    "rank_order": 15,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT114a",
+    "offset": 3,
+    "hand": "HT Scribe 4",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 10,
+    "rank_adjacent": 4,
+    "rank_order": 10,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT121",
+    "offset": 5,
+    "hand": "HT Scribe 4",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 10,
+    "rank_adjacent": 4,
+    "rank_order": 10,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "HT130",
+    "offset": 16,
+    "hand": "HT Scribe 19",
+    "training_max": 3,
+    "training_leaders": [
+     [
+      "𐘛𐘯𐙁𐘙",
+      "𐘤𐘢𐘸"
+     ]
+    ],
+    "selected": false,
+    "pair_precedence": 1,
+    "witnesses": [
+     "KH11"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 3,
+    "rank_adjacent": 2,
+    "rank_order": 3,
+    "rank_actual_in_best": true,
+    "observed": true
+   },
+   {
+    "source": "KH11",
+    "offset": 25,
+    "hand": "KH Scribe 2",
+    "training_max": 8,
+    "training_leaders": [
+     [
+      "𐘝",
+      "𐙍"
+     ]
+    ],
+    "selected": true,
+    "pair_precedence": 8,
+    "witnesses": [
+     "HT100",
+     "HT114",
+     "HT121",
+     "HT130",
+     "HT27",
+     "HT28",
+     "HT30",
+     "HT91"
+    ],
+    "partial_rank_between": [],
+    "rank_tied_best": 1,
+    "rank_adjacent": 1,
+    "rank_order": 1,
+    "rank_actual_in_best": true,
+    "observed": true
+   }
+  ]
+ },
+ "forward": {
+  "n": 26,
+  "nonterminal": 18,
+  "hits": 11,
+  "events": [
+   [
+    "HT6a",
+    7,
+    "𐘢𐘳𐘱"
+   ],
+   [
+    "HT6a",
+    33,
+    null
+   ],
+   [
+    "HT12",
+    24,
+    "𐚼"
+   ],
+   [
+    "HT18",
+    14,
+    null
+   ],
+   [
+    "HT27a",
+    41,
+    "𐙍"
+   ],
+   [
+    "HT28a",
+    24,
+    "𐙍"
+   ],
+   [
+    "HT28b",
+    12,
+    "𐙍"
+   ],
+   [
+    "HT30",
+    9,
+    "𐙍"
+   ],
+   [
+    "HT30",
+    34,
+    "𐙍"
+   ],
+   [
+    "HT89",
+    26,
+    null
+   ],
+   [
+    "HT90",
+    6,
+    "𐜉"
+   ],
+   [
+    "HT90",
+    16,
+    "𐜗"
+   ],
+   [
+    "HT91",
+    23,
+    "𐙍"
+   ],
+   [
+    "HT96b",
+    15,
+    null
+   ],
+   [
+    "HT100",
+    26,
+    "𐙍"
+   ],
+   [
+    "HT114a",
+    9,
+    "𐙍"
+   ],
+   [
+    "HT121",
+    11,
+    "𐙍"
+   ],
+   [
+    "HT125b",
+    17,
+    null
+   ],
+   [
+    "HT129",
+    8,
+    null
+   ],
+   [
+    "HT130",
+    19,
+    "𐙍"
+   ],
+   [
+    "KH8",
+    10,
+    null
+   ],
+   [
+    "KH11",
+    28,
+    "𐙍"
+   ],
+   [
+    "KH20",
+    15,
+    null
+   ],
+   [
+    "KH88",
+    4,
+    "𐘫𐘦"
+   ],
+   [
+    "ZA1a",
+    5,
+    "𐘍"
+   ],
+   [
+    "ZA8",
+    5,
+    "𐙂𐘹𐘺𐘙"
+   ]
+  ]
+ },
+ "reverse": {
+  "n": 19,
+  "nonterminal": 16,
+  "hits": 11,
+  "events": [
+   [
+    "HT17",
+    4,
+    null
+   ],
+   [
+    "HT19",
+    4,
+    null
+   ],
+   [
+    "HT23a",
+    20,
+    "𐛚"
+   ],
+   [
+    "HT27a",
+    45,
+    "𐘝"
+   ],
+   [
+    "HT28a",
+    27,
+    "𐘝"
+   ],
+   [
+    "HT28b",
+    15,
+    "𐘝"
+   ],
+   [
+    "HT28b",
+    30,
+    "𐜉"
+   ],
+   [
+    "HT30",
+    13,
+    "𐘝"
+   ],
+   [
+    "HT30",
+    37,
+    "𐘝"
+   ],
+   [
+    "HT35",
+    26,
+    "𐚻"
+   ],
+   [
+    "HT91",
+    26,
+    "𐘝"
+   ],
+   [
+    "HT100",
+    30,
+    "𐘝"
+   ],
+   [
+    "HT114a",
+    12,
+    "𐘝"
+   ],
+   [
+    "HT121",
+    14,
+    "𐘝"
+   ],
+   [
+    "HT130",
+    22,
+    "𐘝"
+   ],
+   [
+    "KH11",
+    12,
+    "𐜚"
+   ],
+   [
+    "KH11",
+    31,
+    "𐘝"
+   ],
+   [
+    "ZA11a",
+    18,
+    "𐘶"
+   ],
+   [
+    "ZA15b",
+    9,
+    null
+   ]
+  ]
+ },
+ "broader": [
+  [
+   "HT27a",
+   [
+    [
+     41,
+     "𐘝"
+    ],
+    [
+     45,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT28a",
+   [
+    [
+     24,
+     "𐘝"
+    ],
+    [
+     27,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT28b",
+   [
+    [
+     12,
+     "𐘝"
+    ],
+    [
+     15,
+     "𐙍"
+    ],
+    [
+     19,
+     "𐘝"
+    ],
+    [
+     23,
+     "𐙍"
+    ],
+    [
+     30,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT30",
+   [
+    [
+     9,
+     "𐘝"
+    ],
+    [
+     13,
+     "𐙍"
+    ],
+    [
+     34,
+     "𐘝"
+    ],
+    [
+     37,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT44a",
+   [
+    [
+     16,
+     "𐝫𐘝"
+    ],
+    [
+     19,
+     "𐙍𐝫"
+    ]
+   ]
+  ],
+  [
+   "HT44b",
+   [
+    [
+     6,
+     "𐘝𐝫"
+    ],
+    [
+     8,
+     "𐝫𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT89",
+   [
+    [
+     26,
+     "𐘝"
+    ],
+    [
+     30,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT91",
+   [
+    [
+     23,
+     "𐘝"
+    ],
+    [
+     26,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT99a",
+   [
+    [
+     7,
+     "𐘝"
+    ],
+    [
+     10,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT100",
+   [
+    [
+     26,
+     "𐘝"
+    ],
+    [
+     30,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT114a",
+   [
+    [
+     9,
+     "𐘝"
+    ],
+    [
+     12,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT121",
+   [
+    [
+     11,
+     "𐘝"
+    ],
+    [
+     14,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "HT130",
+   [
+    [
+     19,
+     "𐘝"
+    ],
+    [
+     22,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "KH9",
+   [
+    [
+     6,
+     "𐘝"
+    ],
+    [
+     21,
+     "𐙍𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH11",
+   [
+    [
+     12,
+     "𐙍"
+    ],
+    [
+     28,
+     "𐘝"
+    ],
+    [
+     31,
+     "𐙍"
+    ]
+   ]
+  ],
+  [
+   "KH91",
+   [
+    [
+     9,
+     "𐙍𐝫"
+    ],
+    [
+     22,
+     "𐘝𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH103",
+   [
+    [
+     9,
+     "𐘝"
+    ],
+    [
+     14,
+     "𐝫𐙍"
+    ]
+   ]
+  ]
+ ],
+ "conflicting_orders": [
+  [
+   "DA-RE",
+   "U-*325-ZA",
+   [
+    "HT10"
+   ],
+   [
+    "HT85"
+   ]
+  ],
+  [
+   "DA-RE",
+   "TA-NA-TI",
+   [
+    "HT10"
+   ],
+   [
+    "HT7"
+   ]
+  ],
+  [
+   "DA-SI-*118",
+   "KU-ZU-NI",
+   [
+    "HT85"
+   ],
+   [
+    "HT13"
+   ]
+  ],
+  [
+   "PA-DE",
+   "*324-DI-RA",
+   [
+    "HT9"
+   ],
+   [
+    "HT122"
+   ]
+  ],
+  [
+   "DI-NA-U",
+   "TA-I-AROM",
+   [
+    "HT9"
+   ],
+   [
+    "HT9"
+   ]
+  ],
+  [
+   "DI-NA-U",
+   "QE-PU",
+   [
+    "HT9"
+   ],
+   [
+    "HT9"
+   ]
+  ],
+  [
+   "DI-NA-U",
+   "*324-DI-RA",
+   [
+    "HT9"
+   ],
+   [
+    "HT9"
+   ]
+  ],
+  [
+   "A-RI-SU",
+   "KI",
+   [
+    "HT118"
+   ],
+   [
+    "HT118"
+   ]
+  ],
+  [
+   "QA-QA-RU",
+   "KI",
+   [
+    "HT118"
+   ],
+   [
+    "HT118"
+   ]
+  ],
+  [
+   "NI",
+   "*304",
+   [
+    "HT90"
+   ],
+   [
+    "HT125",
+    "HT129"
+   ]
+  ],
+  [
+   "NI",
+   "OLE+DI",
+   [
+    "HT90"
+   ],
+   [
+    "HT28"
+   ]
+  ],
+  [
+   "NI",
+   "OLE+U",
+   [
+    "HT100"
+   ],
+   [
+    "HT91",
+    "HT96"
+   ]
+  ],
+  [
+   "NI",
+   "OLE+MI",
+   [
+    "HT100",
+    "HT90"
+   ],
+   [
+    "HT91"
+   ]
+  ],
+  [
+   "E",
+   "VIN",
+   [
+    "HT35"
+   ],
+   [
+    "HT23",
+    "HT91"
+   ]
+  ],
+  [
+   "E",
+   "QA2+[?]+PU",
+   [
+    "HT35"
+   ],
+   [
+    "HT12"
+   ]
+  ],
+  [
+   "SU",
+   "CYP",
+   [
+    "KH11"
+   ],
+   [
+    "KH11"
+   ]
+  ],
+  [
+   "KA",
+   "OLE+U",
+   [
+    "HT140"
+   ],
+   [
+    "HT140"
+   ]
+  ],
+  [
+   "QE-PU",
+   "*324-DI-RA",
+   [
+    "HT9"
+   ],
+   [
+    "HT9"
+   ]
+  ],
+  [
+   "VIN",
+   "CYP",
+   [
+    "KH11"
+   ],
+   [
+    "HT100",
+    "HT23",
+    "HT27",
+    "HT30",
+    "KH11"
+   ]
+  ],
+  [
+   "VIN",
+   "QA2+[?]+PU",
+   [
+    "HT30"
+   ],
+   [
+    "HT35"
+   ]
+  ],
+  [
+   "VIN",
+   "OLE+U",
+   [
+    "HT100"
+   ],
+   [
+    "HT91"
+   ]
+  ],
+  [
+   "VIN",
+   "OLE+NE",
+   [
+    "HT100"
+   ],
+   [
+    "HT23"
+   ]
+  ],
+  [
+   "VIN",
+   "OLE+MI",
+   [
+    "HT100"
+   ],
+   [
+    "HT91"
+   ]
+  ],
+  [
+   "*301",
+   "[[KI+MU]]",
+   [
+    "HT127"
+   ],
+   [
+    "HT127"
+   ]
+  ],
+  [
+   "CYP",
+   "*306",
+   [
+    "KH11"
+   ],
+   [
+    "KH11"
+   ]
+  ],
+  [
+   "CYP",
+   "CYP+E",
+   [
+    "KH11"
+   ],
+   [
+    "KH11"
+   ]
+  ],
+  [
+   "*304",
+   "OLE+DI",
+   [
+    "HT28"
+   ],
+   [
+    "HT12",
+    "HT14"
+   ]
+  ],
+  [
+   "*306-TU",
+   "*324-DI-RA",
+   [
+    "HT9"
+   ],
+   [
+    "HT122"
+   ]
+  ],
+  [
+   "*308",
+   "MI+JA+RU",
+   [
+    "HT23",
+    "HT32"
+   ],
+   [
+    "HT35"
+   ]
+  ],
+  [
+   "*308",
+   "OLE+RI",
+   [
+    "HT23"
+   ],
+   [
+    "HT35"
+   ]
+  ],
+  [
+   "QA2+[?]+RE",
+   "MI+JA+RU",
+   [
+    "HT32"
+   ],
+   [
+    "HT23"
+   ]
+  ],
+  [
+   "MI+JA+RU",
+   "OLE+RI",
+   [
+    "HT35"
+   ],
+   [
+    "HT23"
+   ]
+  ],
+  [
+   "OLE+U",
+   "OLE+KI",
+   [
+    "HT101",
+    "HT28"
+   ],
+   [
+    "HT91",
+    "TY3"
+   ]
+  ],
+  [
+   "OLE+KI",
+   "OLE+MI",
+   [
+    "HT116",
+    "HT28",
+    "HT50",
+    "HT91"
+   ],
+   [
+    "HT101"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,12989 @@
+{
+ "KN": {
+  "examples": [
+   {
+    "A": [
+     "AB007-AB006-AB002",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "E-RI-NU",
+     "E-RI-KA",
+     "SU-KI-RI-TA",
+     "SU-KI-RI-TO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     7,
+     5,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB026-AB004",
+     "AB041-AB004-AB069",
+     "AB001-AB026-AB024-AB004",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "PA-RA-JA",
+     "PA-JA-NI",
+     "TA-RA-SI-JA",
+     "PU-TA-RI-JA"
+    ],
+    "freqA": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB028-AB001-AB001"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB026-AB004",
+     "AB041-AB004-AB069",
+     "AB001-AB026-AB024-AB004",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "PA-RA-JA",
+     "PA-JA-RO",
+     "TA-RA-SI-JA",
+     "PU-TA-RI-JA"
+    ],
+    "freqA": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB028-AB001-AB001"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "DA-WI-JA",
+     "DA-JA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 5,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PA-RA-JA",
+     "PA-JA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 5,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PA-SA-JA",
+     "PA-JA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 5,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "DA-WI-JA",
+     "DA-JA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 5,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PA-RA-JA",
+     "PA-JA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 5,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PA-SA-JA",
+     "PA-JA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 5,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "KU-NI-TA",
+     "KU-TA-TO",
+     "DI-KA-TA-RO",
+     "DI-KA-TA-DE"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     55,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-QI-RO",
+     "A-KO-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-SA-RO",
+     "A-KO-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-TI-RO",
+     "A-KO-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-NU-KO",
+     "A-RA-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-RA-KO",
+     "A-NU-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-RI-KO",
+     "A-NU-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-NU-KO",
+     "A-TU-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-TU-KO",
+     "A-NU-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-RI-KO",
+     "A-RA-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-RA-KO",
+     "A-TU-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-TU-KO",
+     "A-RA-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB037-AB026",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-RI-KO",
+     "A-TU-KO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB003-AB067",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB041-AB067-AB060"
+    ],
+    "B": [
+     "A-KA-TO",
+     "A-QI-RU",
+     "A-TO-ME-JA",
+     "A-RA-RU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 4,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB003-AB067",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB041-AB067-AB060"
+    ],
+    "B": [
+     "A-KO-TO",
+     "A-QI-RU",
+     "A-TO-ME-JA",
+     "A-RA-RU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB003-AB067",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB041-AB067-AB060"
+    ],
+    "B": [
+     "A-NA-TO",
+     "A-QI-RU",
+     "A-TO-ME-JA",
+     "A-RA-RU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB003-AB067",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB041-AB067-AB060"
+    ],
+    "B": [
+     "A-NU-TO",
+     "A-QI-RU",
+     "A-TO-ME-JA",
+     "A-RA-RU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PO-KU-TA",
+     "KU-TA-TO",
+     "DI-KA-TA-RO",
+     "DI-KA-TA-DE"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     6,
+     55,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB044-AB041-AB004",
+     "AB041-AB026-AB004",
+     "AB001-AB026-AB024-AB004",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "KO-KU-RO",
+     "KU-PA-RO",
+     "JA-PA-RA-RO",
+     "WI-JA-MA-RO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB041-AB001-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB078-AB041-AB004",
+     "AB041-AB026-AB004",
+     "AB001-AB026-AB024-AB004",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "KO-KU-RO",
+     "KU-PA-RO",
+     "JA-PA-RA-RO",
+     "WI-JA-MA-RO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB041-AB001-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB027",
+     "AB001-AB059-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "DA-JA-RO",
+     "JA-SA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB027",
+     "AB001-AB059-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "DA-JA-RO",
+     "JA-SA-RO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB027",
+     "AB001-AB059-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "KU-JA-RO",
+     "JA-SA-RO",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB027",
+     "AB001-AB059-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "KU-JA-RO",
+     "JA-SA-RO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB027",
+     "AB001-AB059-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB060-AB010-AB001"
+    ],
+    "B": [
+     "I-WA-KA",
+     "WA-NA-KA",
+     "A-KI-WA-TA",
+     "A-PA-TA-WA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 6,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB027",
+     "AB001-AB059-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB060-AB010-AB001"
+    ],
+    "B": [
+     "KU-TA-TO",
+     "TA-NA-TO",
+     "A-PA-TA-WA",
+     "A-KI-WA-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     55,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 6,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-I-JA",
+     "I-QI-JA",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-QA-JA",
+     "QA-MI-JA",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-QA-JA",
+     "QA-TI-JA",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB056-AB006",
+     "AB056-AB030-AB006",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-I-JA",
+     "I-QI-JA",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB056-AB006",
+     "AB056-AB030-AB006",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-QA-JA",
+     "QA-MI-JA",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB056-AB006",
+     "AB056-AB030-AB006",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-QA-JA",
+     "QA-TI-JA",
+     "A-NI-JA-PI",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB001-AB080",
+     "AB001-AB078-AB060",
+     "AB001-AB051-AB080-AB059",
+     "AB008-AB026-AB001-AB060"
+    ],
+    "B": [
+     "DA-I-RA",
+     "I-QI-JA",
+     "I-DA-RA-TA",
+     "SE-TO-I-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     12
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-DA-PA",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-DA-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-JE-U",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-KE-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-MU-KO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-MU-KU",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-NU-QA",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB028-AB123",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-U-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-DA-PA",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-DA-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-JE-U",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-KE-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-MU-KO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-MU-KU",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-NU-QA",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-U-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-DA-PA",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-DA-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-JE-U",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-KE-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-MU-KO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-MU-KU",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-NU-QA",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "KI-U-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB003-AB028-AB005",
+     "AB028-AB059-AB057",
+     "AB001-AB028-AB039-AB059",
+     "AB009-AB005-AB028-AB057"
+    ],
+    "B": [
+     "PA-I-TO",
+     "I-TA-JA",
+     "DA-I-PI-TA",
+     "SE-TO-I-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "freqB": [
+     36,
+     1,
+     1,
+     12
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 8,
+    "unused": 3,
+    "hits": []
+   },
+   {
+    "A": [
+     "AB028-AB001-AB008",
+     "AB008-AB077-AB026",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB060-AB069-AB013"
+    ],
+    "B": [
+     "KE-RA-A",
+     "A-NU-KO",
+     "A-KO-RA-JA",
+     "A-JA-ME-NA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     3,
+     8
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB008-AB060-AB069"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB001-AB008",
+     "AB008-AB077-AB026",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB060-AB069-AB013"
+    ],
+    "B": [
+     "KE-RA-A",
+     "A-TU-KO",
+     "A-KO-RA-JA",
+     "A-JA-ME-NA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     3,
+     8
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB008-AB060-AB069"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB026-AB080",
+     "AB041-AB026-AB004",
+     "AB053-AB026-AB080-AB037",
+     "AB001-AB026-AB024-AB004"
+    ],
+    "B": [
+     "KE-RA-JA",
+     "SI-RA-RO",
+     "KE-RA-JA-PI",
+     "DA-RA-MU-RO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 5,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "A314-AB059-AB080",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "A314-AB059-AB080",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "A314-AB059-AB080",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "A314-AB059-AB080",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "A314-AB059-AB080",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "A314-AB059-AB080",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "SI-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB010-AB059-AB002",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB010-AB059-AB002",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB010-AB059-AB002",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB010-AB059-AB002",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB010-AB059-AB002",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB010-AB059-AB002",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB028-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB028-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB028-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB028-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB028-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB028-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB057",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB039-AB059-AB060",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB067-AB059-AB028",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "ME-KI-TI",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB067-AB059-AB028",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "O-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB067-AB059-AB028",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "PO-KI-TE",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB067-AB059-AB028",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "RU-KI-TO",
+     "SI-KI-RO",
+     "SU-KI-RI-TO",
+     "SU-KI-RI-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     29,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB067-AB059-AB028",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB067-AB059-AB028",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "KU-NI-TA",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KA-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "SI-NI-TO",
+     "E-NI-QE",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB001-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-NI-JA",
+     "PA-JA-RO",
+     "A-NI-JA-PI",
+     "PA-RA-KU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     3,
+     1,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB039-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB001-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "WA-DU-NA",
+     "A-NA-TO",
+     "WA-DU-NA-RO",
+     "A-U-TA-NA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     3,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB039-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-NI-JA",
+     "KU-JA-RO",
+     "A-NI-JA-PI",
+     "PA-RA-KU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     3,
+     2,
+     4,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "WA-DU-NA",
+     "TA-NA-TO",
+     "WA-DU-NA-RO",
+     "A-U-TA-NA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     1,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB077-AB002-AB006",
+     "AB059-AB006-AB037",
+     "AB077-AB006-AB030-AB037",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "KA-TA-RA",
+     "A-RA-KO",
+     "KA-RA-NA-KO",
+     "A-RA-RU-JA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB059-AB030-AB077"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB059-AB027",
+     "AB067-AB027-AB066",
+     "AB067-AB027-AB059-AB006",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "KO-TE-U",
+     "O-U-QE",
+     "O-U-TE-MI",
+     "E-U-KO-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     1,
+     6,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB067-AB001-AB059"
+    ]
+   },
+   {
+    "A": [
+     "AB016-AB055-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "A028B-AB055-AB080-AB027"
+    ],
+    "B": [
+     "E-RA-JA",
+     "SI-JA-MA",
+     "SI-JA-MA-TO",
+     "KE-RA-JA-PI"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB016-AB016-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB016-AB055-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "A363-AB044-AB080-AB009"
+    ],
+    "B": [
+     "E-RA-JA",
+     "SI-JA-MA",
+     "SI-JA-MA-TO",
+     "A-NI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB016-AB016-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB016-AB055-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "A363-AB044-AB080-AB009"
+    ],
+    "B": [
+     "E-RA-JA",
+     "SI-JA-MA",
+     "SI-JA-MA-TO",
+     "QI-RI-JA-TO"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB016-AB016-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB026-AB004",
+     "AB080-AB004-AB037",
+     "AB001-AB026-AB024-AB004",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "KU-PA-RO",
+     "MA-RO-NE",
+     "JA-PA-RA-RO",
+     "WI-JA-MA-RO"
+    ],
+    "freqA": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB041-AB001-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB081-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB037-AB001-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB037-AB030-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB073-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB077-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB001-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB069-AB039-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB078-AB039-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "DU-SA-NI",
+     "KA-NI-TO",
+     "A-NI-JA-TO",
+     "A-NI-JA-PI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB078-AB060",
+     "AB031-AB060-AB013",
+     "AB008-AB060-AB069-AB013",
+     "AB008-AB026-AB001-AB060"
+    ],
+    "B": [
+     "E-RA-JA",
+     "QI-JA-TO",
+     "SI-JA-MA-TO",
+     "SI-NE-E-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB008-AB060-AB069"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB078-AB060",
+     "AB031-AB060-AB013",
+     "AB008-AB060-AB069-AB013",
+     "AB008-AB026-AB001-AB060"
+    ],
+    "B": [
+     "E-RA-JA",
+     "SU-JA-TO",
+     "SI-JA-MA-TO",
+     "SI-NE-E-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB008-AB060-AB069"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB060",
+     "AB001-AB051-AB080-AB059",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "QA-TI-JA",
+     "KU-JA-RO",
+     "PA-I-TI-JA",
+     "PA-RA-KU-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     2,
+     7,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB057-AB004",
+     "AB041-AB026-AB004",
+     "AB028-AB001-AB080-AB004",
+     "AB001-AB026-AB024-AB004"
+    ],
+    "B": [
+     "WI-DU-RO",
+     "KU-PA-RO",
+     "WI-JA-MA-RO",
+     "JA-PA-RA-RO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB041-AB001-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB057-AB004",
+     "AB041-AB026-AB004",
+     "AB028-AB001-AB080-AB004",
+     "AB001-AB026-AB024-AB004"
+    ],
+    "B": [
+     "WI-SU-RO",
+     "KU-PA-RO",
+     "WI-JA-MA-RO",
+     "JA-PA-RA-RO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB041-AB001-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB041-AB026-AB004",
+     "AB028-AB001-AB080-AB004",
+     "AB077-AB041-AB008-AB004"
+    ],
+    "B": [
+     "TA-U-RO",
+     "SI-RA-RO",
+     "MA-TA-U-RO",
+     "QA-SI-DA-RO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 4,
+    "hits": [
+     "AB041-AB001-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB081-AB059",
+     "AB026-AB080-AB059",
+     "AB001-AB028-AB039-AB059",
+     "AB001-AB051-AB080-AB059"
+    ],
+    "B": [
+     "TO-TE-JA",
+     "PA-RA-JA",
+     "A-TO-ME-JA",
+     "A-KO-RA-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB081-AB026-AB080"
+    ]
+   }
+  ],
+  "counts": {
+   "all": [
+    [
+     0,
+     0,
+     67245
+    ],
+    [
+     0,
+     1,
+     2328
+    ],
+    [
+     0,
+     2,
+     22
+    ],
+    [
+     1,
+     0,
+     68651
+    ],
+    [
+     1,
+     1,
+     4091
+    ],
+    [
+     1,
+     2,
+     75
+    ],
+    [
+     2,
+     0,
+     8012
+    ],
+    [
+     2,
+     1,
+     354
+    ],
+    [
+     2,
+     2,
+     5
+    ],
+    [
+     3,
+     0,
+     519
+    ],
+    [
+     3,
+     1,
+     22
+    ],
+    [
+     3,
+     2,
+     1
+    ],
+    [
+     4,
+     0,
+     44
+    ],
+    [
+     5,
+     0,
+     1
+    ],
+    [
+     6,
+     0,
+     3
+    ],
+    [
+     8,
+     0,
+     1
+    ]
+   ],
+   "rep3": [
+    [
+     0,
+     0,
+     4660
+    ],
+    [
+     0,
+     1,
+     213
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     1,
+     0,
+     3915
+    ],
+    [
+     1,
+     1,
+     179
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     2,
+     0,
+     589
+    ],
+    [
+     2,
+     1,
+     16
+    ],
+    [
+     3,
+     0,
+     53
+    ],
+    [
+     6,
+     0,
+     3
+    ],
+    [
+     8,
+     0,
+     1
+    ]
+   ],
+   "rep34": [
+    [
+     0,
+     0,
+     1940
+    ],
+    [
+     0,
+     1,
+     79
+    ],
+    [
+     1,
+     0,
+     864
+    ],
+    [
+     1,
+     1,
+     73
+    ],
+    [
+     2,
+     0,
+     112
+    ],
+    [
+     2,
+     1,
+     6
+    ],
+    [
+     3,
+     0,
+     8
+    ],
+    [
+     6,
+     0,
+     3
+    ],
+    [
+     8,
+     0,
+     1
+    ]
+   ]
+  }
+ },
+ "PY": {
+  "examples": [
+   {
+    "A": [
+     "AB041-AB001-AB002",
+     "AB041-AB001-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "TE-RE-JA",
+     "TE-RE-TA",
+     "A-KE-RE-SE",
+     "A-KE-RE-WA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB008-AB001-AB002"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB002",
+     "AB041-AB001-AB027",
+     "AB008-AB073-AB001-AB010",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "TE-RE-JA",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "A-KE-RE-SE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB008-AB001-AB002"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB001-AB002",
+     "AB041-AB001-AB027",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB060-AB010-AB001"
+    ],
+    "B": [
+     "TE-RE-TA",
+     "TE-RE-JA",
+     "E-SA-RE-U",
+     "E-U-WA-RE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     4,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB008-AB001-AB002"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB026-AB004",
+     "AB041-AB004-AB069",
+     "AB001-AB026-AB024-AB004",
+     "AB077-AB081-AB024-AB004"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "KU-KE-RE-U",
+     "I-E-RE-U"
+    ],
+    "freqA": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB081-AB026-AB081"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB026-AB004",
+     "AB041-AB004-AB069",
+     "AB001-AB026-AB024-AB004",
+     "AB077-AB081-AB024-AB004"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "PI-KE-RE-U",
+     "I-E-RE-U"
+    ],
+    "freqA": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB081-AB026-AB081"
+    ]
+   },
+   {
+    "A": [
+     "AB041-AB026-AB004",
+     "AB041-AB004-AB069",
+     "AB001-AB026-AB024-AB004",
+     "AB077-AB081-AB024-AB004"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "SA-KE-RE-U",
+     "I-E-RE-U"
+    ],
+    "freqA": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB081-AB026-AB081"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-SE-U",
+     "TE-U-TO",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TE-SE-U",
+     "TE-U-TO",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "KA-RA-U-KO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB059-AB053-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB002",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "KA-RA-U-RO",
+     "KA-RA-U-KO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     2,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB059-AB053-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "KA-RA-U-KO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB059-AB053-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB007-AB006-AB010",
+     "AB008-AB059-AB006-AB004",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "O-KE-U",
+     "O-U-QE",
+     "KA-RA-U-RO",
+     "KA-RA-U-KO"
+    ],
+    "freqA": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     2,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB059-AB053-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB027-AB066",
+     "AB067-AB053-AB066",
+     "AB067-AB027-AB059-AB006",
+     "AB067-AB059-AB030-AB004"
+    ],
+    "B": [
+     "E-KE-QE",
+     "E-PI-QE",
+     "E-KE-NA-TO",
+     "E-NA-PO-RO"
+    ],
+    "freqA": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     59,
+     2,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB067-AB067-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB027-AB066",
+     "AB067-AB053-AB066",
+     "AB067-AB027-AB059-AB006",
+     "AB067-AB059-AB030-AB004"
+    ],
+    "B": [
+     "E-KE-SI",
+     "E-KO-SI",
+     "E-KE-NA-TO",
+     "E-NA-PO-RO"
+    ],
+    "freqA": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     1,
+     11,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB067-AB067-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB059-AB060",
+     "AB001-AB078-AB060",
+     "AB001-AB028-AB039-AB059",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "O-RE-TA",
+     "O-NA-TA",
+     "O-TO-TE-RE",
+     "A-PI-O-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 7,
+    "hits": [
+     "AB039-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB037-AB026",
+     "AB008-AB080-AB054-AB041",
+     "AB077-AB041-AB008-AB004"
+    ],
+    "B": [
+     "TE-RE-JA",
+     "TE-I-JA",
+     "TE-PO-SE-U",
+     "RE-U-TE-RA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB080-AB004-AB037"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB069",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB069-AB013",
+     "AB008-AB031-AB001-AB077"
+    ],
+    "B": [
+     "E-RE-PA",
+     "E-NE-KA",
+     "E-RE-PA-TE",
+     "E-KE-RA-NE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB031-AB060-AB013"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB069",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB069-AB013",
+     "AB008-AB031-AB001-AB077"
+    ],
+    "B": [
+     "E-RE-PA",
+     "E-QE-TA",
+     "E-RE-PA-TE",
+     "E-KE-SI-QE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     6,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB031-AB060-AB013"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB069",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB069-AB013",
+     "AB008-AB031-AB001-AB077"
+    ],
+    "B": [
+     "E-RE-PA",
+     "E-QE-TA",
+     "E-RE-PA-TE",
+     "E-KO-SI-QE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     6,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB031-AB060-AB013"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB056-AB055",
+     "AB081-AB003-AB053",
+     "AB081-AB056-AB053-AB057",
+     "AB057-AB037-AB069-AB081"
+    ],
+    "B": [
+     "E-KO-TE",
+     "E-KE-SI",
+     "E-KO-SI-QE",
+     "QE-RE-ME-E"
+    ],
+    "freqA": [
+     6,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     16,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB081-AB003-AB057"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB056-AB055",
+     "AB081-AB003-AB053",
+     "AB081-AB056-AB053-AB057",
+     "AB057-AB037-AB069-AB081"
+    ],
+    "B": [
+     "E-KO-TO",
+     "E-KE-SI",
+     "E-KO-SI-QE",
+     "QE-RE-ME-E"
+    ],
+    "freqA": [
+     6,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB081-AB003-AB057"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB056-AB055",
+     "AB081-AB003-AB053",
+     "AB081-AB056-AB053-AB057",
+     "AB057-AB037-AB069-AB081"
+    ],
+    "B": [
+     "KA-RA-I",
+     "KA-KE-U",
+     "KA-RA-U-KO",
+     "KO-RO-SU-KA"
+    ],
+    "freqA": [
+     6,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB037-AB055-AB057",
+     "AB057-AB081-AB037"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB027-AB066",
+     "AB067-AB007-AB030",
+     "AB067-AB027-AB059-AB006",
+     "AB067-AB059-AB030-AB004"
+    ],
+    "B": [
+     "E-KE-QE",
+     "E-RA-PO",
+     "E-KE-NA-TO",
+     "E-NA-PO-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     3,
+     1
+    ],
+    "freqB": [
+     59,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB067-AB067-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB065",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB006-AB027",
+     "AB008-AB027-AB031-AB006"
+    ],
+    "B": [
+     "E-SA-RO",
+     "E-KA-RA",
+     "E-SA-RE-U",
+     "E-U-WA-RE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB065",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB006-AB027",
+     "AB008-AB027-AB031-AB006"
+    ],
+    "B": [
+     "E-SA-RO",
+     "E-KO-TO",
+     "E-SA-RE-U",
+     "E-U-WA-RE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     5,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB069",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB006-AB027",
+     "AB008-AB027-AB031-AB006"
+    ],
+    "B": [
+     "E-SA-RO",
+     "E-KA-RA",
+     "E-SA-RE-U",
+     "E-U-WA-RE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB060-AB069",
+     "AB008-AB077-AB026",
+     "AB008-AB060-AB006-AB027",
+     "AB008-AB027-AB031-AB006"
+    ],
+    "B": [
+     "E-SA-RO",
+     "E-KO-TO",
+     "E-SA-RE-U",
+     "E-U-WA-RE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     5,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB008-AB077-AB026",
+     "AB008-AB027-AB001-AB028",
+     "AB008-AB026-AB001-AB060"
+    ],
+    "B": [
+     "KA-WA-RA",
+     "KA-RU-KE",
+     "KA-RA-U-KO",
+     "KA-KE-U-SI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB008-AB077-AB026",
+     "AB008-AB027-AB001-AB028",
+     "AB008-AB026-AB001-AB060"
+    ],
+    "B": [
+     "KA-WA-RA",
+     "KA-RU-KE",
+     "KA-RA-U-RO",
+     "KA-KE-U-SI"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB027",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB060-AB006-AB027"
+    ],
+    "B": [
+     "E-NE-KA",
+     "E-RI-TA",
+     "E-KA-MA-PI",
+     "E-PI-JA-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB001-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB067-AB002",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB041-AB067-AB060"
+    ],
+    "B": [
+     "KO-KA-RO",
+     "KO-RI-TO",
+     "KO-RO-KI-JA",
+     "KO-TE-RI-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 6,
+    "hits": [
+     "AB041-AB067-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB008-AB003-AB067",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB041-AB067-AB060"
+    ],
+    "B": [
+     "E-KO-TO",
+     "E-RE-I",
+     "E-TO-KI-JA",
+     "E-KE-I-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB041-AB067-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB004",
+     "AB077-AB041-AB008-AB004"
+    ],
+    "B": [
+     "E-RI-TA",
+     "E-KA-RA",
+     "E-TA-JE-U",
+     "KA-MA-E-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 2,
+    "unused": 3,
+    "hits": [
+     "AB041-AB073-AB059"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB046-AB031",
+     "AB008-AB077-AB026",
+     "AB008-AB027-AB031-AB006",
+     "AB008-AB060-AB006-AB027"
+    ],
+    "B": [
+     "E-TE-WA",
+     "E-KA-RA",
+     "E-U-WA-RE",
+     "E-SA-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB046-AB031",
+     "AB008-AB077-AB026",
+     "AB008-AB027-AB031-AB006",
+     "AB008-AB060-AB006-AB027"
+    ],
+    "B": [
+     "E-TE-WA",
+     "E-KO-TO",
+     "E-U-WA-RE",
+     "E-SA-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB046-AB031",
+     "AB008-AB077-AB026",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "E-TE-WA",
+     "E-KA-RA",
+     "E-RE-PA-TE",
+     "E-RE-PA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB077-AB031-AB026"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB026-A329",
+     "AB001-AB078-AB060",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "TE-RO-A",
+     "TE-SE-U",
+     "PO-RO-TE-U",
+     "PO-WI-TE-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB026-A329",
+     "AB001-AB078-AB060",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB031-AB001-AB077"
+    ],
+    "B": [
+     "TE-RO-A",
+     "TE-SE-U",
+     "PO-RO-TE-U",
+     "PO-WI-TE-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB026-A329",
+     "AB001-AB078-AB060",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB073-AB001-AB010"
+    ],
+    "B": [
+     "TE-RO-A",
+     "TE-SE-U",
+     "PO-RO-TE-U",
+     "PO-WI-TE-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB026-A329",
+     "AB001-AB078-AB060",
+     "AB008-AB026-AB001-AB060",
+     "AB008-AB073-AB001-AB061"
+    ],
+    "B": [
+     "TE-RO-A",
+     "TE-SE-U",
+     "PO-RO-TE-U",
+     "PO-WI-TE-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB007-AB030",
+     "AB007-AB067-AB009",
+     "AB067-AB059-AB030-AB004",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RA-PO",
+     "RA-E-JA",
+     "E-NA-PO-RO",
+     "E-KE-NA-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     2,
+     5,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB067-AB067-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB080-AB026-AB013",
+     "AB026-AB080-AB059",
+     "AB080-AB077-AB028-AB059",
+     "AB080-AB077-AB053-AB004"
+    ],
+    "B": [
+     "KE-KA-TO",
+     "KA-KE-U",
+     "KE-RE-TE-U",
+     "KE-RE-TA-O"
+    ],
+    "freqA": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "freqB": [
+     1,
+     3,
+     6,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB053-AB077-AB059"
+    ]
+   },
+   {
+    "A": [
+     "AB077-AB081-AB003",
+     "AB081-AB003-AB053",
+     "AB081-AB073-AB006-AB078",
+     "AB028-AB081-AB053-AB006"
+    ],
+    "B": [
+     "A-KE-RE",
+     "KE-RE-U",
+     "KE-RO-SI-JA",
+     "KA-KE-U-SI"
+    ],
+    "freqA": [
+     3,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB077-AB003-AB078"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB003-AB057",
+     "AB003-AB057-AB027",
+     "AB057-AB073-AB001-AB027",
+     "AB077-AB030-AB057-AB073"
+    ],
+    "B": [
+     "MA-TE-RE",
+     "TE-RE-TA",
+     "RE-U-KA-TA",
+     "DA-TO-RE-U"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB077-AB081-AB003"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB006-AB010",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PO-TE-U",
+     "TE-U-TO",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB006-AB010",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PU-TE-U",
+     "TE-U-TO",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB006-AB010",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "WA-TE-U",
+     "TE-U-TO",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB003-AB057",
+     "AB003-AB009-AB057",
+     "AB081-AB056-AB053-AB057",
+     "AB009-AB005-AB028-AB057"
+    ],
+    "B": [
+     "A-KO-RO",
+     "KO-KA-RO",
+     "A-TA-TU-RO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     2,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB003-AB028-AB005"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB003-AB057",
+     "AB003-AB009-AB057",
+     "AB081-AB056-AB053-AB057",
+     "AB009-AB005-AB028-AB057"
+    ],
+    "B": [
+     "PO-KO-RO",
+     "KO-KA-RO",
+     "PO-RU-E-RO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB003-AB028-AB005"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB003-AB057",
+     "AB003-AB009-AB057",
+     "AB081-AB056-AB053-AB057",
+     "AB009-AB005-AB028-AB057"
+    ],
+    "B": [
+     "PU-KO-RO",
+     "KO-KA-RO",
+     "PU-KE-SE-RO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB003-AB028-AB005"
+    ]
+   },
+   {
+    "A": [
+     "AB081-AB003-AB057",
+     "AB003-AB009-AB057",
+     "AB081-AB056-AB053-AB057",
+     "AB009-AB005-AB028-AB057"
+    ],
+    "B": [
+     "TI-KO-RO",
+     "KO-KA-RO",
+     "TI-RI-DA-RO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB003-AB028-AB005"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PO-TE-U",
+     "TE-SE-U",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PU-TE-U",
+     "TE-SE-U",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "WA-TE-U",
+     "TE-SE-U",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB056-AB006",
+     "AB056-AB030-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PO-TE-U",
+     "TE-SE-U",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB056-AB006",
+     "AB056-AB030-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "PU-TE-U",
+     "TE-SE-U",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB056-AB006",
+     "AB056-AB030-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "WA-TE-U",
+     "TE-SE-U",
+     "RE-U-KA-TA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB078-AB041-AB004",
+     "AB041-AB026-AB004",
+     "AB001-AB026-AB024-AB004",
+     "AB001-AB009-AB060-AB004"
+    ],
+    "B": [
+     "KE-KA-TO",
+     "KA-SA-TO",
+     "A-SA-MA-TO",
+     "A-PI-O-TO"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB001-AB078-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB040-AB007-AB006",
+     "AB007-AB053-AB006",
+     "AB028-AB081-AB053-AB006",
+     "AB051-AB080-AB028-AB006"
+    ],
+    "B": [
+     "A-KO-RO",
+     "KO-KA-RO",
+     "E-U-KA-RO",
+     "PO-RU-E-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB040-AB006-AB051"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB080-AB028-AB073",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "E-KO-SI",
+     "KO-TO-NA",
+     "E-KO-SI-QE",
+     "TO-RU-KO-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     11,
+     71,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB080-AB028-AB073",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "E-KO-SI",
+     "KO-WA-TO",
+     "E-KO-SI-QE",
+     "WA-TI-KO-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     11,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB001-AB008",
+     "AB001-AB078-AB060",
+     "AB028-AB001-AB080-AB004",
+     "AB001-AB009-AB060-AB004"
+    ],
+    "B": [
+     "TI-RI-PO",
+     "RI-JA-KO",
+     "TI-RI-DA-RO",
+     "RI-NA-KO-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB028-AB001-AB073",
+     "AB001-AB078-AB060",
+     "AB028-AB001-AB080-AB004",
+     "AB001-AB009-AB060-AB004"
+    ],
+    "B": [
+     "TI-RI-PO",
+     "RI-JA-KO",
+     "TI-RI-DA-RO",
+     "RI-NA-KO-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB073-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB046",
+     "AB077-AB010-AB045-AB059"
+    ],
+    "B": [
+     "PO-RO-KO",
+     "RO-O-WA",
+     "PO-RO-WI-TO",
+     "WA-TI-KO-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     6,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB003-AB001-AB026",
+     "AB001-AB078-AB060",
+     "AB003-AB001-AB058-AB037",
+     "AB008-AB026-AB001-AB060"
+    ],
+    "B": [
+     "E-KO-TE",
+     "KO-RU-TO",
+     "E-KO-SI-QE",
+     "PA-TE-KO-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     16,
+     7,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB057-AB081-AB037",
+     "AB081-AB056-AB055",
+     "AB081-AB056-AB053-AB057",
+     "AB001-AB024-AB081-AB037"
+    ],
+    "B": [
+     "KO-KA-RO",
+     "KA-RA-I",
+     "KA-RA-WI-KO",
+     "E-U-KA-RO"
+    ],
+    "freqA": [
+     1,
+     6,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB037-AB055-AB057"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB059-AB046",
+     "AB059-AB006-AB037",
+     "AB059-AB006-AB080-AB046",
+     "AB080-AB077-AB028-AB059"
+    ],
+    "B": [
+     "TO-KE-U",
+     "KE-RE-ZA",
+     "KE-RE-TE-U",
+     "TE-RA-PI-KE"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "freqB": [
+     1,
+     5,
+     6,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB053-AB077-AB059"
+    ]
+   },
+   {
+    "A": [
+     "AB046-AB059-AB006",
+     "AB059-AB030-AB077",
+     "AB077-AB010-AB045-AB059",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "TO-RO-WI",
+     "RO-O-WA",
+     "WA-TI-KO-RO",
+     "PO-RO-WI-TO"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     6,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB008-AB059-AB045"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB080-AB041-AB051",
+     "AB053-AB026-AB080-AB037",
+     "AB001-AB051-AB080-AB059"
+    ],
+    "B": [
+     "KE-RE-U",
+     "RE-PO-TO",
+     "A-KE-RE-WA",
+     "DA-TO-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 5,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB077-AB003-AB078",
+     "AB003-AB059-AB024",
+     "A402-VAS-AB003-AB059-AB078",
+     "AB008-AB003-AB060-AB024"
+    ],
+    "B": [
+     "E-TE-WA",
+     "TE-RE-JA",
+     "I-TE-RE-WA",
+     "KO-TE-RI-JA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB003-AB060-AB024"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB059-AB031-AB017",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "RE-WA-O",
+     "E-RE-PA-TE",
+     "E-RE-PA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB046-AB031"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB027-AB066",
+     "AB066-AB059-AB027",
+     "AB067-AB027-AB059-AB006",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "TE-U-TO",
+     "TO-KE-U",
+     "TE-U-KE-PI",
+     "E-U-KA-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     3,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB001-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB027-AB066",
+     "AB066-AB059-AB027",
+     "AB067-AB027-AB059-AB006",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "TE-U-TO",
+     "TO-KE-U",
+     "TE-U-KE-PI",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     3,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB001-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB059-AB006-AB037",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KI-TI-ME",
+     "ME-TA-PA",
+     "KI-TI-ME-NA",
+     "U-ME-TA-QE"
+    ],
+    "freqA": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     13,
+     13,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB057-AB027-AB073",
+     "AB073-AB055-AB004",
+     "AB057-AB073-AB001-AB027",
+     "AB078-AB045-AB073-AB055"
+    ],
+    "B": [
+     "E-PI-KA",
+     "KA-TA-WA",
+     "E-KA-MA-PI",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB001-AB073-AB055"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "AB059-AB030-AB077",
+     "AB008-AB059-AB006-AB004",
+     "AB067-AB059-AB030-AB004"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "TE-SE-U",
+     "KO-TE-RI-JA",
+     "KU-TE-SE-JA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB059-AB006-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB077-AB059",
+     "AB059-AB006-AB037",
+     "AB059-AB006-AB080-AB046",
+     "AB080-AB077-AB028-AB059"
+    ],
+    "B": [
+     "TO-RA-KE",
+     "KE-RE-ZA",
+     "KE-RE-TE-U",
+     "TE-RA-PI-KE"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "freqB": [
+     1,
+     5,
+     6,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB053-AB059-AB046"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB026-AB080",
+     "AB041-AB026-AB004",
+     "AB053-AB026-AB080-AB037",
+     "AB001-AB026-AB024-AB004"
+    ],
+    "B": [
+     "MU-TI-RI",
+     "PU-TI-JA",
+     "MU-TI-RI-KO",
+     "PO-TI-NI-JA"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     8
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB080-AB004-AB037"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "I-JE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "I-JE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "I-JE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "I-JE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-A350",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB027",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB059-AB045",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-SE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-DE",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-WA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     2,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-I",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-SE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-I",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-WA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-SE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-PA",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-WA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-SE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB001-AB051-AB080-AB059",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KE-RE-U",
+     "E-SA-RE-U",
+     "A-KE-RE-WA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     2,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 6,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB059-AB028",
+     "A306-AB059-AB046",
+     "AB067-AB027-AB059-AB006",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-DE",
+     "TE-RE-TA",
+     "E-SA-RE-U",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB059-AB028",
+     "A306-AB059-AB046",
+     "AB067-AB027-AB059-AB006",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-I",
+     "TE-RE-TA",
+     "E-SA-RE-U",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB059-AB028",
+     "A306-AB059-AB046",
+     "AB067-AB027-AB059-AB006",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-RE-PA",
+     "TE-RE-TA",
+     "E-SA-RE-U",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB026-AB080-AB059",
+     "AB080-AB077-AB053-AB004",
+     "AB080-AB077-AB028-AB059"
+    ],
+    "B": [
+     "A-KE-O",
+     "KA-KE-U",
+     "KE-RE-TA-O",
+     "KE-RE-TE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "freqB": [
+     3,
+     3,
+     1,
+     6
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 5,
+    "hits": [
+     "AB053-AB077-AB059"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB059-AB006-AB080-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KE-RE-TE",
+     "RE-U-KA-TA",
+     "QE-TE-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB059-AB006-AB080-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KO-RE-TE",
+     "RE-U-KA-TA",
+     "QE-TE-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     5,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB008-AB059-AB027",
+     "AB059-AB006-AB080-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KE-RE-TE",
+     "RE-U-KA-TA",
+     "QE-TE-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB008-AB059-AB027",
+     "AB059-AB006-AB080-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KO-RE-TE",
+     "RE-U-KA-TA",
+     "QE-TE-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     5,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB059-AB006-AB080-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KE-RE-TE",
+     "RE-U-KA-TA",
+     "QE-TE-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB059-AB006-AB080-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-RE-TA",
+     "KO-RE-TE",
+     "RE-U-KA-TA",
+     "QE-TE-RE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "freqB": [
+     3,
+     5,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB059-AB028-AB123",
+     "AB077-AB028-AB002",
+     "AB010-AB059-AB028-AB009",
+     "AB080-AB077-AB028-AB009"
+    ],
+    "B": [
+     "KE-RE-U",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "I-TE-RE-WA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     9,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB010-AB059-AB002"
+    ]
+   },
+   {
+    "A": [
+     "AB059-AB028-AB123",
+     "AB077-AB028-AB002",
+     "AB010-AB059-AB028-AB009",
+     "AB080-AB077-AB028-AB009"
+    ],
+    "B": [
+     "KE-RE-ZA",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "I-TE-RE-WA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     4,
+     9,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB010-AB059-AB002"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "O-RE-TA",
+     "E-RE-PA-TE",
+     "E-RE-PA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "PA-RA-KO",
+     "PO-RA-I",
+     "KA-RA-U-KO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB001-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "PA-RA-KO",
+     "PO-RA-PI",
+     "KA-RA-U-KO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     3,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "O-RE-TA",
+     "E-RE-PA-TE",
+     "E-RE-PA-TO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "PA-RA-KO",
+     "PO-RA-I",
+     "KA-RA-U-KO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "A306-AB059-AB046",
+     "AB066-AB059-AB027",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "PA-RA-KO",
+     "PO-RA-PI",
+     "KA-RA-U-KO",
+     "KA-RA-U-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     3,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB008-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KE-RE-TE",
+     "SI-RE-WA",
+     "E-RE-PA-TE",
+     "E-RE-PA-TO"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB053-AB003"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB059-AB046",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB008-AB059-AB006-AB004"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "SI-RE-WA",
+     "E-RE-PA-TE",
+     "E-RE-PA-TO"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     2,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB053-AB003"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-A350",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-DE",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-A350",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-DE",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-A350",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-I",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-A350",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-I",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-A350",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-PA",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-A350",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-PA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB027",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-DE",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB027",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-DE",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB027",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-I",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB027",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-I",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB027",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-PA",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB027",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-PA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB045",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-DE",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB045",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-DE",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB045",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-I",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB045",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-I",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB045",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-PA",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB059-AB045",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-PA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB001-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-KE-RE",
+     "O-RE-TA",
+     "A-KE-RE-SE",
+     "O-NA-TE-RE"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB039-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB001-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-KE-RE",
+     "O-RE-TA",
+     "A-KE-RE-WA",
+     "O-NA-TE-RE"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB039-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB001-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-KE-RE",
+     "O-RE-TA",
+     "A-KE-RE-WA",
+     "O-TO-TE-RE"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB039-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "A306-AB059-AB046",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "O-RE-TA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "A306-AB059-AB046",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB053-AB059-AB046",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "O-RE-TA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB053-AB059-AB046",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-TA",
+     "A-KE-RE-SE",
+     "O-NA-TE-RE"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 2,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "O-NA-TE-RE"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     4,
+     9,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB060",
+     "AB026-AB080-AB059-AB009",
+     "AB001-AB028-AB039-AB059"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-TA",
+     "A-KE-RE-WA",
+     "O-TO-TE-RE"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     4,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB001-AB059-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-PA-RE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "I-JE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-PA-RE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "QA-SI-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB046",
+     "AB067-AB027-AB059-AB006"
+    ],
+    "B": [
+     "E-PA-RE",
+     "TE-RE-TA",
+     "E-RE-U-TA",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB004",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "ME-TO-RE",
+     "E-RE-TA",
+     "ME-RE-U-RO",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "A306-AB059-AB046",
+     "AB008-AB059-AB006-AB004",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "ME-TO-RE",
+     "TE-RE-TA",
+     "ME-RE-U-RO",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-PA-RE",
+     "KE-RE-ZA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-PA-RE",
+     "KO-RE-TE",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-PA-RE",
+     "SI-RE-WA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB073-AB059",
+     "AB003-AB059-AB024",
+     "AB008-AB059-AB006-AB046",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-PA-RE",
+     "TE-RE-JA",
+     "E-RE-U-TA",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB008-AB077-AB026",
+     "AB053-AB026-AB080",
+     "AB008-AB026-AB001-AB060",
+     "AB053-AB026-AB080-AB037"
+    ],
+    "B": [
+     "PO-KO-RO",
+     "KE-RO-SI",
+     "PO-RO-TE-U",
+     "KE-RO-SI-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB039-AB059-AB057",
+     "AB026-AB057-AB059-AB007",
+     "AB039-AB059-AB044-AB041"
+    ],
+    "B": [
+     "KA-RU-KE",
+     "A-KE-RO",
+     "KA-RO-KE-E",
+     "A-KE-RE-WA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     4,
+     1,
+     9
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB041-AB007-AB057"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB001-AB059",
+     "A306-AB059-AB046",
+     "AB067-AB027-AB059-AB006",
+     "AB059-AB006-AB080-AB046"
+    ],
+    "B": [
+     "E-PA-RE",
+     "TE-RE-TA",
+     "E-SA-RE-U",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     1,
+     4,
+     2,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB078-AB060",
+     "AB008-AB060-AB065",
+     "AB078-AB037-AB060-AB051",
+     "AB057-AB051-AB060-AB037"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "E-TE-WA",
+     "RE-U-TE-RA",
+     "MA-RA-TE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB078-AB060",
+     "AB008-AB060-AB065",
+     "AB078-AB037-AB060-AB051",
+     "AB057-AB051-AB060-AB037"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "E-TE-WA",
+     "RE-U-TE-RA",
+     "TU-RA-TE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB078-AB060",
+     "AB008-AB060-AB069",
+     "AB078-AB037-AB060-AB051",
+     "AB057-AB051-AB060-AB037"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "E-TE-WA",
+     "RE-U-TE-RA",
+     "MA-RA-TE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB078-AB060",
+     "AB008-AB060-AB069",
+     "AB078-AB037-AB060-AB051",
+     "AB057-AB051-AB060-AB037"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "E-TE-WA",
+     "RE-U-TE-RA",
+     "TU-RA-TE-U"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB008-AB001-AB060"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB077-AB059",
+     "A306-AB059-AB046",
+     "AB059-AB006-AB080-AB046",
+     "AB080-AB077-AB028-AB059"
+    ],
+    "B": [
+     "TO-RA-KE",
+     "KA-KE-U",
+     "KE-RE-TE-U",
+     "TE-RA-PI-KE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "freqB": [
+     1,
+     3,
+     6,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB053-AB059-AB046"
+    ]
+   },
+   {
+    "A": [
+     "AB053-AB077-AB059",
+     "A306-AB059-AB046",
+     "AB059-AB006-AB080-AB046",
+     "AB080-AB077-AB028-AB059"
+    ],
+    "B": [
+     "TO-RA-KE",
+     "O-KE-U",
+     "KE-RE-TE-U",
+     "TE-RA-PI-KE"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "freqB": [
+     1,
+     2,
+     6,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB053-AB059-AB046"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB059-AB027",
+     "AB067-AB027-AB066",
+     "AB067-AB027-AB059-AB006",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "KA-KE-U",
+     "TE-U-TO",
+     "TE-U-KE-PI",
+     "E-U-KA-RO"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB066-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB059-AB027",
+     "AB067-AB027-AB066",
+     "AB067-AB027-AB059-AB006",
+     "AB008-AB027-AB001-AB028"
+    ],
+    "B": [
+     "KA-KE-U",
+     "TE-U-TO",
+     "TE-U-KE-PI",
+     "RE-U-KA-TA"
+    ],
+    "freqA": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "freqB": [
+     3,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 8,
+    "hits": [
+     "AB066-AB059-AB027"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB001-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-RE-TA",
+     "E-RE-TA-O",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     3,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB001-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "A-KE-RE",
+     "KO-RE-TE",
+     "KO-RE-TE-RI",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB001-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-JA",
+     "TE-RE-JA-E",
+     "KU-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB001-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-JA",
+     "TE-RE-JA-E",
+     "PI-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB051-AB001-AB080",
+     "AB026-AB080-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB028-AB001-AB080-AB004"
+    ],
+    "B": [
+     "A-KE-RE",
+     "TE-RE-JA",
+     "TE-RE-JA-E",
+     "SA-KE-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     2,
+     3,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB007-AB053-AB006",
+     "AB040-AB006-AB051",
+     "AB051-AB080-AB028-AB006",
+     "AB028-AB081-AB053-AB006"
+    ],
+    "B": [
+     "KO-KA-RO",
+     "A-RO-PO",
+     "PO-RU-E-RO",
+     "E-U-KA-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB040-AB007-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB056-AB030-AB006",
+     "AB059-AB006-AB037",
+     "AB081-AB056-AB006-AB069",
+     "AB077-AB006-AB030-AB037"
+    ],
+    "B": [
+     "KO-RE-TE",
+     "E-TE-WA",
+     "A-KO-TE-U",
+     "I-TE-RE-WA"
+    ],
+    "freqA": [
+     2,
+     3,
+     2,
+     1
+    ],
+    "freqB": [
+     5,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB059-AB030-AB077"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB073-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-PA-RE",
+     "A-KE-RE-WA",
+     "E-RE-TA-O"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB073-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB059-AB006-AB046"
+    ],
+    "B": [
+     "A-KE-RE",
+     "E-PA-RE",
+     "A-KE-RE-WA",
+     "E-RE-U-TA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     2,
+     1,
+     9,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 2,
+    "hits": [
+     "AB046-AB059-AB006"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB073-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB053-AB030-AB059"
+    ],
+    "B": [
+     "TE-RE-JA",
+     "I-NI-JA",
+     "TE-RE-JA-E",
+     "I-MA-DI-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB008-AB073-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB008-AB053-AB030-AB059"
+    ],
+    "B": [
+     "TE-RE-JA",
+     "I-QE-JA",
+     "TE-RE-JA-E",
+     "I-MA-DI-JA"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "freqB": [
+     2,
+     1,
+     3,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB053-AB077-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB077-AB010-AB045-AB059"
+    ],
+    "B": [
+     "DA-KO-RO",
+     "WA-E-RO",
+     "DA-KO-RO-I",
+     "E-NA-PO-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     1,
+     5
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 1,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB026-AB080-AB059",
+     "AB053-AB077-AB059",
+     "AB026-AB080-AB059-AB009",
+     "AB077-AB010-AB045-AB059"
+    ],
+    "B": [
+     "DA-KO-RO",
+     "WA-E-RO",
+     "DA-KO-RO-I",
+     "E-U-KA-RO"
+    ],
+    "freqA": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "freqB": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 1,
+    "hits": [
+     "AB053-AB026-AB080"
+    ]
+   },
+   {
+    "A": [
+     "AB067-AB001-AB059",
+     "AB026-AB080-AB059",
+     "AB067-AB059-AB030-AB004",
+     "AB001-AB051-AB080-AB059"
+    ],
+    "B": [
+     "KI-E-U",
+     "KE-RE-U",
+     "KI-U-RO-I",
+     "E-SA-RE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 1,
+    "unused": 3,
+    "hits": [
+     "AB001-AB080-AB004"
+    ]
+   },
+   {
+    "A": [
+     "AB046-AB059-AB006",
+     "AB007-AB053-AB006",
+     "AB059-AB006-AB080-AB046",
+     "AB028-AB081-AB053-AB006"
+    ],
+    "B": [
+     "TA-RE-U",
+     "NE-QE-U",
+     "RE-U-KA-TA",
+     "ME-TO-QE-U"
+    ],
+    "freqA": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     3,
+     2,
+     1
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 3,
+    "hits": [
+     "AB028-AB081-AB059"
+    ]
+   },
+   {
+    "A": [
+     "AB001-AB080-AB004",
+     "AB041-AB026-AB004",
+     "AB028-AB001-AB080-AB004",
+     "AB077-AB041-AB008-AB004"
+    ],
+    "B": [
+     "KE-I-JA",
+     "RI-NE-JA",
+     "E-KE-I-JA",
+     "KO-RI-SI-JA"
+    ],
+    "freqA": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "freqB": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "repeated_three": true,
+    "repeated_four": true,
+    "score": 0,
+    "unused": 4,
+    "hits": [
+     "AB028-AB001-AB008"
+    ]
+   }
+  ],
+  "counts": {
+   "all": [
+    [
+     0,
+     0,
+     117939
+    ],
+    [
+     0,
+     1,
+     5518
+    ],
+    [
+     0,
+     2,
+     60
+    ],
+    [
+     1,
+     0,
+     87731
+    ],
+    [
+     1,
+     1,
+     2703
+    ],
+    [
+     1,
+     2,
+     32
+    ],
+    [
+     2,
+     0,
+     20582
+    ],
+    [
+     2,
+     1,
+     615
+    ],
+    [
+     2,
+     2,
+     7
+    ],
+    [
+     3,
+     0,
+     1579
+    ],
+    [
+     3,
+     1,
+     35
+    ],
+    [
+     4,
+     0,
+     16
+    ]
+   ],
+   "rep3": [
+    [
+     0,
+     0,
+     9578
+    ],
+    [
+     0,
+     1,
+     344
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     3772
+    ],
+    [
+     1,
+     1,
+     87
+    ],
+    [
+     2,
+     0,
+     540
+    ],
+    [
+     2,
+     1,
+     7
+    ],
+    [
+     3,
+     0,
+     19
+    ],
+    [
+     4,
+     0,
+     1
+    ]
+   ],
+   "rep34": [
+    [
+     0,
+     0,
+     5067
+    ],
+    [
+     0,
+     1,
+     198
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     1332
+    ],
+    [
+     1,
+     1,
+     24
+    ],
+    [
+     2,
+     0,
+     102
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     0,
+     4
+    ]
+   ]
+  }
+ }
+}

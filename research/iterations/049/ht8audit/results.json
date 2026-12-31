@@ -1,0 +1,68 @@
+{
+  "conventional": {
+    "A": "19/2",
+    "A_plus_B_by_terminal_J_count": [
+      "29/2",
+      "15",
+      "31/2"
+    ],
+    "A_plus_J_and_B_minus_J": [
+      "10",
+      "5"
+    ],
+    "A_with_PA_4": "10",
+    "B_by_terminal_J_count": [
+      "5",
+      "11/2",
+      "6"
+    ],
+    "J_E_F": [
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "one_whole_row_moving_from_B_to_A_closes_both": [
+      "KA-PA",
+      "*86+*188"
+    ]
+  },
+  "corpus": {
+    "J_immediately_before_J": [
+      "PH22a",
+      "PH9b"
+    ],
+    "J_newline_J": [
+      "HT8b"
+    ],
+    "dash_before_numeral": [
+      "HT8b"
+    ],
+    "dash_records": 38,
+    "n_records": 1721,
+    "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b"
+  },
+  "dyadic_alternate": {
+    "A": "10",
+    "A_plus_B_by_terminal_J_count": [
+      "15",
+      "125/8",
+      "65/4"
+    ],
+    "A_plus_J_and_B_minus_J": [
+      "85/8",
+      "5"
+    ],
+    "A_with_PA_4": "83/8",
+    "B_by_terminal_J_count": [
+      "5",
+      "45/8",
+      "25/4"
+    ],
+    "J_E_F": [
+      "5/8",
+      "1/4",
+      "1/16"
+    ],
+    "one_whole_row_moving_from_B_to_A_closes_both": []
+  }
+}

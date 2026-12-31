@@ -1,0 +1,36 @@
+all row distribution Counter({np.int64(1): 11, np.int64(2): 7, np.int64(4): 5, np.int64(3): 1}) column totals [15 14  8 11]
+observed scores (A-only,B-only), (C-only,D-only), (E-only,F-only) [3, 0, 2, 1, 0, 1]
+n matrices 2759772015 exact score probability 0.02706940993457389
+P(Weingarten score >=observed) 0.6382054504600084
+P(Alternative score >=observed) 0.3455512853296326
+P(Weingarten score - alternative >=observed) 0.7489590121088318
+P(AB41,02 never alone) 0.6977115299866536
+P(>=observed AB77,81 alone, and AB41,02 never alone) 0.36168397844993727
+P(max compatible >=observed) 0.8439399690774819
+elite row distribution Counter({np.int64(4): 4, np.int64(2): 3, np.int64(3): 1}) column totals [8 7 5 5]
+observed scores (A-only,B-only), (C-only,D-only), (E-only,F-only) [2, 0, 1, 0, 0, 0]
+n matrices 7 exact score probability 0.42857142857142855
+P(Weingarten score >=observed) 1.0
+P(Alternative score >=observed) 0.42857142857142855
+P(Weingarten score - alternative >=observed) 1.0
+P(AB41,02 never alone) 1.0
+P(>=observed AB77,81 alone, and AB41,02 never alone) 1.0
+P(max compatible >=observed) 1.0
+non_elite row distribution Counter({np.int64(1): 11, np.int64(2): 4, np.int64(4): 1}) column totals [7 7 3 6]
+observed scores (A-only,B-only), (C-only,D-only), (E-only,F-only) [1, 0, 1, 1, 0, 1]
+n matrices 20458284 exact score probability 0.05419809403369315
+P(Weingarten score >=observed) 0.843503003477711
+P(Alternative score >=observed) 0.38322568989657196
+P(Weingarten score - alternative >=observed) 0.8444063050449393
+P(AB41,02 never alone) 0.7370940788582269
+P(>=observed AB77,81 alone, and AB41,02 never alone) 0.5805970823359379
+P(max compatible >=observed) 0.7556569260647668
+groupI row distribution Counter({np.int64(1): 10, np.int64(2): 7, np.int64(4): 5, np.int64(3): 1}) column totals [14 14  8 11]
+observed scores (A-only,B-only), (C-only,D-only), (E-only,F-only) [3, 0, 2, 1, 0, 1]
+n matrices 1081061520 exact score probability 0.026107672392224265
+P(Weingarten score >=observed) 0.6113758354843672
+P(Alternative score >=observed) 0.3389075026923537
+P(Weingarten score - alternative >=observed) 0.74025449541484
+P(AB41,02 never alone) 0.6746634363602175
+P(>=observed AB77,81 alone, and AB41,02 never alone) 0.3182898231360598
+P(max compatible >=observed) 0.8248039205021376

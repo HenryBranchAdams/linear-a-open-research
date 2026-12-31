@@ -1,0 +1,156 @@
+[
+  {
+    "held": "PA-I-TO",
+    "objects": [
+      "HT120",
+      "HT97"
+    ],
+    "remaining_types": 443,
+    "fit": {
+      "models": 2,
+      "forced": {
+        "DA": "DA",
+        "I": "I",
+        "JA": "JA",
+        "PI": "PI",
+        "SE": "SE",
+        "TA": "TA",
+        "TO": "TO"
+      },
+      "chart_disagreements": {
+        "0": 1,
+        "4": 1
+      }
+    },
+    "outputs": [
+      "PA-I-TO"
+    ]
+  },
+  {
+    "held": "SE-TO-I-JA",
+    "objects": [
+      "PRZa1"
+    ],
+    "remaining_types": 445,
+    "fit": {
+      "models": 15,
+      "forced": {
+        "TA": "TA"
+      },
+      "chart_disagreements": {
+        "0": 1,
+        "2": 2,
+        "4": 1,
+        "6": 3,
+        "10": 8
+      }
+    },
+    "outputs": [
+      "SE-TO-I-JA"
+    ]
+  },
+  {
+    "held": "DA-I-PI-TA",
+    "objects": [
+      "ZA10",
+      "ZA8"
+    ],
+    "remaining_types": 430,
+    "fit": {
+      "models": 57,
+      "forced": {},
+      "chart_disagreements": {
+        "0": 1,
+        "2": 5,
+        "4": 1,
+        "5": 16,
+        "6": 5,
+        "7": 2,
+        "8": 1,
+        "9": 9,
+        "10": 8,
+        "11": 9
+      }
+    },
+    "outputs": [
+      "DA-I-PI-TA"
+    ]
+  },
+  {
+    "held": "I-TA-JA",
+    "objects": [
+      "HT28"
+    ],
+    "remaining_types": 442,
+    "fit": {
+      "models": 16,
+      "forced": {},
+      "chart_disagreements": {
+        "0": 1,
+        "4": 1,
+        "11": 1,
+        "12": 13
+      }
+    },
+    "outputs": [
+      "I-TA-JA"
+    ]
+  },
+  {
+    "held": "SU-KI-RI-TA",
+    "objects": [
+      "PHWa32"
+    ],
+    "remaining_types": 445,
+    "fit": {
+      "models": 12,
+      "forced": {
+        "DA": "DA",
+        "I": "I",
+        "JA": "JA",
+        "PA": "PA",
+        "PI": "PI",
+        "SE": "SE",
+        "TA": "TA",
+        "TO": "TO"
+      },
+      "chart_disagreements": {
+        "0": 1,
+        "1": 2,
+        "2": 9
+      }
+    },
+    "outputs": [
+      "A-RI-NI-TA",
+      "SU-KI-RI-TA"
+    ]
+  },
+  {
+    "held": "KI-DA-RO",
+    "objects": [
+      "HT117"
+    ],
+    "remaining_types": 434,
+    "fit": {
+      "models": 3,
+      "forced": {
+        "DA": "DA",
+        "I": "I",
+        "JA": "JA",
+        "PA": "PA",
+        "PI": "PI",
+        "SE": "SE",
+        "TA": "TA",
+        "TO": "TO"
+      },
+      "chart_disagreements": {
+        "0": 1,
+        "3": 2
+      }
+    },
+    "outputs": [
+      "KI-DA-RO",
+      "RI-DA-U"
+    ]
+  }
+]

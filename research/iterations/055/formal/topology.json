@@ -1,0 +1,296 @@
+{
+  "A_train": [
+    {
+      "triad": [
+        "AB009-AB005-AB028-AB057",
+        "AB001-AB028-AB039-AB059",
+        "AB028-AB059-AB057"
+      ],
+      "extensions": []
+    }
+  ],
+  "A_all": [
+    {
+      "triad": [
+        "AB009-AB005-AB028-AB057",
+        "AB001-AB028-AB039-AB059",
+        "AB028-AB059-AB057"
+      ],
+      "extensions": [
+        "AB003-AB028-AB005"
+      ]
+    }
+  ],
+  "places": [],
+  "KN": [
+    {
+      "triad": [
+        "QA-SI-DA-RO",
+        "KA-DA-I-TO",
+        "DA-TO-RO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "TU-MA-DA-RO",
+        "KA-DA-I-TO",
+        "DA-TO-RO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "NU-WA-I-JA",
+        "DA-I-PI-TA",
+        "I-TA-JA"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "SE-TO-I-JA",
+        "DA-I-PI-TA",
+        "I-TA-JA"
+      ],
+      "extensions": [
+        "PA-I-TO"
+      ]
+    },
+    {
+      "triad": [
+        "PO-NI-KE-A",
+        "I-KE-SE-RA",
+        "KE-RA-A"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "PO-NI-KE-JA",
+        "I-KE-SE-RA",
+        "KE-RA-JA"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "DE-U-KE-RO",
+        "A-KE-E-TO",
+        "KE-TO-RO"
+      ],
+      "extensions": [
+        "KA-KE-U"
+      ]
+    },
+    {
+      "triad": [
+        "A-RE-TA-TO",
+        "PA-TA-U-NA",
+        "TA-NA-TO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "DI-KA-TA-RO",
+        "A-TA-ZE-U",
+        "TA-U-RO"
+      ],
+      "extensions": []
+    }
+  ],
+  "KN_plus_targets": [
+    {
+      "triad": [
+        "QA-SI-DA-RO",
+        "KA-DA-I-TO",
+        "DA-TO-RO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "TU-MA-DA-RO",
+        "KA-DA-I-TO",
+        "DA-TO-RO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "NU-WA-I-JA",
+        "DA-I-PI-TA",
+        "I-TA-JA"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "SE-TO-I-JA",
+        "DA-I-PI-TA",
+        "I-TA-JA"
+      ],
+      "extensions": [
+        "PA-I-TO"
+      ]
+    },
+    {
+      "triad": [
+        "PO-NI-KE-A",
+        "I-KE-SE-RA",
+        "KE-RA-A"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "PO-NI-KE-JA",
+        "I-KE-SE-RA",
+        "KE-RA-JA"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "DE-U-KE-RO",
+        "A-KE-E-TO",
+        "KE-TO-RO"
+      ],
+      "extensions": [
+        "KA-KE-U"
+      ]
+    },
+    {
+      "triad": [
+        "A-RE-TA-TO",
+        "PA-TA-U-NA",
+        "TA-NA-TO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "DI-KA-TA-RO",
+        "A-TA-ZE-U",
+        "TA-U-RO"
+      ],
+      "extensions": []
+    }
+  ],
+  "PY": [
+    {
+      "triad": [
+        "O-NU-KE-JA",
+        "PI-KE-TE-I",
+        "KE-I-JA"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "WI-RI-KE-JA",
+        "PI-KE-TE-I",
+        "KE-I-JA"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "PI-TA-KE-U",
+        "A-KE-TE-RE",
+        "KE-RE-U"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "PI-TA-KE-U",
+        "JA-KE-TE-RE",
+        "KE-RE-U"
+      ],
+      "extensions": [
+        "A-KE-TA"
+      ]
+    },
+    {
+      "triad": [
+        "PI-TA-KE-U",
+        "PA-KE-TE-RE",
+        "KE-RE-U"
+      ],
+      "extensions": [
+        "A-KE-TA"
+      ]
+    },
+    {
+      "triad": [
+        "ZE-U-KE-SI",
+        "PU-KE-SE-RO",
+        "KE-RO-SI"
+      ],
+      "extensions": [
+        "KA-KE-U",
+        "O-KE-U",
+        "RA-KE-U",
+        "TO-KE-U"
+      ]
+    },
+    {
+      "triad": [
+        "WA-NA-KE-TE",
+        "PU-KE-SE-RO",
+        "KE-RO-TE"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "E-RE-PA-TO",
+        "RA-PA-SA-KO",
+        "PA-KO-TO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "MU-TI-RI-KO",
+        "E-RI-QI-JA",
+        "RI-JA-KO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "MU-TI-RI-KO",
+        "KE-RI-MI-JA",
+        "RI-JA-KO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "MU-TI-RI-KO",
+        "WI-RI-KE-JA",
+        "RI-JA-KO"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "PI-KE-TE-I",
+        "KU-TE-RA-O",
+        "TE-O-I"
+      ],
+      "extensions": []
+    },
+    {
+      "triad": [
+        "KA-WA-TI-RO",
+        "MU-TI-RI-KO",
+        "TI-KO-RO"
+      ],
+      "extensions": []
+    }
+  ]
+}

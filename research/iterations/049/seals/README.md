@@ -1,0 +1,42 @@
+# Haghia Triada and Khania seal audit
+
+The pair A301 and AB74 identifies a historically reported association between marks and seal types. Weingarten's 1987 Group II already includes this pair, the high-frequency AT 13, 9, 45 and 99 types and Khania seal 20. Palaima (1994) names the same four and argues for shared administrative vocabulary. Neither the seal grouping nor a textile hypothesis derived from the Khania roundels is a new discovery. The sources assign no secure meaning to either mark.
+
+## Evidence and units
+
+1. AT codes identify Levi's seal types. CMS numbers belong to a volume-specific corpus. AT 13 is CMS II.6 no.110, while KH seal 20 is CMS V supplement 1A no.169. A number alone cannot link across sites or corpora. Neither a recurring seal nor a recurring sign establishes one person. The same seal could represent an office. A Wa or Wc number identifies an edited document, independently of its modern museum number. Joining fragments count once.
+2. ht_concordance.csv maps the requested nine types using W87 Table C and the catalogue membership lists MWa, MWd and MWc. The three flags record listing under a support class, not numbers of objects. The same total occurrence count can appear in different MUSINT class lists. The seven MWc motif numbers are 11, 21, 33, 70, 77, 142 and 148. None matches the four focal types. Two match the five comparators. W87's apparent exclusivity for AT125 on p.9 is qualified by the continuing n.14 on AT79. Unlike the other comparator types, AT125 bridges the two sign groups.
+3. MP explicitly questions the identification of three flattened impressions on HT Wc 3015 as AT125. W87 and H96 accept it. HT Wc 3022 bears two AT79 impressions and AB100/102. Its HT provenance is probable and partly inferred from that seal. No adequate matched HT roundel sample supports an inference about the four focal types. Lack of matched roundels is missing evidence about their products. HT Wc 3019, with a textile sign, has no focal match either.
+4. revisions.csv cross-checks the archived Younger HT transcription from iteration 047 against D and F by object. D re-examined the objects and museum archives. Its modern accession numbers take precedence over older ink numbers and the short Pigorini numbers of GORILA. Wa 1408 is directly corrected by D. The extension to Wa 1409–1417 is a crosswalk through HM456.1–9 and H96 n.22, reinforced by the 11 AB77 examples under AT79 including the two in Rome. D n.42 corrects a separate accession for Wa 1542. It does not refer to Wa 1408. F CR227–228 support CMS 117 for Wa 1557–1558 despite differing views on whether the incised sign reads AB81 or AB41. Both options remain outside the focal group. Modern seal catalogues and editions can reuse the same museum objects. Agreement between them is a cross-check, not an extra observation.
+
+## Shape, attachment and writing position
+
+Rome is the discovery holding for the present comparison. The catalogue was read before the physical follow-up was locked. All 30 entries of D are in rome.csv, including seven uninscribed items and a two-sign inscription outside the singleton comparison. Attachment notes describe reported traces, without imputing absent details. The directional words describe where the catalogue places the inscription relative to the hole. They do not measure the direction the sign faces when hanging.
+
+| Rome singletons | A301 or AB74 | Other signs |
+|---|---:|---:|
+| Pyramid | 6 | 0 |
+| Pendant | 2 | 9 |
+| Dome | 0 | 3 |
+| Cone | 0 | 2 |
+| Explicitly below hole | 7 | 0 |
+| Other stated position | 1 | 10 |
+| No position reported | 0 | 4 |
+
+Every seal in this sample has just one observed shape. AT125 is the sole seal crossing the two sign sets. Its five singletons are pendants, with AB74 below, A301 left, AB81 upper left, AB41 left and AB28 left. At AT99, both A301 and AB74 occur below the hole on pyramids. The shape contrast therefore cannot be separated from seal choice here. The position contrast shrinks within pendants to one of two focal versus zero of eight explicitly located controls. All six pyramids have below-hole writing. The association may arise from available surface geometry. Plant fibres or strips occur in both sets. Wa 1294 and 1744 have a flat tie or flat fibres, yet Wa 1593 with AB81 also has a flat plant attachment. Nothing identifies the material of a labelled commodity.
+
+H4 reports that 84 percent of A301 occurrences were on pyramids. H4's KN Wa 50 is itself an A301 pyramid with uncertain provenance and date. ZA Wa 38 is broken and its number of strings uncertain. These reports were already seen and cannot serve as independent validation. M17 pp.4–7 warns that an apparent second aperture and a through-cord do not uniquely determine the attachment. M17 cites CMS II.6 nos.11, 133 and 134 on both single-hole and two-hole records. The more restrictive MWd lists 11 but omits 133 and 134. The disagreement affects AT9. A zero in the MWd column is restricted to that database.
+
+## Checks after the physical follow-up was locked
+
+freeze.md records a prediction for Florence, along with prior exposure and the distinction between a prospective and a descriptive check. The Florence catalogue has nine inscribed HT objects and one uninscribed object from Zakros. The HT items have no A301 or AB74, so no two-sided contrast can be computed. Seven HT objects have seals also found at Rome. CMS 87 and 66 are the other two. F's introductory discussion assigns two holes to CR229 while its catalogue entry describes a single hole. The catalogue gives triangular cross-sections, insufficient to reconstruct a narrower shape or an inscription position. The Florence comparison is uninformative. Its item list is in florence.csv.
+
+Khania was already known and therefore serves as a stress test only. H96 p.96, fig.7 and n.39 explicitly link KH Wa 1005–1012 to KH Wc 2036–2042 and 2111 via the butterfly seal. All eight nodules are Class VII pendants (W17 p.105), a counterexample to an invariant pyramid rule. AB74 is upside down relative to suspension on 1005–1010. A301 is transverse on 1011–1012. This is reading orientation, distinct from D's position variable. Y assigns the AB74 and A301 sets to hands 50 and 51 respectively. Hand, shape of the sign and orientation cannot be separated here. H96 supplies the complete ID range, resolving W17's reference to six examples under 1006–1010. KH Wa 1017 is a separate A301 occurrence with a bull impression, CMS 151. There is no corresponding Wc product identified here.
+
+khania.csv gives the matched set and selected comparisons. In its mixed column, Wa rows give orientation and Wc rows give impression count. A plus suffix indicates a lower bound. The eight butterfly Wc records all carry variants of AB164, accounting for at least 19 impressions by Y's individual readings and matching H96's lower bound. W17 instead reports a minimum of 14. These are repeated records for one seal. A second seal, CMS 165, also occurs with AB164. Wc 2095 is uncertain in NW. Wc 2044+2096 is a join in Y and Wc 2045 has no explicit seal ID there. These comparison records should not be treated as positive A301 or AB74 links.
+
+H90, H96, W17 and W24 discuss the same association. NW explains the proposed textile interpretation of AB164 through Linear B comparison. P94 mentions AB74 in mixed HT 16 and A301 on HT 10, without establishing a commodity meaning. A seal used in a textile account might also sanction other transactions. The linked roundels cannot choose between a specific product, a processing or accounting step, a destination, and the routine of an office. Even the two marks individually cannot be mapped to any of the AB164 variants from a shared seal alone.
+
+## Evidence that could discriminate
+
+A product explanation predicts repeated associations with textile records across multiple new seal identities and independent find contexts. A transaction explanation permits many products but predicts a repeatable contrast in documented processing stages within a product and seal. A seal or workshop convention predicts stable manufacture and attachment for a seal across marks. To separate these, first hold out whole seals and find groups. Look for both marks and controls under the same seal, plus independently associated commodity records or physical ties to labelled items. Compare shape within that seal before relying on between-seal differences. Neither the historical Khania bridge nor the Rome discovery catalogue can validate that prediction afresh.

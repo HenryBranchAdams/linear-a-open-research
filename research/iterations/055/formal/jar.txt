@@ -1,0 +1,23 @@
+any 14 {'models': 14, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 3: 1, 4: 12}} ['A-DU-KU-MI-NA', 'A-DU-NI-TA-NA', 'A-SI-SU-PO-A', 'QA-MI-*47-NA-RA', 'SI-DU-*34-KU-MI', 'SU-KI-RI-TE-I-JA', 'TU-MI-TI-ZA-SE', 'U-NA-KA-NA-SI', 'U-NA-KA-NA-SI-𐙖', 'U-NA-RU-KA-NA-TI']
+six 3 {'models': 3, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 2}} ['SU-KI-RI-TE-I-JA', 'U-NA-KA-NA-SI-𐙖', 'U-NA-RU-KA-NA-TI']
+tail 1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SE': 'SE', 'SU': 'SU', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}} ['SU-KI-RI-TE-I-JA']
+six_tail 1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SE': 'SE', 'SU': 'SU', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}} ['SU-KI-RI-TE-I-JA']
+4-sign query SU-KI-RI-TA 3-sign query I-JA-TE witness SU-KI-RI-TE-I-JA
+candidates [('PHWa32', 'AB058 AB067 AB053 AB059'), ('PHZb4', 'AB028 AB057 AB004')]
+remove jar 0
+minus SE-TO-I-JA
+1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SU': 'SU', 'TA': 'TA'}, 'chart_disagreements': {0: 1}}
+minus I-TA-JA
+2 {'models': 2, 'forced': {'I': 'I'}, 'chart_disagreements': {0: 1, 10: 1}}
+minus DA-I-PI-TA
+13 {'models': 13, 'forced': {'I': 'I', 'JA': 'JA', 'KI': 'KI', 'RI': 'RI', 'SE': 'SE', 'SU': 'SU', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 1: 1, 2: 6, 3: 5}}
+minus KI-DA-RO
+1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'SE': 'SE', 'SU': 'SU', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}}
+full objects out ['HT120', 'HT97', 'PHWa32', 'PHZb4', 'PRZa1'] [['DA', 'I', 'PI', 'TA'], ['I', 'TA', 'JA'], ['KI', 'DA', 'RO']] tail 1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SU': 'SU', 'TA': 'TA'}, 'chart_disagreements': {0: 1}}
+outputs [('SU-KI-RI-TA', 'SU-KI-RI-TE-I-JA')]
+full objects out ['HT120', 'HT97', 'PHWa32', 'PHZb4', 'PRZa1'] [['DA', 'I', 'PI', 'TA'], ['I', 'TA', 'JA'], ['KI', 'DA', 'RO']] six_tail 1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SU': 'SU', 'TA': 'TA'}, 'chart_disagreements': {0: 1}}
+outputs [('SU-KI-RI-TA', 'SU-KI-RI-TE-I-JA')]
+full objects out ['HT117', 'HT120', 'HT97', 'PHWa32', 'PHZb4', 'PRZa1'] [['DA', 'I', 'PI', 'TA'], ['I', 'TA', 'JA']] tail 1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'SU': 'SU', 'TA': 'TA'}, 'chart_disagreements': {0: 1}}
+outputs [('SU-KI-RI-TA', 'SU-KI-RI-TE-I-JA')]
+full objects out ['HT117', 'HT120', 'HT97', 'PHWa32', 'PHZb4', 'PRZa1'] [['DA', 'I', 'PI', 'TA'], ['I', 'TA', 'JA']] six_tail 1 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PI': 'PI', 'RI': 'RI', 'SU': 'SU', 'TA': 'TA'}, 'chart_disagreements': {0: 1}}
+outputs [('SU-KI-RI-TA', 'SU-KI-RI-TE-I-JA')]

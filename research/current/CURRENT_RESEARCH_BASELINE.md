@@ -1,12 +1,20 @@
 # Where the Linear A research stands
 
-**Research through Campaign 048 · 18 November 2026. Public synchronization: 22 November 2026.**
+**Research through C055 · 31 December 2026.**
 
-The project is trying to establish one construction whose action and relevant participant roles have independent support. That goal remains unmet. The most recent phase asks whether the deliberate absence of expected writing marks a recognizable administrative state. No investigated absence has yet been independently identified as paid, exempt, unavailable or another such state.
+The project is trying to establish one construction whose action and relevant participant roles have independent support. That goal remains unmet. The omission studies ask whether the deliberate absence of expected writing marks a recognizable administrative state. No investigated absence has yet been independently identified as paid, exempt, unavailable or another such state.
 
 The work has produced useful constraints. It has corrected source readings, separated genuine written differences from modern transcription gaps, and shown which accounting explanations can and cannot fit selected records. Recovering what must count under a model is distinct from knowing what the ancient account meant.
 
-## The latest result: two unclassified entries still count
+## Revisions and model tests since C048
+
+The [C049–055 record](../iterations/README.md) preserves the sequence of tests and revisions. C049 generated a conditional preference for 38 on KH 7a. C050 examined what would force it. C051–054 withdrew that preference after testing the shared rates and groupings. Keep 18, 28 and 38 live. Distinguish the scope of each section before tying quantities to an individual or a common ration.
+
+C055 tested KI-RO as an exact arithmetical adjustment. In the fourth row of HT 123a, 15 plus a proper tail falls short of 16 while four times 4 + E exceeds 16 for positive E. The pooled equations with additive EJ, a closing of 25 + H and exhaustive KI-RO imply J > 4/7. This conflicts with J = ½ under ordinary addition on HT 104 when J is shared. E alone permits a solution. See [the proof](../iterations/055/formal/REPORT.md) and [the scope controls](../iterations/055/roles/REPORT.md).
+
+The [sign tests](../iterations/055/formal/SIGNS.md) recover conditional correspondences from historically chosen examples. A different Knossos solution survives the shape pattern alone. [The formula evidence](../iterations/055/ritual/REPORT.md) supports investigation of I–*301 as a replaceable unit. Neither result supplies an independently established translation.
+
+## C048 finding on two unclassified entries
 
 HT 89 has five upper quantities: **23, 22, 24, 13 and 5**. MA-I-MI 24 and TA-RA 5 have no separate graphic classifier. The edition prints a qualified 87. C048's principal reading test accepts six upper tens strokes, brackets two lower strokes and retains seven units, giving candidate totals 67, 77 and 87.
 
@@ -50,4 +58,4 @@ The [frozen baseline](../campaigns/baseline/Linear_A_Research_Baseline_2026-10-1
 
 The strongest next evidence would independently identify a role, class, unit or event: a bounded account linked to a fraction-marked roundel; a second mixed-classifier account with known categories; a complete parallel establishing KI applicability; or an inscription tied to an exact material or operation. Repeating calculations on the same quantities cannot supply the missing premises. [Research brief](CURRENT_RESEARCH_BRIEF.md)
 
-All campaigns through C048 are complete. No semantic experiment is active; C049 is unopened. The registers contain 119 claims, 62 experiment/access records and 200 source/access records alongside the 1,721-record frozen index. These are record counts, including corrections and unsuccessful work. Passing code does not establish an ancient meaning or confer external expert certification. [Status](../campaigns/registry/current_status.json)
+The [C048 status register](../campaigns/registry/current_status.json) counts that release only. Use the [current handoff](../iterations/state.json) and [formal workflow](../iterations/SMT.md) for the latest decisions and checks.

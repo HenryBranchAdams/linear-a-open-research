@@ -1,0 +1,3 @@
+# Applying the drawing test to a second conflict
+
+The measurement and its 108 settings are fixed in graphic.py. Before inspecting HT 115a's drawing for new measurement, project transcription of its opening as *47-NU-RA-JA vs *47-NU-RA-*56 in the other index gives a second conflict. Predict that the fourth sign has a relatively long crossbar span, so the classifier prefers 57, if lineara.xyz is the more reliable witness for this confusion. Test all other AB56/57 examples on this palimpsest as a warning against transfer across hands. Need not assume all sign uses agree across scribes. A direct check of legibility can trigger abstention.

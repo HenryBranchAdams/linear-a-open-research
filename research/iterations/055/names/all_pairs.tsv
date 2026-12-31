@@ -1,0 +1,63 @@
+B1	B2	lengths	shared	adjacent	anchor	repeat_pairs	anchored_pairs	verified	proposed
+*56-KO-WE	*56-KO-WE-E	3x4	3	same		1	0	0	
+*56-KO-WE	QI-KO-WE-E	3x4	2	same	*56	4	0	0	
+*56-KO-WE-E	*56-KO-WE	4x3	3	same	E	0	0	0	
+*56-KO-WE-E	E-KO-SO	4x3	2	separated	*56	3	0	0	
+*56-KO-WE-E	QI-KO-WE-E	4x4	3	same	*56	0	0	0	
+A-PA-TA-WA	TA-U-PA-DU-WE	4x5	2	separated	A	0	0	0	
+DA-RA-KO	DA-TA-RA-MO	3x4	2	separated	KO	1	0	0	
+DA-TA-RA-MO	DA-RA-KO	4x3	2	separated	TA	3	0	0	
+DA-TA-RA-MO	KA-TA-RA	4x3	2	same	DA	3	0	0	
+DA-TA-RA-MO	TA-RA-QO	4x3	2	same	DA	1	0	0	
+DI-KA-TA	KA-DI-TO	3x3	2	reversed	TA	8	1	0	RU-MA-TA MA-RU-ME
+DI-KA-TA	KA-TA-NO	3x3	2	same	DI	4	0	0	
+DI-KA-TA	KA-TA-RA	3x3	2	same	DI	4	0	0	
+DO-TI-JA	KU-DO-NI-JA	3x4	2	separated	TI	3	0	0	
+E-KO-SO	*56-KO-WE-E	3x4	2	separated	SO	1	0	0	
+E-KO-SO	KO-NO-SO	3x3	2	separated	E	3	0	0	
+E-KO-SO	QI-KO-WE-E	3x4	2	separated	SO	1	0	0	
+KA-DI-TO	DI-KA-TA	3x3	2	reversed	TO	8	0	0	
+KA-RU-NO	KA-TA-NO	3x3	2	separated	RU	6	1	0	SI-RU-TE SI-DA-TE
+KA-TA-NO	DI-KA-TA	3x3	2	same	NO	8	0	0	
+KA-TA-NO	KA-RU-NO	3x3	2	separated	TA	6	1	0	PA-TA-NE PA-RA-NE
+KA-TA-NO	KA-TA-RA	3x3	2	same	NO	8	0	0	
+KA-TA-NO	U-TA-NO	3x3	2	same	KA	10	0	0	
+KA-TA-RA	DA-TA-RA-MO	3x4	2	same	KA	4	0	0	
+KA-TA-RA	DI-KA-TA	3x3	2	same	RA	8	0	0	
+KA-TA-RA	KA-TA-NO	3x3	2	same	RA	8	0	0	
+KA-TA-RA	TA-RA-QO	3x3	2	same	KA	4	3	0	KA-KU-PA KU-PA-JA | KA-KU-PA KU-PA-ZU | KA-KU-PA KU-PA-RI
+KO-NO-SO	E-KO-SO	3x3	2	separated	NO	10	0	0	
+KU-DO-NI-JA	DO-TI-JA	4x3	2	separated	KU	2	0	0	
+KU-TA-I-TO	KU-TA-TO	4x3	3	same	I	0	0	0	
+KU-TA-I-TO	PA-I-TO	4x3	2	same	KU	7	1	0	KU-*56-NA-TU DA-NA-TU
+KU-TA-I-TO	SE-TO-I-JA	4x4	2	reversed	KU	2	0	0	
+KU-TA-TO	KU-TA-I-TO	3x4	3	same		0	0	0	
+O-DU-RU-WE	O-DU-RU-WO	4x4	3	same	WE	1	0	0	
+O-DU-RU-WE	SI-JA-DU-WE	4x4	2	separated	O	2	0	0	
+O-DU-RU-WE	TA-U-PA-DU-WE	4x5	2	separated	O	0	0	0	
+O-DU-RU-WO	O-DU-RU-WE	4x4	3	same	WO	1	0	0	
+PA-I-TO	KU-TA-I-TO	3x4	2	same	PA	5	0	0	
+PA-I-TO	SE-TO-I-JA	3x4	2	reversed	PA	3	1	1	PA-I-TO SE-TO-I-JA
+PA-NA-SO	PU-NA-SO	3x3	2	same	PA	10	2	0	PA-JA-RE TE-JA-RE | PA-SE-JA A-SE-JA
+PU-NA-SO	PA-NA-SO	3x3	2	same	PU	10	0	0	
+QI-KO-WE-E	*56-KO-WE	4x3	2	same	QI	3	0	0	
+QI-KO-WE-E	*56-KO-WE-E	4x4	3	same	QI	0	0	0	
+QI-KO-WE-E	E-KO-SO	4x3	2	separated	QI	3	0	0	
+SE-TO-I-JA	KU-TA-I-TO	4x4	2	reversed	SE	0	0	0	
+SE-TO-I-JA	PA-I-TO	4x3	2	reversed	SE	3	0	0	
+SI-JA-DU-WE	O-DU-RU-WE	4x4	2	separated	SI	2	0	0	
+SI-JA-DU-WE	SI-PE-WE	4x3	2	separated	JA	3	0	0	
+SI-JA-DU-WE	TA-U-PA-DU-WE	4x5	2	same	SI	1	0	0	
+SI-PE-WE	SI-JA-DU-WE	3x4	2	separated	PE	2	0	0	
+SI-RA-RO	SI-RA-SO	3x3	2	same	RO	8	0	0	
+SI-RA-SO	SI-RA-RO	3x3	2	same	SO	8	0	0	
+SU-KI-RI-TA	SU-RI-MO	4x3	2	separated	KI	3	0	0	
+SU-RI-MO	SU-KI-RI-TA	3x4	2	separated	MO	1	0	0	
+TA-RA-QO	DA-TA-RA-MO	3x4	2	same	QO	8	0	0	
+TA-RA-QO	KA-TA-RA	3x3	2	same	QO	8	0	0	
+TA-U-PA-DU-WE	A-PA-TA-WA	5x4	2	separated	U	0	0	0	
+TA-U-PA-DU-WE	O-DU-RU-WE	5x4	2	separated	TA	0	0	0	
+TA-U-PA-DU-WE	SI-JA-DU-WE	5x4	2	same	TA	0	0	0	
+TA-U-PA-DU-WE	U-TA-NO	5x3	2	reversed	PA	0	0	0	
+U-TA-NO	KA-TA-NO	3x3	2	same	U	10	1	0	U-𐙱-ZA A-𐙱-ZA
+U-TA-NO	TA-U-PA-DU-WE	3x5	2	reversed	NO	0	0	0	

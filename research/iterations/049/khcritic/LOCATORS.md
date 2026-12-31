@@ -1,0 +1,13 @@
+# Chania | Two object checks
+
+[GORILA III, p. XVII](https://lineara.xyz/papers/GORILA-Vol3.pdf#page=18) gives **Khania M. 7** and **Khania M. 22**, both found in 1973 on Katre Street. [GORILA V, p. 105](https://lineara.xyz/papers/GORILA-Vol5.pdf#page=158) assigns them to 2 KH and 1 KH respectively. The local source is `iterations/047/source/sources/GORILA-Vol3.pdf` within the research tree.
+
+## KH 7a | Independent color photograph located
+
+The Archaeological Museum of Chania, *Guide* (2023), PDF page 77, figures **30–31**, photographs by Socratis Mavrommatis, shows both faces. Checked the [English](https://amch.gr/wp-content/uploads/2025/01/amch_catalogue_en.pdf#page=77) and [Greek](https://amch.gr/wp-content/uploads/2024/02/amch_catalogue_el.pdf#page=77) files. They use the same photograph pair. The captions give six lines on the front and two on the back. Identification is by matching signs, outline and fractures on both faces to [GORILA III, pp. 28–31](https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53). The captions give no inventory number. English PDF SHA-256 `1ef2eea8e71b6dc3eb0729a592a60205b57b1282d56c920a066f1661743e1154`.
+
+At roughly 280 image pixels across the object, the color view shows the junction of fragments directly under the ten and the shortened sign before it. It cannot decide the missing tens or whether a right-hand vertical was intended. [Van Soesbergen, *Minoan Linear A* II.2, p. 26, note a.5](https://www.bruna.nl/images/active/InkijkPDF/cb/9789402158052.pdf#page=26) reports that Raison–Pope treated the vertical as probably forgotten and allowed 18, 28 or 38. The [SigLA-derived view](https://www.lineara.eu/documents/KH-7a/) is a tracing. I found no accessible object-specific 3D scan or cast. The useful next evidence would be the full-resolution original of figure 30, pre-restoration images of the adjoining edges, or multi-angle surface imaging of .5 and the start of .6. No scan can recover a stroke on lost clay.
+
+## KH 22 | No confirmed join found
+
+[Van Soesbergen, pp. 43–44](https://www.bruna.nl/images/active/InkijkPDF/cb/9789402158052.pdf#page=43) considers KH 23 A-DU[ before a possible ]RE-ZA in KH 22. He points out the different hands. [GORILA III, pp. 54–57](https://lineara.xyz/papers/GORILA-Vol3.pdf#page=79) records thicknesses 0.80 and 1.00 cm for KH 22 and KH 23. Neither observation alone excludes a join. Even a fit on the **left** would leave the quantity after SU 7 and *303+E missing on the **right**. A right-side fragment adjoining that entry, with verified edge fit and visible quantity, is needed to test the prediction.

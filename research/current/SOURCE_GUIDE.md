@@ -1,11 +1,15 @@
 # Sources, evidence and reproduction
 
-**Research through C048, documented 18 November 2026. Public synchronization: 22 November 2026.** Publication does not claim a new inspection of ancient objects or source publications.
+**Research through C055 · 31 December 2026.** Publication does not claim a new inspection of ancient objects or source publications.
 
 ## Controlling reports
 
 | Record | Argument | Evidence or review |
 |---|---|---|
+| C055 formal models | [Accounting](../iterations/055/formal/REPORT.md) and [signs](../iterations/055/formal/SIGNS.md) | [HT 123 review](../iterations/055/formal/sources/HT123.md), [queries](../iterations/055/formal/queries/), [witnesses](../iterations/055/formal/results.json) |
+| C055 independent tests | [Names](../iterations/055/names/README.md) and [formulas](../iterations/055/ritual/REPORT.md) | [Material context](../iterations/055/material/REPORT.md), [readings](../iterations/055/verify/REPORT.md), [roles](../iterations/055/roles/REPORT.md) |
+| C050–054 accounts | [C050](../iterations/050-054/PRIOR_050.md) and [C051–054](../iterations/050-054/REPORT.md) | [Reproduction](../iterations/050-054/README.md), [independent challenges](../iterations/050-054/challenge/REPORT.md) |
+| C049 cross-site tests | [Report](../iterations/049/REPORT.md) | [Ledger](../iterations/049/pi/LEDGER.md), [comparison](../iterations/049/comparison/REPORT.md) |
 | C048: omission follow-up | [Report](../campaigns/iterations/048/REPORT.md) | [Reproduction/review notes](../campaigns/iterations/048/README.md), [calculations](../campaigns/iterations/048/analysis/check.py), [results](../campaigns/iterations/048/analysis/results.json), [overlays](../campaigns/iterations/048/analysis/overlays.json) |
 | C047: omission investigation | [Report](../campaigns/iterations/047/REPORT.md) | [Ledger](../campaigns/iterations/047/OMISSION_EVIDENCE_LEDGER.json), [source index](../campaigns/iterations/047/SOURCE_INDEX.json), [challenge](../campaigns/iterations/047/comparanda/INDEPENDENT_CHALLENGE.md), [adjudication](../campaigns/iterations/047/ADJUDICATION.md) |
 | C046: accounts, references and signs | [Report](../campaigns/iterations/046/REPORT.md) | [Source index](../campaigns/iterations/046/SOURCE_INDEX.json), [adjudication](../campaigns/iterations/046/ADJUDICATION.md), [four-track reproducer](../campaigns/iterations/046/reproduce_all.py) |
@@ -15,7 +19,7 @@
 | C042: quantity, capacity and scope | [Report](../campaigns/iterations/042/REPORT.md) | [Overlay](../campaigns/iterations/042/evidence/READING_AND_OBJECT_OVERLAY.json), [sources](../campaigns/iterations/042/evidence/SOURCE_RECORDS.json) |
 | C041: Akrotiri analytical join | [Report](../campaigns/iterations/041/REPORT.md) | [Catalogue overlay](../campaigns/iterations/041/evidence/CATALOGUE_OVERLAY.json), [join decision](../campaigns/iterations/041/analysis/JOIN_DECISION.md) |
 
-The [complete current account](../campaigns/context/CURRENT_STATE.md), [claim register](../campaigns/registry/claims.json), [source/access register](../campaigns/registry/sources.json), [historical dispositions](../campaigns/baseline/CLAIM_DISPOSITIONS.json) and [correction record](../campaigns/context/DO_NOT_REUSE.md) distinguish retained conclusions from superseded claims.
+The [C048 account](../campaigns/context/CURRENT_STATE.md), [claim register](../campaigns/registry/claims.json), [source/access register](../campaigns/registry/sources.json), [historical dispositions](../campaigns/baseline/CLAIM_DISPOSITIONS.json) and [correction record](../campaigns/context/DO_NOT_REUSE.md) distinguish retained conclusions from superseded claims.
 
 ## Source distinctions
 
@@ -34,6 +38,8 @@ Reports and source indexes supply URLs, bibliographic details, page locators, ac
 Third-party corpus data retain their licenses. The retained Navarre data include [their original license](../campaigns/iterations/045/vessel/navarre-corpus/LICENSE). SigLA-derived fields and outputs keep CC BY-NC-SA 4.0 and attribution. Project-authored prose and code have separate licenses. See [LICENSES.md](../../LICENSES.md).
 
 ## Reproduce the public calculations
+
+Use the [C049–055 setup](../iterations/README.md) and run `python3 -B research/iterations/verify.py`. It verifies the [new manifest](../iterations/SHA256SUMS), rebuilds working inputs and replays selected computations, including the 427 archived SMT queries. The public reader excludes continuous source copies. See [licensing and credits](../../LICENSES.md).
 
 Run `python3 scripts/verify-public-research.py` from the site checkout. It verifies file membership and hashes and reruns selected C042–C048 computations. C047's public analysis includes its 21 internal gates, roundel rival models and comparator calculations. Its historical full recipe additionally requires excluded source HTML and figures; the public check does not claim that source-capture step.
 

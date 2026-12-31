@@ -1,6 +1,6 @@
 # Public research hub: maintenance
 
-Prepared 22 November 2026, America/Chicago. Research checkpoint: C048, documented 18 November 2026.
+These site maintenance notes describe the C048 release of 22 November 2026. The GitHub research record now extends through [C055](research/iterations/README.md), dated 31 December 2026. A repository update and a live site deployment are separate operations. Keep the frozen C048 manifest and the [C049–055 manifest](research/iterations/SHA256SUMS) distinct.
 
 ## What is published
 

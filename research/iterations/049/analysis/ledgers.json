@@ -1,0 +1,760 @@
+{
+ "survey": {
+  "HT8": {
+   "PA": [
+    [
+     "HT8a",
+     8
+    ]
+   ],
+   "family": [
+    [
+     "HT8b",
+     0,
+     "SU-PU₂-*188"
+    ],
+    [
+     "HT8b",
+     7,
+     "PA₃-*188"
+    ],
+    [
+     "HT8b",
+     21,
+     "*86+'*188'"
+    ]
+   ]
+  },
+  "HT10": {
+   "PA": [
+    [
+     "HT10a",
+     7
+    ]
+   ],
+   "family": []
+  },
+  "HT15": {
+   "PA": [],
+   "family": [
+    [
+     "HT15",
+     9,
+     "*188"
+    ]
+   ]
+  },
+  "HT16": {
+   "PA": [],
+   "family": [
+    [
+     "HT16",
+     10,
+     "*188+KU"
+    ]
+   ]
+  },
+  "HT20": {
+   "PA": [],
+   "family": [
+    [
+     "HT20",
+     20,
+     "*188+KU"
+    ]
+   ]
+  },
+  "HT25": {
+   "PA": [
+    [
+     "HT25a",
+     28
+    ]
+   ],
+   "family": []
+  },
+  "HT26": {
+   "PA": [],
+   "family": [
+    [
+     "HT26b",
+     18,
+     "*188-*86"
+    ]
+   ]
+  },
+  "HT45": {
+   "PA": [
+    [
+     "HT45a",
+     4
+    ],
+    [
+     "HT45b",
+     23
+    ]
+   ],
+   "family": []
+  },
+  "HT56": {
+   "PA": [],
+   "family": [
+    [
+     "HT56a",
+     0,
+     "*188"
+    ]
+   ]
+  },
+  "HT85": {
+   "PA": [
+    [
+     "HT85b",
+     9
+    ]
+   ],
+   "family": []
+  },
+  "HT98": {
+   "PA": [],
+   "family": [
+    [
+     "HT98b",
+     2,
+     "*188"
+    ]
+   ]
+  },
+  "HT103": {
+   "PA": [],
+   "family": [
+    [
+     "HT103",
+     11,
+     "*188"
+    ]
+   ]
+  },
+  "HT122": {
+   "PA": [
+    [
+     "HT122a",
+     10
+    ]
+   ],
+   "family": []
+  },
+  "HT123+124": {
+   "PA": [],
+   "family": [
+    [
+     "HT123+124b",
+     0,
+     "*188-*308"
+    ],
+    [
+     "HT123+124b",
+     13,
+     "*188"
+    ],
+    [
+     "HT123+124b",
+     16,
+     "*188-DU"
+    ]
+   ]
+  },
+  "HTW231": {
+   "PA": [],
+   "family": [
+    [
+     "HTW231b",
+     0,
+     "*188"
+    ]
+   ]
+  }
+ },
+ "h8": [
+  {
+   "n": 1,
+   "shift": 0,
+   "unit": 0,
+   "assigned": 28,
+   "assigned_if_extra_in_class": 28,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "three_matches": 3,
+   "of": 20,
+   "any_a_row_matches": 4,
+   "labelled_gross": 120,
+   "dedup": 92
+  },
+  {
+   "n": 1,
+   "shift": 0,
+   "unit": 1,
+   "assigned": 28,
+   "assigned_if_extra_in_class": 36,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "three_matches": 6,
+   "of": 35,
+   "any_a_row_matches": 8,
+   "labelled_gross": 128,
+   "dedup": 100
+  },
+  {
+   "n": 1,
+   "shift": 1,
+   "unit": 0,
+   "assigned": 28,
+   "assigned_if_extra_in_class": 28,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "three_matches": 3,
+   "of": 20,
+   "any_a_row_matches": 4,
+   "labelled_gross": 120,
+   "dedup": 92
+  },
+  {
+   "n": 1,
+   "shift": 1,
+   "unit": 1,
+   "assigned": 28,
+   "assigned_if_extra_in_class": 36,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     0,
+     2,
+     4,
+     6
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "three_matches": 5,
+   "of": 35,
+   "any_a_row_matches": 6,
+   "labelled_gross": 128,
+   "dedup": 100
+  },
+  {
+   "n": 2,
+   "shift": 0,
+   "unit": 0,
+   "assigned": 32,
+   "assigned_if_extra_in_class": 32,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ]
+   ],
+   "three_matches": 4,
+   "of": 20,
+   "any_a_row_matches": 4,
+   "labelled_gross": 124,
+   "dedup": 92
+  },
+  {
+   "n": 2,
+   "shift": 0,
+   "unit": 1,
+   "assigned": 32,
+   "assigned_if_extra_in_class": 40,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     0,
+     3,
+     5,
+     6
+    ]
+   ],
+   "three_matches": 6,
+   "of": 35,
+   "any_a_row_matches": 6,
+   "labelled_gross": 132,
+   "dedup": 100
+  },
+  {
+   "n": 2,
+   "shift": 1,
+   "unit": 0,
+   "assigned": 32,
+   "assigned_if_extra_in_class": 32,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ]
+   ],
+   "three_matches": 3,
+   "of": 20,
+   "any_a_row_matches": 3,
+   "labelled_gross": 124,
+   "dedup": 92
+  },
+  {
+   "n": 2,
+   "shift": 1,
+   "unit": 1,
+   "assigned": 32,
+   "assigned_if_extra_in_class": 40,
+   "PA": 28,
+   "all_PA_matches": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     4,
+     6
+    ],
+    [
+     0,
+     3,
+     5,
+     6
+    ],
+    [
+     2,
+     4,
+     5,
+     6
+    ]
+   ],
+   "three_matches": 4,
+   "of": 35,
+   "any_a_row_matches": 5,
+   "labelled_gross": 132,
+   "dedup": 100
+  }
+ ],
+ "h123": {
+  "names": [
+   "188 308",
+   "312",
+   "PI-SA",
+   "188",
+   "188-DU",
+   "TU-PA-DI-DA",
+   "]SI-DU",
+   "DU-MA-I-NA"
+  ],
+  "values": [
+   "11",
+   "7/4",
+   "4",
+   "1",
+   "10",
+   "11/20",
+   "1/24",
+   "3/8"
+  ],
+  "positive_number": 0,
+  "signed_hits": [
+   [
+    1,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "signed_triples": 1,
+  "full_remainder": "403/60",
+  "without_parent": "1063/60",
+  "without_du": "1123/60",
+  "partitions": 15,
+  "histogram": [
+   [
+    [
+     0,
+     2,
+     false
+    ],
+    2
+   ],
+   [
+    [
+     0,
+     3,
+     false
+    ],
+    2
+   ],
+   [
+    [
+     1,
+     2,
+     false
+    ],
+    4
+   ],
+   [
+    [
+     1,
+     3,
+     false
+    ],
+    2
+   ],
+   [
+    [
+     2,
+     1,
+     false
+    ],
+    1
+   ],
+   [
+    [
+     2,
+     2,
+     false
+    ],
+    3
+   ],
+   [
+    [
+     3,
+     1,
+     false
+    ],
+    1
+   ]
+  ],
+  "fewest_omissions": 0,
+  "fewest_examples": [
+   {
+    "ku": [
+     1,
+     0,
+     0,
+     -1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "ki": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     -1
+    ],
+    "val": "179/30",
+    "unused": 0,
+    "minus": 2
+   },
+   {
+    "ku": [
+     1,
+     0,
+     0,
+     -1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "ki": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     -1,
+     -1
+    ],
+    "val": "353/60",
+    "unused": 0,
+    "minus": 3
+   },
+   {
+    "ku": [
+     1,
+     0,
+     0,
+     -1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "ki": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     -1,
+     1,
+     1
+    ],
+    "val": "337/60",
+    "unused": 0,
+    "minus": 2
+   },
+   {
+    "ku": [
+     1,
+     0,
+     0,
+     -1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "ki": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     -1,
+     -1,
+     1
+    ],
+    "val": "83/15",
+    "unused": 0,
+    "minus": 3
+   }
+  ],
+  "add_amount_if_drop_at_most_one": [
+   [
+    [
+     0
+    ],
+    "137/60"
+   ],
+   [
+    [
+     4
+    ],
+    "77/60"
+   ]
+  ]
+ }
+}

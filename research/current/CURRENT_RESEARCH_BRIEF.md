@@ -1,10 +1,17 @@
 # What to investigate next
 
-**Current after Campaign 048 · 18 November 2026 · no semantic experiment active.**
+**Current after C055 · 31 December 2026. C056 is the next available number.**
 
-C049 is the next available number and has not been opened. Start with [the assessment](CURRENT_RESEARCH_BASELINE.md), [C048's report](../campaigns/iterations/048/REPORT.md), [the protocol](../campaigns/context/RESEARCH_PROTOCOL.md) and [the current queue](../campaigns/registry/research_queue.json). Seek a relation that distinguishes serious alternatives.
+Read [the assessment](CURRENT_RESEARCH_BASELINE.md), [the latest decisions](../iterations/state.json) and [the Z3 workflow](../iterations/SMT.md). Preserve the distinctions in [the earlier research protocol](../campaigns/context/RESEARCH_PROTOCOL.md). The [older queue](../campaigns/registry/research_queue.json) is historical.
 
-## Most useful contributions
+## Highest priority
+
+1. **HT 123a.** Assess whether J follows E across the line break using a documented image, reading or measurement independent of the required sum. Record the physical basis for EJ, E alone or unresolved before comparing [the pooled cases](../iterations/055/formal/REPORT.md). Reconsider the scope of KI-RO separately. A better arithmetic fit cannot settle the epigraphy.
+2. **PH Wa 32.** Compare RI and RA with criteria fixed before testing the [jar correspondence](../iterations/055/formal/SIGNS.md). Preserve either reading if the physical evidence cannot discriminate. Retain both JA and AB56 on HT 117a in sensitivity analyses.
+3. **KH 7a.** Seek an independent reading of the broken tens or a securely joined parallel at KH 22. Test all three candidate counts under identical scope. [The shared-rate model](../iterations/050-054/REPORT.md) cannot justify a preference for 38 on its own.
+4. **Independent prediction.** Freeze an unseen object or a genuinely new reading before fitting. State the predicted observation and the strongest rival. Score both and report failures. Track the identity of the ancient object across all editions.
+
+## Additional open contributions
 
 | Question | Evidence that could change the answer | First useful contribution |
 |---|---|---|
@@ -15,7 +22,7 @@ C049 is the next available number and has not been opened. Start with [the asses
 | What does SA-RA₂ designate? | A referential, qualification or operational relation distinguishing a category from a named or institutional account. | Use the JA-*21F peer control and exact source overlay. Resource switching alone cannot distinguish these models. |
 | Is PA-I-TO a place in Linear A? | An independently typed Linear A geographic/personal contrast or another reference discriminator. | Start from the final challenge; do not type co-listed labels using PA-I-TO itself. |
 
-[C047 continuation](../campaigns/iterations/047/CONTINUATION.md) retains exact object-specific targets. [C048 reproduction notes](../campaigns/iterations/048/README.md) explain the latest reading assumptions and independent checks.
+[C047 continuation](../campaigns/iterations/047/CONTINUATION.md) retains exact object-specific targets. [C048 reproduction notes](../campaigns/iterations/048/README.md) explain that campaign’s reading assumptions and independent checks.
 
 ## Other developed routes
 

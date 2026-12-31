@@ -1,0 +1,8 @@
+KN 556 target absent []
+PY 702 target absent [('DA', 'I', 'PI', 'TA'), ('I', 'TA', 'JA'), ('PA', 'I', 'TO'), ('SE', 'TO', 'I', 'JA')]
+A_train 443 triads 1 with extension 0 total quads 0 [{'triad': ['AB009-AB005-AB028-AB057', 'AB001-AB028-AB039-AB059', 'AB028-AB059-AB057'], 'extensions': []}]
+A_all 446 triads 1 with extension 1 total quads 1 [{'triad': ['AB009-AB005-AB028-AB057', 'AB001-AB028-AB039-AB059', 'AB028-AB059-AB057'], 'extensions': ['AB003-AB028-AB005']}]
+places 46 triads 0 with extension 0 total quads 0 []
+KN 556 triads 9 with extension 2 total quads 2 [{'triad': ['QA-SI-DA-RO', 'KA-DA-I-TO', 'DA-TO-RO'], 'extensions': []}, {'triad': ['TU-MA-DA-RO', 'KA-DA-I-TO', 'DA-TO-RO'], 'extensions': []}]
+KN_plus_targets 556 triads 9 with extension 2 total quads 2 [{'triad': ['QA-SI-DA-RO', 'KA-DA-I-TO', 'DA-TO-RO'], 'extensions': []}, {'triad': ['TU-MA-DA-RO', 'KA-DA-I-TO', 'DA-TO-RO'], 'extensions': []}]
+PY 702 triads 13 with extension 3 total quads 6 [{'triad': ['O-NU-KE-JA', 'PI-KE-TE-I', 'KE-I-JA'], 'extensions': []}, {'triad': ['WI-RI-KE-JA', 'PI-KE-TE-I', 'KE-I-JA'], 'extensions': []}]

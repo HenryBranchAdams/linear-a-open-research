@@ -1,0 +1,585 @@
+{
+  "J": "1/2",
+  "E": "1/4",
+  "JE": "3/4",
+  "OLIV": [
+    "31",
+    "63/2",
+    "16",
+    "15"
+  ],
+  "common_mask": [
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "q_half_open": [
+        24,
+        28
+      ],
+      "tens_restored": [
+        25
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "name": "GORILA main with Cash and Cash fractions as reported",
+      "Q": [
+        "33/4",
+        "35/4",
+        "81/20",
+        "17/4"
+      ],
+      "KI": [
+        "29/20",
+        "9/20",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "253/10",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "253/10",
+        "17/5"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-13/5"
+      ],
+      "worst": "13/5",
+      "exact": false
+    },
+    {
+      "name": "GORILA alternative 1+A, same fractions",
+      "Q": [
+        "33/4",
+        "35/4",
+        "81/20",
+        "17/4"
+      ],
+      "KI": [
+        "29/20",
+        "21/20",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "253/10",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "253/10",
+        "4"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-2"
+      ],
+      "worst": "2",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=0, H=1/3, closing KI=6, m=0, t=3/4",
+      "Q": [
+        "33/4",
+        "35/4",
+        "49/12",
+        "17/4"
+      ],
+      "KI": [
+        "13/12",
+        "1/12",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "8/3"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-10/3"
+      ],
+      "worst": "10/3",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/3, closing KI=6, m=0, t=3/4",
+      "Q": [
+        "33/4",
+        "35/4",
+        "49/12",
+        "17/4"
+      ],
+      "KI": [
+        "13/12",
+        "25/12",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "14/3"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-4/3"
+      ],
+      "worst": "4/3",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/3, closing KI=5, m=0, t=3/4",
+      "Q": [
+        "33/4",
+        "35/4",
+        "49/12",
+        "17/4"
+      ],
+      "KI": [
+        "13/12",
+        "25/12",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        5
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "14/3"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-1/3"
+      ],
+      "worst": "1/3",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/3, closing KI=6, m=1/24, t=3/4",
+      "Q": [
+        "33/4",
+        "35/4",
+        "49/12",
+        "17/4"
+      ],
+      "KI": [
+        "25/24",
+        "49/24",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": "1/24",
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "55/12"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-17/12"
+      ],
+      "worst": "17/12",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/3, closing KI=6, m=0, t=1/2",
+      "Q": [
+        "33/4",
+        "17/2",
+        "13/3",
+        "17/4"
+      ],
+      "KI": [
+        "4/3",
+        "7/3",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "31/6"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-5/6"
+      ],
+      "worst": "5/6",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/3, closing KI=6, m=0, t=1/4",
+      "Q": [
+        "33/4",
+        "33/4",
+        "55/12",
+        "17/4"
+      ],
+      "KI": [
+        "19/12",
+        "31/12",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "17/3"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-1/3"
+      ],
+      "worst": "1/3",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/2, closing KI=6, m=0, t=3/4",
+      "Q": [
+        "33/4",
+        "35/4",
+        "17/4",
+        "17/4"
+      ],
+      "KI": [
+        "5/4",
+        "9/4",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "51/2",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "51/2",
+        "5"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "-1"
+      ],
+      "worst": "1",
+      "exact": false
+    },
+    {
+      "name": "shared X, k=2, H=1/2, closing KI=5, m=0, t=3/4",
+      "Q": [
+        "33/4",
+        "35/4",
+        "17/4",
+        "17/4"
+      ],
+      "KI": [
+        "5/4",
+        "9/4",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "51/2",
+        5
+      ],
+      "totals_visible": [
+        "187/2",
+        "51/2",
+        "5"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "0"
+      ],
+      "worst": "0",
+      "exact": true
+    },
+    {
+      "name": "separate .5 A with .4 2+X",
+      "Q": [
+        "33/4",
+        "35/4",
+        "81/20",
+        "17/4"
+      ],
+      "KI": [
+        "7/4",
+        "11/4",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "253/10",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "253/10",
+        "6"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "0"
+      ],
+      "worst": "0",
+      "exact": true
+    },
+    {
+      "name": "hidden KI addition",
+      "Q": [
+        "33/4",
+        "35/4",
+        "49/12",
+        "17/4"
+      ],
+      "KI": [
+        "13/12",
+        "25/12",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": "4/3",
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "14/3"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "0"
+      ],
+      "worst": "0",
+      "exact": true
+    },
+    {
+      "name": "shared X, k=2, H=1/3, closing KI=6, m=0, t=1/12",
+      "Q": [
+        "33/4",
+        "97/12",
+        "19/4",
+        "17/4"
+      ],
+      "KI": [
+        "7/4",
+        "11/4",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "76/3",
+        "6"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "0",
+        "0"
+      ],
+      "worst": "0",
+      "exact": true
+    },
+    {
+      "name": "balanced error at H=1/3",
+      "Q": [
+        "33/4",
+        "35/4",
+        "163/36",
+        "17/4"
+      ],
+      "KI": [
+        "55/36",
+        "91/36",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "232/9",
+        "50/9"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "4/9",
+        "-4/9"
+      ],
+      "worst": "4/9",
+      "exact": false
+    },
+    {
+      "name": "small denominator loose fit",
+      "Q": [
+        "33/4",
+        "35/4",
+        "9/2",
+        "17/4"
+      ],
+      "KI": [
+        "3/2",
+        "5/2",
+        "3/4",
+        "3/4"
+      ],
+      "missing_Q": 0,
+      "extra_KI": 0,
+      "totals_tested": [
+        "187/2",
+        "76/3",
+        6
+      ],
+      "totals_visible": [
+        "187/2",
+        "103/4",
+        "11/2"
+      ],
+      "signed_errors_with_additions": [
+        0,
+        "5/12",
+        "-1/2"
+      ],
+      "worst": "1/2",
+      "exact": false
+    }
+  ],
+  "ratios": {
+    "three_to_one_X_row1": "13/12",
+    "three_to_one_X_row2": {
+      "k=0": "7/4",
+      "k=2": "-1/4"
+    },
+    "unequal_coefficient_counterexample": {
+      "a": "5/2",
+      "b": "35/6",
+      "account": {
+        "name": "different a.4 sign, coefficient witness",
+        "Q": [
+          "33/4",
+          "35/4",
+          "93/20",
+          "17/4"
+        ],
+        "KI": [
+          "249/140",
+          "33/20",
+          "3/4",
+          "3/4"
+        ],
+        "missing_Q": 0,
+        "extra_KI": 0,
+        "totals_tested": [
+          "187/2",
+          "259/10",
+          6
+        ],
+        "totals_visible": [
+          "187/2",
+          "259/10",
+          "69/14"
+        ],
+        "signed_errors_with_additions": [
+          0,
+          "0",
+          "-15/14"
+        ],
+        "worst": "15/14",
+        "exact": false
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Destructive check of the six matches
+The 144-map result is known. For each of its six winning prefixes, withhold all A forms and all KN forms with that exact prefix before any relabelling. Optimize over the remaining prefixes, all allowed stem maps and any one or two A endings per B ending. Report how many stem maps tie or beat the conventional chart and what each winning rule predicts for the removed A form if it applies. Finally remove all six and rescore the chart. The test measures dependence on already known forms. It cannot establish the original phonetic values.

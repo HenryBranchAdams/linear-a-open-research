@@ -1,0 +1,954 @@
+{
+ "input_sha256": "eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2",
+ "meta": {
+  "name": "DAMOS — Database of Mycenaean at Oslo",
+  "version": 2,
+  "license": "CC BY-NC-SA 4.0",
+  "attribution": "DAMOS — Database of Mycenaean at Oslo (F. Aurora, University of Oslo); https://damos.hf.uio.no",
+  "cite": "Aurora, F. (2015). DAMOS (Database of Mycenaean at Oslo). Annotating a fragmentarily attested language. Procedia - Social and Behavioral Sciences, 198, 21-31.",
+  "source_url": "https://damos.hf.uio.no",
+  "source_api": "ajaxitem / ajaxgetfilter",
+  "generated": "2026-06-11",
+  "document_count": 5932,
+  "documents_with_text": 5890,
+  "documents_with_scribe": 3945,
+  "note": "Linear B transliterations and core metadata decoded from the DAMOS public web API; no imagery. Content is CC BY-NC-SA 4.0 — the NonCommercial + ShareAlike obligations pass through to the user, and the corpus is never bundled in the Apache-2.0 wheel. Transliteration conventions follow DAMOS (Latin syllabograms, *NNN ideograms, line numbers, editorial brackets). v2 adds the scribal hand (scribe), the find context (find_area/find_spot), the object class (support), joins, and the museum location/inventory, as curated by DAMOS."
+ },
+ "design_sha256": "2b94da631b19d41151d60d5605252f57c5e5e9ec56d0c63e9053f0e02ab0ffac",
+ "totals": {
+  "KN": {
+   "tablets": 4158,
+   "empty_content": 1,
+   "bare_tokens": {
+    "NI": 20,
+    "VIN": 19,
+    "GRA": 62,
+    "HORD": 28
+   },
+   "joint_records_bare": {
+    "NI": 17,
+    "VIN": 11,
+    "GRA": 0,
+    "HORD": 11
+   },
+   "joint_records_with_marks": {
+    "NI": 18,
+    "VIN": 11,
+    "GRA": 1,
+    "HORD": 11
+   },
+   "same_row": {
+    "NI VIN": 3,
+    "VIN NI": 0,
+    "GRA NI": 0,
+    "NI GRA": 0,
+    "HORD NI": 11,
+    "NI HORD": 0
+   },
+   "same_row_integers_only": {
+    "NI VIN": 0,
+    "VIN NI": 0,
+    "GRA NI": 0,
+    "NI GRA": 0,
+    "HORD NI": 0,
+    "NI HORD": 0
+   },
+   "line_break_only": {
+    "NI VIN": 0,
+    "VIN NI": 0,
+    "GRA NI": 0,
+    "NI GRA": 0,
+    "HORD NI": 0,
+    "NI HORD": 0
+   },
+   "same_row_after_NI": {
+    "OLE": 3,
+    "FAR": 3,
+    "VIN": 3
+   }
+  },
+  "PY": {
+   "tablets": 961,
+   "empty_content": 18,
+   "bare_tokens": {
+    "NI": 44,
+    "VIN": 19,
+    "GRA": 440,
+    "HORD": 128
+   },
+   "joint_records_bare": {
+    "NI": 38,
+    "VIN": 3,
+    "GRA": 34,
+    "HORD": 3
+   },
+   "joint_records_with_marks": {
+    "NI": 42,
+    "VIN": 3,
+    "GRA": 38,
+    "HORD": 3
+   },
+   "same_row": {
+    "NI VIN": 0,
+    "VIN NI": 1,
+    "GRA NI": 1,
+    "NI GRA": 0,
+    "HORD NI": 1,
+    "NI HORD": 0
+   },
+   "same_row_integers_only": {
+    "NI VIN": 0,
+    "VIN NI": 1,
+    "GRA NI": 1,
+    "NI GRA": 0,
+    "HORD NI": 0,
+    "NI HORD": 0
+   },
+   "line_break_only": {
+    "NI VIN": 0,
+    "VIN NI": 0,
+    "GRA NI": 0,
+    "NI GRA": 0,
+    "HORD NI": 0,
+    "NI HORD": 0
+   },
+   "same_row_after_NI": {
+    "BOS": 1
+   }
+  }
+ },
+ "events_id_row_first_second_amount1_amount2": {
+  "KN": [
+   [
+    "2",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "2",
+    ".A",
+    "NI",
+    "OLE",
+    "V 3",
+    "Z 2"
+   ],
+   [
+    "3",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "4",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "4",
+    ".A",
+    "NI",
+    "FAR",
+    "V 3",
+    "V 2"
+   ],
+   [
+    "4",
+    ".B",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "4",
+    ".B",
+    "NI",
+    "OLE",
+    "V 3",
+    "V 1"
+   ],
+   [
+    "11",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "T 1"
+   ],
+   [
+    "11",
+    ".A",
+    "NI",
+    "FAR",
+    "T 1",
+    "V 2"
+   ],
+   [
+    "12",
+    ".A",
+    "NI",
+    "VIN",
+    "V 3",
+    "V 1"
+   ],
+   [
+    "17",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "17",
+    ".A",
+    "NI",
+    "OLE",
+    "V 3",
+    "Z 2"
+   ],
+   [
+    "19",
+    ".1",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "19",
+    ".1/.2",
+    "NI",
+    "FAR",
+    "V 3",
+    "V 1"
+   ],
+   [
+    "22",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "23",
+    ".1",
+    "HORD",
+    "NI",
+    "T 2",
+    "V 3"
+   ],
+   [
+    "23",
+    ".1",
+    "NI",
+    "VIN",
+    "V 3",
+    "V 2"
+   ],
+   [
+    "24",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "24",
+    ".A",
+    "NI",
+    "FAR",
+    "V 3",
+    "V 1"
+   ],
+   [
+    "25",
+    ".A",
+    "HORD",
+    "NI",
+    "T 1",
+    "V 3"
+   ],
+   [
+    "25",
+    ".A",
+    "NI",
+    "VIN",
+    "V 3",
+    "V 1"
+   ],
+   [
+    "152",
+    ".2",
+    "OLIV",
+    "NI",
+    "30",
+    "10"
+   ]
+  ],
+  "PY": [
+   [
+    "4327",
+    ".6",
+    "VIN",
+    "NI",
+    "10",
+    "4"
+   ],
+   [
+    "4605",
+    "#1",
+    "GRA",
+    "NI",
+    "1",
+    "1"
+   ],
+   [
+    "4611",
+    ".7",
+    "HORD",
+    "NI",
+    "T 2",
+    "T 2"
+   ],
+   [
+    "5000",
+    ".5",
+    "NI",
+    "BOS",
+    "1",
+    "1"
+   ],
+   [
+    "5000",
+    ".4/.5",
+    "ME",
+    "NI",
+    "S 1",
+    "1"
+   ]
+  ]
+ },
+ "additional_id_row_from_to_steps_complete": {
+  "KN": [
+   [
+    "2",
+    ".A",
+    "NI",
+    "OLE",
+    1,
+    true
+   ],
+   [
+    "4",
+    ".A",
+    "NI",
+    "FAR",
+    1,
+    true
+   ],
+   [
+    "4",
+    ".A",
+    "NI",
+    "VIN",
+    2,
+    true
+   ],
+   [
+    "4",
+    ".B",
+    "NI",
+    "OLE",
+    1,
+    true
+   ],
+   [
+    "11",
+    ".A",
+    "NI",
+    "FAR",
+    1,
+    true
+   ],
+   [
+    "11",
+    ".A",
+    "NI",
+    "VIN",
+    2,
+    true
+   ],
+   [
+    "12",
+    ".A",
+    "NI",
+    "VIN",
+    1,
+    true
+   ],
+   [
+    "17",
+    ".A",
+    "NI",
+    "OLE",
+    1,
+    true
+   ],
+   [
+    "23",
+    ".1",
+    "NI",
+    "VIN",
+    1,
+    true
+   ],
+   [
+    "24",
+    ".A",
+    "NI",
+    "FAR",
+    1,
+    true
+   ],
+   [
+    "25",
+    ".A",
+    "NI",
+    "VIN",
+    1,
+    true
+   ],
+   [
+    "152",
+    ".2",
+    "NI",
+    "VIN",
+    1,
+    false
+   ]
+  ],
+  "PY": [
+   [
+    "4327",
+    ".6",
+    "VIN",
+    "NI",
+    1,
+    true
+   ],
+   [
+    "5000",
+    ".5",
+    "NI",
+    "BOS",
+    1,
+    true
+   ]
+  ]
+ },
+ "NI_docs_heading_damos_hand_target_only_projection": {
+  "2": [
+   "KN Fs(-) 2",
+   "139",
+   [
+    ".A HORD NI",
+    ".B VIN"
+   ]
+  ],
+  "3": [
+   "KN Fs(-) 3",
+   null,
+   [
+    ".A HORD NI"
+   ]
+  ],
+  "4": [
+   "KN Fs(-) 4",
+   "139",
+   [
+    ".A HORD NI VIN",
+    ".B HORD NI"
+   ]
+  ],
+  "8": [
+   "KN Fs(-) 8",
+   "139",
+   [
+    ".A HORD NI"
+   ]
+  ],
+  "11": [
+   "KN Fs(-) 11",
+   "139",
+   [
+    ".A HORD NI VIN",
+    ".B HORD"
+   ]
+  ],
+  "12": [
+   "KN Fs(-) 12",
+   "139",
+   [
+    ".A NI VIN"
+   ]
+  ],
+  "17": [
+   "KN Fs(-) 17",
+   "139",
+   [
+    ".A HORD NI",
+    ".B VIN"
+   ]
+  ],
+  "19": [
+   "KN Fs(-) 19",
+   "139",
+   [
+    ".1 HORD NI",
+    ".2 VIN"
+   ]
+  ],
+  "22": [
+   "KN Fs(-) 22",
+   "139",
+   [
+    ".A HORD NI",
+    ".B VIN"
+   ]
+  ],
+  "23": [
+   "KN Fs(-) 23",
+   "139",
+   [
+    ".1 HORD NI VIN"
+   ]
+  ],
+  "24": [
+   "KN Fs(-) 24",
+   "139",
+   [
+    ".A HORD NI",
+    ".B VIN"
+   ]
+  ],
+  "25": [
+   "KN Fs(-) 25",
+   "139",
+   [
+    ".A HORD NI VIN"
+   ]
+  ],
+  "152": [
+   "KN Uc(-) 161",
+   "124",
+   [
+    ".2 NI VIN"
+   ]
+  ],
+  "774": [
+   "KN F-(2) 841",
+   null,
+   [
+    ".2 NI",
+    ".3 NI",
+    ".5 NI"
+   ]
+  ],
+  "799": [
+   "KN F-(2) 866",
+   null,
+   [
+    "#1 NI"
+   ]
+  ],
+  "1562": [
+   "KN F-(2) 5001",
+   "234",
+   [
+    ".4 ]GRA NI"
+   ]
+  ],
+  "2319": [
+   "KN F-(2) 7343",
+   null,
+   [
+    ".2 NI["
+   ]
+  ],
+  "2322": [
+   "KN F-(2) 7346",
+   null,
+   [
+    "#1 NI"
+   ]
+  ],
+  "4214": [
+   "PY Ab(-) 186",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4215": [
+   "PY Ab(-) 189",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4216": [
+   "PY Ab(-) 190",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4217": [
+   "PY Ab(-) 194",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4218": [
+   "PY Ab(-) 210",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4219": [
+   "PY Ab(-) 217",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4220": [
+   "PY Ab(-) 277",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4222": [
+   "PY Ab(-) 356",
+   "21/42",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4223": [
+   "PY Ab(-) 372",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4224": [
+   "PY Ab(-) 379",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4225": [
+   "PY Ab(-) 382",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4226": [
+   "PY Ab(-) 388",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4227": [
+   "PY Ab(-) 417",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4228": [
+   "PY Ab(-) 468",
+   "21",
+   [
+    ".A ]G̣ṚẠ",
+    ".B ]NI"
+   ]
+  ],
+  "4229": [
+   "PY Ab(-) 515",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4230": [
+   "PY Ab(-) 553",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4231": [
+   "PY Ab(-) 554",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4232": [
+   "PY Ab(-) 555",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4233": [
+   "PY Ab(-) 558",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4234": [
+   "PY Ab(-) 559",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4237": [
+   "PY Ab(-) 563",
+   "21",
+   [
+    ".A G̣ṚẠ",
+    ".B ṆỊ"
+   ]
+  ],
+  "4239": [
+   "PY Ab(-) 573",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4241": [
+   "PY Ab(-) 578",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4242": [
+   "PY Ab(-) 580",
+   "21",
+   [
+    ".A ]GRA",
+    ".B ]ṆỊ"
+   ]
+  ],
+  "4244": [
+   "PY Ab(-) 584",
+   "21",
+   [
+    ".A ]GRA",
+    ".B ]NI"
+   ]
+  ],
+  "4246": [
+   "PY Ab(-) 586",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4247": [
+   "PY Ab(-) 745",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4248": [
+   "PY Ab(-) 746",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4249": [
+   "PY Ab(-) 789",
+   "21",
+   [
+    ".A GRA",
+    ".Bb NI"
+   ]
+  ],
+  "4250": [
+   "PY Ab(-) 899",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4255": [
+   "PY Ab(-) 1103",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4256": [
+   "PY Ab(-) 1109",
+   "21",
+   [
+    ".A GRA",
+    ".B NI"
+   ]
+  ],
+  "4327": [
+   "PY An(6) 35",
+   "3",
+   [
+    ".6 VIN NI"
+   ]
+  ],
+  "4603": [
+   "PY Fg(-) 253",
+   "1",
+   [
+    ".1 GRA",
+    ".2 NI"
+   ]
+  ],
+  "4604": [
+   "PY Ab(-) 368",
+   "21",
+   [
+    "#1 GRA NI"
+   ]
+  ],
+  "4605": [
+   "PY Fg(-) 374",
+   "21?",
+   [
+    "#1 GRA NI"
+   ]
+  ],
+  "4611": [
+   "PY Fn(-) 187",
+   "2",
+   [
+    ".1 ḤỌṚḌ[ NI",
+    ".2 HORD[ NI",
+    ".3 HORD",
+    ".4 HORD NI",
+    ".5 HORD ṆỊ",
+    ".6 HORD",
+    ".7 HORD NI",
+    ".8 HORD NI",
+    ".9 HORD",
+    ".10 HORD",
+    ".11 HORD",
+    ".12 HORD",
+    ".13 HORD",
+    ".14 HORD NI",
+    ".15 HORD",
+    ".16 HORD",
+    ".17 HORD",
+    ".18 HORD",
+    ".19 HORD NI",
+    ".20 [HORD",
+    ".21 ḤỌṚḌ"
+   ]
+  ],
+  "4990": [
+   "PY Ua(-) 158",
+   "Cii",
+   [
+    ".2 GRA NI"
+   ]
+  ],
+  "5000": [
+   "PY Un(1) 2",
+   "1",
+   [
+    ".3 HORD",
+    ".5 NI",
+    ".6 VIN"
+   ]
+  ],
+  "5002": [
+   "PY Un(3) 47",
+   "42",
+   [
+    ".2 NI",
+    ".3 VIN",
+    ".4 HORD"
+   ]
+  ],
+  "5021": [
+   "PY Un(4) 1322",
+   "Cii",
+   [
+    ".1 GRA[",
+    ".2 GRA ṆỊ",
+    ".3 GRA NI",
+    ".4 GRA",
+    ".5 GRA",
+    ".6 G̣ṚẠ"
+   ]
+  ],
+  "5023": [
+   "PY Un(-) 1426",
+   "41",
+   [
+    ".3 GRA",
+    ".7 NI"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+  "status": "passed",
+  "mode": "full",
+  "checks": {
+    "expectations_sha256": "84d9b837b6f7172cfb9092b4465b18edee8f6b66c3f98e4bfdeac9f1d72eebd4",
+    "pinned_through042_archive": {
+      "path": "archive/D2026-10-25/Linear_A_Research_Current_through_042.zip",
+      "sha256": "98e19e34100098485bafbccfd975b86197e08ffef759c266f9d5c2fe449d5c02",
+      "old_verifier_sha256": "f4839b2bb7bd35dd1bbde5839fc9e724755fe09622f93434781405722454a9ab"
+    },
+    "scientific_prefix_counts_unchanged": {
+      "claims": 87,
+      "experiments": 37,
+      "sources": 121
+    },
+    "appended_record_ids": {
+      "claims": [
+        "LA-043-001",
+        "LA-044-001",
+        "LA-045-001",
+        "LA-045-002",
+        "LA-045-003",
+        "LA-045-004",
+        "LA-045-005",
+        "LA-045-006",
+        "LA-045-007",
+        "LA-046-001",
+        "LA-046-002",
+        "LA-046-003",
+        "LA-046-004",
+        "LA-046-005",
+        "LA-046-006",
+        "LA-047-001",
+        "LA-047-002",
+        "LA-047-003",
+        "LA-047-004",
+        "LA-047-005",
+        "LA-047-006",
+        "LA-047-007",
+        "LA-047-008",
+        "LA-048-001",
+        "LA-048-002",
+        "LA-048-003",
+        "LA-048-004",
+        "LA-048-005",
+        "LA-048-006",
+        "LA-048-007",
+        "LA-048-008",
+        "LA-048-009"
+      ],
+      "experiments": [
+        "C043-CORD-JOIN",
+        "C044-VESSEL-CLASS",
+        "C045-FRACTIONS",
+        "C045-ACCOUNTS",
+        "C045-PETRAS",
+        "C045-VESSELS",
+        "C046-ACCOUNTS",
+        "C046-REFERENCE",
+        "C046-ROOTSIGN",
+        "C046-ARCHAEOLOGY",
+        "C047-DISCOVERY",
+        "C047-TABLETS",
+        "C047-AGGREGATE",
+        "C047-ROUNDELS",
+        "C047-COMPARATOR",
+        "C047-CHALLENGE",
+        "C048-HT89",
+        "C048-ZAKROS",
+        "C048-ZA15BINS",
+        "C048-MEZA",
+        "C048-ROUNDELS",
+        "C048-KI",
+        "C048-LIVESTOCK",
+        "C048-KI3D",
+        "C048-ERASURE"
+      ],
+      "sources": [
+        "C043-S01",
+        "C043-S02",
+        "C044-S01",
+        "C044-S02",
+        "C044-S03",
+        "C044-S04",
+        "C044-S05",
+        "C044-S06",
+        "C045-S01",
+        "C045-S02",
+        "C045-S03",
+        "C045-S04",
+        "C045-S05",
+        "C045-S06",
+        "C045-S07",
+        "C045-S08",
+        "C045-S09",
+        "C045-S10",
+        "C045-S11",
+        "C045-S12",
+        "C045-S13",
+        "C045-S14",
+        "C045-S15",
+        "C046-S01",
+        "C046-S02",
+        "C046-S03",
+        "C046-S04",
+        "C046-S05",
+        "C046-S06",
+        "C046-S07",
+        "C046-S08",
+        "C046-S09",
+        "C046-S10",
+        "C046-S11",
+        "C046-S12",
+        "C046-S13",
+        "C046-S14",
+        "C046-S15",
+        "C046-S16",
+        "C046-S17",
+        "C046-S18",
+        "C046-S19",
+        "C046-S20",
+        "C046-S21",
+        "C046-S22",
+        "C046-S23",
+        "C046-S24",
+        "C047-S01",
+        "C047-S02",
+        "C047-S03",
+        "C047-S04",
+        "C047-S05",
+        "C047-S06",
+        "C047-S07",
+        "C047-S08",
+        "C047-S09",
+        "C047-S10",
+        "C047-S11",
+        "C047-S12",
+        "C047-S13",
+        "C047-S14",
+        "C047-S15",
+        "C047-S16",
+        "C047-S17",
+        "C047-S18",
+        "C047-S19",
+        "C047-S20",
+        "C048-S01",
+        "C048-S02",
+        "C048-S03",
+        "C048-S04",
+        "C048-S05",
+        "C048-S06",
+        "C048-S07",
+        "C048-S08",
+        "C048-S09",
+        "C048-S10",
+        "C048-S11",
+        "C048-S12"
+      ]
+    },
+    "immutable_inherited_files_checked": 198,
+    "through044_preservation": {
+      "pin_path": "registry/PRESERVATION_THROUGH_044.json",
+      "pin_sha256": "c157b4074e12782da1abd8f20f727ccfabee84867493f58e5ba349cf76b7d00d",
+      "scientific_prefix_counts_unchanged": {
+        "claims": 89,
+        "experiments": 39,
+        "sources": 129
+      },
+      "frozen_evidence_files_checked": 66
+    },
+    "through045_preservation": {
+      "pin_path": "registry/PRESERVATION_THROUGH_045.json",
+      "pin_sha256": "a1510bb2b20d52b271bd551e663e9f0c6fb61683015e1b47f66c56d3f23a2960",
+      "scientific_prefix_counts_unchanged": {
+        "claims": 96,
+        "experiments": 43,
+        "sources": 144
+      },
+      "frozen_evidence_files_checked": 126
+    },
+    "through046_preservation": {
+      "pin_path": "registry/PRESERVATION_THROUGH_046.json",
+      "pin_sha256": "c0034b2c98d048b3419a52615e52aeb085814d691115581b942c3acad8cc533d",
+      "scientific_prefix_counts_unchanged": {
+        "claims": 102,
+        "experiments": 47,
+        "sources": 168
+      },
+      "raw_registry_captures_checked": 13,
+      "frozen_evidence_files_checked": 213
+    },
+    "through047_preservation": {
+      "pin_path": "registry/PRESERVATION_THROUGH_047.json",
+      "pin_sha256": "67d9f67be7b439683804094c2bb392be4b3c6af1988947c9320a36b754aaf812",
+      "scientific_prefix_counts_unchanged": {
+        "claims": 110,
+        "experiments": 53,
+        "sources": 188
+      },
+      "raw_registry_captures_checked": 24,
+      "frozen_evidence_files_checked": 234
+    },
+    "queue_and_status": {
+      "research_through": 48,
+      "documentation_revision": "D2026-11-18",
+      "queue_records": 44,
+      "active_candidates": 0,
+      "active_semantic_experiments": 0,
+      "evidence_paths": 101,
+      "related_ids": 90,
+      "registry_counts": {
+        "claims": 119,
+        "experiments_and_access_feasibility_records": 62,
+        "source_access_records": 200,
+        "raw_discovery_records": 1721
+      }
+    },
+    "scientific_evidence_navigation": {
+      "files_checked": 552,
+      "dependency_entries_reviewed": 269,
+      "historical_scope": "Older free-form experiment inputs and original archive paths are preserved in their source snapshot. Their archives remain nested inside pinned C041; C042–C048 input IDs and archive paths are checked in this root."
+    },
+    "analysis_artifact_chains": 1,
+    "analysis_validation_scope": "input/rule hash joins and declared scenario coverage; equations not rerun here",
+    "configured_frozen_hashes": 58,
+    "reproducible_outputs": [
+      {
+        "script_path": "iterations/043/analysis/check_join.py",
+        "result_path": "iterations/043/analysis/result.json",
+        "script_sha256": "aa83a83ce1d29af416fda0fc5ee5a104f0c8ba8d936f7df3400176616421a67a",
+        "result_sha256": "abe5afbe73d5063e854b459f2f6186e651f6f15039a34e3ead038ef55cafdde3"
+      },
+      {
+        "script_path": "iterations/044/analysis/extract_target.py",
+        "result_path": "iterations/044/analysis/target_index_result.json",
+        "script_sha256": "dae4ed475402cd5bdc62c7c02213b2712e5b1a1d2aa7456555e8e90f9f8f7e99",
+        "result_sha256": "409e6fde3a9175cecde13ac1a880d750b87579de2e8e4049977fe78f89dec5dd"
+      },
+      {
+        "script_path": "iterations/046/reproduce_all.py",
+        "result_path": "iterations/046/REPRODUCTION_CHECK.json",
+        "script_sha256": "06fd4d5a637f7aaaa0964f68c85a071696ccf5fd89d5fb0c061a9ff3b36a2aa9",
+        "result_sha256": "f1ec41a3dd368d6334e296eff3d76b3b9f7a2e0091aa9d891f37f73587a2455c"
+      },
+      {
+        "script_path": "iterations/047/reproduce_all.py",
+        "result_path": "iterations/047/REPRODUCTION_CHECK.json",
+        "script_sha256": "cac6ecdb89669402fac5f145f9b88dd1af8f6add49f18fb5927fd0569f4e4034",
+        "result_sha256": "ded696b9d067f433cbeaf209a9323c12bcc395a93183e58e95cb1b45d09d43bf"
+      },
+      {
+        "script_path": "iterations/048/analysis/check.py",
+        "result_path": "iterations/048/analysis/results.json",
+        "script_sha256": "3bebbc748fb779bdb6dd9e1ca3538ae16156729fe9a31cf3f14144d748cd88f6",
+        "result_sha256": "31b7847d65b8e81a5f2ab2773fc1917a0eef2d70ff76dc37fa1d457ab61ea987"
+      },
+      {
+        "script_path": "iterations/048/analysis/check_overlay.py",
+        "result_path": "iterations/048/analysis/overlays.json",
+        "script_sha256": "ab2cf78e6b4a5f05ab9be2ce4079f6d1f017ba99bfc2c796f77975e4025bec17",
+        "result_sha256": "ba9883d95ea4a14f6a6ac8d68a117a70caaed13fc9b2f0ff3c40fb38c6dc4f34"
+      }
+    ],
+    "reproduction_scope": "Configured local Python scripts only; JSON values/types compared without formatting. Scripts must be reviewed as read-only before inclusion. This is computational consistency, not ancient meaning.",
+    "current_navigation": {
+      "documents": 120,
+      "relative_links": 473,
+      "anchors": "not checked"
+    },
+    "manifest_files": 907
+  },
+  "errors": [],
+  "scope": "Preservation, metadata consistency, current evidence-file joins and navigation only; not source authenticity adjudication, epigraphic reading, autopsy, physical measurement, assay replication, unused-witness validation, or validation of ancient meaning."
+}

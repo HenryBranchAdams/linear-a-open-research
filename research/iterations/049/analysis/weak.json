@@ -1,0 +1,146 @@
+{
+ "24": {
+  "EJ": {
+   "assignments": 836349,
+   "at_least_six": 18802,
+   "one_shared": 0,
+   "bothKI_twice_t": 31,
+   "both_twice_t_with_t_lte_E": 0,
+   "KI_tails_sum_lte_one": 0,
+   "either_KI_tail_lte_E_plus_t": 0,
+   "examples_numerators_J_E_H_t_x_y": {
+    "any": [
+     1,
+     12,
+     14,
+     1,
+     23,
+     23
+    ],
+    "twice": [
+     6,
+     8,
+     17,
+     11,
+     22,
+     22
+    ]
+   }
+  },
+  "E_only": {
+   "assignments": 973889,
+   "at_least_six": 70809,
+   "one_shared": 4147,
+   "bothKI_twice_t": 123,
+   "both_twice_t_with_t_lte_E": 18,
+   "KI_tails_sum_lte_one": 0,
+   "either_KI_tail_lte_E_plus_t": 41506,
+   "examples_numerators_J_E_H_t_x_y": {
+    "any": [
+     1,
+     12,
+     13,
+     1,
+     23,
+     23
+    ],
+    "twice": [
+     3,
+     11,
+     20,
+     11,
+     22,
+     22
+    ],
+    "twice_small": [
+     3,
+     11,
+     20,
+     11,
+     22,
+     22
+    ],
+    "share": [
+     8,
+     5,
+     14,
+     23,
+     23,
+     23
+    ]
+   }
+  }
+ },
+ "48": {
+  "EJ": {
+   "assignments": 30844267,
+   "at_least_six": 748244,
+   "one_shared": 0,
+   "bothKI_twice_t": 314,
+   "both_twice_t_with_t_lte_E": 0,
+   "KI_tails_sum_lte_one": 0,
+   "either_KI_tail_lte_E_plus_t": 0,
+   "examples_numerators_J_E_H_t_x_y": {
+    "any": [
+     1,
+     24,
+     26,
+     1,
+     47,
+     47
+    ],
+    "twice": [
+     6,
+     20,
+     41,
+     23,
+     46,
+     46
+    ]
+   }
+  },
+  "E_only": {
+   "assignments": 35385971,
+   "at_least_six": 2651670,
+   "one_shared": 78442,
+   "bothKI_twice_t": 1110,
+   "both_twice_t_with_t_lte_E": 120,
+   "KI_tails_sum_lte_one": 0,
+   "either_KI_tail_lte_E_plus_t": 1503764,
+   "examples_numerators_J_E_H_t_x_y": {
+    "any": [
+     1,
+     24,
+     25,
+     1,
+     47,
+     47
+    ],
+    "twice": [
+     3,
+     23,
+     44,
+     23,
+     46,
+     46
+    ],
+    "twice_small": [
+     3,
+     23,
+     44,
+     23,
+     46,
+     46
+    ],
+    "share": [
+     14,
+     11,
+     32,
+     47,
+     47,
+     47
+    ]
+   }
+  }
+ }
+}

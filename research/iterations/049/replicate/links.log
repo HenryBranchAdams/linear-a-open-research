@@ -1,0 +1,37 @@
+ study_seal  CMS_II_6  Levi HMs_or_RMP  in_online_table   Wa online_table_AB g2_AB         genre g2_face  table_open_end_flag  g5_page  g5_hand  g2_page
+          1        70    79      455/3             True 1241              81    41           am.       γ                    0       91       69       25
+          1        70    79      455/5             True 1243              81    41           am.       γ                    0       91       69       25
+          1        70    79     455/10             True 1248              81    41           am.       α                    0       92       69       25
+          1        70    79     455/15             True 1545              81    81           am.       α                    0       97       84       45
+          1        70    79      456/5             True 1413              77    77           am.       γ                    0       95     <NA>       37
+          2       101    95      452/5             True 1517              81    81          cône       -                    0       97       87       44
+          2       101    95     452/25             True 1537              81    81        b.d.f.       γ                    0       97       85       45
+          2       101    95     452/30             True 1226              81    41          cône       -                    0       91     <NA>       24
+          2       101    95     452/32             True 1228              81    41          cône       -                    0       91     <NA>       24
+          2       101    95     454/11             True 1073              02    02          cône       -                    0       88     <NA>       12
+          2       101    95  RMP 71967             True 1512              81    81        b.d.f.       α                    0       97       86       43
+          3        20   118      434/1             True <NA>            <NA>  <NA> gable upright    <NA>                    0     <NA>     <NA>     <NA>
+          3        20   118      434/2             True <NA>            <NA>  <NA> gable upright    <NA>                    0     <NA>     <NA>     <NA>
+          3        20   118      434/4             True <NA>            <NA>  <NA> gable upright    <NA>                    0     <NA>     <NA>     <NA>
+          3        20   118      434/5             True <NA>            <NA>  <NA> gable upright    <NA>                    0     <NA>     <NA>     <NA>
+          3        20   118      434/7             True <NA>            <NA>  <NA> gable upright    <NA>                    0     <NA>     <NA>     <NA>
+          3        20   118     434/28             True <NA>            <NA>  <NA> gable upright    <NA>                    0     <NA>     <NA>     <NA>
+          4        11   125      441/5             True 1036              02    02        b.d.f.       γ                    1       88     <NA>       10
+          4        11   125      441/6             True 1037              02    02        b.d.f.       γ                    1       88     <NA>       10
+          4        11   125     441/18             True 1049              02    02        b.d.f.       γ                    0       88     <NA>       11
+          4        11   125     441/20             True 1051              02    02        b.d.f.       γ                    0       88     <NA>       11
+          4        11   125     443/13             True 1189              81    41        b.d.f.       γ                    1       90       68       21
+          4        11   125     441/13            False 1044            <NA>    02        b.d.f.       γ                 <NA>       88     <NA>       11
+ study_seal   key1      key2           connection                             source g2_agreement online_table_agreement  same_pairs_g2_die_genre  possible_pairs_g2_die_genre                                                                                     comment
+          2  452/5    452/30     possible residue                           §3.3 p.8    different                   same                      628                         2415                 Similar pit positions. The /5 cast aligns poorly. Fig.11 caption has 425.5.
+          4  441/6    441/18     possible residue                           §3.5 p.8         same                   same                     4098                        15931        Similar pit positions. Both poorly capture the slender figure. Only /6 flagged open.
+          3  434/1      <NA>           single pit                           §3.4 p.8         <NA>                   <NA>                     <NA>                         <NA>                                                                   No other pit in this set.
+          1 455/10    455/15            alignment                    §3.2 p.7 Fig.10    different                   same                      159                          630 Strong in all views. /10 has the fullest visible seal area and aligns well with others too.
+          2 452/30    452/32            alignment                 §3.3 pp.7–8 Fig.11         same                   same                      628                         2415                                                                  Best in group. Both cones.
+          2 452/25 RMP 71967            alignment                 §3.3 pp.7–8 Fig.11         same                   same                       74                          325                                                           Next closest. Both pyramid backs.
+          3  434/1     434/2            alignment                 §3.4 pp.8–9 Fig.12         <NA>                   <NA>                     <NA>                         <NA>                                                       Within similar subgroup, uninscribed.
+          3  434/1     434/4             subgroup                           §3.4 p.8         <NA>                   <NA>                     <NA>                         <NA>                    Within similar subgroup, uninscribed. No separate ranking for this dyad.
+          3  434/2     434/4            alignment                 §3.4 pp.8–9 Fig.12         <NA>                   <NA>                     <NA>                         <NA>                                                            Strongest in group, uninscribed.
+          4  441/5    441/20            alignment                           §3.5 p.8         same                   same                     4098                        15931                                  Strongest in group across all views. Only /5 flagged open.
+          4  441/5    441/13 ambiguous identity A                §3.5 p.8 Fig.13 p.9         same                   <NA>                     4098                        15931                                    Warped and Quiver. Literal text and caption. Quarantine.
+          4  441/5    443/13 ambiguous identity B §3.5 p.8 Fig.13 p.9 vs Table 1 p.4    different              different                     4098                        15931                        Same comparison if Table 1 identifies intended specimen. Quarantine.

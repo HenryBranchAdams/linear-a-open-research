@@ -1,0 +1,6633 @@
+{
+  "HT8_conventional": [
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 0,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "0"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "5",
+      "sum": "29/2",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "5"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 14
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 0,
+      "u_extra": 0,
+      "s_shift": 1,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        3,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "3/8",
+        "1/2",
+        "9/8",
+        "0"
+      ],
+      "A_sum": "21/2",
+      "B_sum": "4",
+      "sum": "29/2",
+      "crossing": "-1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "11",
+        "4"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 14
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 0,
+      "u_extra": 1,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "1"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "6",
+      "sum": "31/2",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "6"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 15,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 0,
+      "u_extra": 1,
+      "s_shift": 1,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        3,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "3/8",
+        "1/2",
+        "9/8",
+        "1"
+      ],
+      "A_sum": "21/2",
+      "B_sum": "5",
+      "sum": "31/2",
+      "crossing": "-1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "11",
+        "5"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 15,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 1,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "0"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "11/2",
+      "sum": "15",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "5"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 1,
+      "u_extra": 0,
+      "s_shift": 1,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        3,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "3/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "0"
+      ],
+      "A_sum": "21/2",
+      "B_sum": "9/2",
+      "sum": "15",
+      "crossing": "-1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "11",
+        "4"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 1,
+      "u_extra": 1,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "1"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "13/2",
+      "sum": "16",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "6"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 15,
+      "pooled_floor_total": 16
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 1,
+      "u_extra": 1,
+      "s_shift": 1,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        3,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "3/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "1"
+      ],
+      "A_sum": "21/2",
+      "B_sum": "11/2",
+      "sum": "16",
+      "crossing": "-1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "11",
+        "5"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 15,
+      "pooled_floor_total": 16
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 2,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "6",
+      "sum": "31/2",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "5"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 15,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 2,
+      "u_extra": 0,
+      "s_shift": 1,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        3,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "3/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "A_sum": "21/2",
+      "B_sum": "5",
+      "sum": "31/2",
+      "crossing": "-1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "11",
+        "4"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 15,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 2,
+      "u_extra": 1,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "7",
+      "sum": "33/2",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "6"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 16,
+      "pooled_floor_total": 16
+    },
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 2,
+      "u_extra": 1,
+      "s_shift": 1,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        3,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "3/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "A_sum": "21/2",
+      "B_sum": "6",
+      "sum": "33/2",
+      "crossing": "-1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "11",
+        "5"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 16,
+      "pooled_floor_total": 16
+    }
+  ],
+  "HT8_rebalances": [
+    {
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "n_end_counted": 1,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "5/4",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "3/4",
+        "1/4",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "11/8",
+        "1/2",
+        "9/8",
+        "1/2",
+        "0"
+      ],
+      "A_sum": "19/2",
+      "B_sum": "11/2",
+      "sum": "15",
+      "crossing": "1/2",
+      "earlier_if_4_and_no_final_Js": [
+        "10",
+        "5"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/2",
+      "E": "1/8",
+      "F": "1/16",
+      "n_end_counted": 2,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "9/8",
+      "A": [
+        "3/2",
+        "7/2",
+        2,
+        "5/8",
+        "1/8",
+        "1/2",
+        1
+      ],
+      "B": [
+        2,
+        "19/16",
+        "1/2",
+        "17/16",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "A_sum": "37/4",
+      "B_sum": "23/4",
+      "sum": "15",
+      "crossing": "3/4",
+      "earlier_if_4_and_no_final_Js": [
+        "39/4",
+        "19/4"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "3/8",
+      "E": "1/6",
+      "F": "1/8",
+      "n_end_counted": 1,
+      "u_extra": 1,
+      "s_shift": 0,
+      "d": "11/12",
+      "A": [
+        "11/8",
+        "27/8",
+        2,
+        "13/24",
+        "1/6",
+        "3/8",
+        1
+      ],
+      "B": [
+        2,
+        "31/24",
+        "3/8",
+        "9/8",
+        "3/8",
+        "1"
+      ],
+      "A_sum": "53/6",
+      "B_sum": "37/6",
+      "sum": "15",
+      "crossing": "7/6",
+      "earlier_if_4_and_no_final_Js": [
+        "227/24",
+        "139/24"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "1/3",
+      "E": "1/6",
+      "F": "1/12",
+      "n_end_counted": 2,
+      "u_extra": 1,
+      "s_shift": 0,
+      "d": "5/6",
+      "A": [
+        "4/3",
+        "10/3",
+        2,
+        "1/2",
+        "1/6",
+        "1/3",
+        1
+      ],
+      "B": [
+        2,
+        "5/4",
+        "1/3",
+        "13/12",
+        "1/3",
+        "1/3",
+        "1"
+      ],
+      "A_sum": "26/3",
+      "B_sum": "19/3",
+      "sum": "15",
+      "crossing": "4/3",
+      "earlier_if_4_and_no_final_Js": [
+        "28/3",
+        "17/3"
+      ],
+      "row_floor_total": 12,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    },
+    {
+      "J": "3/5",
+      "E": "3/10",
+      "F": "1/20",
+      "n_end_counted": 0,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "3/2",
+      "A": [
+        "8/5",
+        "18/5",
+        2,
+        "9/10",
+        "3/10",
+        "3/5",
+        1
+      ],
+      "B": [
+        2,
+        "27/20",
+        "3/5",
+        "21/20",
+        "0"
+      ],
+      "A_sum": "10",
+      "B_sum": "5",
+      "sum": "15",
+      "crossing": "0",
+      "earlier_if_4_and_no_final_Js": [
+        "52/5",
+        "5"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 15,
+      "pooled_floor_total": 15
+    }
+  ],
+  "HT8_revision_solutions": [
+    {
+      "n": 1,
+      "u": 0,
+      "s": 0,
+      "J": "1/2",
+      "E": "1/4",
+      "F": "1/8",
+      "proper_ordered": true
+    },
+    {
+      "n": 1,
+      "u": 0,
+      "s": 1,
+      "J": "1/2",
+      "E": "-1/4",
+      "F": "7/8",
+      "proper_ordered": false
+    },
+    {
+      "n": 1,
+      "u": 1,
+      "s": 0,
+      "J": "1/2",
+      "E": "1/4",
+      "F": "-3/8",
+      "proper_ordered": false
+    },
+    {
+      "n": 1,
+      "u": 1,
+      "s": 1,
+      "J": "1/2",
+      "E": "-1/4",
+      "F": "3/8",
+      "proper_ordered": false
+    },
+    {
+      "n": 2,
+      "u": 0,
+      "s": 0,
+      "J": "1/3",
+      "E": "1/2",
+      "F": "1/12",
+      "proper_ordered": false
+    },
+    {
+      "n": 2,
+      "u": 0,
+      "s": 1,
+      "J": "1/3",
+      "E": "0",
+      "F": "5/6",
+      "proper_ordered": false
+    },
+    {
+      "n": 2,
+      "u": 1,
+      "s": 0,
+      "J": "1/3",
+      "E": "1/2",
+      "F": "-5/12",
+      "proper_ordered": false
+    },
+    {
+      "n": 2,
+      "u": 1,
+      "s": 1,
+      "J": "1/3",
+      "E": "0",
+      "F": "1/3",
+      "proper_ordered": false
+    }
+  ],
+  "HT9": {
+    "entries": [
+      "23/4",
+      10,
+      4,
+      2,
+      "5/2",
+      "5/2",
+      "17/4"
+    ],
+    "computed": "31",
+    "without_last_E": "123/4",
+    "written": "127/4"
+  },
+  "HT13": [
+    {
+      "first": 5,
+      "extra": 0,
+      "other": 17,
+      "full": "130",
+      "omit_one_J_match": false
+    },
+    {
+      "first": 5,
+      "extra": "1/4",
+      "other": 17,
+      "full": "521/4",
+      "omit_one_J_match": false
+    },
+    {
+      "first": 5,
+      "extra": 0,
+      "other": 18,
+      "full": "131",
+      "omit_one_J_match": true
+    },
+    {
+      "first": 5,
+      "extra": "1/4",
+      "other": 18,
+      "full": "525/4",
+      "omit_one_J_match": false
+    },
+    {
+      "first": 6,
+      "extra": 0,
+      "other": 17,
+      "full": "131",
+      "omit_one_J_match": true
+    },
+    {
+      "first": 6,
+      "extra": "1/4",
+      "other": 17,
+      "full": "525/4",
+      "omit_one_J_match": false
+    },
+    {
+      "first": 6,
+      "extra": 0,
+      "other": 18,
+      "full": "132",
+      "omit_one_J_match": false
+    },
+    {
+      "first": 6,
+      "extra": "1/4",
+      "other": 18,
+      "full": "529/4",
+      "omit_one_J_match": false
+    }
+  ],
+  "HT_Zd_156": {
+    "hidden_integers": [
+      {
+        "n": 0,
+        "J": "1/2",
+        "E": "1/4",
+        "F": "1/8",
+        "tails": [
+          "1/2",
+          "1/2",
+          "3/4",
+          "1/4",
+          "1/2",
+          "3/8",
+          "1/2",
+          "1/8"
+        ],
+        "tail_sum": "7/2",
+        "whole": false
+      },
+      {
+        "n": 1,
+        "J": "1/2",
+        "E": "1/4",
+        "F": "1/8",
+        "tails": [
+          "1/2",
+          "1/2",
+          "3/4",
+          "1/4",
+          "1/2",
+          "3/8",
+          "1/2",
+          "1/8",
+          "1/2"
+        ],
+        "tail_sum": "4",
+        "whole": true
+      },
+      {
+        "n": 2,
+        "J": "1/2",
+        "E": "1/4",
+        "F": "1/8",
+        "tails": [
+          "1/2",
+          "1/2",
+          "3/4",
+          "1/4",
+          "1/2",
+          "3/8",
+          "1/2",
+          "1/8",
+          "1/2",
+          "1/2"
+        ],
+        "tail_sum": "9/2",
+        "whole": false
+      }
+    ],
+    "global_ratio": [
+      {
+        "n": 0,
+        "u": 0,
+        "polynomial": [
+          2,
+          7,
+          13,
+          -9
+        ],
+        "proper_rational_roots": []
+      },
+      {
+        "n": 0,
+        "u": 1,
+        "polynomial": [
+          2,
+          7,
+          13,
+          -8
+        ],
+        "proper_rational_roots": []
+      },
+      {
+        "n": 1,
+        "u": 0,
+        "polynomial": [
+          2,
+          7,
+          14,
+          -9
+        ],
+        "proper_rational_roots": [
+          {
+            "J": "1/2",
+            "E": "1/4",
+            "F": "1/8",
+            "n_end_counted": 1,
+            "u_extra": 0,
+            "s_shift": 0,
+            "d": "5/4",
+            "A": [
+              "3/2",
+              "7/2",
+              2,
+              "3/4",
+              "1/4",
+              "1/2",
+              1
+            ],
+            "B": [
+              2,
+              "11/8",
+              "1/2",
+              "9/8",
+              "1/2",
+              "0"
+            ],
+            "A_sum": "19/2",
+            "B_sum": "11/2",
+            "sum": "15",
+            "crossing": "1/2",
+            "earlier_if_4_and_no_final_Js": [
+              "10",
+              "5"
+            ],
+            "row_floor_total": 11,
+            "block_floor_total": 14,
+            "pooled_floor_total": 15
+          }
+        ]
+      },
+      {
+        "n": 1,
+        "u": 1,
+        "polynomial": [
+          2,
+          7,
+          14,
+          -8
+        ],
+        "proper_rational_roots": []
+      },
+      {
+        "n": 2,
+        "u": 0,
+        "polynomial": [
+          2,
+          7,
+          15,
+          -9
+        ],
+        "proper_rational_roots": []
+      },
+      {
+        "n": 2,
+        "u": 1,
+        "polynomial": [
+          2,
+          7,
+          15,
+          -8
+        ],
+        "proper_rational_roots": []
+      }
+    ],
+    "within_pair_only": [
+      {
+        "n": 0,
+        "labels": [
+          1,
+          "3/2",
+          "19/8",
+          "57/16"
+        ],
+        "E": "3/8",
+        "F": "3/16",
+        "HT8_sum": "15",
+        "HT9_uncancelled_tails": "11/8",
+        "middle_difference": "1/8"
+      },
+      {
+        "n": 1,
+        "labels": [
+          1,
+          "3/2",
+          "9/4",
+          "27/8"
+        ],
+        "E": "1/4",
+        "F": "1/8",
+        "HT8_sum": "15",
+        "HT9_uncancelled_tails": "5/4",
+        "middle_difference": "0"
+      },
+      {
+        "n": 2,
+        "labels": [
+          1,
+          "3/2",
+          "17/8",
+          "51/16"
+        ],
+        "E": "1/8",
+        "F": "1/16",
+        "HT8_sum": "15",
+        "HT9_uncancelled_tails": "9/8",
+        "middle_difference": "-1/8"
+      }
+    ],
+    "near_miss": {
+      "J": "12/25",
+      "E": "119/625",
+      "F": "803/15625",
+      "n_end_counted": 2,
+      "u_extra": 0,
+      "s_shift": 0,
+      "d": "719/625",
+      "A": [
+        "37/25",
+        "87/25",
+        2,
+        "419/625",
+        "119/625",
+        "12/25",
+        1
+      ],
+      "B": [
+        2,
+        "19403/15625",
+        "12/25",
+        "16428/15625",
+        "12/25",
+        "12/25",
+        "0"
+      ],
+      "A_sum": "5813/625",
+      "B_sum": "89581/15625",
+      "sum": "234906/15625",
+      "crossing": "437/625",
+      "earlier_if_4_and_no_final_Js": [
+        "6138/625",
+        "74581/15625"
+      ],
+      "row_floor_total": 11,
+      "block_floor_total": 14,
+      "pooled_floor_total": 15
+    }
+  },
+  "raw": {
+    "sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "n_faces": 1650,
+    "groups": 1539,
+    "counts": {
+      "HT_tablet": 198,
+      "HT_other": 905,
+      "other_other": 318,
+      "other_tablet": 229
+    },
+    "hits": {
+      "multi_fraction_PA3_including_bound": [
+        "HT6",
+        "HT8",
+        "HT9",
+        "HT24",
+        "HT34",
+        "HT103",
+        "HT115"
+      ],
+      "multi_fraction_and_multi_integer_HT_tablet": [
+        "HT6",
+        "HT8",
+        "HT9",
+        "HT10",
+        "HT13",
+        "HT19",
+        "HT21",
+        "HT23",
+        "HT24",
+        "HT27",
+        "HT28",
+        "HT30",
+        "HT32",
+        "HT33",
+        "HT34",
+        "HT35",
+        "HT36",
+        "HT45",
+        "HT46",
+        "HT50",
+        "HT62+73",
+        "HT89",
+        "HT91",
+        "HT94",
+        "HT96",
+        "HT98",
+        "HT100",
+        "HT103",
+        "HT110",
+        "HT115",
+        "HT120",
+        "HT125",
+        "HT129",
+        "HT131",
+        "HT140",
+        "HT154"
+      ],
+      "any_fraction_and_total": [
+        "HT9",
+        "HT13",
+        "HT27",
+        "HT46",
+        "HT89",
+        "HT94",
+        "HT100",
+        "HT110",
+        "HT131",
+        "ZA15"
+      ],
+      "multi_fraction_explicit_308": [
+        "HT23",
+        "HT32",
+        "HT35",
+        "KH12",
+        "KH85"
+      ],
+      "any_fraction_and_KI_or_KIRO": [
+        "HT30",
+        "HT34",
+        "HT81",
+        "HT94",
+        "HT100",
+        "KH7",
+        "TY3",
+        "ARKH1"
+      ],
+      "possible_joint": [
+        "HT94",
+        "HT100"
+      ],
+      "non_tablet_fraction": [
+        [
+          "HTWa1020",
+          1,
+          0
+        ],
+        [
+          "HTWa1021",
+          1,
+          0
+        ],
+        [
+          "HTWa1023",
+          1,
+          0
+        ],
+        [
+          "HTWa1024",
+          1,
+          0
+        ],
+        [
+          "HTWa1025",
+          1,
+          0
+        ],
+        [
+          "HTWa1026",
+          1,
+          0
+        ],
+        [
+          "HTWc3001",
+          1,
+          0
+        ],
+        [
+          "HTWc3019",
+          1,
+          0
+        ],
+        [
+          "HTZd157+156",
+          4,
+          4
+        ],
+        [
+          "HTZg163",
+          1,
+          0
+        ],
+        [
+          "KEWc2",
+          2,
+          0
+        ],
+        [
+          "KHWa1019",
+          1,
+          0
+        ],
+        [
+          "MAZb15",
+          1,
+          0
+        ],
+        [
+          "PEZg5",
+          1,
+          1
+        ],
+        [
+          "PH12",
+          3,
+          1
+        ],
+        [
+          "PH13",
+          2,
+          0
+        ],
+        [
+          "PHWc41",
+          1,
+          1
+        ],
+        [
+          "PKZb?",
+          1,
+          0
+        ],
+        [
+          "PYR2",
+          1,
+          0
+        ],
+        [
+          "SAMWa1",
+          1,
+          1
+        ]
+      ],
+      "multi_fraction_and_multi_integer_HT_other": [
+        "HTZd157+156"
+      ],
+      "multi_fraction_and_multi_integer_other_tablet": [
+        "KH5",
+        "KH6",
+        "KH7",
+        "KH8",
+        "KH9",
+        "KH11",
+        "KH13",
+        "KH14",
+        "KH58",
+        "KH61",
+        "KH73",
+        "KH91",
+        "KN28",
+        "PE2",
+        "PH1",
+        "PH3",
+        "TY3",
+        "ZA8",
+        "ZA11",
+        "ZA18",
+        "ARKH3"
+      ]
+    },
+    "records": {
+      "HT6": [
+        {
+          "face": "HT6a",
+          "frac": 4,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT6b",
+          "frac": 3,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT8": [
+        {
+          "face": "HT8a",
+          "frac": 5,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        },
+        {
+          "face": "HT8b",
+          "frac": 5,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT9": [
+        {
+          "face": "HT9a",
+          "frac": 5,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT9b",
+          "frac": 0,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT10": [
+        {
+          "face": "HT10a",
+          "frac": 2,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT10b",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT12": [
+        {
+          "face": "HT12",
+          "frac": 1,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT13": [
+        {
+          "face": "HT13",
+          "frac": 3,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT16": [
+        {
+          "face": "HT16",
+          "frac": 4,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT19": [
+        {
+          "face": "HT19",
+          "frac": 2,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT20": [
+        {
+          "face": "HT20",
+          "frac": 6,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT21": [
+        {
+          "face": "HT21",
+          "frac": 3,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT23": [
+        {
+          "face": "HT23a",
+          "frac": 8,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        },
+        {
+          "face": "HT23b",
+          "frac": 2,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT24": [
+        {
+          "face": "HT24a",
+          "frac": 1,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        },
+        {
+          "face": "HT24b",
+          "frac": 2,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT27": [
+        {
+          "face": "HT27a",
+          "frac": 2,
+          "ints": 12,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT27b",
+          "frac": 0,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT28": [
+        {
+          "face": "HT28a",
+          "frac": 2,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT28b",
+          "frac": 1,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT30": [
+        {
+          "face": "HT30",
+          "frac": 10,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 1,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT32": [
+        {
+          "face": "HT32",
+          "frac": 3,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "HT33": [
+        {
+          "face": "HT33",
+          "frac": 4,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT34": [
+        {
+          "face": "HT34",
+          "frac": 6,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 1,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT35": [
+        {
+          "face": "HT35",
+          "frac": 5,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "HT36": [
+        {
+          "face": "HT36",
+          "frac": 2,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT41": [
+        {
+          "face": "HT41a",
+          "frac": 1,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT41b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT42+59": [
+        {
+          "face": "HT42+59",
+          "frac": 1,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT45": [
+        {
+          "face": "HT45a",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT45b",
+          "frac": 7,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT46": [
+        {
+          "face": "HT46a",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT46b",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT50": [
+        {
+          "face": "HT50a",
+          "frac": 6,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT50b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT51": [
+        {
+          "face": "HT51a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT51b",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT56": [
+        {
+          "face": "HT56a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT56b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT57": [
+        {
+          "face": "HT57a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT57b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT60": [
+        {
+          "face": "HT60",
+          "frac": 5,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT62+73": [
+        {
+          "face": "HT62+73",
+          "frac": 2,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT65": [
+        {
+          "face": "HT65",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT70": [
+        {
+          "face": "HT70",
+          "frac": 1,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT81": [
+        {
+          "face": "HT81",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT82": [
+        {
+          "face": "HT82",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT89": [
+        {
+          "face": "HT89",
+          "frac": 2,
+          "ints": 9,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT91": [
+        {
+          "face": "HT91",
+          "frac": 9,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT94": [
+        {
+          "face": "HT94a",
+          "frac": 5,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT94b",
+          "frac": 0,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 1,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT96": [
+        {
+          "face": "HT96a",
+          "frac": 0,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT96b",
+          "frac": 2,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT98": [
+        {
+          "face": "HT98a",
+          "frac": 5,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT98b",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT99": [
+        {
+          "face": "HT99a",
+          "frac": 1,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT99b",
+          "frac": 0,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT100": [
+        {
+          "face": "HT100",
+          "frac": 5,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT101": [
+        {
+          "face": "HT101",
+          "frac": 1,
+          "ints": 14,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT103": [
+        {
+          "face": "HT103",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT106": [
+        {
+          "face": "HT106",
+          "frac": 1,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT110": [
+        {
+          "face": "HT110a",
+          "frac": 0,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT110b",
+          "frac": 3,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT113": [
+        {
+          "face": "HT113",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT115": [
+        {
+          "face": "HT115a",
+          "frac": 3,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT115b",
+          "frac": 3,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT120": [
+        {
+          "face": "HT120",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT125": [
+        {
+          "face": "HT125a",
+          "frac": 2,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT125b",
+          "frac": 1,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT126": [
+        {
+          "face": "HT126a",
+          "frac": 1,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT126b",
+          "frac": 0,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT128": [
+        {
+          "face": "HT128a",
+          "frac": 1,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT128b",
+          "frac": 0,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT129": [
+        {
+          "face": "HT129",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT131": [
+        {
+          "face": "HT131a",
+          "frac": 2,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT131b",
+          "frac": 1,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT139": [
+        {
+          "face": "HT139",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT140": [
+        {
+          "face": "HT140",
+          "frac": 3,
+          "ints": 10,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT147": [
+        {
+          "face": "HT147",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT154": [
+        {
+          "face": "HT154a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT154b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT154c",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT154e",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT154g": [
+        {
+          "face": "HT154g",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1020": [
+        {
+          "face": "HTWa1020",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1021": [
+        {
+          "face": "HTWa1021",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1023": [
+        {
+          "face": "HTWa1023",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1024": [
+        {
+          "face": "HTWa1024",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1025": [
+        {
+          "face": "HTWa1025",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1026": [
+        {
+          "face": "HTWa1026",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWc3001": [
+        {
+          "face": "HTWc3001",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWc3019": [
+        {
+          "face": "HTWc3019",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTZd157+156": [
+        {
+          "face": "HTZd157+156",
+          "frac": 4,
+          "ints": 4,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTZg163": [
+        {
+          "face": "HTZg163",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KEWc2": [
+        {
+          "face": "KEWc2",
+          "frac": 2,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH1": [
+        {
+          "face": "KH1",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH2": [
+        {
+          "face": "KH2",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH4": [
+        {
+          "face": "KH4",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH5": [
+        {
+          "face": "KH5",
+          "frac": 2,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH6": [
+        {
+          "face": "KH6",
+          "frac": 7,
+          "ints": 6,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH7": [
+        {
+          "face": "KH7a",
+          "frac": 5,
+          "ints": 6,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "KH7b",
+          "frac": 2,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH8": [
+        {
+          "face": "KH8",
+          "frac": 6,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH9": [
+        {
+          "face": "KH9",
+          "frac": 6,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH10": [
+        {
+          "face": "KH10",
+          "frac": 1,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH11": [
+        {
+          "face": "KH11",
+          "frac": 6,
+          "ints": 7,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH12": [
+        {
+          "face": "KH12",
+          "frac": 8,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "KH13": [
+        {
+          "face": "KH13",
+          "frac": 3,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH14": [
+        {
+          "face": "KH14",
+          "frac": 3,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH15": [
+        {
+          "face": "KH15",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH16": [
+        {
+          "face": "KH16",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH17": [
+        {
+          "face": "KH17",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH19": [
+        {
+          "face": "KH19",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH20": [
+        {
+          "face": "KH20",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH21": [
+        {
+          "face": "KH21",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH24": [
+        {
+          "face": "KH24",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH26": [
+        {
+          "face": "KH26",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH29": [
+        {
+          "face": "KH29",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH30": [
+        {
+          "face": "KH30",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH31": [
+        {
+          "face": "KH31",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH38": [
+        {
+          "face": "KH38",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH46": [
+        {
+          "face": "KH46",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH55": [
+        {
+          "face": "KH55",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH56": [
+        {
+          "face": "KH56",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH57": [
+        {
+          "face": "KH57",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH58": [
+        {
+          "face": "KH58",
+          "frac": 2,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH60": [
+        {
+          "face": "KH60",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH61": [
+        {
+          "face": "KH61",
+          "frac": 3,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH63": [
+        {
+          "face": "KH63",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH68+71": [
+        {
+          "face": "KH68+71",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH73": [
+        {
+          "face": "KH73",
+          "frac": 2,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH75": [
+        {
+          "face": "KH75",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH76": [
+        {
+          "face": "KH76",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH77": [
+        {
+          "face": "KH77",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH80": [
+        {
+          "face": "KH80",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH82": [
+        {
+          "face": "KH82",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH84": [
+        {
+          "face": "KH84",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH85": [
+        {
+          "face": "KH85",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "KH86": [
+        {
+          "face": "KH86",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH87": [
+        {
+          "face": "KH87",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH91": [
+        {
+          "face": "KH91",
+          "frac": 4,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH96": [
+        {
+          "face": "KH96",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH100": [
+        {
+          "face": "KH100",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH101": [
+        {
+          "face": "KH101",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KHWa1019": [
+        {
+          "face": "KHWa1019",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KN28": [
+        {
+          "face": "KN28a",
+          "frac": 0,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "KN28b",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KN54": [
+        {
+          "face": "KN54",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KN49": [
+        {
+          "face": "KN49",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "MAZb15": [
+        {
+          "face": "MAZb15",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PE1": [
+        {
+          "face": "PE1",
+          "frac": 1,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PE2": [
+        {
+          "face": "PE2",
+          "frac": 6,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PEWy5": [
+        {
+          "face": "PEWy5",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PEZg5": [
+        {
+          "face": "PEZg5",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH1": [
+        {
+          "face": "PH1a",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH1b",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH3": [
+        {
+          "face": "PH3a",
+          "frac": 3,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH3b",
+          "frac": 3,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH7": [
+        {
+          "face": "PH7a",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH7b",
+          "frac": 3,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH9": [
+        {
+          "face": "PH9a",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH9b",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH10": [
+        {
+          "face": "PH10",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH12": [
+        {
+          "face": "PH12a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH12b",
+          "frac": 2,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH12c",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH13": [
+        {
+          "face": "PH13a",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH13b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH13c",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH22": [
+        {
+          "face": "PH22a",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH22b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH26": [
+        {
+          "face": "PH26",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH30": [
+        {
+          "face": "PH30",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PHWc41": [
+        {
+          "face": "PHWc41",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PKZb?": [
+        {
+          "face": "PKZb?",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "PYR2": [
+        {
+          "face": "PYR2",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "SAMWa1": [
+        {
+          "face": "SAMWa1",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "TY3": [
+        {
+          "face": "TY3a",
+          "frac": 6,
+          "ints": 15,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "TY3b",
+          "frac": 0,
+          "ints": 5,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA1": [
+        {
+          "face": "ZA1a",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA1b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA5": [
+        {
+          "face": "ZA5a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA5b",
+          "frac": 1,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA6": [
+        {
+          "face": "ZA6a",
+          "frac": 0,
+          "ints": 8,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA6b",
+          "frac": 1,
+          "ints": 5,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA7": [
+        {
+          "face": "ZA7a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA7b",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA8": [
+        {
+          "face": "ZA8",
+          "frac": 7,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA10": [
+        {
+          "face": "ZA10a",
+          "frac": 0,
+          "ints": 8,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA10b",
+          "frac": 1,
+          "ints": 12,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA11": [
+        {
+          "face": "ZA11a",
+          "frac": 4,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA11b",
+          "frac": 0,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA15": [
+        {
+          "face": "ZA15a",
+          "frac": 1,
+          "ints": 8,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA15b",
+          "frac": 0,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA18": [
+        {
+          "face": "ZA18a",
+          "frac": 4,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA18b",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ARKH1": [
+        {
+          "face": "ARKH1a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ARKH1b",
+          "frac": 0,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "ARKH3": [
+        {
+          "face": "ARKH3a",
+          "frac": 2,
+          "ints": 9,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ARKH3b",
+          "frac": 0,
+          "ints": 5,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ARKH7": [
+        {
+          "face": "ARKH7",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "GO2r": [
+        {
+          "face": "GO2r",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "GO2v": [
+        {
+          "face": "GO2v",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH104": [
+        {
+          "face": "KH104",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ]
+    }
+  },
+  "working": {
+    "sha256": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+    "n_faces": 1650,
+    "groups": 1539,
+    "counts": {
+      "HT_tablet": 198,
+      "HT_other": 905,
+      "other_other": 318,
+      "other_tablet": 229
+    },
+    "hits": {
+      "multi_fraction_PA3_including_bound": [
+        "HT6",
+        "HT8",
+        "HT9",
+        "HT24",
+        "HT34",
+        "HT103",
+        "HT115"
+      ],
+      "multi_fraction_and_multi_integer_HT_tablet": [
+        "HT6",
+        "HT8",
+        "HT9",
+        "HT10",
+        "HT13",
+        "HT19",
+        "HT21",
+        "HT23",
+        "HT24",
+        "HT27",
+        "HT28",
+        "HT30",
+        "HT32",
+        "HT33",
+        "HT34",
+        "HT35",
+        "HT36",
+        "HT45",
+        "HT46",
+        "HT50",
+        "HT62+73",
+        "HT89",
+        "HT91",
+        "HT94",
+        "HT96",
+        "HT98",
+        "HT100",
+        "HT103",
+        "HT110",
+        "HT115",
+        "HT120",
+        "HT125",
+        "HT129",
+        "HT131",
+        "HT140",
+        "HT154"
+      ],
+      "any_fraction_and_total": [
+        "HT9",
+        "HT13",
+        "HT27",
+        "HT46",
+        "HT89",
+        "HT94",
+        "HT100",
+        "HT110",
+        "HT131",
+        "ZA15"
+      ],
+      "multi_fraction_explicit_308": [
+        "HT23",
+        "HT32",
+        "HT35",
+        "KH12",
+        "KH85"
+      ],
+      "any_fraction_and_KI_or_KIRO": [
+        "HT30",
+        "HT34",
+        "HT81",
+        "HT94",
+        "HT100",
+        "KH7",
+        "TY3",
+        "ARKH1"
+      ],
+      "possible_joint": [
+        "HT94",
+        "HT100"
+      ],
+      "non_tablet_fraction": [
+        [
+          "HTWa1020",
+          1,
+          0
+        ],
+        [
+          "HTWa1021",
+          1,
+          0
+        ],
+        [
+          "HTWa1023",
+          1,
+          0
+        ],
+        [
+          "HTWa1024",
+          1,
+          0
+        ],
+        [
+          "HTWa1025",
+          1,
+          0
+        ],
+        [
+          "HTWa1026",
+          1,
+          0
+        ],
+        [
+          "HTWc3001",
+          1,
+          0
+        ],
+        [
+          "HTWc3019",
+          1,
+          0
+        ],
+        [
+          "HTZd157+156",
+          4,
+          4
+        ],
+        [
+          "HTZg163",
+          1,
+          0
+        ],
+        [
+          "KEWc2",
+          2,
+          0
+        ],
+        [
+          "KHWa1019",
+          1,
+          0
+        ],
+        [
+          "MAZb15",
+          1,
+          0
+        ],
+        [
+          "PEZg5",
+          1,
+          1
+        ],
+        [
+          "PH12",
+          3,
+          1
+        ],
+        [
+          "PH13",
+          2,
+          0
+        ],
+        [
+          "PHWc41",
+          1,
+          1
+        ],
+        [
+          "PKZb?",
+          1,
+          0
+        ],
+        [
+          "PYR2",
+          1,
+          0
+        ],
+        [
+          "SAMWa1",
+          1,
+          1
+        ]
+      ],
+      "multi_fraction_and_multi_integer_HT_other": [
+        "HTZd157+156"
+      ],
+      "multi_fraction_and_multi_integer_other_tablet": [
+        "KH5",
+        "KH6",
+        "KH7",
+        "KH8",
+        "KH9",
+        "KH11",
+        "KH13",
+        "KH14",
+        "KH58",
+        "KH61",
+        "KH73",
+        "KH91",
+        "KN28",
+        "PE2",
+        "PH1",
+        "PH3",
+        "TY3",
+        "ZA8",
+        "ZA11",
+        "ZA18",
+        "ARKH3"
+      ]
+    },
+    "records": {
+      "HT6": [
+        {
+          "face": "HT6a",
+          "frac": 4,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT6b",
+          "frac": 3,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT8": [
+        {
+          "face": "HT8a",
+          "frac": 5,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        },
+        {
+          "face": "HT8b",
+          "frac": 5,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT9": [
+        {
+          "face": "HT9a",
+          "frac": 5,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT9b",
+          "frac": 0,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT10": [
+        {
+          "face": "HT10a",
+          "frac": 2,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT10b",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT12": [
+        {
+          "face": "HT12",
+          "frac": 1,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT13": [
+        {
+          "face": "HT13",
+          "frac": 3,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT16": [
+        {
+          "face": "HT16",
+          "frac": 4,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT19": [
+        {
+          "face": "HT19",
+          "frac": 2,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT20": [
+        {
+          "face": "HT20",
+          "frac": 6,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT21": [
+        {
+          "face": "HT21",
+          "frac": 3,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT23": [
+        {
+          "face": "HT23a",
+          "frac": 8,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        },
+        {
+          "face": "HT23b",
+          "frac": 2,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT24": [
+        {
+          "face": "HT24a",
+          "frac": 1,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        },
+        {
+          "face": "HT24b",
+          "frac": 2,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT27": [
+        {
+          "face": "HT27a",
+          "frac": 2,
+          "ints": 12,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT27b",
+          "frac": 0,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT28": [
+        {
+          "face": "HT28a",
+          "frac": 2,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT28b",
+          "frac": 1,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT30": [
+        {
+          "face": "HT30",
+          "frac": 10,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 1,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT32": [
+        {
+          "face": "HT32",
+          "frac": 3,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "HT33": [
+        {
+          "face": "HT33",
+          "frac": 4,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT34": [
+        {
+          "face": "HT34",
+          "frac": 6,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 1,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT35": [
+        {
+          "face": "HT35",
+          "frac": 5,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "HT36": [
+        {
+          "face": "HT36",
+          "frac": 2,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT41": [
+        {
+          "face": "HT41a",
+          "frac": 1,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT41b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT42+59": [
+        {
+          "face": "HT42+59",
+          "frac": 1,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT45": [
+        {
+          "face": "HT45a",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT45b",
+          "frac": 7,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT46": [
+        {
+          "face": "HT46a",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT46b",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT50": [
+        {
+          "face": "HT50a",
+          "frac": 6,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT50b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT51": [
+        {
+          "face": "HT51a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT51b",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT56": [
+        {
+          "face": "HT56a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT56b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT57": [
+        {
+          "face": "HT57a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT57b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT60": [
+        {
+          "face": "HT60",
+          "frac": 5,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT62+73": [
+        {
+          "face": "HT62+73",
+          "frac": 2,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT65": [
+        {
+          "face": "HT65",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT70": [
+        {
+          "face": "HT70",
+          "frac": 1,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT81": [
+        {
+          "face": "HT81",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT82": [
+        {
+          "face": "HT82",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT89": [
+        {
+          "face": "HT89",
+          "frac": 2,
+          "ints": 9,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT91": [
+        {
+          "face": "HT91",
+          "frac": 9,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT94": [
+        {
+          "face": "HT94a",
+          "frac": 5,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT94b",
+          "frac": 0,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 1,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT96": [
+        {
+          "face": "HT96a",
+          "frac": 0,
+          "ints": 7,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT96b",
+          "frac": 2,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT98": [
+        {
+          "face": "HT98a",
+          "frac": 5,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT98b",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT99": [
+        {
+          "face": "HT99a",
+          "frac": 1,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT99b",
+          "frac": 0,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT100": [
+        {
+          "face": "HT100",
+          "frac": 5,
+          "ints": 11,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT101": [
+        {
+          "face": "HT101",
+          "frac": 1,
+          "ints": 14,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT103": [
+        {
+          "face": "HT103",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT106": [
+        {
+          "face": "HT106",
+          "frac": 1,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT110": [
+        {
+          "face": "HT110a",
+          "frac": 0,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT110b",
+          "frac": 3,
+          "ints": 8,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT113": [
+        {
+          "face": "HT113",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT115": [
+        {
+          "face": "HT115a",
+          "frac": 3,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT115b",
+          "frac": 3,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "HT120": [
+        {
+          "face": "HT120",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT125": [
+        {
+          "face": "HT125a",
+          "frac": 2,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT125b",
+          "frac": 1,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT126": [
+        {
+          "face": "HT126a",
+          "frac": 1,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT126b",
+          "frac": 0,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT128": [
+        {
+          "face": "HT128a",
+          "frac": 1,
+          "ints": 4,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT128b",
+          "frac": 0,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT129": [
+        {
+          "face": "HT129",
+          "frac": 2,
+          "ints": 6,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT131": [
+        {
+          "face": "HT131a",
+          "frac": 2,
+          "ints": 5,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT131b",
+          "frac": 1,
+          "ints": 3,
+          "cat": "HT_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT139": [
+        {
+          "face": "HT139",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT140": [
+        {
+          "face": "HT140",
+          "frac": 3,
+          "ints": 10,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT147": [
+        {
+          "face": "HT147",
+          "frac": 2,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT154": [
+        {
+          "face": "HT154a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT154b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT154c",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "HT154e",
+          "frac": 1,
+          "ints": 2,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HT154g": [
+        {
+          "face": "HT154g",
+          "frac": 1,
+          "ints": 1,
+          "cat": "HT_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1020": [
+        {
+          "face": "HTWa1020",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1021": [
+        {
+          "face": "HTWa1021",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1023": [
+        {
+          "face": "HTWa1023",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1024": [
+        {
+          "face": "HTWa1024",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1025": [
+        {
+          "face": "HTWa1025",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWa1026": [
+        {
+          "face": "HTWa1026",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWc3001": [
+        {
+          "face": "HTWc3001",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTWc3019": [
+        {
+          "face": "HTWc3019",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTZd157+156": [
+        {
+          "face": "HTZd157+156",
+          "frac": 4,
+          "ints": 4,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "HTZg163": [
+        {
+          "face": "HTZg163",
+          "frac": 1,
+          "ints": 0,
+          "cat": "HT_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KEWc2": [
+        {
+          "face": "KEWc2",
+          "frac": 2,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH1": [
+        {
+          "face": "KH1",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH2": [
+        {
+          "face": "KH2",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH4": [
+        {
+          "face": "KH4",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH5": [
+        {
+          "face": "KH5",
+          "frac": 2,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH6": [
+        {
+          "face": "KH6",
+          "frac": 7,
+          "ints": 6,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH7": [
+        {
+          "face": "KH7a",
+          "frac": 5,
+          "ints": 6,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "KH7b",
+          "frac": 2,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH8": [
+        {
+          "face": "KH8",
+          "frac": 6,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH9": [
+        {
+          "face": "KH9",
+          "frac": 6,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH10": [
+        {
+          "face": "KH10",
+          "frac": 1,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH11": [
+        {
+          "face": "KH11",
+          "frac": 6,
+          "ints": 7,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH12": [
+        {
+          "face": "KH12",
+          "frac": 8,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "KH13": [
+        {
+          "face": "KH13",
+          "frac": 3,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH14": [
+        {
+          "face": "KH14",
+          "frac": 3,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH15": [
+        {
+          "face": "KH15",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH16": [
+        {
+          "face": "KH16",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH17": [
+        {
+          "face": "KH17",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH19": [
+        {
+          "face": "KH19",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH20": [
+        {
+          "face": "KH20",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH21": [
+        {
+          "face": "KH21",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH24": [
+        {
+          "face": "KH24",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH26": [
+        {
+          "face": "KH26",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH29": [
+        {
+          "face": "KH29",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH30": [
+        {
+          "face": "KH30",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH31": [
+        {
+          "face": "KH31",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH38": [
+        {
+          "face": "KH38",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH46": [
+        {
+          "face": "KH46",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH55": [
+        {
+          "face": "KH55",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH56": [
+        {
+          "face": "KH56",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH57": [
+        {
+          "face": "KH57",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH58": [
+        {
+          "face": "KH58",
+          "frac": 2,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH60": [
+        {
+          "face": "KH60",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH61": [
+        {
+          "face": "KH61",
+          "frac": 3,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH63": [
+        {
+          "face": "KH63",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH68+71": [
+        {
+          "face": "KH68+71",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH73": [
+        {
+          "face": "KH73",
+          "frac": 2,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH75": [
+        {
+          "face": "KH75",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH76": [
+        {
+          "face": "KH76",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH77": [
+        {
+          "face": "KH77",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH80": [
+        {
+          "face": "KH80",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH82": [
+        {
+          "face": "KH82",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH84": [
+        {
+          "face": "KH84",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH85": [
+        {
+          "face": "KH85",
+          "frac": 3,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "KH86": [
+        {
+          "face": "KH86",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH87": [
+        {
+          "face": "KH87",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH91": [
+        {
+          "face": "KH91",
+          "frac": 4,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH96": [
+        {
+          "face": "KH96",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH100": [
+        {
+          "face": "KH100",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH101": [
+        {
+          "face": "KH101",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KHWa1019": [
+        {
+          "face": "KHWa1019",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KN28": [
+        {
+          "face": "KN28a",
+          "frac": 0,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "KN28b",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KN54": [
+        {
+          "face": "KN54",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KN49": [
+        {
+          "face": "KN49",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "MAZb15": [
+        {
+          "face": "MAZb15",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PE1": [
+        {
+          "face": "PE1",
+          "frac": 1,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PE2": [
+        {
+          "face": "PE2",
+          "frac": 6,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PEWy5": [
+        {
+          "face": "PEWy5",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PEZg5": [
+        {
+          "face": "PEZg5",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH1": [
+        {
+          "face": "PH1a",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH1b",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH3": [
+        {
+          "face": "PH3a",
+          "frac": 3,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH3b",
+          "frac": 3,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH7": [
+        {
+          "face": "PH7a",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH7b",
+          "frac": 3,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH9": [
+        {
+          "face": "PH9a",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH9b",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH10": [
+        {
+          "face": "PH10",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH12": [
+        {
+          "face": "PH12a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH12b",
+          "frac": 2,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH12c",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH13": [
+        {
+          "face": "PH13a",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH13b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH13c",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH22": [
+        {
+          "face": "PH22a",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "PH22b",
+          "frac": 0,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH26": [
+        {
+          "face": "PH26",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PH30": [
+        {
+          "face": "PH30",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PHWc41": [
+        {
+          "face": "PHWc41",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "PKZb?": [
+        {
+          "face": "PKZb?",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "PYR2": [
+        {
+          "face": "PYR2",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "SAMWa1": [
+        {
+          "face": "SAMWa1",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_other",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "TY3": [
+        {
+          "face": "TY3a",
+          "frac": 6,
+          "ints": 15,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "TY3b",
+          "frac": 0,
+          "ints": 5,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA1": [
+        {
+          "face": "ZA1a",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA1b",
+          "frac": 0,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA5": [
+        {
+          "face": "ZA5a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA5b",
+          "frac": 1,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA6": [
+        {
+          "face": "ZA6a",
+          "frac": 0,
+          "ints": 8,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA6b",
+          "frac": 1,
+          "ints": 5,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA7": [
+        {
+          "face": "ZA7a",
+          "frac": 0,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA7b",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA8": [
+        {
+          "face": "ZA8",
+          "frac": 7,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA10": [
+        {
+          "face": "ZA10a",
+          "frac": 0,
+          "ints": 8,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA10b",
+          "frac": 1,
+          "ints": 12,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA11": [
+        {
+          "face": "ZA11a",
+          "frac": 4,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA11b",
+          "frac": 0,
+          "ints": 4,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA15": [
+        {
+          "face": "ZA15a",
+          "frac": 1,
+          "ints": 8,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA15b",
+          "frac": 0,
+          "ints": 3,
+          "cat": "other_tablet",
+          "ku": 1,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ZA18": [
+        {
+          "face": "ZA18a",
+          "frac": 4,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ZA18b",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ARKH1": [
+        {
+          "face": "ARKH1a",
+          "frac": 1,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 1,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ARKH1b",
+          "frac": 0,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 1
+        }
+      ],
+      "ARKH3": [
+        {
+          "face": "ARKH3a",
+          "frac": 2,
+          "ints": 9,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        },
+        {
+          "face": "ARKH3b",
+          "frac": 0,
+          "ints": 5,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "ARKH7": [
+        {
+          "face": "ARKH7",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 1,
+          "pa": 0
+        }
+      ],
+      "GO2r": [
+        {
+          "face": "GO2r",
+          "frac": 2,
+          "ints": 1,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "GO2v": [
+        {
+          "face": "GO2v",
+          "frac": 1,
+          "ints": 2,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ],
+      "KH104": [
+        {
+          "face": "KH104",
+          "frac": 1,
+          "ints": 0,
+          "cat": "other_tablet",
+          "ku": 0,
+          "ki": 0,
+          "short": 0,
+          "a308": 0,
+          "pa": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+Index digest 10415d9b857c8852c66da0b8b5136c67b5f3979d6ca93ec41d8918e9f10f4d06
+Unflagged basic types 720 Tokens counted by face at most once per string 2169
+Two-component ligature labels 76 typed by unambiguous component labels 39
+Basic labels 138
+as-labelled n 39 independent group [('OLE+TA', 'KH103')] internal [('I+*301', 6), ('TI+A', 1)]
+reversed n 39 independent group [('*86+*188', 'HT26b'), ('JA+RU', 'KNWc26')] internal [('SI+SE', 1)]
+Standalone pair set()
+Internal pair (6, 3, 6, 2, 4) A-TA__DE-KA ZAZb3; A-TA__WA-E PKZa11; A-TA__WA-JA IOZa2 IOZa3 IOZa7 KOZa1 PKZa12 SYZa2 SYZa4 TLZa1; JA-TA__U-JA APZa1; TA-NA__U-TI-NU IOZa6; TA-NA__TI PSZa2
+All internal pair types 264 both contexts variable 30
+All >= 2 x 2 flanks [('DU-NI', (2, 2, 2, 2, 2)), ('SA-RI', (2, 2, 2, 2, 2)), ('RI-NI', (3, 3, 2, 2, 2)), ('KI-SE', (2, 2, 2, 2, 2)), ('MI-NA', (2, 2, 2, 2, 2)), ('DU-MA', (2, 2, 2, 2, 2)), ('RU-MA', (2, 2, 2, 2, 2)), ('TI-TI', (2, 2, 2, 2, 2)), ('PA-RA', (2, 2, 2, 2, 2)), ('MI-DA', (4, 3, 4, 3, 4)), ('MA-I', (2, 2, 2, 2, 2)), ('JA-TA', (2, 2, 2, 2, 2)), ('TE-I', (2, 2, 2, 2, 2)), ('MA-TI', (2, 2, 2, 2, 1)), ('SU-MA', (3, 3, 3, 2, 3)), ('TA-I', (6, 4, 6, 4, 3)), ('I-*301', (6, 3, 6, 2, 4)), ('*301-U', (2, 2, 2, 1, 2)), ('SA-SA', (5, 3, 5, 3, 2)), ('SA-RA', (6, 5, 5, 3, 5)), ('DA-KI', (2, 2, 2, 2, 2)), ('KI-SI', (2, 2, 2, 2, 2)), ('JA-PA', (2, 2, 2, 2, 2)), ('SI-KI', (2, 2, 2, 2, 2)), ('KA-NA', (3, 2, 3, 2, 2)), ('KU-JU', (2, 2, 2, 2, 2)), ('TI-ZA', (2, 2, 2, 2, 2)), ('TA-NI', (2, 2, 2, 2, 2)), ('NU-MA', (2, 2, 2, 2, 2)), ('DA-MA', (2, 2, 2, 2, 2))]
+Cases with two compound glyphs or separate variants anywhere in index:
+HTWa1022 - A520 - ['I+*301']
+IOZa2 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+IOZa3 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+IOZa6 copy_AB28_A301 - pair_in_token ['TA-NA-I-*301-U-TI-NU']
+IOZa7 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+KN2 copy_AB28_A301 A520 - ['I+*301']
+KOZa1 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+PKZa11 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-E']
+PKZa12 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+PSZa2 copy_AB28_A301 - pair_in_token ['TA-NA-I-*301-TI']
+SYZa1 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+SYZa2 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+SYZa3 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+SYZa4 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+SYZa8 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+TLZa1 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-WA-JA']
+ZAZb3 copy_AB28_A301 - pair_in_token ['A-TA-I-*301-DE-KA']
+APZa1 copy_AB28_A301 - pair_in_token ['JA-TA-I-*301-U-JA']
+Within-word swaps held constant for at least two signs on each side, same length, 2 interior signs changed:
+[(['TA-NA', 'U-TI-NU'], [('I-*301', 'IOZa6'), ('RA-TE', 'IOZa2')])]
+Same query limited to identical affixes ≥1 each:
+min 1 [('A__KA', ['SA-DA', 'SI-JA']), ('A__RA', ['RU-DA', 'SI-KI']), ('MA__TE', ['KI-DE', 'KA-RI']), ('DA__TA', ['I-PI', 'DU-MA']), ('A__NE', ['PA-RA', 'SA-MU', 'KO-A']), ('DA__TE', ['SE-RA', 'RU-NE']), ('DA__NE', ['DU-MI', 'KU-SE']), ('TA-NA__U-TI-NU', ['I-*301', 'RA-TE']), ('A__TO-I', ['TO-*349', 'SI-DA']), ('KA__TE', ['SI-A', 'KU-NE']), ('A__NA', ['RE-SA', 'KU-MI']), ('A-DU__NA', ['NI-TA', 'KU-MI'])]
+min 2 [('TA-NA__U-TI-NU', ['I-*301', 'RA-TE'])]
+
+COMPARATIVE CHECKS
+All width 2 eligible strings 26 windows 64 dyads 59 recurrent [('I-*301', 5), ('SU-MA', 2)]
+No Iouktas width 1 eligible strings 186 windows 312 dyads 256 recurrent [('SA-RA', 6), ('TA-I', 5), ('I-*301', 5), ('SA-SA', 4), ('MI-DA', 4), ('SU-MA', 3), ('RI-NI', 3), ('KA-NA', 3), ('TI-ZA', 2), ('TI-TI', 2), ('TE-I', 2), ('TA-TI', 2)]
+No Iouktas width 2 eligible strings 23 windows 57 dyads 53 recurrent [('I-*301', 4), ('SU-MA', 2)]
+No IO or ZAZb3 width 2 eligible strings 22 windows 56 dyads 53 recurrent [('I-*301', 3), ('SU-MA', 2)]
+No IO or APZa1 ZAZb3 width 2 eligible strings 21 windows 55 dyads 53 recurrent [('SU-MA', 2), ('I-*301', 2)]
+No IO or APZa1 PKZa11 ZAZb3 width 2 eligible strings 19 windows 53 dyads 52 recurrent [('SU-MA', 2)]
+Any middle, same first 2 & final 2 [['TA-NA-I-*301-U-TI-NU', 'TA-NA-RA-TE-U-TI-NU', 'IOZa6', 'IOZa2']]
+Count of eligible types by length [(6, 15), (7, 5), (8, 3), (10, 1), (16, 1), (19, 1)]
+All pair predictions using maximum pair frequency across distinct flanking contexts, training without each site
+novel strings only False hit 9 of 68 tied predictions 0
+Cautions: recurring string types count once per test site, multiple windows in a string are correlated.
+novel strings only True hit 4 of 63 tied predictions 0
+Cautions: recurring string types count once per test site, multiple windows in a string are correlated.
+Wholly separate A520-component letters, if raw copy differs from token inventory
+HTWa1022 [source excerpt omitted] ['𐛁']
+KN2 [source excerpt omitted] ['\U0001076b𐘘𐘅', '𐄈', '𐙈', '𐄉', '𐛁', '𐄋\U0001076b', '\U0001076b']
+Expansion check on extra ligatures and gapped fragments
+Expanded compounds n 50 beyond primary ['*307+*301', 'DA+*301', 'MI+JA', 'OLE+A', 'RA+KA', 'RO+RO', 'SI+TA2', 'TE+RO', 'TU+RO', 'VIN+SA', 'WI+ZE']
+As labelled cooccurring with >1 interior types [('I+*301', 6)]
+Unicode only, edge gaps trimmed False n 736 [(['TA-NA', 'U-TI-NU'], [('I-*301', 'IOZa6'), ('RA-TE', 'IOZa2')])]
+Unicode width 2 eligible strings 27 windows 70 dyads 65 recurrent [('I-*301', 5), ('SU-MA', 2)]
+Unicode only, edge gaps trimmed True n 1068 [(['TA-NA', 'U-TI-NU'], [('I-*301', 'IOZa6'), ('RA-TE', 'IOZa2')])]
+Unicode width 2 eligible strings 34 windows 80 dyads 73 recurrent [('I-*301', 5), ('TE-TE', 2), ('SU-MA', 2), ('KI-TE', 2)]
+Match entire prefix, train with at least 0 successor signs after target pair, novel only 2 of 9 sole predictions in 63 candidates, ties 6
+Match entire prefix, train with at least 1 successor signs after target pair, novel only 3 of 8 sole predictions in 63 candidates, ties 1
+Match entire prefix, train with at least 2 successor signs after target pair, novel only 2 of 4 sole predictions in 63 candidates, ties 0

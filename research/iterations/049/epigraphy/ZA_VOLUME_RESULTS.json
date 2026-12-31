@@ -1,0 +1,55 @@
+{
+  "scope": "Exploratory sensitivity. Plate and text are dependent. No new physical measurement.",
+  "benchmark_L": 921.6,
+  "150": {
+    "inside_L": 510.1254306756309,
+    "left_exterior_minus_right_wall_countermodel_L": 792.342597095311,
+    "outside_same_rows_L": 667.907883569371,
+    "max_outer_section_diameter_cm": 86.54524089306699,
+    "max_outer_left_reflected_cm": 104.9823736780259,
+    "outer_right_width_fixed_to_85_cm_inside_L": 492.0717623675068,
+    "height_scale_cm_per_px": 0.6521739130434783,
+    "n_rows": 222,
+    "variants": 243,
+    "inside_L_sensitivity": [
+      468.57195379942715,
+      547.1557567103857
+    ],
+    "cylinder_if_85_cm_L": 851.1752595819845,
+    "cylinder_min_diameter_for_921_6_L_cm": 88.44650226466189,
+    "cylinder_min_diameter_for_1000_L_cm": 92.13177319235614,
+    "same_height_horizontal_expansion_factor_to_fit_benchmark": 1.344103604727125,
+    "volume_per_written_item_if_full": {
+      "21": 24.291687175030045,
+      "22": 23.18751957616504,
+      "31": 16.45565905405261,
+      "32": 15.941419708613466
+    }
+  },
+  "170": {
+    "inside_L": 742.5914787879628,
+    "left_exterior_minus_right_wall_countermodel_L": 1153.4160531938555,
+    "outside_same_rows_L": 972.2759798448354,
+    "max_outer_section_diameter_cm": 98.0846063454759,
+    "max_outer_left_reflected_cm": 118.98002350176266,
+    "outer_right_width_fixed_to_85_cm_inside_L": 557.6813306831745,
+    "height_scale_cm_per_px": 0.7391304347826086,
+    "n_rows": 222,
+    "variants": 243,
+    "inside_L_sensitivity": [
+      682.1019285975067,
+      796.4966615461111
+    ],
+    "cylinder_if_85_cm_L": 964.6652941929158,
+    "cylinder_min_diameter_for_921_6_L_cm": 83.08102226947344,
+    "cylinder_min_diameter_for_1000_L_cm": 86.54273153070149,
+    "same_height_horizontal_expansion_factor_to_fit_benchmark": 1.114028373990756,
+    "volume_per_written_item_if_full": {
+      "21": 35.36149898990299,
+      "22": 33.754158126725585,
+      "31": 23.95456383186977,
+      "32": 23.20598371212384
+    }
+  },
+  "uniform_height_cm_to_fit_benchmark": 182.68929068944175
+}

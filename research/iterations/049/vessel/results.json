@@ -1,0 +1,184 @@
+{
+  "snapshot_sha256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+  "records_not_carriers": 1721,
+  "token_fields": [
+    "record",
+    "index_zero_based",
+    "transliteration",
+    "original_codepoints"
+  ],
+  "consecutive_SU_KI_in_token": [
+    [
+      "HT49a",
+      14,
+      "SU-KI",
+      [
+        "U+10632",
+        "U+10638",
+        "U+1076B"
+      ]
+    ],
+    [
+      "HTZb158a",
+      1,
+      "TU-SE-SU-KI",
+      [
+        "U+1076B",
+        "U+10639",
+        "U+10608",
+        "U+10632",
+        "U+10638"
+      ]
+    ],
+    [
+      "HTZb158b",
+      0,
+      "SU-KI-RI-TE-I-JA",
+      [
+        "U+10632",
+        "U+10638",
+        "U+1062D",
+        "U+10603",
+        "U+1061A",
+        "U+10631"
+      ]
+    ],
+    [
+      "PHWa32",
+      0,
+      "SU-KI-RI-TA",
+      [
+        "U+10632",
+        "U+10638",
+        "U+1062D",
+        "U+10633"
+      ]
+    ]
+  ],
+  "added_by_removing_token_boundaries_and_newlines_only": [
+    "ZA5a"
+  ],
+  "added_record_tokens": {
+    "ZA5a": [
+      "*21F-*118",
+      "𐄁",
+      "VIN-SU",
+      "\n",
+      "KI-NI-MA",
+      "7"
+    ]
+  },
+  "I_JA_endings": [
+    [
+      "CR(?)Zf1",
+      "I-JA"
+    ],
+    [
+      "HTZb158b",
+      "SU-KI-RI-TE-I-JA"
+    ],
+    [
+      "KNZa10",
+      "I-JA"
+    ],
+    [
+      "PRZa1",
+      "SE-TO-I-JA"
+    ]
+  ],
+  "TE_I_JA_to_TA_counterparts_snapshot_only": {
+    "SU-KI-RI-TE-I-JA": {
+      "SU-KI-RI-TA": [
+        "PHWa32"
+      ]
+    }
+  },
+  "LAZb1_bis_count": {
+    "JA-TI-TU-KU": 1
+  },
+  "manual_edition_inputs_and_computed_overlaps": {
+    "GORILA V": {
+      "PHWa32": [
+        "58",
+        "67",
+        "53",
+        "59"
+      ],
+      "HTZb158b": [
+        "58",
+        "67",
+        "53",
+        "04",
+        "28",
+        "57"
+      ],
+      "HTZb158a_preserved": [
+        "69?",
+        "09",
+        "58",
+        "67"
+      ],
+      "a_end_b_start": [
+        "58",
+        "67"
+      ],
+      "b_and_PH_start": [
+        "58",
+        "67",
+        "53"
+      ],
+      "b_rest": [
+        "04",
+        "28",
+        "57"
+      ],
+      "PH_rest": [
+        "59"
+      ]
+    },
+    "SigLA": {
+      "PHWa32": [
+        "58",
+        "67",
+        "60",
+        "59"
+      ],
+      "HTZb158b": [
+        "58",
+        "67",
+        "53",
+        "04",
+        "28",
+        "57"
+      ],
+      "HTZb158a_preserved": [
+        "69?",
+        "09",
+        "58",
+        "67"
+      ],
+      "a_end_b_start": [
+        "58",
+        "67"
+      ],
+      "b_and_PH_start": [
+        "58",
+        "67"
+      ],
+      "b_rest": [
+        "53",
+        "04",
+        "28",
+        "57"
+      ],
+      "PH_rest": [
+        "60",
+        "59"
+      ]
+    }
+  },
+  "manual_exclusions": {
+    "HT49a.3": "GORILA V 72 withdraws secure KI. The earlier graph also touches a break.",
+    "ZA5a.1-2": "GORILA III 153 prefers 131a with SU before KI-NI-MA."
+  }
+}

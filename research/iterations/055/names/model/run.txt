@@ -1,0 +1,70 @@
+446-type full system {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+Counts Counter({3: 254, 4: 119, 5: 46, 6: 15, 7: 5, 8: 3, 10: 1, 19: 1, 16: 1, 11: 1}) glyphs 100
+PA-I-TO PA-I-TO ['HT120', 'HT97']
+SE-TO-I-JA SE-TO-I-JA ['PRZa1']
+DA-I-PI-TA DA-I-PI-TA ['ZA10', 'ZA8']
+I-TA-JA I-TA-JA ['HT28']
+SU-KI-RI-TA A-RI-NI-TA ['HT25', 'ZA8']
+KI-DA-RO RI-DA-U ['LACHZa1']
+PA-I-TO PA-I-TO ['HT120', 'HT97']
+SE-TO-I-JA SE-TO-I-JA ['PRZa1']
+DA-I-PI-TA DA-I-PI-TA ['ZA10', 'ZA8']
+I-TA-JA I-TA-JA ['HT28']
+SU-KI-RI-TA SU-KI-RI-TA ['PHWa32']
+KI-DA-RO KI-DA-RO ['HT117']
+Conditional on first pair {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+Require three candidate personal names to be tablet-attested {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PA': 'PA', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SE': 'SE', 'SU': 'SU', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}}
+Strict single site excluded filters
+HT {'models': 0, 'forced': {}, 'chart_disagreements': {}}
+ZA {'models': 0, 'forced': {}, 'chart_disagreements': {}}
+PH {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'RI', 'PA': 'PA', 'PI': 'PI', 'RI': 'NI', 'RO': 'U', 'SE': 'SE', 'SU': 'A', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {4: 1}}
+PR {'models': 0, 'forced': {}, 'chart_disagreements': {}}
+LACH {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'KI', 'PA': 'PA', 'PI': 'PI', 'RI': 'RI', 'RO': 'RO', 'SE': 'SE', 'SU': 'SU', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}}
+Model perturbations
+PH reads RA {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {1: 1, 4: 1}}
+remove Prassa {'models': 0, 'forced': {}, 'chart_disagreements': {}}
+remove both damaged HT readings {'models': 0, 'forced': {}, 'chart_disagreements': {}}
+remove PH {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'KI': 'RI', 'PA': 'PA', 'PI': 'PI', 'RI': 'NI', 'RO': 'U', 'SE': 'SE', 'SU': 'A', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {4: 1}}
+shared glyph subset only {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+Unfixed mark perturbations
+HT97a alone {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+HT120 alone {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+both {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+Held out names and their complete objects. Reopen A only after fitting.
+PA-I-TO ['HT120', 'HT97'] {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}} pattern ['?', 'I', 'TO'] coherent outputs 1 contains expected True
+SE-TO-I-JA ['PRZa1'] {'models': 15, 'forced': {'TA': 'TA'}, 'chart_disagreements': {0: 1, 2: 2, 4: 1, 6: 3, 10: 8}} pattern ['?', '?', '?', '?'] coherent outputs 1 contains expected True
+DA-I-PI-TA ['ZA10', 'ZA8'] {'models': 57, 'forced': {}, 'chart_disagreements': {0: 1, 2: 5, 4: 1, 5: 16, 6: 5, 7: 2, 8: 1, 9: 9, 10: 8, 11: 9}} pattern ['?', '?', '?', '?'] coherent outputs 1 contains expected True
+I-TA-JA ['HT28'] {'models': 16, 'forced': {}, 'chart_disagreements': {0: 1, 4: 1, 11: 1, 12: 13}} pattern ['?', '?', '?'] coherent outputs 1 contains expected True
+SU-KI-RI-TA ['PHWa32'] {'models': 12, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 1: 2, 2: 9}} pattern ['?', '?', '?', 'TA'] coherent outputs 2 contains expected True
+KI-DA-RO ['HT117'] {'models': 3, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 3: 2}} pattern ['?', 'DA', '?'] coherent outputs 2 contains expected True
+Dropping one B target, without removing the A record
+PA-I-TO {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+SE-TO-I-JA {'models': 15, 'forced': {'TA': 'TA'}, 'chart_disagreements': {0: 1, 2: 2, 4: 1, 6: 3, 10: 8}}
+DA-I-PI-TA {'models': 57, 'forced': {}, 'chart_disagreements': {0: 1, 2: 5, 4: 1, 5: 16, 6: 5, 7: 2, 8: 1, 9: 9, 10: 8, 11: 9}}
+I-TA-JA {'models': 19, 'forced': {}, 'chart_disagreements': {0: 1, 4: 1, 11: 2, 12: 15}}
+SU-KI-RI-TA {'models': 12, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 1: 2, 2: 9}}
+KI-DA-RO {'models': 3, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 3: 2}}
+forced in union of leave-one-out fits {}
+Controls, replacing each individual target by another 3/4-sign B place-name
+PA-I-TO 30 satisfiable 24 exactly one 0 one or two 2
+SE-TO-I-JA 12 satisfiable 10 exactly one 0 one or two 0
+DA-I-PI-TA 12 satisfiable 10 exactly one 0 one or two 0
+I-TA-JA 30 satisfiable 29 exactly one 2 one or two 4
+SU-KI-RI-TA 12 satisfiable 9 exactly one 0 one or two 0
+KI-DA-RO 30 satisfiable 24 exactly one 0 one or two 0
+Additional exploratory extension
+I-JA-TE {'models': 2, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TE': 'TE', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 4: 1}}
+PA-RA-NE {'models': 5, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 2: 1, 4: 1, 6: 2}}
+I-JA-TE PA-RA-NE {'models': 5, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TE': 'TE', 'TO': 'TO'}, 'chart_disagreements': {0: 1, 2: 1, 4: 1, 6: 2}}
+Allow one pair of B signs to share an A sign, preserving distinct targets
+single mergers 66 feasible 1 total merged maps 1 with original forced {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}
+Unknown damaged slot 21 cases. Forced across allowed single omissions {}
+Focused four-name comparison
+original four {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PA': 'PA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}}
+dropping PA-I-TO {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}}
+dropping SE-TO-I-JA {'models': 47, 'forced': {}, 'chart_disagreements': {0: 1, 2: 3, 6: 14, 7: 29}}
+dropping DA-I-PI-TA {'models': 9, 'forced': {}, 'chart_disagreements': {0: 1, 1: 1, 4: 1, 5: 2, 6: 4}}
+dropping I-TA-JA {'models': 48, 'forced': {}, 'chart_disagreements': {0: 1, 7: 4, 8: 43}}
+replacements in four 86 any fit 82 unique 4
+three without HT97/HT120 {'models': 1, 'forced': {'DA': 'DA', 'I': 'I', 'JA': 'JA', 'PI': 'PI', 'SE': 'SE', 'TA': 'TA', 'TO': 'TO'}, 'chart_disagreements': {0: 1}}
+replacements in three 57 any fit 56 unique 1

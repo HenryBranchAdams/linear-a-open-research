@@ -1,0 +1,1195 @@
+{
+  "lb": {
+    "n": 750,
+    "n_ro": 97,
+    "ro_in_slots": 75,
+    "source_digest_trim_newlines": {
+      "lb_lexicon.tsv": "8915e9a01c4377ef9c634375ba6e00435340aa7bbac523248ea38820fb91e197",
+      "lb_name_slots.tsv": "388e43d6da3cbb0bd8dd27e135ceb107d59388c12ad4aa12a02bbd4144e89a7d"
+    },
+    "primary": {
+      "obs": [
+        4,
+        6,
+        4,
+        6
+      ],
+      "two": [
+        [
+          6,
+          "re",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "tu",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "ta",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "si",
+          "ro"
+        ],
+        [
+          5,
+          "ro",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ra",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ne",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "mu",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ja",
+          "ru",
+          "ro"
+        ],
+        [
+          4,
+          "ne",
+          "ru",
+          "to"
+        ]
+      ],
+      "single": [
+        [
+          4,
+          "ru",
+          "ro"
+        ],
+        [
+          2,
+          "ru",
+          "to"
+        ],
+        [
+          2,
+          "re",
+          "ro"
+        ],
+        [
+          2,
+          "ne",
+          "to"
+        ],
+        [
+          2,
+          "ne",
+          "ja"
+        ],
+        [
+          1,
+          "tu",
+          "ru"
+        ],
+        [
+          1,
+          "tu",
+          "ro"
+        ],
+        [
+          1,
+          "tu",
+          "ko"
+        ],
+        [
+          1,
+          "ti",
+          "to"
+        ],
+        [
+          1,
+          "ti",
+          "ti"
+        ]
+      ],
+      "matched": [
+        "a-ra-na",
+        "a-ti",
+        "di-de",
+        "ka-sa",
+        "pa-ja",
+        "qa-qa"
+      ],
+      "n_stems": 29,
+      "n_links": 53,
+      "in_slots": [
+        "a-ra-na-ro",
+        "a-ti-ro",
+        "di-de-ro",
+        "ka-sa-ro",
+        "pa-ja-ro",
+        "qa-qa-ro"
+      ],
+      "targets": [
+        [
+          "a-ka-ru",
+          false,
+          true
+        ],
+        [
+          "a-ra-na-re",
+          true,
+          false
+        ],
+        [
+          "a-ta-re",
+          false,
+          false
+        ],
+        [
+          "a-ti-ru",
+          true,
+          false
+        ],
+        [
+          "da-ta-re",
+          false,
+          false
+        ],
+        [
+          "di-de-ru",
+          true,
+          false
+        ],
+        [
+          "ja-mi-da-re",
+          false,
+          false
+        ],
+        [
+          "ka-po-ru",
+          false,
+          false
+        ],
+        [
+          "ka-sa-ru",
+          true,
+          true
+        ],
+        [
+          "ke-ki-ru",
+          false,
+          false
+        ],
+        [
+          "ku-tu-ko-re",
+          false,
+          false
+        ],
+        [
+          "mi-ru-ta-ra-re",
+          false,
+          false
+        ],
+        [
+          "na-da-re",
+          false,
+          false
+        ],
+        [
+          "pa-da-ru",
+          false,
+          false
+        ],
+        [
+          "pa-ja-re",
+          true,
+          false
+        ],
+        [
+          "qa-qa-ru",
+          true,
+          false
+        ],
+        [
+          "qe-ku-re",
+          false,
+          false
+        ],
+        [
+          "si-da-re",
+          false,
+          false
+        ],
+        [
+          "wa-tu-ma-re",
+          false,
+          false
+        ]
+      ],
+      "coverage": {
+        "a-ka-ru": [
+          "to"
+        ],
+        "a-ra-na-re": [
+          "ro"
+        ],
+        "a-ta-re": [
+          "qe"
+        ],
+        "a-ti-ru": [
+          "ka",
+          "ro"
+        ],
+        "da-ta-re": [],
+        "di-de-ru": [
+          "ro"
+        ],
+        "ja-mi-da-re": [],
+        "ka-po-ru": [],
+        "ka-sa-ru": [
+          "ro",
+          "to"
+        ],
+        "ke-ki-ru": [],
+        "ku-tu-ko-re": [],
+        "mi-ru-ta-ra-re": [],
+        "na-da-re": [],
+        "pa-da-ru": [],
+        "pa-ja-re": [
+          "ni",
+          "ro"
+        ],
+        "qa-qa-ru": [
+          "ro"
+        ],
+        "qe-ku-re": [],
+        "si-da-re": [],
+        "wa-tu-ma-re": []
+      }
+    },
+    "broad": {
+      "obs": [
+        4,
+        7,
+        4,
+        7
+      ],
+      "two": [
+        [
+          7,
+          "re",
+          "ru",
+          "ro"
+        ],
+        [
+          6,
+          "ja",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "tu",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "ta",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "si",
+          "ro"
+        ],
+        [
+          5,
+          "ro",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ri",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ra",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ne",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "mu",
+          "ru",
+          "ro"
+        ]
+      ],
+      "single": [
+        [
+          4,
+          "ru",
+          "ro"
+        ],
+        [
+          3,
+          "re",
+          "ro"
+        ],
+        [
+          2,
+          "ta",
+          "ta"
+        ],
+        [
+          2,
+          "ru",
+          "to"
+        ],
+        [
+          2,
+          "ne",
+          "to"
+        ],
+        [
+          2,
+          "ne",
+          "ja"
+        ],
+        [
+          2,
+          "ja",
+          "ro"
+        ],
+        [
+          2,
+          "ja",
+          "ja"
+        ],
+        [
+          1,
+          "tu",
+          "ru"
+        ],
+        [
+          1,
+          "tu",
+          "ro"
+        ]
+      ],
+      "matched": [
+        "a-ra-na",
+        "a-ti",
+        "di-de",
+        "ka-sa",
+        "pa-ja",
+        "qa-qa",
+        "te-ja"
+      ],
+      "n_stems": 36,
+      "n_links": 68,
+      "in_slots": [
+        "a-ra-na-ro",
+        "a-ti-ro",
+        "di-de-ro",
+        "ka-sa-ro",
+        "pa-ja-ro",
+        "qa-qa-ro"
+      ],
+      "targets": [
+        [
+          "a-ka-ru",
+          false,
+          true
+        ],
+        [
+          "a-ra-na-re",
+          true,
+          false
+        ],
+        [
+          "a-ta-re",
+          false,
+          false
+        ],
+        [
+          "a-ti-ru",
+          true,
+          false
+        ],
+        [
+          "da-ta-re",
+          false,
+          false
+        ],
+        [
+          "di-de-ru",
+          true,
+          false
+        ],
+        [
+          "du-ra-re",
+          false,
+          false
+        ],
+        [
+          "ja-mi-da-re",
+          false,
+          false
+        ],
+        [
+          "ka-po-ru",
+          false,
+          false
+        ],
+        [
+          "ka-sa-ru",
+          true,
+          true
+        ],
+        [
+          "ke-ki-ru",
+          false,
+          false
+        ],
+        [
+          "ku-tu-ko-re",
+          false,
+          false
+        ],
+        [
+          "mi-ru-ta-ra-re",
+          false,
+          false
+        ],
+        [
+          "na-da-re",
+          false,
+          false
+        ],
+        [
+          "o-su-qa-re",
+          false,
+          false
+        ],
+        [
+          "pa-da-ru",
+          false,
+          false
+        ],
+        [
+          "pa-ja-re",
+          true,
+          false
+        ],
+        [
+          "qa-ku-re",
+          false,
+          false
+        ],
+        [
+          "qa-qa-ru",
+          true,
+          false
+        ],
+        [
+          "qe-ku-re",
+          false,
+          false
+        ],
+        [
+          "si-da-re",
+          false,
+          false
+        ],
+        [
+          "ta-te-i-ke-za-re",
+          false,
+          false
+        ],
+        [
+          "te-ja-re",
+          true,
+          false
+        ],
+        [
+          "wa-tu-ma-re",
+          false,
+          false
+        ]
+      ],
+      "coverage": {
+        "a-ka-ru": [
+          "to"
+        ],
+        "a-ra-na-re": [
+          "ro"
+        ],
+        "a-ta-re": [
+          "qe"
+        ],
+        "a-ti-ru": [
+          "ka",
+          "ro"
+        ],
+        "da-ta-re": [],
+        "di-de-ru": [
+          "ro"
+        ],
+        "du-ra-re": [],
+        "ja-mi-da-re": [],
+        "ka-po-ru": [],
+        "ka-sa-ru": [
+          "ro",
+          "to"
+        ],
+        "ke-ki-ru": [],
+        "ku-tu-ko-re": [],
+        "mi-ru-ta-ra-re": [],
+        "na-da-re": [],
+        "o-su-qa-re": [],
+        "pa-da-ru": [],
+        "pa-ja-re": [
+          "ni",
+          "ro"
+        ],
+        "qa-ku-re": [],
+        "qa-qa-ru": [
+          "ro"
+        ],
+        "qe-ku-re": [],
+        "si-da-re": [],
+        "ta-te-i-ke-za-re": [],
+        "te-ja-re": [
+          "ro"
+        ],
+        "wa-tu-ma-re": []
+      }
+    }
+  },
+  "lb2": {
+    "n": 853,
+    "n_ro": 103,
+    "ro_in_slots": 75,
+    "source_digest_trim_newlines": {
+      "lb2_lexicon.tsv": "c719d40cb78d95f453e3529db08faae2724f05003f90d4016a74096ac1450b56",
+      "lb2_name_slots.tsv": "264dd912859f364d5c7b011676f9c9d3320e2cc5726e3e01d914cc972514b668"
+    },
+    "primary": {
+      "obs": [
+        4,
+        6,
+        4,
+        6
+      ],
+      "two": [
+        [
+          6,
+          "re",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "tu",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "ta",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "si",
+          "ro"
+        ],
+        [
+          5,
+          "ro",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ra",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ne",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "mu",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ja",
+          "ru",
+          "ro"
+        ],
+        [
+          4,
+          "ne",
+          "ru",
+          "to"
+        ]
+      ],
+      "single": [
+        [
+          4,
+          "ru",
+          "ro"
+        ],
+        [
+          2,
+          "ru",
+          "to"
+        ],
+        [
+          2,
+          "re",
+          "ro"
+        ],
+        [
+          2,
+          "ne",
+          "to"
+        ],
+        [
+          2,
+          "ne",
+          "ja"
+        ],
+        [
+          1,
+          "tu",
+          "ru"
+        ],
+        [
+          1,
+          "tu",
+          "ro"
+        ],
+        [
+          1,
+          "tu",
+          "ko"
+        ],
+        [
+          1,
+          "ti",
+          "to"
+        ],
+        [
+          1,
+          "ti",
+          "ti"
+        ]
+      ],
+      "matched": [
+        "a-ra-na",
+        "a-ti",
+        "di-de",
+        "ka-sa",
+        "pa-ja",
+        "qa-qa"
+      ],
+      "n_stems": 31,
+      "n_links": 60,
+      "in_slots": [
+        "a-ra-na-ro",
+        "di-de-ro",
+        "ka-sa-ro",
+        "pa-ja-ro",
+        "qa-qa-ro"
+      ],
+      "targets": [
+        [
+          "a-ka-ru",
+          false,
+          true
+        ],
+        [
+          "a-ra-na-re",
+          true,
+          false
+        ],
+        [
+          "a-ta-re",
+          false,
+          false
+        ],
+        [
+          "a-ti-ru",
+          true,
+          false
+        ],
+        [
+          "da-ta-re",
+          false,
+          false
+        ],
+        [
+          "di-de-ru",
+          true,
+          false
+        ],
+        [
+          "ja-mi-da-re",
+          false,
+          false
+        ],
+        [
+          "ka-po-ru",
+          false,
+          false
+        ],
+        [
+          "ka-sa-ru",
+          true,
+          true
+        ],
+        [
+          "ke-ki-ru",
+          false,
+          false
+        ],
+        [
+          "ku-tu-ko-re",
+          false,
+          false
+        ],
+        [
+          "mi-ru-ta-ra-re",
+          false,
+          false
+        ],
+        [
+          "na-da-re",
+          false,
+          false
+        ],
+        [
+          "pa-da-ru",
+          false,
+          false
+        ],
+        [
+          "pa-ja-re",
+          true,
+          false
+        ],
+        [
+          "qa-qa-ru",
+          true,
+          false
+        ],
+        [
+          "qe-ku-re",
+          false,
+          false
+        ],
+        [
+          "si-da-re",
+          false,
+          false
+        ],
+        [
+          "wa-tu-ma-re",
+          false,
+          false
+        ]
+      ],
+      "coverage": {
+        "a-ka-ru": [
+          "de",
+          "to"
+        ],
+        "a-ra-na-re": [
+          "ro"
+        ],
+        "a-ta-re": [
+          "qe"
+        ],
+        "a-ti-ru": [
+          "ka",
+          "ro"
+        ],
+        "da-ta-re": [],
+        "di-de-ru": [
+          "ro"
+        ],
+        "ja-mi-da-re": [],
+        "ka-po-ru": [],
+        "ka-sa-ru": [
+          "ro",
+          "to"
+        ],
+        "ke-ki-ru": [],
+        "ku-tu-ko-re": [],
+        "mi-ru-ta-ra-re": [],
+        "na-da-re": [],
+        "pa-da-ru": [],
+        "pa-ja-re": [
+          "ni",
+          "ro"
+        ],
+        "qa-qa-ru": [
+          "ro"
+        ],
+        "qe-ku-re": [],
+        "si-da-re": [],
+        "wa-tu-ma-re": []
+      }
+    },
+    "broad": {
+      "obs": [
+        4,
+        7,
+        4,
+        7
+      ],
+      "two": [
+        [
+          7,
+          "re",
+          "ru",
+          "ro"
+        ],
+        [
+          6,
+          "ja",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "tu",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "ta",
+          "ro"
+        ],
+        [
+          5,
+          "ru",
+          "si",
+          "ro"
+        ],
+        [
+          5,
+          "ro",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ri",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ra",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "ne",
+          "ru",
+          "ro"
+        ],
+        [
+          5,
+          "mu",
+          "ru",
+          "ro"
+        ]
+      ],
+      "single": [
+        [
+          4,
+          "ru",
+          "ro"
+        ],
+        [
+          3,
+          "re",
+          "ro"
+        ],
+        [
+          2,
+          "te",
+          "ja"
+        ],
+        [
+          2,
+          "ta",
+          "ta"
+        ],
+        [
+          2,
+          "ru",
+          "to"
+        ],
+        [
+          2,
+          "ne",
+          "to"
+        ],
+        [
+          2,
+          "ne",
+          "ja"
+        ],
+        [
+          2,
+          "ja",
+          "ro"
+        ],
+        [
+          2,
+          "ja",
+          "ja"
+        ],
+        [
+          1,
+          "tu",
+          "ru"
+        ]
+      ],
+      "matched": [
+        "a-ra-na",
+        "a-ti",
+        "di-de",
+        "ka-sa",
+        "pa-ja",
+        "qa-qa",
+        "te-ja"
+      ],
+      "n_stems": 39,
+      "n_links": 78,
+      "in_slots": [
+        "a-ra-na-ro",
+        "di-de-ro",
+        "ka-sa-ro",
+        "pa-ja-ro",
+        "qa-qa-ro",
+        "te-ja-ro"
+      ],
+      "targets": [
+        [
+          "a-ka-ru",
+          false,
+          true
+        ],
+        [
+          "a-ra-na-re",
+          true,
+          false
+        ],
+        [
+          "a-ta-re",
+          false,
+          false
+        ],
+        [
+          "a-ti-ru",
+          true,
+          false
+        ],
+        [
+          "da-ta-re",
+          false,
+          false
+        ],
+        [
+          "di-de-ru",
+          true,
+          false
+        ],
+        [
+          "du-ra-re",
+          false,
+          false
+        ],
+        [
+          "ja-mi-da-re",
+          false,
+          false
+        ],
+        [
+          "ka-po-ru",
+          false,
+          false
+        ],
+        [
+          "ka-sa-ru",
+          true,
+          true
+        ],
+        [
+          "ke-ki-ru",
+          false,
+          false
+        ],
+        [
+          "ku-tu-ko-re",
+          false,
+          false
+        ],
+        [
+          "mi-ru-ta-ra-re",
+          false,
+          false
+        ],
+        [
+          "na-da-re",
+          false,
+          false
+        ],
+        [
+          "o-su-qa-re",
+          false,
+          false
+        ],
+        [
+          "pa-da-ru",
+          false,
+          false
+        ],
+        [
+          "pa-ja-re",
+          true,
+          false
+        ],
+        [
+          "qa-ku-re",
+          false,
+          false
+        ],
+        [
+          "qa-qa-ru",
+          true,
+          false
+        ],
+        [
+          "qe-ku-re",
+          false,
+          false
+        ],
+        [
+          "si-da-re",
+          false,
+          false
+        ],
+        [
+          "ta-te-i-ke-za-re",
+          false,
+          false
+        ],
+        [
+          "te-ja-re",
+          true,
+          false
+        ],
+        [
+          "wa-tu-ma-re",
+          false,
+          false
+        ]
+      ],
+      "coverage": {
+        "a-ka-ru": [
+          "de",
+          "to"
+        ],
+        "a-ra-na-re": [
+          "ro"
+        ],
+        "a-ta-re": [
+          "qe"
+        ],
+        "a-ti-ru": [
+          "ka",
+          "ro"
+        ],
+        "da-ta-re": [],
+        "di-de-ru": [
+          "ro"
+        ],
+        "du-ra-re": [],
+        "ja-mi-da-re": [],
+        "ka-po-ru": [],
+        "ka-sa-ru": [
+          "ro",
+          "to"
+        ],
+        "ke-ki-ru": [],
+        "ku-tu-ko-re": [],
+        "mi-ru-ta-ra-re": [],
+        "na-da-re": [],
+        "o-su-qa-re": [],
+        "pa-da-ru": [],
+        "pa-ja-re": [
+          "ni",
+          "ro"
+        ],
+        "qa-ku-re": [],
+        "qa-qa-ru": [
+          "ro"
+        ],
+        "qe-ku-re": [],
+        "si-da-re": [],
+        "ta-te-i-ke-za-re": [],
+        "te-ja-re": [
+          "ro"
+        ],
+        "wa-tu-ma-re": []
+      }
+    }
+  }
+}

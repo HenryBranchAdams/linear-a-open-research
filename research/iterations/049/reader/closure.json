@@ -1,0 +1,75 @@
+{
+ "ku_ro_all": 37,
+ "tested_types": 72,
+ "hits": {
+  "𐙂𐘁": 3,
+  "𐘞𐘘": 1
+ },
+ "by_group": {
+  "all": {
+   "n": 84,
+   "faces": 23,
+   "exact": 4,
+   "previous": 32,
+   "maximum": 17,
+   "median": 23
+  },
+  "KU-RO": {
+   "n": 7,
+   "faces": 7,
+   "exact": 3,
+   "previous": 0,
+   "maximum": 0,
+   "median": 0
+  },
+  "non_KU-RO": {
+   "n": 77,
+   "faces": 22,
+   "exact": 1,
+   "previous": 32,
+   "maximum": 17,
+   "median": 23
+  },
+  "final": {
+   "n": 11,
+   "faces": 11,
+   "exact": 0,
+   "previous": 3,
+   "maximum": 1,
+   "median": 1
+  },
+  "final_non_KU-RO": {
+   "n": 8,
+   "faces": 8,
+   "exact": 0,
+   "previous": 3,
+   "maximum": 1,
+   "median": 1
+  }
+ },
+ "null": [
+  {
+   "shuffle": "amount",
+   "runs": 4999,
+   "at_least_KURO": 0.0002,
+   "at_least_KURO_after_search": 0.0002
+  },
+  {
+   "shuffle": "label",
+   "runs": 4999,
+   "at_least_KURO": 0.002,
+   "at_least_KURO_after_search": 0.002
+  }
+ ],
+ "ku_ro_pass": [
+  "HT89",
+  "HT94b",
+  "HT117a"
+ ],
+ "ku_ro_miss": [
+  "HT88",
+  "HT94a",
+  "HT118",
+  "HT119"
+ ]
+}

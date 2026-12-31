@@ -1,0 +1,107 @@
+{
+ "extraction": "Each group requires a contiguous sign substring after deleting only / line breaks. A question mark, underscore or bar breaks a match. Group membership identifies a visible segment, not the absence of any other segment. Nonmatches are unclassified. M IDs are rows, independence at physical object level is unverified.",
+ "contrasts": [
+  {
+   "id": "core_onset",
+   "groups": {
+    "31 29 29 39": [
+     "M000",
+     "M007",
+     "M012",
+     "M019",
+     "M035",
+     "M044",
+     "M050"
+    ],
+    "57 29 29 39": [
+     "M036",
+     "M039"
+    ]
+   }
+  },
+  {
+   "id": "middle_insertion",
+   "groups": {
+    "43 40 28": [
+     "M001",
+     "M016",
+     "M017",
+     "M043",
+     "M044"
+    ],
+    "43 40 58 28": [
+     "M012",
+     "M015",
+     "M036"
+    ]
+   }
+  },
+  {
+   "id": "right_extension",
+   "groups": {
+    "44 19 40 16": [
+     "M008",
+     "M031",
+     "M050",
+     "M051"
+    ],
+    "44 19 40 07 40": [
+     "M036",
+     "M037"
+    ]
+   }
+  },
+  {
+   "id": "inner_exchange",
+   "groups": {
+    "31 22 25 33 33 26 41 61": [],
+    "31 22 25 33 33 64 41 61": [
+     "M049"
+    ]
+   }
+  },
+  {
+   "id": "prefix_exchange",
+   "groups": {
+    "57 01 44 54 10 31": [
+     "M001",
+     "M003",
+     "M004",
+     "M013",
+     "M015",
+     "M034",
+     "M044",
+     "M050"
+    ],
+    "57 01 44 54 10 02": [
+     "M036"
+    ]
+   }
+  },
+  {
+   "id": "shared_stem",
+   "groups": {
+    "31 22 25": [
+     "M049",
+     "M050"
+    ],
+    "57 22 25": [
+     "M015",
+     "M036"
+    ]
+   }
+  },
+  {
+   "id": "ordered_pair",
+   "groups": {
+    "31 29 29 39 05 | 43 40 28": [],
+    "31 29 29 39 05 | 43 40 58 28": [
+     "M012"
+    ],
+    "57 29 29 39 05 | 43 40 58 28": [
+     "M036"
+    ]
+   }
+  }
+ ]
+}

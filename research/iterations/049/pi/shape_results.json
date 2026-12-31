@@ -1,0 +1,700 @@
+{
+ "n": 810,
+ "sign_by_genre": {
+  "*301": {
+   "B": 22,
+   "P": 202,
+   "C": 1
+  },
+  "ZE": {
+   "P": 25,
+   "B": 15
+  },
+  "KA": {
+   "B": 99,
+   "C": 37,
+   "M": 12,
+   "P": 1
+  },
+  "KU": {
+   "B": 105,
+   "C": 40,
+   "M": 5,
+   "P": 1,
+   "?": 1
+  },
+  "SI": {
+   "B": 63,
+   "C": 15,
+   "M": 12,
+   "P": 2
+  },
+  "RO": {
+   "B": 61,
+   "C": 20,
+   "M": 8,
+   "?": 1
+  },
+  "TE": {
+   "P": 13,
+   "M": 5,
+   "C": 4,
+   "B": 3
+  },
+  "I": {
+   "B": 24,
+   "P": 1
+  },
+  "TA": {
+   "B": 12
+  }
+ },
+ "archive": {
+  "table": [
+   [
+    477,
+    4
+   ],
+   [
+    38,
+    227
+   ]
+  ],
+  "mixed_by_device": {
+   "36": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "45": [
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     18
+    ]
+   ],
+   "95": [
+    [
+     96,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "105": [
+    [
+     52,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "123": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "125": [
+    [
+     179,
+     0
+    ],
+    [
+     21,
+     0
+    ]
+   ]
+  },
+  "flip_counts_by_feature": {
+   "": 227,
+   "grp": 41,
+   "sign": 41,
+   "levi": 14,
+   "levi|grp": 13,
+   "levi|sign": 10
+  },
+  "assigned_n": 727,
+  "leave_device_errors": {
+   "": [
+    227,
+    727,
+    0.38746
+   ],
+   "grp": [
+    41,
+    727,
+    0.14034
+   ],
+   "sign": [
+    51,
+    727,
+    0.14229
+   ]
+  }
+ },
+ "nonItalian": {
+  "table": [
+   [
+    457,
+    4
+   ],
+   [
+    31,
+    226
+   ]
+  ],
+  "mixed_by_device": {
+   "36": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "45": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     18
+    ]
+   ],
+   "95": [
+    [
+     95,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "105": [
+    [
+     50,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "123": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "125": [
+    [
+     175,
+     0
+    ],
+    [
+     19,
+     0
+    ]
+   ]
+  },
+  "flip_counts_by_feature": {
+   "": 226,
+   "grp": 34,
+   "sign": 34,
+   "levi": 11,
+   "levi|grp": 10,
+   "levi|sign": 6
+  },
+  "assigned_n": 699,
+  "leave_device_errors": {
+   "": [
+    226,
+    699,
+    0.41329
+   ],
+   "grp": [
+    34,
+    699,
+    0.11585
+   ],
+   "sign": [
+    45,
+    699,
+    0.11812
+   ]
+  }
+ },
+ "drop13": {
+  "table": [
+   [
+    477,
+    4
+   ],
+   [
+    37,
+    96
+   ]
+  ],
+  "mixed_by_device": {
+   "36": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "45": [
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     18
+    ]
+   ],
+   "95": [
+    [
+     96,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "105": [
+    [
+     52,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "123": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "125": [
+    [
+     179,
+     0
+    ],
+    [
+     21,
+     0
+    ]
+   ]
+  },
+  "flip_counts_by_feature": {
+   "": 96,
+   "grp": 40,
+   "sign": 39,
+   "levi": 13,
+   "levi|grp": 12,
+   "levi|sign": 9
+  },
+  "assigned_n": 595,
+  "leave_device_errors": {
+   "": [
+    96,
+    595,
+    0.37154
+   ],
+   "grp": [
+    40,
+    595,
+    0.14384
+   ],
+   "sign": [
+    46,
+    595,
+    0.19624
+   ]
+  }
+ },
+ "conditional": {
+  "variable_blocks": [
+   [
+    36,
+    5,
+    4,
+    4,
+    4
+   ],
+   [
+    45,
+    25,
+    19,
+    23,
+    18
+   ]
+  ],
+  "observed": 22,
+  "upper": 0.1267,
+  "lower": 0.9908
+ },
+ "nonItalian_conditional": {
+  "variable_blocks": [
+   [
+    36,
+    5,
+    4,
+    4,
+    4
+   ],
+   [
+    45,
+    24,
+    19,
+    22,
+    18
+   ]
+  ],
+  "observed": 22,
+  "upper": 0.103,
+  "lower": 0.9923
+ },
+ "no_index": [
+  {
+   "id": 1071,
+   "levi": 95,
+   "genre": "C",
+   "face": "-",
+   "sign": "RO",
+   "isItalian": false
+  },
+  {
+   "id": 1072,
+   "levi": 95,
+   "genre": "C",
+   "face": "-",
+   "sign": "RO",
+   "isItalian": false
+  },
+  {
+   "id": 1617,
+   "levi": 108,
+   "genre": "B",
+   "face": "G",
+   "sign": "KU",
+   "isItalian": false
+  },
+  {
+   "id": 1663,
+   "levi": 13,
+   "genre": "P",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false
+  }
+ ],
+ "different": [
+  {
+   "id": 1111,
+   "levi": 6,
+   "genre": "B",
+   "face": "G",
+   "sign": "RO",
+   "isItalian": false,
+   "old": "122"
+  },
+  {
+   "id": 1112,
+   "levi": 6,
+   "genre": "B",
+   "face": "G",
+   "sign": "RO",
+   "isItalian": false,
+   "old": "122"
+  },
+  {
+   "id": 1146,
+   "levi": 0,
+   "genre": "B",
+   "face": "AB",
+   "sign": "TE",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1236,
+   "levi": 95,
+   "genre": "C",
+   "face": "-",
+   "sign": "SI",
+   "isItalian": false,
+   "old": null
+  },
+  {
+   "id": 1237,
+   "levi": 95,
+   "genre": "B",
+   "face": "G",
+   "sign": "SI",
+   "isItalian": false,
+   "old": null
+  },
+  {
+   "id": 1261,
+   "levi": 158,
+   "genre": "P",
+   "face": "G",
+   "sign": "SI",
+   "isItalian": false,
+   "old": "79"
+  },
+  {
+   "id": 1408,
+   "levi": 79,
+   "genre": "M",
+   "face": "G",
+   "sign": "KA",
+   "isItalian": true,
+   "old": "95"
+  },
+  {
+   "id": 1409,
+   "levi": 79,
+   "genre": "M",
+   "face": "A",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1410,
+   "levi": 79,
+   "genre": "M",
+   "face": "A",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1411,
+   "levi": 79,
+   "genre": "M",
+   "face": "A",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1412,
+   "levi": 79,
+   "genre": "M",
+   "face": "A",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1413,
+   "levi": 79,
+   "genre": "M",
+   "face": "G",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1414,
+   "levi": 79,
+   "genre": "M",
+   "face": "G",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1415,
+   "levi": 79,
+   "genre": "M",
+   "face": "G",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1416,
+   "levi": 79,
+   "genre": "M",
+   "face": "G",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1417,
+   "levi": 79,
+   "genre": "M",
+   "face": "G",
+   "sign": "KA",
+   "isItalian": false,
+   "old": "95"
+  },
+  {
+   "id": 1616,
+   "levi": 123,
+   "genre": "B",
+   "face": "G",
+   "sign": "KU",
+   "isItalian": false,
+   "old": null
+  },
+  {
+   "id": 1661,
+   "levi": 13,
+   "genre": "P",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false,
+   "old": null
+  },
+  {
+   "id": 1662,
+   "levi": 13,
+   "genre": "P",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false,
+   "old": null
+  },
+  {
+   "id": 1817,
+   "levi": 36,
+   "genre": "P",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "38"
+  },
+  {
+   "id": 1818,
+   "levi": 36,
+   "genre": "P",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "38"
+  },
+  {
+   "id": 1819,
+   "levi": 36,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "38"
+  },
+  {
+   "id": 1820,
+   "levi": 36,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "38"
+  },
+  {
+   "id": 1827,
+   "levi": 14,
+   "genre": "P",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "17"
+  },
+  {
+   "id": 1828,
+   "levi": 14,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "17"
+  },
+  {
+   "id": 1829,
+   "levi": 14,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "17"
+  },
+  {
+   "id": 1844,
+   "levi": 0,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "13"
+  },
+  {
+   "id": 1846,
+   "levi": 0,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "13"
+  },
+  {
+   "id": 1847,
+   "levi": 0,
+   "genre": "P",
+   "face": "A",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "13"
+  },
+  {
+   "id": 1848,
+   "levi": 0,
+   "genre": "B",
+   "face": "G",
+   "sign": "*301",
+   "isItalian": false,
+   "old": "13"
+  }
+ ]
+}

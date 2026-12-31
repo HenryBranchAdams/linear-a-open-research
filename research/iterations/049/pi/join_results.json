@@ -1,0 +1,1714 @@
+{
+ "included": 50,
+ "joins": 50,
+ "material_missing_text": [],
+ "text_missing_material": [
+  "AP Za <3>",
+  "IO Za <1>",
+  "LACH Za 1"
+ ],
+ "tests": [
+  {
+   "contrast": "core_onset",
+   "field": "surface",
+   "positive": "lateral",
+   "table": [
+    [
+     3,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 27",
+     "PK Za 11",
+     1
+    ]
+   ],
+   "correct": 4,
+   "eligible": 7,
+   "cv_count": 7,
+   "cv_hits": [
+    1,
+    2,
+    1
+   ],
+   "rows": [
+    {
+     "id": "KN Za 10",
+     "code": "M000",
+     "site": "KN",
+     "group": 0,
+     "size": 17,
+     "breaks": 1,
+     "target": null
+    },
+    {
+     "id": "IO Za 6",
+     "code": "M007",
+     "site": "IO",
+     "group": 0,
+     "size": 20,
+     "breaks": 0,
+     "target": 1,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 16",
+     "code": "M012",
+     "site": "IO",
+     "group": 0,
+     "size": 12,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 12",
+     "code": "M019",
+     "site": "IO",
+     "group": 0,
+     "size": 7,
+     "breaks": 1,
+     "target": null
+    },
+    {
+     "id": "PK Za 27",
+     "code": "M035",
+     "site": "PK",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "TL Za 1",
+     "code": "M044",
+     "site": "TL",
+     "group": 0,
+     "size": 24,
+     "breaks": 2,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PS Za 2",
+     "code": "M045",
+     "site": "PS",
+     "group": 0,
+     "size": 16,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 4",
+     "code": "M039",
+     "site": "PK",
+     "group": 1,
+     "size": 4,
+     "breaks": 0,
+     "target": null
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "core_onset",
+   "field": "material",
+   "positive": "serpentine",
+   "table": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 27",
+     "PK Za 11",
+     0
+    ],
+    [
+     "PK Za 27",
+     "PK Za 4",
+     -1
+    ]
+   ],
+   "correct": 4,
+   "eligible": 9,
+   "cv_count": 9,
+   "cv_hits": [
+    3,
+    6,
+    5
+   ],
+   "rows": [
+    {
+     "id": "KN Za 10",
+     "code": "M000",
+     "site": "KN",
+     "group": 0,
+     "size": 17,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 6",
+     "code": "M007",
+     "site": "IO",
+     "group": 0,
+     "size": 20,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 16",
+     "code": "M012",
+     "site": "IO",
+     "group": 0,
+     "size": 12,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 12",
+     "code": "M019",
+     "site": "IO",
+     "group": 0,
+     "size": 7,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 27",
+     "code": "M035",
+     "site": "PK",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "TL Za 1",
+     "code": "M044",
+     "site": "TL",
+     "group": 0,
+     "size": 24,
+     "breaks": 2,
+     "target": null
+    },
+    {
+     "id": "PS Za 2",
+     "code": "M045",
+     "site": "PS",
+     "group": 0,
+     "size": 16,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 4",
+     "code": "M039",
+     "site": "PK",
+     "group": 1,
+     "size": 4,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "core_onset",
+   "field": "plan",
+   "positive": "rectilinear",
+   "table": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 27",
+     "PK Za 11",
+     0
+    ]
+   ],
+   "correct": 1,
+   "eligible": 7,
+   "cv_count": 7,
+   "cv_hits": [
+    7,
+    7,
+    7
+   ],
+   "rows": [
+    {
+     "id": "KN Za 10",
+     "code": "M000",
+     "site": "KN",
+     "group": 0,
+     "size": 17,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 6",
+     "code": "M007",
+     "site": "IO",
+     "group": 0,
+     "size": 20,
+     "breaks": 0,
+     "target": null
+    },
+    {
+     "id": "IO Za 16",
+     "code": "M012",
+     "site": "IO",
+     "group": 0,
+     "size": 12,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 12",
+     "code": "M019",
+     "site": "IO",
+     "group": 0,
+     "size": 7,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 27",
+     "code": "M035",
+     "site": "PK",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "TL Za 1",
+     "code": "M044",
+     "site": "TL",
+     "group": 0,
+     "size": 24,
+     "breaks": 2,
+     "target": null
+    },
+    {
+     "id": "PS Za 2",
+     "code": "M045",
+     "site": "PS",
+     "group": 0,
+     "size": 16,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 4",
+     "code": "M039",
+     "site": "PK",
+     "group": 1,
+     "size": 4,
+     "breaks": 0,
+     "target": null
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "middle_insertion",
+   "field": "surface",
+   "positive": "lateral",
+   "table": [
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "exact_p": 0.08333333333333333,
+   "pairs": [
+    [
+     "PK Za 20",
+     "PK Za 11",
+     1
+    ],
+    [
+     "IO Za 9",
+     "IO Za 16",
+     1
+    ],
+    [
+     "PK Za 27",
+     "PK Za 11",
+     1
+    ],
+    [
+     "PK Za 8",
+     "PK Za 11",
+     1
+    ],
+    [
+     "IO Za 2",
+     "IO Za 16",
+     0
+    ]
+   ],
+   "correct": 8,
+   "eligible": 9,
+   "cv_count": 9,
+   "cv_hits": [
+    6,
+    8,
+    8
+   ],
+   "rows": [
+    {
+     "id": "SY Za 2",
+     "code": "M001",
+     "site": "SY",
+     "group": 0,
+     "size": 20,
+     "breaks": 2,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 20",
+     "code": "M016",
+     "site": "PK",
+     "group": 0,
+     "size": 3,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 9",
+     "code": "M017",
+     "site": "IO",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 27",
+     "code": "M035",
+     "site": "PK",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 8",
+     "code": "M043",
+     "site": "PK",
+     "group": 0,
+     "size": 23,
+     "breaks": 2,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "TL Za 1",
+     "code": "M044",
+     "site": "TL",
+     "group": 0,
+     "size": 24,
+     "breaks": 2,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 16",
+     "code": "M012",
+     "site": "IO",
+     "group": 1,
+     "size": 12,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 12",
+     "code": "M015",
+     "site": "PK",
+     "group": 1,
+     "size": 30,
+     "breaks": 3,
+     "target": null
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "middle_insertion",
+   "field": "material",
+   "positive": "serpentine",
+   "table": [
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 20",
+     "PK Za 12",
+     0
+    ],
+    [
+     "PK Za 20",
+     "PK Za 11",
+     0
+    ],
+    [
+     "IO Za 9",
+     "IO Za 16",
+     1
+    ],
+    [
+     "PK Za 27",
+     "PK Za 12",
+     0
+    ],
+    [
+     "PK Za 27",
+     "PK Za 11",
+     0
+    ],
+    [
+     "PK Za 8",
+     "PK Za 12",
+     0
+    ],
+    [
+     "PK Za 8",
+     "PK Za 11",
+     0
+    ],
+    [
+     "IO Za 2",
+     "IO Za 16",
+     0
+    ]
+   ],
+   "correct": 4,
+   "eligible": 8,
+   "cv_count": 8,
+   "cv_hits": [
+    7,
+    5,
+    5
+   ],
+   "rows": [
+    {
+     "id": "SY Za 2",
+     "code": "M001",
+     "site": "SY",
+     "group": 0,
+     "size": 20,
+     "breaks": 2,
+     "target": null
+    },
+    {
+     "id": "PK Za 20",
+     "code": "M016",
+     "site": "PK",
+     "group": 0,
+     "size": 3,
+     "breaks": 0,
+     "target": 1,
+     "cv": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 9",
+     "code": "M017",
+     "site": "IO",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 27",
+     "code": "M035",
+     "site": "PK",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 8",
+     "code": "M043",
+     "site": "PK",
+     "group": 0,
+     "size": 23,
+     "breaks": 2,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "TL Za 1",
+     "code": "M044",
+     "site": "TL",
+     "group": 0,
+     "size": 24,
+     "breaks": 2,
+     "target": null
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 16",
+     "code": "M012",
+     "site": "IO",
+     "group": 1,
+     "size": 12,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 12",
+     "code": "M015",
+     "site": "PK",
+     "group": 1,
+     "size": 30,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "middle_insertion",
+   "field": "plan",
+   "positive": "rectilinear",
+   "table": [
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 20",
+     "PK Za 11",
+     1
+    ],
+    [
+     "IO Za 9",
+     "IO Za 16",
+     0
+    ],
+    [
+     "PK Za 27",
+     "PK Za 11",
+     0
+    ],
+    [
+     "PK Za 8",
+     "PK Za 11",
+     0
+    ],
+    [
+     "IO Za 2",
+     "IO Za 16",
+     0
+    ]
+   ],
+   "correct": 3,
+   "eligible": 8,
+   "cv_count": 8,
+   "cv_hits": [
+    7,
+    7,
+    7
+   ],
+   "rows": [
+    {
+     "id": "SY Za 2",
+     "code": "M001",
+     "site": "SY",
+     "group": 0,
+     "size": 20,
+     "breaks": 2,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 20",
+     "code": "M016",
+     "site": "PK",
+     "group": 0,
+     "size": 3,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 9",
+     "code": "M017",
+     "site": "IO",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 27",
+     "code": "M035",
+     "site": "PK",
+     "group": 0,
+     "size": 10,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 8",
+     "code": "M043",
+     "site": "PK",
+     "group": 0,
+     "size": 23,
+     "breaks": 2,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "TL Za 1",
+     "code": "M044",
+     "site": "TL",
+     "group": 0,
+     "size": 24,
+     "breaks": 2,
+     "target": null
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 16",
+     "code": "M012",
+     "site": "IO",
+     "group": 1,
+     "size": 12,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 12",
+     "code": "M015",
+     "site": "PK",
+     "group": 1,
+     "size": 30,
+     "breaks": 3,
+     "target": null
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "right_extension",
+   "field": "surface",
+   "positive": "lateral",
+   "table": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [],
+   "correct": 3,
+   "eligible": 4,
+   "cv_count": 4,
+   "cv_hits": [
+    1,
+    4,
+    3
+   ],
+   "rows": [
+    {
+     "id": "VRY Za 1",
+     "code": "M008",
+     "site": "VRY",
+     "group": 0,
+     "size": 7,
+     "breaks": 1,
+     "target": 0,
+     "cv": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "AP Za 2",
+     "code": "M031",
+     "site": "AP",
+     "group": 0,
+     "size": 23,
+     "breaks": 1,
+     "target": null
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "id": "IO Za 15",
+     "code": "M051",
+     "site": "IO",
+     "group": 0,
+     "size": 7,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 10",
+     "code": "M037",
+     "site": "PK",
+     "group": 1,
+     "size": 7,
+     "breaks": 0,
+     "target": null
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "right_extension",
+   "field": "material",
+   "positive": "serpentine",
+   "table": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [],
+   "correct": 2,
+   "eligible": 6,
+   "cv_count": 6,
+   "cv_hits": [
+    6,
+    6,
+    6
+   ],
+   "rows": [
+    {
+     "id": "VRY Za 1",
+     "code": "M008",
+     "site": "VRY",
+     "group": 0,
+     "size": 7,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "AP Za 2",
+     "code": "M031",
+     "site": "AP",
+     "group": 0,
+     "size": 23,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 15",
+     "code": "M051",
+     "site": "IO",
+     "group": 0,
+     "size": 7,
+     "breaks": 0,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 10",
+     "code": "M037",
+     "site": "PK",
+     "group": 1,
+     "size": 7,
+     "breaks": 0,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "right_extension",
+   "field": "plan",
+   "positive": "rectilinear",
+   "table": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "exact_p": 0.4000000000000001,
+   "pairs": [],
+   "correct": 1,
+   "eligible": 5,
+   "cv_count": 5,
+   "cv_hits": [
+    4,
+    2,
+    4
+   ],
+   "rows": [
+    {
+     "id": "VRY Za 1",
+     "code": "M008",
+     "site": "VRY",
+     "group": 0,
+     "size": 7,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "id": "AP Za 2",
+     "code": "M031",
+     "site": "AP",
+     "group": 0,
+     "size": 23,
+     "breaks": 1,
+     "target": null
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 15",
+     "code": "M051",
+     "site": "IO",
+     "group": 0,
+     "size": 7,
+     "breaks": 0,
+     "target": 1,
+     "cv": [
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 10",
+     "code": "M037",
+     "site": "PK",
+     "group": 1,
+     "size": 7,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "shared_stem",
+   "field": "surface",
+   "positive": "lateral",
+   "table": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 8",
+     "PK Za 11",
+     1
+    ]
+   ],
+   "correct": 2,
+   "eligible": 3,
+   "cv_count": 3,
+   "cv_hits": [
+    1,
+    2,
+    1
+   ],
+   "rows": [
+    {
+     "id": "PK Za 8",
+     "code": "M043",
+     "site": "PK",
+     "group": 0,
+     "size": 23,
+     "breaks": 2,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 15",
+     "code": "M049",
+     "site": "PK",
+     "group": 0,
+     "size": 8,
+     "breaks": 0,
+     "target": null
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "id": "PK Za 12",
+     "code": "M015",
+     "site": "PK",
+     "group": 1,
+     "size": 30,
+     "breaks": 3,
+     "target": null
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "shared_stem",
+   "field": "material",
+   "positive": "serpentine",
+   "table": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 8",
+     "PK Za 12",
+     0
+    ],
+    [
+     "PK Za 8",
+     "PK Za 11",
+     0
+    ],
+    [
+     "PK Za 15",
+     "PK Za 12",
+     0
+    ],
+    [
+     "PK Za 15",
+     "PK Za 11",
+     0
+    ]
+   ],
+   "correct": 2,
+   "eligible": 5,
+   "cv_count": 5,
+   "cv_hits": [
+    5,
+    5,
+    5
+   ],
+   "rows": [
+    {
+     "id": "PK Za 8",
+     "code": "M043",
+     "site": "PK",
+     "group": 0,
+     "size": 23,
+     "breaks": 2,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 15",
+     "code": "M049",
+     "site": "PK",
+     "group": 0,
+     "size": 8,
+     "breaks": 0,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 12",
+     "code": "M015",
+     "site": "PK",
+     "group": 1,
+     "size": 30,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  },
+  {
+   "contrast": "shared_stem",
+   "field": "plan",
+   "positive": "rectilinear",
+   "table": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "exact_p": 1.0,
+   "pairs": [
+    [
+     "PK Za 8",
+     "PK Za 11",
+     0
+    ],
+    [
+     "PK Za 15",
+     "PK Za 11",
+     1
+    ]
+   ],
+   "correct": 2,
+   "eligible": 4,
+   "cv_count": 4,
+   "cv_hits": [
+    3,
+    3,
+    3
+   ],
+   "rows": [
+    {
+     "id": "PK Za 8",
+     "code": "M043",
+     "site": "PK",
+     "group": 0,
+     "size": 23,
+     "breaks": 2,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 15",
+     "code": "M049",
+     "site": "PK",
+     "group": 0,
+     "size": 8,
+     "breaks": 0,
+     "target": 0,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "IO Za 2",
+     "code": "M050",
+     "site": "IO",
+     "group": 0,
+     "size": 35,
+     "breaks": 1,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "PK Za 12",
+     "code": "M015",
+     "site": "PK",
+     "group": 1,
+     "size": 30,
+     "breaks": 3,
+     "target": null
+    },
+    {
+     "id": "PK Za 11",
+     "code": "M036",
+     "site": "PK",
+     "group": 1,
+     "size": 42,
+     "breaks": 3,
+     "target": 1,
+     "cv": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "holm": 1
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{} 50
+KU-RO 8 [4, 4, 3, 4, 0, 0] [('HT9b', 'KU-RO'), ('HT11b', 'KU-RO'), ('HT85a', 'KU-RO'), ('HT104', 'KU-RO')]
+DA-I 2 [1, 2, 1, 2, 0, 0] [('HT12', 'DA-I'), ('KH13', 'DA-I')]
+other 40 [0, 0, 0, 0, 8, 10] []
+{'multi': False} 118
+KU-RO 8 [4, 4, 3, 4, 0, 0] [('HT9b', 'KU-RO'), ('HT11b', 'KU-RO'), ('HT85a', 'KU-RO'), ('HT104', 'KU-RO')]
+DA-I 2 [1, 2, 1, 2, 0, 0] [('HT12', 'DA-I'), ('KH13', 'DA-I')]
+other 108 [2, 3, 3, 4, 17, 21] [('HT45a', '*305'), ('HT63', 'ZU'), ('KN2', 'I+*301')]
+{'loose': False} 12
+KU-RO 3 [1, 1, 0, 1, 0, 0] [('HT104', 'KU-RO')]
+DA-I 1 [0, 1, 1, 1, 0, 0] [('HT12', 'DA-I')]
+other 8 [0, 0, 0, 0, 0, 2] []
+{'segmented': True} 56
+KU-RO 9 [5, 5, 4, 5, 0, 0] [('HT9b', 'KU-RO'), ('HT11b', 'KU-RO'), ('HT85a', 'KU-RO'), ('HT104', 'KU-RO'), ('HT117a', 'KU-RO')]
+DA-I 2 [1, 2, 1, 2, 0, 0] [('HT12', 'DA-I'), ('KH13', 'DA-I')]
+other 45 [0, 0, 0, 0, 9, 12] []
+{'segmented': True, 'loose': False} 48
+KU-RO 11 [5, 5, 4, 5, 0, 0] [('HT9b', 'KU-RO'), ('HT11b', 'KU-RO'), ('HT94b', 'KU-RO'), ('HT104', 'KU-RO'), ('HT117a', 'KU-RO')]
+DA-I 1 [0, 1, 1, 1, 0, 0] [('HT12', 'DA-I')]
+other 36 [0, 0, 2, 0, 8, 11] []
+{'onlywhole': False} 63
+KU-RO 10 [4, 5, 3, 4, 0, 0] [('HT9b', 'KU-RO'), ('HT11b', 'KU-RO'), ('HT13', 'KU-RO'), ('HT85a', 'KU-RO'), ('HT104', 'KU-RO')]
+DA-I 2 [1, 2, 1, 2, 0, 0] [('HT12', 'DA-I'), ('KH13', 'DA-I')]
+other 51 [0, 0, 0, 0, 8, 10] []

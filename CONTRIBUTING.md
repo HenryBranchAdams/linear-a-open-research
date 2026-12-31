@@ -63,9 +63,9 @@ Your choice does not change the rights in quoted scholarship, linked images, dat
 
 ## Where the research stands
 
-The reviewed research extends through campaign 044, the latest numbered study, documented on 26 October 2026. Campaigns C043 and C044 are complete. No candidate or experiment to test meaning is active. C045 is the next available number and has not been created. The fixed B2026-10-18 baseline, together with C038–C044, defines the current research record.
+The repository covers research through C055. Read [the current state](CURRENT_STATE.md), [campaign index](research/iterations/README.md) and [SMT and Z3 workflow](research/iterations/SMT.md) to reproduce a result or prepare a competing interpretation. C056 is the next available number. The older vessel research below remains open to new evidence.
 
-The immediate source needed is Duhoux's complete 2003 ceramic comparison, especially §4.1.2. In C044, the inspected shape evidence favored a bronze-cauldron interpretation of HT31's first vessel sign, while a conventional vessel category without a fixed material remained plausible. A ceramic vessel matching the sign's combined features, or evidence of the sign's use across materials, could change that assessment. A meaning exclusive to bronze, an administrative action and participant roles remain unestablished.
+One useful source for the C044 vessel question is Duhoux's complete 2003 ceramic comparison, especially §4.1.2. In C044, the inspected shape evidence favored a bronze-cauldron interpretation of HT31's first vessel sign, while a conventional vessel category without a fixed material remained plausible. A ceramic vessel matching the sign's combined features, or evidence of the sign's use across materials, could change that assessment. A meaning exclusive to bronze, an administrative action and participant roles remain unestablished.
 
 The complete Duhoux chapter and the relevant original Puglisi figures have not been inspected. The complete Flouda 2024 study is also still needed. Requests for evidence have been prepared but not sent.
 

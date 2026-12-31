@@ -1,0 +1,489 @@
+{
+  "models": {
+    "PH41_if_face_adjusts_one_stamp": {
+      "replace": {
+        "prediction": "3/2",
+        "observed_over_prediction": "1"
+      },
+      "add": {
+        "prediction": "5/2",
+        "observed_over_prediction": "3/5"
+      },
+      "ignore": {
+        "prediction": "2",
+        "observed_over_prediction": "3/4"
+      }
+    },
+    "PH41_counterfactual_old_count_only": {
+      "replace": {
+        "prediction": "1/2",
+        "observed_over_prediction": "3"
+      },
+      "add": {
+        "prediction": "3/2",
+        "observed_over_prediction": "1"
+      },
+      "ignore": {
+        "prediction": "1",
+        "observed_over_prediction": "3/2"
+      }
+    },
+    "PH41_if_face_is_rate": "3",
+    "GO3_if_vertical_2_same_unit": {
+      "replace": {
+        "prediction": "2",
+        "observed_over_prediction": "1"
+      },
+      "add": {
+        "prediction": "4",
+        "observed_over_prediction": "1/2"
+      },
+      "ignore": {
+        "prediction": "2",
+        "observed_over_prediction": "1"
+      }
+    },
+    "HT3001": {
+      "replace": "5/2",
+      "add": "7/2"
+    },
+    "HT3002": "3"
+  },
+  "geometry": {
+    "core": {
+      "ids": [
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "counts": [
+        3,
+        2,
+        4,
+        3,
+        4,
+        4,
+        2
+      ],
+      "order": {
+        "face": {
+          "agree": 12,
+          "oppose": 4,
+          "tie": 0
+        },
+        "box": {
+          "agree": 8,
+          "oppose": 8,
+          "tie": 0
+        },
+        "thickness": {
+          "agree": 3,
+          "oppose": 7,
+          "tie": 6
+        }
+      }
+    },
+    "3001_over_3002": {
+      "face": "220/171",
+      "box": "176/171",
+      "thickness": "4/5"
+    },
+    "3007_over_3008": {
+      "face": "529/960",
+      "box": "3703/8640",
+      "thickness": "7/9"
+    },
+    "sensitivity": [
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "counts": [
+          3,
+          2,
+          2,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2
+        ],
+        "order": {
+          "face": {
+            "agree": 14,
+            "oppose": 12,
+            "tie": 0
+          },
+          "box": {
+            "agree": 14,
+            "oppose": 12,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 8,
+            "oppose": 8,
+            "tie": 10
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "counts": [
+          3,
+          2,
+          2,
+          4,
+          3,
+          4,
+          4,
+          2,
+          3
+        ],
+        "order": {
+          "face": {
+            "agree": 15,
+            "oppose": 12,
+            "tie": 0
+          },
+          "box": {
+            "agree": 12,
+            "oppose": 15,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 6,
+            "oppose": 11,
+            "tie": 10
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "counts": [
+          3,
+          2,
+          3,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2
+        ],
+        "order": {
+          "face": {
+            "agree": 16,
+            "oppose": 11,
+            "tie": 0
+          },
+          "box": {
+            "agree": 16,
+            "oppose": 11,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 9,
+            "oppose": 9,
+            "tie": 9
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "counts": [
+          3,
+          2,
+          3,
+          4,
+          3,
+          4,
+          4,
+          2,
+          3
+        ],
+        "order": {
+          "face": {
+            "agree": 16,
+            "oppose": 10,
+            "tie": 0
+          },
+          "box": {
+            "agree": 13,
+            "oppose": 13,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 6,
+            "oppose": 11,
+            "tie": 9
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          23
+        ],
+        "counts": [
+          3,
+          2,
+          2,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2,
+          1
+        ],
+        "order": {
+          "face": {
+            "agree": 23,
+            "oppose": 12,
+            "tie": 0
+          },
+          "box": {
+            "agree": 23,
+            "oppose": 12,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 15,
+            "oppose": 10,
+            "tie": 10
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          23
+        ],
+        "counts": [
+          3,
+          2,
+          2,
+          4,
+          3,
+          4,
+          4,
+          2,
+          3,
+          1
+        ],
+        "order": {
+          "face": {
+            "agree": 24,
+            "oppose": 12,
+            "tie": 0
+          },
+          "box": {
+            "agree": 21,
+            "oppose": 15,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 13,
+            "oppose": 13,
+            "tie": 10
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          23
+        ],
+        "counts": [
+          3,
+          2,
+          3,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2,
+          1
+        ],
+        "order": {
+          "face": {
+            "agree": 25,
+            "oppose": 11,
+            "tie": 0
+          },
+          "box": {
+            "agree": 25,
+            "oppose": 11,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 16,
+            "oppose": 11,
+            "tie": 9
+          }
+        }
+      },
+      {
+        "ids": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          23
+        ],
+        "counts": [
+          3,
+          2,
+          3,
+          4,
+          3,
+          4,
+          4,
+          2,
+          3,
+          1
+        ],
+        "order": {
+          "face": {
+            "agree": 25,
+            "oppose": 10,
+            "tie": 0
+          },
+          "box": {
+            "agree": 22,
+            "oppose": 13,
+            "tie": 0
+          },
+          "thickness": {
+            "agree": 13,
+            "oppose": 13,
+            "tie": 9
+          }
+        }
+      }
+    ],
+    "core_exchangeability_sensitivity": {
+      "possible": 210,
+      "at_least_as_concordant": {
+        "face": 24,
+        "box": 118,
+        "thickness": 176
+      }
+    }
+  },
+  "context": {
+    "shared_obverses": [
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "HT2_subsets_if_same_unit": {
+      "17": [
+        [
+          2,
+          5,
+          7,
+          9,
+          10
+        ]
+      ],
+      "3": [
+        [
+          2
+        ]
+      ],
+      "20": []
+    },
+    "disjoint_17_3": [],
+    "source_SHA256": "9b293509ab0ff928564c924e41f2c7da97e024ff28ac9b196e25cec638a2629b",
+    "exact_obverse_matches_1902": {
+      "3002": [],
+      "3005": [],
+      "3007": [],
+      "3009": [],
+      "3010": []
+    }
+  }
+}

@@ -1,0 +1,48 @@
+unicode 428 pairs 9 long forms 72 triples 1
+ support [((67072, 67098, 67106, 67123), ['ZA8', 'ZA10a']), ((67098, 67123, 67121), ['HT28a']), ((67122, 67128, 67117, 67075, 67098, 67121), ['HTZb158b'])]
+stem + TA [((67122, 67128, 67117, 67123), ['PHWa32'])]
+KI-DA-? [((67128, 67072, 67073), ['HT117a'])]
+?-?-I-JA [((67080, 67076, 67098, 67121), ['PRZa1'])]
+I-JA + bridge [((67098, 67121, 67075), ['PHZb4'])]
+distinct initial signs required 1 solutions 1
+distinct initial signs required 2 solutions 1
+distinct initial signs required 3 solutions 1
+no restrictions on prefix 1
+alternate suffix ab 0
+alternate suffix ac 0
+alternate suffix ad 1
+alternate suffix ae 0
+alternate suffix ba 1
+alternate suffix bc 1
+alternate suffix bd 0
+alternate suffix be 1
+alternate suffix ca 0
+alternate suffix cb 0
+alternate suffix cd 0
+alternate suffix ce 0
+alternate suffix da 0
+alternate suffix db 0
+alternate suffix dc 0
+alternate suffix de 0
+alternate suffix ea 1
+alternate suffix eb 0
+alternate suffix ec 0
+alternate suffix ed 0
+KI-DA-X no uniqueness condition [((67128, 67072, 67123), ['HT40']), ((67128, 67072, 67073), ['HT117a'])]
+any A endings I-JA in the main index, len 3+ [((67122, 67128, 67117, 67075, 67098, 67121), ['HTZb158b']), ((67080, 67076, 67098, 67121), ['PRZa1'])]
+240 templates: matches per template and counts [(0, 190), (1, 39), (2, 7), (3, 3), (4, 1)]
+stem+position and KI-DA-? together, corpus-wide 2 [(1, 3, 1, 4, (67072, 67098, 67106, 67123), (67098, 67123, 67121), (67122, 67128, 67117, 67075, 67098, 67121), (67122, 67128, 67117, 67123), [(67128, 67072, 67073)]), (2, 3, 1, 4, (67072, 67098, 67106, 67123), (67106, 67123, 67121), (67122, 67128, 67117, 67075, 67098, 67121), (67122, 67128, 67117, 67123), [(67128, 67072, 67073)])]
+SMT first {'status': 'sat', 'values': {'a': '67072', 'b': '67098', 'c': '67106', 'd': '67123', 'e': '67121', 'f': '67122', 'g': '67128', 'h': '67117'}} blocked {'status': 'unsat'}
+glyphs in solution [(67072, 'AB001'), (67098, 'AB028'), (67106, 'AB039'), (67123, 'AB059'), (67121, 'AB057'), (67122, 'AB058'), (67128, 'AB067'), (67117, 'AB053')]
+sigla 408 pairs 12 long forms 44 triples 1
+ support [(('DA', 'I', 'PI', 'TA'), ['ZA 10a', 'ZA 8']), (('I', 'TA', 'JA'), ['HT 28a']), (('SU', 'KI', 'RI', 'TE', 'I', 'JA'), ['HT Zb 158b'])]
+stem + TA []
+KI-DA-? [(('KI', 'DA', 'RO'), ['HT 117a', 'HT 47a'])]
+?-?-I-JA []
+I-JA + bridge []
+all 516 pairs 17 long forms 74 triples 1
+ support [(('DA', 'I', 'PI', 'TA'), ['ZA 10a', 'ZA 8']), (('I', 'TA', 'JA'), ['HT 28a']), (('SU', 'KI', 'RI', 'TE', 'I', 'JA'), ['HT Zb 158b'])]
+stem + TA []
+KI-DA-? [(('KI', 'DA', 'RO'), ['HT 117a', 'HT 47a'])]
+?-?-I-JA [(('SE', 'TO', 'I', 'JA'), ['PR Za 1'])]
+I-JA + bridge [(('I', 'JA', 'TE'), ['PH Zb 4'])]

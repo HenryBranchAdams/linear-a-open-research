@@ -1,0 +1,74 @@
+loose False
+first or last 2844
+B windows 182 B active 175 B active KU-RO 2
+root 1/4 {'face': 'HT16', 'offsets': [4, 11], 'mode': 'last', 'goal': '*188+KU', 'eq': {'B': 1, 'E': -1}, 'full': False, 'amounts': ['F', 'B', 'EF']}
+root 19/40 {'face': 'HT16', 'offsets': [8, 15], 'mode': 'first', 'goal': 'WA', 'eq': {'B': -1, 'E': 1, 'F': 1, 'K': 1}, 'full': False, 'amounts': ['B', 'EF', 'K']}
+root 1/8 {'face': 'HT23a', 'offsets': [3, 9], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 2}, 'full': False, 'amounts': ['B', 'H', 'H']}
+root 3/16 {'face': 'HT23a', 'offsets': [3, 12], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 3}, 'full': False, 'amounts': ['B', 'H', 'H', 'H']}
+root 1/4 {'face': 'HT23a', 'offsets': [3, 15], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 4}, 'full': False, 'amounts': ['B', 'H', 'H', 'H', 'H']}
+root 5/16 {'face': 'HT23a', 'offsets': [3, 18], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 5}, 'full': False, 'amounts': ['B', 'H', 'H', 'H', 'H', 'H']}
+root 1/2 {'face': 'HT35', 'offsets': [7, 13], 'mode': 'first', 'goal': 'TI-TI-KU *326 I-KU-TA CYP', 'eq': {'units': -1, 'B': 2}, 'full': False, 'amounts': ['1', 'B', 'B']}
+root 1/3 {'face': 'HT35', 'offsets': [7, 16], 'mode': 'first', 'goal': 'TI-TI-KU *326 I-KU-TA CYP', 'eq': {'units': -1, 'B': 3}, 'full': True, 'amounts': ['1', 'B', 'B', 'B']}
+root 1/8 {'face': 'PE2', 'offsets': [6, 19], 'mode': 'first', 'goal': '', 'eq': {'units': -1, 'F': -1, 'E': 2, 'J': 1, 'B': 1}, 'full': False, 'amounts': ['1F', 'E', 'E', 'J', 'B']}
+root 1/4 {'face': 'PE2', 'offsets': [13, 22], 'mode': 'last', 'goal': 'TO-*49-RE', 'eq': {'units': -1, 'E': 1, 'J': 1, 'B': 1}, 'full': False, 'amounts': ['E', 'J', 'B', '1']}
+root 1/2 {'face': 'PE2', 'offsets': [16, 22], 'mode': 'last', 'goal': 'TO-*49-RE', 'eq': {'units': -1, 'J': 1, 'B': 1}, 'full': False, 'amounts': ['J', 'B', '1']}
+True first 16 identities 0 solves J only Counter()
+True last 85 identities 7 solves J only Counter({Fraction(1, 2): 1})
+False first 1406 identities 13 solves J only Counter()
+False last 1337 identities 9 solves J only Counter({Fraction(1, 2): 3})
+full backward totals
+HT9a ['5JE', '10', '4', '2', '2J', '2J', '4E', '31JE'] {'units': -2, 'J': 2, 'E': 1}
+HT9b ['3', '3', '8', '2', '2', '2', '4', '24'] {}
+HT11b ['40', '30', '50', '30', '30', '180'] {}
+HT13 ['56', '27J', '18', '19', '5', '130J'] {'units': -5}
+HT25b ['16', '28', '24', '52'] {'units': 16}
+HT88 ['20', '6', '7', '1', '1', '1', '1', '1', '1', '6'] {'units': 33}
+HT94b ['1', '1', '1', '1', '1', '5'] {}
+HT102 ['33', '10', '3', '10', '5', '1060'] {'units': -999}
+HT104 ['45J', '20J', '29', '95'] {'units': -1, 'J': 2}
+HT117a ['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '10'] {}
+HT118 ['15', '10', '6', '4', '4', '1', '10', '30'] {'units': 20}
+HT119 ['34', '68', '13', '10', '7', '7', '10', '2', '8', '160'] {'units': -1}
+HT123+124a ['JE', '15', '4E', 'JE', '93J'] {'units': -74, 'J': 1, 'E': 3}
+HT123+124b ['A', 'EF', '20'] {'units': -20, 'A': 1, 'E': 1, 'F': 1}
+loose True
+first or last 5984
+B windows 446 B active 409 B active KU-RO 2
+root 1/4 {'face': 'HT16', 'offsets': [4, 11], 'mode': 'last', 'goal': '*188+KU', 'eq': {'B': 1, 'E': -1}, 'full': False, 'amounts': ['F', 'B', 'EF']}
+root 19/40 {'face': 'HT16', 'offsets': [8, 15], 'mode': 'first', 'goal': 'WA', 'eq': {'B': -1, 'E': 1, 'F': 1, 'K': 1}, 'full': False, 'amounts': ['B', 'EF', 'K']}
+root 1/8 {'face': 'HT23a', 'offsets': [3, 9], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 2}, 'full': False, 'amounts': ['B', 'H', 'H']}
+root 3/16 {'face': 'HT23a', 'offsets': [3, 12], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 3}, 'full': False, 'amounts': ['B', 'H', 'H', 'H']}
+root 1/4 {'face': 'HT23a', 'offsets': [3, 15], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 4}, 'full': False, 'amounts': ['B', 'H', 'H', 'H', 'H']}
+root 5/16 {'face': 'HT23a', 'offsets': [3, 18], 'mode': 'first', 'goal': 'KA-NA CYP', 'eq': {'B': -1, 'H': 5}, 'full': False, 'amounts': ['B', 'H', 'H', 'H', 'H', 'H']}
+root 1/2 {'face': 'HT23b', 'offsets': [2, 14], 'mode': 'last', 'goal': 'MI+JA+RU MU QA2+[?]+PU QA2+[?]+RE', 'eq': {'units': -1, 'B': 2}, 'full': False, 'amounts': ['B', 'B', '1']}
+root 1/2 {'face': 'HT35', 'offsets': [7, 13], 'mode': 'first', 'goal': 'TI-TI-KU *326 I-KU-TA CYP', 'eq': {'units': -1, 'B': 2}, 'full': False, 'amounts': ['1', 'B', 'B']}
+root 1/3 {'face': 'HT35', 'offsets': [7, 16], 'mode': 'first', 'goal': 'TI-TI-KU *326 I-KU-TA CYP', 'eq': {'units': -1, 'B': 3}, 'full': False, 'amounts': ['1', 'B', 'B', 'B']}
+root 3/20 {'face': 'KH9', 'offsets': [4, 14], 'mode': 'last', 'goal': 'MI I-SI CYP+D', 'eq': {'K': 1, 'E': 1, 'B': 1, 'J': -1}, 'full': False, 'amounts': ['K', 'EB', 'J']}
+root 1/2 {'face': 'KH12', 'offsets': [1, 12], 'mode': 'first', 'goal': 'CYP', 'eq': {'units': -2, 'J': 2, 'B': 2}, 'full': False, 'amounts': ['2', 'J', 'JB', 'B']}
+root 9/20 {'face': 'KH12', 'offsets': [1, 16], 'mode': 'first', 'goal': 'CYP', 'eq': {'units': -2, 'J': 2, 'B': 2, 'K': 1}, 'full': False, 'amounts': ['2', 'J', 'JB', 'B', 'K']}
+root 11/30 {'face': 'KH12', 'offsets': [1, 19], 'mode': 'first', 'goal': 'CYP', 'eq': {'units': -2, 'J': 2, 'B': 2, 'K': 1, 'D': 1}, 'full': False, 'amounts': ['2', 'J', 'JB', 'B', 'K', 'D']}
+root 1/15 {'face': 'KH12', 'offsets': [12, 19], 'mode': 'last', 'goal': '*401+*304', 'eq': {'B': 1, 'K': 1, 'D': -1}, 'full': False, 'amounts': ['B', 'K', 'D']}
+root 4/15 {'face': 'KH12', 'offsets': [12, 19], 'mode': 'first', 'goal': '*335', 'eq': {'B': -1, 'K': 1, 'D': 1}, 'full': False, 'amounts': ['B', 'K', 'D']}
+root 1/5 {'face': 'KH13', 'offsets': [2, 16], 'mode': 'last', 'goal': 'DA-I', 'eq': {'units': -1, 'J': 1, 'E': 1, 'L2': 1, 'B': 1}, 'full': True, 'amounts': ['2J', 'EL2', 'B', '3']}
+root 7/20 {'face': 'KH75', 'offsets': [2, 8], 'mode': 'first', 'goal': '', 'eq': {'J': -1, 'K': 1, 'L2': 1, 'B': 1}, 'full': True, 'amounts': ['J', 'KL2', 'B']}
+root 1/8 {'face': 'PE2', 'offsets': [6, 19], 'mode': 'first', 'goal': 'RU-PI-*305-MI', 'eq': {'units': -1, 'F': -1, 'E': 2, 'J': 1, 'B': 1}, 'full': False, 'amounts': ['1F', 'E', 'E', 'J', 'B']}
+root 1/4 {'face': 'PE2', 'offsets': [13, 22], 'mode': 'last', 'goal': 'TO-*49-RE', 'eq': {'units': -1, 'E': 1, 'J': 1, 'B': 1}, 'full': False, 'amounts': ['E', 'J', 'B', '1']}
+root 1/2 {'face': 'PE2', 'offsets': [16, 22], 'mode': 'last', 'goal': 'TO-*49-RE', 'eq': {'units': -1, 'J': 1, 'B': 1}, 'full': False, 'amounts': ['J', 'B', '1']}
+root 5/24 {'face': 'ZA8', 'offsets': [6, 19], 'mode': 'last', 'goal': 'MA-KA-I-SE', 'eq': {'units': -1, 'J': 1, 'D': 2, 'B': 2, 'E': -1}, 'full': False, 'amounts': ['J', 'DD', '1BB', 'J', '2EJ']}
+root 11/24 {'face': 'ZA8', 'offsets': [9, 19], 'mode': 'last', 'goal': 'MA-KA-I-SE', 'eq': {'units': -1, 'D': 2, 'B': 2, 'E': -1}, 'full': False, 'amounts': ['DD', '1BB', 'J', '2EJ']}
+True first 28 identities 0 solves J only Counter()
+True last 150 identities 8 solves J only Counter({Fraction(1, 2): 1})
+False first 2964 identities 25 solves J only Counter({Fraction(1, 2): 1})
+False last 2842 identities 21 solves J only Counter({Fraction(1, 2): 5, Fraction(2, 3): 2, Fraction(1, 3): 1, Fraction(4, 5): 1})
+full backward totals
+HT9a ['5JE', '10', '4', '2', '2J', '2J', '4E', '31JE'] {'units': -2, 'J': 2, 'E': 1}
+HT9b ['3', '3', '8', '2', '2', '2', '4', '24'] {}
+HT11b ['40', '30', '50', '30', '30', '180'] {}
+HT13 ['5J', '56', '27J', '18', '19', '5', '130J'] {'J': 1}
+HT25b ['16', '28', '24', '52'] {'units': 16}
+HT85a ['12', '12', '6', '24', '5', '3', '4', '66'] {}
+HT88 ['20', '6', '7', '1', '1', '1', '1', '1', '1', '6'] {'units': 33}
+HT102 ['976', '33', '33', '10', '3', '10', '5', '1060'] {'units': 10}
+HT104 ['45J', '20J', '29', '95'] {'units': -1, 'J': 2}
+HT117a ['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '10'] {}
+HT119 ['34', '68', '13', '10', '7', '7', '10', '2', '8', '160'] {'units': -1}

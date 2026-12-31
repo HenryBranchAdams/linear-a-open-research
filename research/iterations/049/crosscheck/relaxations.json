@@ -1,0 +1,446 @@
+[
+  {
+    "case": "published example",
+    "assumption": "Montecchi 2019 p.147 illustration, X branch",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "1/12",
+      "1/12"
+    ],
+    "X_308": "1/12",
+    "JE_KI": "3/4",
+    "EJ_308": "3/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "33/4",
+      "35/4",
+      "49/12",
+      "17/4"
+    ],
+    "KI_rows": [
+      "13/12",
+      "25/12",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "76/3",
+    "H": "1/3",
+    "K": "14/3",
+    "J_plus_H": "5/6",
+    "J_ge_H": true,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "five at boundary",
+    "assumption": "Keep conventional J and E. Bare five requires J+H=1 at k=2 and m=0",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "1/4",
+      "1/4"
+    ],
+    "X_308": "1/4",
+    "JE_KI": "3/4",
+    "EJ_308": "3/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "33/4",
+      "35/4",
+      "17/4",
+      "17/4"
+    ],
+    "KI_rows": [
+      "5/4",
+      "9/4",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "51/2",
+    "H": "1/2",
+    "K": "5",
+    "J_plus_H": "1",
+    "J_ge_H": true,
+    "proper_additive_JH": false,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "five with changed E",
+    "assumption": "Alter E, leaving other signs outside this test unfixed",
+    "J": "1/2",
+    "E": "1/8",
+    "X_KI": [
+      "3/8",
+      "3/8"
+    ],
+    "X_308": "3/8",
+    "JE_KI": "5/8",
+    "EJ_308": "5/8",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "65/8",
+      "69/8",
+      "35/8",
+      "33/8"
+    ],
+    "KI_rows": [
+      "11/8",
+      "19/8",
+      "5/8",
+      "5/8"
+    ],
+    "goods_total": "101/4",
+    "H": "1/4",
+    "K": "5",
+    "J_plus_H": "3/4",
+    "J_ge_H": true,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "six at boundary",
+    "assumption": "For conventional J and E, bare six forces H=1 at k=2 and m=0",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "3/4",
+      "3/4"
+    ],
+    "X_308": "3/4",
+    "JE_KI": "3/4",
+    "EJ_308": "3/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "33/4",
+      "35/4",
+      "19/4",
+      "17/4"
+    ],
+    "KI_rows": [
+      "7/4",
+      "11/4",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "26",
+    "H": "1",
+    "K": "6",
+    "J_plus_H": "3/2",
+    "J_ge_H": false,
+    "proper_additive_JH": false,
+    "proper_H": false,
+    "proper_Xs": true
+  },
+  {
+    "case": "overflow",
+    "assumption": "Uncalibrated countermodel if JH may overflow, J still exceeds H",
+    "J": "5/6",
+    "E": "1/12",
+    "X_KI": [
+      "7/12",
+      "7/12"
+    ],
+    "X_308": "7/12",
+    "JE_KI": "11/12",
+    "EJ_308": "11/12",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "97/12",
+      "107/12",
+      "55/12",
+      "49/12"
+    ],
+    "KI_rows": [
+      "19/12",
+      "31/12",
+      "11/12",
+      "11/12"
+    ],
+    "goods_total": "77/3",
+    "H": "2/3",
+    "K": "6",
+    "J_plus_H": "3/2",
+    "J_ge_H": true,
+    "proper_additive_JH": false,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "improper X",
+    "assumption": "Uncalibrated countermodel if X>1 and descending JH order is waived",
+    "J": "1/4",
+    "E": "1/16",
+    "X_KI": [
+      "19/16",
+      "19/16"
+    ],
+    "X_308": "19/16",
+    "JE_KI": "5/16",
+    "EJ_308": "5/16",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "129/16",
+      "133/16",
+      "83/16",
+      "65/16"
+    ],
+    "KI_rows": [
+      "35/16",
+      "51/16",
+      "5/16",
+      "5/16"
+    ],
+    "goods_total": "205/8",
+    "H": "5/8",
+    "K": "6",
+    "J_plus_H": "7/8",
+    "J_ge_H": false,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": false
+  },
+  {
+    "case": "equal atomic pairs",
+    "assumption": "Equal non-additive JE and EJ, proper additive JH, reversed JH order",
+    "J": "1/4",
+    "E": "1/16",
+    "X_KI": [
+      "11/16",
+      "11/16"
+    ],
+    "X_308": "11/16",
+    "JE_KI": "13/16",
+    "EJ_308": "13/16",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "0",
+    "goods_rows": [
+      "129/16",
+      "141/16",
+      "75/16",
+      "65/16"
+    ],
+    "KI_rows": [
+      "27/16",
+      "43/16",
+      "13/16",
+      "13/16"
+    ],
+    "goods_total": "205/8",
+    "H": "5/8",
+    "K": "6",
+    "J_plus_H": "7/8",
+    "J_ge_H": false,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "split X",
+    "assumption": "KI and *308 have different X values. KI X equals JE so this relaxes economy too",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "3/4",
+      "3/4"
+    ],
+    "X_308": "1/12",
+    "JE_KI": "3/4",
+    "EJ_308": "3/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "2/3",
+    "goods_rows": [
+      "33/4",
+      "35/4",
+      "49/12",
+      "17/4"
+    ],
+    "KI_rows": [
+      "7/4",
+      "11/4",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "76/3",
+    "H": "1/3",
+    "K": "6",
+    "J_plus_H": "5/6",
+    "J_ge_H": true,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "split X plus continuation",
+    "assumption": "Different X between columns and 6 + 1/8 continuation",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "13/16",
+      "13/16"
+    ],
+    "X_308": "1/12",
+    "JE_KI": "3/4",
+    "EJ_308": "3/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "35/48",
+    "goods_rows": [
+      "33/4",
+      "35/4",
+      "49/12",
+      "17/4"
+    ],
+    "KI_rows": [
+      "29/16",
+      "45/16",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "76/3",
+    "H": "1/3",
+    "K": "49/8",
+    "J_plus_H": "5/6",
+    "J_ge_H": true,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "single J ignored",
+    "assumption": "Removing only J from EJ still yields J+H=1",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "3/4",
+      "3/4"
+    ],
+    "X_308": "3/4",
+    "JE_KI": "3/4",
+    "EJ_308": "1/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "1/2",
+    "goods_rows": [
+      "33/4",
+      "33/4",
+      "19/4",
+      "17/4"
+    ],
+    "KI_rows": [
+      "7/4",
+      "11/4",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "51/2",
+    "H": "1/2",
+    "K": "6",
+    "J_plus_H": "1",
+    "J_ge_H": true,
+    "proper_additive_JH": false,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "strong asymmetry",
+    "assumption": "EJ assigned 1/8 rather than its sum, JE still 3/4, with 6 + 1/8 continuation",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "13/16",
+      "13/16"
+    ],
+    "X_308": "13/16",
+    "JE_KI": "3/4",
+    "EJ_308": "1/8",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "0",
+    "d": "5/8",
+    "goods_rows": [
+      "33/4",
+      "65/8",
+      "77/16",
+      "17/4"
+    ],
+    "KI_rows": [
+      "29/16",
+      "45/16",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "407/16",
+    "H": "7/16",
+    "K": "49/8",
+    "J_plus_H": "15/16",
+    "J_ge_H": true,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  },
+  {
+    "case": "extra KI",
+    "assumption": "A missing 4/3 outside the four KI entries with the published example values",
+    "J": "1/2",
+    "E": "1/4",
+    "X_KI": [
+      "1/12",
+      "1/12"
+    ],
+    "X_308": "1/12",
+    "JE_KI": "3/4",
+    "EJ_308": "3/4",
+    "k": 2,
+    "m_extra_308": "0",
+    "n_extra_KI": "4/3",
+    "d": "0",
+    "goods_rows": [
+      "33/4",
+      "35/4",
+      "49/12",
+      "17/4"
+    ],
+    "KI_rows": [
+      "13/12",
+      "25/12",
+      "3/4",
+      "3/4"
+    ],
+    "goods_total": "76/3",
+    "H": "1/3",
+    "K": "6",
+    "J_plus_H": "5/6",
+    "J_ge_H": true,
+    "proper_additive_JH": true,
+    "proper_H": true,
+    "proper_Xs": true
+  }
+]

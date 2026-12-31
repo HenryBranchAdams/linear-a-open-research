@@ -1,0 +1,123 @@
+{
+ "selected": {
+  "n": 7,
+  "attempts": {
+   "raw": 7,
+   "terminal_ones": 3,
+   "reset_any": 7,
+   "reset_KIRO": 7
+  },
+  "correct": {
+   "terminal_ones": 3,
+   "reset_any": 4,
+   "reset_KIRO": 4,
+   "raw": 3
+  },
+  "detail": [
+   [
+    "HT88",
+    "KU-RO",
+    6,
+    12,
+    13,
+    39,
+    6,
+    6,
+    6
+   ],
+   [
+    "HT89",
+    "KU-RO",
+    87,
+    -1,
+    3,
+    87,
+    null,
+    87,
+    87
+   ],
+   [
+    "HT94a",
+    "KU-RO",
+    110,
+    -1,
+    -1,
+    111,
+    null,
+    111,
+    111
+   ],
+   [
+    "HT94b",
+    "KU-RO",
+    5,
+    0,
+    1,
+    5,
+    5,
+    5,
+    5
+   ],
+   [
+    "HT117a",
+    "KU-RO",
+    10,
+    2,
+    5,
+    10,
+    10,
+    10,
+    10
+   ],
+   [
+    "HT118",
+    "KU-RO",
+    30,
+    -1,
+    3,
+    50,
+    null,
+    50,
+    50
+   ],
+   [
+    "HT119",
+    "KU-RO",
+    160,
+    -1,
+    -1,
+    159,
+    null,
+    159,
+    159
+   ]
+  ]
+ },
+ "controls": {
+  "n": 77,
+  "attempts": {
+   "raw": 77,
+   "reset_any": 72,
+   "reset_KIRO": 75,
+   "terminal_ones": 21
+  },
+  "correct": {
+   "raw": 1,
+   "reset_any": 1,
+   "reset_KIRO": 1
+  },
+  "detail": [
+   [
+    "HT95a",
+    "SA-RU",
+    20,
+    -1,
+    1,
+    20,
+    null,
+    20,
+    20
+   ]
+  ]
+ }
+}
