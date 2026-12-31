@@ -1,3 +1,5 @@
-# C063 · Open sign comparison
+# C063 · Name, role and copy tests
 
-31 December 2026 UTC, base 7be4957b046b2a6e3e6a3f7b4f90e36113090dc3. [Plan](BRIEF.md). First record the physical protocol, then inspect the Phaistos evidence. The graph analysis will follow C062 masked predictions. Preserve the full C060 alternatives and retrospective labels. No accepted change.
+31 December 2026, 23:26 UTC. Base 7be4957b046b2a6e3e6a3f7b4f90e36113090dc3. [Plan](BRIEF.md). See [incidence](incidence/REPORT.md), [Phaistos](physical/EDGE.md) and [copy challenge](physical/copy/A_REPORT.md). No A referent or sound law has been identified. PH Wa 32's two inscribed faces need not divide two words. The external spelling risk remains conditional on segmenting the group. Both first-sign reviewers select AB58 with a strict control that rarely calls a sign. Preserve the Q and P calibration masks in Git.
+
+From this directory run Python 3.12 with `-B` on `physical/check.py`, `physical/control/review.py`, `incidence/verify.py` and `physical/copy/check.py`. These passed including the masked land-copy comparison. Next resolve the registered stamp matrix and rotation controls, then build the chart-free mapping test over separately held document families, allowing substitutions and unrelated matches. Keep Aa, Ad and Fn outside this work. The [whole-name comparison](incidence/REPORT.md) explicitly imposes pairs and cannot do the work of that test.
