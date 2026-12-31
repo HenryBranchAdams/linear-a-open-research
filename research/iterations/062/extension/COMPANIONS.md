@@ -1,0 +1,5 @@
+# Additional same-series companion search
+
+31 December 2026, after the first mask and before looking at the full new comparator readings. In an additional site reached by an explicit trigger, inspect **every tablet of that same subseries** when at least one such record has an identifiable commodity and party. This criterion selects MY Ge. It does not select residual X records merely because they share that editorial heading. Include damage, erased and differently purposed records. The earlier roster pre-screen tabulated numerical run lengths for some MY Ge objects. These are retrospective comparisons.
+
+Seek repeated commodity and named entity across the complete subseries. Exact matches must preserve sign group, product and measure. Mark supplied, partial and inflected candidates separately. A common name may denote different persons. An allocation, delivery, payment and obligation do not automatically describe the same transaction, and missing years remain unknown. No identity inferred from amount similarity is admissible. Apply the [original criteria](PROTOCOL.md) to every proposed pair.
