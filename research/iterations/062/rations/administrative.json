@@ -1,0 +1,379 @@
+{
+  "source": "DĀMOS, F. Aurora, University of Oslo, https://damos.hf.uio.no/, CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/. Selected, normalized, pseudonymized and annotated.",
+  "scores": {
+    "all": {
+      "n": 10,
+      "hits": {
+        "no_extra": 1,
+        "Palmer": 9,
+        "reverse": 8,
+        "count_TA_inside": 1
+      },
+      "best": 9,
+      "rates_TA_DA": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "holdout": {
+      "n": 9,
+      "hits": {
+        "no_extra": 1,
+        "Palmer": 9,
+        "reverse": 8,
+        "count_TA_inside": 1
+      },
+      "best": 9,
+      "rates_TA_DA": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "both_goods_explicit": {
+      "n": 9,
+      "hits": {
+        "no_extra": 1,
+        "Palmer": 9,
+        "reverse": 8,
+        "count_TA_inside": 1
+      },
+      "best": 9,
+      "rates_TA_DA": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "both_adjuncts": {
+      "n": 8,
+      "hits": {
+        "no_extra": 0,
+        "Palmer": 7,
+        "reverse": 7,
+        "count_TA_inside": 0
+      },
+      "best": 7,
+      "rates_TA_DA": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "without_578": {
+      "n": 9,
+      "hits": {
+        "no_extra": 1,
+        "Palmer": 8,
+        "reverse": 8,
+        "count_TA_inside": 1
+      },
+      "best": 8,
+      "rates_TA_DA": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "Ab": 186,
+      "fold": "holdout",
+      "inputs": [
+        7,
+        1,
+        2,
+        1,
+        1
+      ],
+      "GRA_in_T": 24,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 189,
+      "fold": "holdout",
+      "inputs": [
+        20,
+        10,
+        10,
+        1,
+        1
+      ],
+      "GRA_in_T": 67,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 194,
+      "fold": "holdout",
+      "inputs": [
+        7,
+        3,
+        6,
+        1,
+        1
+      ],
+      "GRA_in_T": 30,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 277,
+      "fold": "holdout",
+      "inputs": [
+        8,
+        5,
+        2,
+        1,
+        1
+      ],
+      "GRA_in_T": 30,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 379,
+      "fold": "holdout",
+      "inputs": [
+        8,
+        2,
+        3,
+        1,
+        1
+      ],
+      "GRA_in_T": 28,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 515,
+      "fold": "holdout",
+      "inputs": [
+        35,
+        12,
+        11,
+        1,
+        1
+      ],
+      "GRA_in_T": 100,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 558,
+      "fold": "holdout",
+      "inputs": [
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "GRA_in_T": 18,
+      "residuals": {
+        "no_extra": 7,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 573,
+      "fold": "development",
+      "inputs": [
+        16,
+        3,
+        7,
+        1,
+        1
+      ],
+      "GRA_in_T": 51,
+      "residuals": {
+        "no_extra": 9,
+        "Palmer": 2,
+        "reverse": 2,
+        "count_TA_inside": 4
+      }
+    },
+    {
+      "Ab": 578,
+      "fold": "holdout",
+      "inputs": [
+        7,
+        4,
+        4,
+        1,
+        0
+      ],
+      "GRA_in_T": 24,
+      "residuals": {
+        "no_extra": 2,
+        "Palmer": 0,
+        "reverse": -3,
+        "count_TA_inside": 2
+      }
+    },
+    {
+      "Ab": 899,
+      "fold": "holdout",
+      "inputs": [
+        8,
+        3,
+        3,
+        0,
+        0
+      ],
+      "GRA_in_T": 22,
+      "residuals": {
+        "no_extra": 0,
+        "Palmer": 0,
+        "reverse": 0,
+        "count_TA_inside": 0
+      }
+    }
+  ],
+  "exclusions": {
+    "one_child_or_no_explicit_children": [
+      372,
+      388,
+      745,
+      746
+    ],
+    "missing_MUL": [
+      553
+    ],
+    "qualified_or_incomplete_amount_or_adjunct": [
+      190,
+      210,
+      217,
+      356,
+      382,
+      417,
+      554,
+      555,
+      559,
+      563,
+      586,
+      789
+    ],
+    "no_complete_schedule": [
+      355,
+      468,
+      560,
+      562,
+      564,
+      575,
+      580,
+      582,
+      584,
+      585,
+      946,
+      978,
+      1099,
+      1102,
+      1103,
+      1109,
+      1115
+    ],
+    "reclassified_by_LiBER": [
+      368,
+      1107,
+      1444
+    ]
+  },
+  "paired_adjunct_shuffles": {
+    "5": 42,
+    "6": 28,
+    "7": 17,
+    "8": 2,
+    "9": 1
+  }
+}
