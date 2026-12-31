@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "any_with_operators": 418,
+    "eligible_pairs": 25088,
+    "one_without_operators": 245,
+    "same_head": 14,
+    "same_head_plus_any": 1,
+    "same_head_plus_direct": 1,
+    "selective": 0,
+    "shared_component": 169,
+    "two_distinct_control": 14,
+    "two_distinct_main": 10,
+    "two_selective": 0,
+    "two_tagged_control": 0,
+    "two_tagged_main": 0,
+    "two_unique_control": 14,
+    "two_unique_main": 10,
+    "two_with_operators": 17,
+    "two_without_operators": 12
+  },
+  "metadata": "72f3c13c58804a592583ac2667e0c8f676c9e65fa442ed2cefd8cfc404e13c46",
+  "removed": [
+    "HT100",
+    "HT117a",
+    "HT117b",
+    "HT27a",
+    "HT27b",
+    "HT88",
+    "HT89",
+    "HT94a",
+    "HT94b",
+    "HT95a",
+    "HT95b",
+    "KH11",
+    "KH22",
+    "KH7a",
+    "KH7b"
+  ],
+  "source": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+  "tablets": 420
+}
