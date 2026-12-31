@@ -1,0 +1,947 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "p q h x y",
+  "cases": {
+    "two_rates_base": {
+      "status": "sat",
+      "values": {
+        "p": "4",
+        "q": "4",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "two_rates_yes": {
+      "status": "sat",
+      "values": {
+        "p": "4",
+        "q": "4",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "two_rates_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dk920",
+        "Dk1070",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dk920": {
+          "p": "10/7",
+          "q": "5",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk1070": {
+          "p": "3",
+          "q": "36/7",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "4",
+          "q": "4",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "Dk945_exact": {
+      "status": "unsat",
+      "conflict": [
+        "Dk920",
+        "Dk1070",
+        "Dk945"
+      ],
+      "delete_one": {
+        "Dk920": {
+          "p": "80/11",
+          "q": "30/11",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk1070": {
+          "p": "185/48",
+          "q": "25/6",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk945": {
+          "p": "4",
+          "q": "4",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "Dk1068_exact": {
+      "status": "unsat",
+      "conflict": [
+        "Dk920",
+        "Dk1070",
+        "Dk1068"
+      ],
+      "delete_one": {
+        "Dk920": {
+          "p": "926/227",
+          "q": "901/227",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk1070": {
+          "p": "339/83",
+          "q": "324/83",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk1068": {
+          "p": "4",
+          "q": "4",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "Dk1065_M_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dk1065_M_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dk1065_M_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dk1065",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dk1065": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "1/3",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "common_M_exact": {
+      "status": "unsat",
+      "conflict": [
+        "Dk1071",
+        "Dk1072"
+      ],
+      "delete_one": {
+        "Dk1071": {
+          "p": "0",
+          "q": "0",
+          "h": "1/3",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk1072": {
+          "p": "0",
+          "q": "0",
+          "h": "1/2",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "nearest_M_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "nearest_M_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "nearest_M_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dk1071_nearest_M",
+        "Dk1072_nearest_M",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dk1071_nearest_M": {
+          "p": "0",
+          "q": "0",
+          "h": "2/7",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk1072_nearest_M": {
+          "p": "0",
+          "q": "0",
+          "h": "7/10",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "1/3",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "third_witness": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "two_fifths_witness": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "2/5",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "without_Dk1071_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "2/7",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "without_Dk1071_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "2/7",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "without_Dk1071_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dk1072_nearest_M",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dk1072_nearest_M": {
+          "p": "0",
+          "q": "0",
+          "h": "7/5",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "2/7",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "two_sevenths_witness": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "2/7",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "common_M_precision": {
+      "status": "unsat",
+      "conflict": [
+        "Dk1072_nearest_M",
+        "Dk945_nearest_M"
+      ],
+      "delete_one": {
+        "Dk1072_nearest_M": {
+          "p": "0",
+          "q": "0",
+          "h": "1",
+          "x": "0",
+          "y": "0"
+        },
+        "Dk945_nearest_M": {
+          "p": "0",
+          "q": "0",
+          "h": "2/7",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "Dk1064_unmarked_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "17"
+      }
+    },
+    "Dk1064_unmarked_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "1/3",
+        "x": "0",
+        "y": "17"
+      }
+    },
+    "Dk1064_unmarked_no": {
+      "status": "unsat",
+      "conflict": [
+        "M_from_external_measure",
+        "Dk1064_exact_four",
+        "opposite"
+      ],
+      "delete_one": {
+        "M_from_external_measure": {
+          "p": "0",
+          "q": "0",
+          "h": "2/3",
+          "x": "0",
+          "y": "16"
+        },
+        "Dk1064_exact_four": {
+          "p": "0",
+          "q": "0",
+          "h": "1/3",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "1/3",
+          "x": "0",
+          "y": "17"
+        }
+      }
+    },
+    "Dk1076_received_plain_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "17",
+        "y": "33"
+      }
+    },
+    "Dk1076_received_plain_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "33",
+        "y": "17"
+      }
+    },
+    "Dk1076_received_plain_no": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "17",
+        "y": "33"
+      }
+    },
+    "Dk1076_block_pair": {
+      "status": "unsat",
+      "conflict": [
+        "Dk1076_visible",
+        "outside"
+      ],
+      "delete_one": {
+        "Dk1076_visible": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "outside": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "17",
+          "y": "33"
+        }
+      }
+    },
+    "Dl_rate_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "1/5",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl_rate_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "1/5",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl_rate_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dl933_gaps_empty",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dl933_gaps_empty": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "1/5",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "Dl_ewes": {
+      "status": "sat",
+      "values": {
+        "p": "1/5",
+        "q": "0",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl_lambs": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "1/5",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl_equal": {
+      "status": "sat",
+      "values": {
+        "p": "1/10",
+        "q": "1/10",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl948_before_rule_base": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_before_rule_yes": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_before_rule_no": {
+      "status": "sat",
+      "values": {
+        "p": "20",
+        "q": "50",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl948_after_rule_base": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_after_rule_yes": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_after_rule_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dl948_ewes",
+        "Dl948_ki",
+        "equal_groups",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dl948_ewes": {
+          "p": "50",
+          "q": "50",
+          "h": "0",
+          "x": "2",
+          "y": "0"
+        },
+        "Dl948_ki": {
+          "p": "20",
+          "q": "20",
+          "h": "0",
+          "x": "2",
+          "y": "0"
+        },
+        "equal_groups": {
+          "p": "20",
+          "q": "50",
+          "h": "0",
+          "x": "2",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "50",
+          "q": "50",
+          "h": "0",
+          "x": "1",
+          "y": "0"
+        }
+      }
+    },
+    "Dl948_neutral_o_base": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl948_neutral_o_yes": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_neutral_o_no": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "Dl948_close_five_base": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_close_five_yes": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "0"
+      }
+    },
+    "Dl948_close_five_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dl948_ki",
+        "equal_groups",
+        "five_rate",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dl948_ki": {
+          "p": "105/2",
+          "q": "105/2",
+          "h": "0",
+          "x": "0",
+          "y": "1/2"
+        },
+        "equal_groups": {
+          "p": "105/2",
+          "q": "50",
+          "h": "0",
+          "x": "0",
+          "y": "1/2"
+        },
+        "five_rate": {
+          "p": "50",
+          "q": "50",
+          "h": "0",
+          "x": "0",
+          "y": "1/2"
+        },
+        "opposite": {
+          "p": "50",
+          "q": "50",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        }
+      }
+    },
+    "Dl948_close_four": {
+      "status": "sat",
+      "values": {
+        "p": "50",
+        "q": "50",
+        "h": "0",
+        "x": "1",
+        "y": "5/2"
+      }
+    },
+    "Dl949_gap_base": {
+      "status": "sat",
+      "values": {
+        "p": "60",
+        "q": "0",
+        "h": "0",
+        "x": "0",
+        "y": "10"
+      }
+    },
+    "Dl949_gap_yes": {
+      "status": "sat",
+      "values": {
+        "p": "60",
+        "q": "0",
+        "h": "0",
+        "x": "0",
+        "y": "10"
+      }
+    },
+    "Dl949_gap_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dl949_E",
+        "Dl949_W",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dl949_E": {
+          "p": "10",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "Dl949_W": {
+          "p": "60",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "60",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "10"
+        }
+      }
+    },
+    "Dl943_wool_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "0",
+        "y": "7"
+      }
+    },
+    "Dl943_wool_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "0",
+        "y": "7"
+      }
+    },
+    "Dl943_wool_no": {
+      "status": "unsat",
+      "conflict": [
+        "five_rate",
+        "opposite"
+      ],
+      "delete_one": {
+        "five_rate": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "7"
+        }
+      }
+    },
+    "Dl934_without_WE": {
+      "status": "unsat",
+      "conflict": [
+        "Dl934_ewes",
+        "Dl934_o_ewes",
+        "equal_groups"
+      ],
+      "delete_one": {
+        "Dl934_ewes": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "12",
+          "y": "18"
+        },
+        "Dl934_o_ewes": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "16",
+          "y": "14"
+        },
+        "equal_groups": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "16",
+          "y": "19"
+        }
+      }
+    },
+    "Dl934_with_WE_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "17",
+        "y": "19"
+      }
+    },
+    "Dl934_with_WE_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "17",
+        "y": "19"
+      }
+    },
+    "Dl934_with_WE_no": {
+      "status": "unsat",
+      "conflict": [
+        "Dl934_ewes",
+        "Dl934_o_ewes",
+        "count_WE_as_R",
+        "opposite"
+      ],
+      "delete_one": {
+        "Dl934_ewes": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "18",
+          "y": "18"
+        },
+        "Dl934_o_ewes": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "16",
+          "y": "20"
+        },
+        "count_WE_as_R": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "16",
+          "y": "19"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "17",
+          "y": "19"
+        }
+      }
+    },
+    "Dl463_force_R": {
+      "status": "unsat",
+      "conflict": [
+        "Dl463_candidates",
+        "ki_is_R"
+      ],
+      "delete_one": {
+        "Dl463_candidates": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "15",
+          "y": "0"
+        },
+        "ki_is_R": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "45",
+          "y": "0"
+        }
+      }
+    },
+    "Dl463_force_W_base": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "45",
+        "y": "0"
+      }
+    },
+    "Dl463_force_W_yes": {
+      "status": "sat",
+      "values": {
+        "p": "0",
+        "q": "0",
+        "h": "0",
+        "x": "45",
+        "y": "0"
+      }
+    },
+    "Dl463_force_W_no": {
+      "status": "unsat",
+      "conflict": [
+        "W16_and_five",
+        "opposite"
+      ],
+      "delete_one": {
+        "W16_and_five": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "0",
+          "y": "0"
+        },
+        "opposite": {
+          "p": "0",
+          "q": "0",
+          "h": "0",
+          "x": "45",
+          "y": "0"
+        }
+      }
+    }
+  }
+}

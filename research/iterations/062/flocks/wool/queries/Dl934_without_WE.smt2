@@ -1,0 +1,14 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const p Real)
+(declare-const q Real)
+(declare-const h Real)
+(declare-const x Real)
+(declare-const y Real)
+; Dl934_ewes
+(assert (or (= x 16) (= x 17)))
+; Dl934_o_ewes
+(assert (or (= y 18) (= y 19)))
+; equal_groups
+(assert (= (+ x y) (+ 6 24)))
+(check-sat)

@@ -1,0 +1,3326 @@
+{
+ "attribution": "Analysis of masked DĀMOS samples by F. Aurora, University of Oslo, and cited editorial material. Modifications and scoring. CC BY-NC-SA 4.0.",
+ "test": {
+  "KN": {
+   "register": {
+    "score": {
+     "n": 194,
+     "correct": 186,
+     "skip": 0,
+     "objects": 194,
+     "full": 186
+    },
+    "table": {
+     "control -> control": 30,
+     "count -> count": 134,
+     "output -> control": 5,
+     "output -> count": 3,
+     "output -> output": 22
+    }
+   },
+   "people": {
+    "direct": {
+     "score": {
+      "n": 16,
+      "correct": 15,
+      "skip": 1,
+      "objects": 7,
+      "full": 6
+     },
+     "pairs": {
+      "n": 14,
+      "correct": 14,
+      "skip": 0,
+      "objects": 7,
+      "full": 7
+     },
+     "swap": {
+      "n": 14,
+      "correct": 0,
+      "skip": 0,
+      "objects": 7,
+      "full": 0
+     },
+     "reuse": {
+      "n": 14,
+      "correct": 14,
+      "skip": 0,
+      "objects": 7,
+      "full": 7
+     },
+     "types": {
+      "n": 16,
+      "correct": 15,
+      "skip": 1,
+      "objects": 13,
+      "full": 12
+     },
+     "matrix": {
+      "collector -> None": 1,
+      "collector -> collector": 1,
+      "handler -> handler": 7,
+      "place -> place": 7
+     }
+    },
+    "lexical": {
+     "score": {
+      "n": 91,
+      "correct": 75,
+      "skip": 16,
+      "objects": 81,
+      "full": 67
+     },
+     "pairs": {
+      "n": 77,
+      "correct": 66,
+      "skip": 11,
+      "objects": 77,
+      "full": 66
+     },
+     "swap": {
+      "n": 77,
+      "correct": 0,
+      "skip": 11,
+      "objects": 77,
+      "full": 0
+     },
+     "reuse": {
+      "n": 77,
+      "correct": 66,
+      "skip": 11,
+      "objects": 77,
+      "full": 66
+     },
+     "types": {
+      "n": 91,
+      "correct": 75,
+      "skip": 16,
+      "objects": 24,
+      "full": 13
+     },
+     "matrix": {
+      "collector -> None": 5,
+      "collector -> collector": 9,
+      "place -> None": 11,
+      "place -> place": 66
+     }
+    },
+    "adjectival": {
+     "score": {
+      "n": 4,
+      "correct": 1,
+      "skip": 2,
+      "objects": 4,
+      "full": 1
+     },
+     "pairs": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "swap": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "reuse": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "types": {
+      "n": 4,
+      "correct": 1,
+      "skip": 2,
+      "objects": 1,
+      "full": 0
+     },
+     "matrix": {
+      "collector -> None": 2,
+      "collector -> collector": 1,
+      "collector -> place": 1
+     }
+    },
+    "flagged": {
+     "score": {
+      "n": 18,
+      "correct": 8,
+      "skip": 9,
+      "objects": 16,
+      "full": 7
+     },
+     "pairs": {
+      "n": 15,
+      "correct": 8,
+      "skip": 6,
+      "objects": 15,
+      "full": 8
+     },
+     "swap": {
+      "n": 15,
+      "correct": 1,
+      "skip": 6,
+      "objects": 15,
+      "full": 1
+     },
+     "reuse": {
+      "n": 15,
+      "correct": 8,
+      "skip": 6,
+      "objects": 15,
+      "full": 8
+     },
+     "types": {
+      "n": 18,
+      "correct": 8,
+      "skip": 9,
+      "objects": 13,
+      "full": 5
+     },
+     "matrix": {
+      "collector -> None": 3,
+      "place -> None": 6,
+      "place -> handler": 1,
+      "place -> place": 8
+     }
+    }
+   },
+   "term_map": {
+    "Wefab4730": "o",
+    "W4ae36796": "pa",
+    "W6ddf4f9e": "pe"
+   },
+   "status_occurrences": {
+    "W4ae36796 control clear": 2,
+    "W4ae36796 count clear": 20,
+    "W4ae36796 count qualified": 1,
+    "W6ddf4f9e control clear": 2,
+    "W6ddf4f9e count clear": 20,
+    "Wefab4730 count clear": 21,
+    "Wefab4730 output clear": 6,
+    "Wefab4730 output qualified": 1
+   },
+   "status_objects": {
+    "W4ae36796 control": 2,
+    "W4ae36796 count": 20,
+    "W6ddf4f9e control": 2,
+    "W6ddf4f9e count": 20,
+    "Wefab4730 count": 21,
+    "Wefab4730 output": 6
+   },
+   "errors": [
+    [
+     "Dacfeb043",
+     "KN Db(-) 1265",
+     8,
+     58
+    ],
+    [
+     "D447bdbb1",
+     "KN Dc(-) 5228",
+     4,
+     54
+    ],
+    [
+     "D02cf80cf",
+     "KN De(-) 1153",
+     2,
+     22
+    ],
+    [
+     "D371f38ec",
+     "KN De(-) 1152",
+     12,
+     32
+    ],
+    [
+     "Dd7257247",
+     "KN De(-) 1648",
+     50,
+     40
+    ],
+    [
+     "D211a9681",
+     "KN Db(-) 1126",
+     16,
+     66
+    ],
+    [
+     "D8d29db88",
+     "KN Db(-) 1105",
+     28,
+     48
+    ],
+    [
+     "D6142f435",
+     "KN Db(-) 1110",
+     5,
+     10
+    ],
+    [
+     "D09e9cdd1",
+     "KN Df(-) 1219",
+     19,
+     69
+    ],
+    [
+     "D0ff82659",
+     "KN De(-) 1585",
+     37,
+     87
+    ],
+    [
+     "D2fcb787f",
+     "KN Db(-) 1212",
+     18,
+     68
+    ]
+   ],
+   "strict": {
+    "multi": {
+     "score": {
+      "n": 52,
+      "correct": 41,
+      "skip": 0,
+      "objects": 52,
+      "full": 41
+     },
+     "shuffle": {
+      "expected_hits": "18/17",
+      "comparable": 52
+     },
+     "by50": {
+      "n": 52,
+      "correct": 42,
+      "skip": 0,
+      "objects": 52,
+      "full": 42
+     },
+     "by10": {
+      "n": 52,
+      "correct": 20,
+      "skip": 0,
+      "objects": 52,
+      "full": 20
+     },
+     "median": {
+      "n": 52,
+      "correct": 3,
+      "skip": 0,
+      "objects": 52,
+      "full": 3
+     },
+     "copy": {
+      "n": 52,
+      "correct": 4,
+      "skip": 0,
+      "objects": 52,
+      "full": 4
+     },
+     "true_register": {
+      "count": 52
+     },
+     "draw3": {
+      "0": 34,
+      "1": 494,
+      "2": 1993,
+      "3": 2479
+     },
+     "draw4": {
+      "0": 3,
+      "1": 120,
+      "2": 841,
+      "3": 2192,
+      "4": 1844
+     },
+     "draw10": {
+      "3": 1,
+      "4": 18,
+      "5": 97,
+      "6": 497,
+      "7": 1180,
+      "8": 1656,
+      "9": 1227,
+      "10": 324
+     }
+    },
+    "repeated": {
+     "score": {
+      "n": 34,
+      "correct": 28,
+      "skip": 0,
+      "objects": 34,
+      "full": 28
+     },
+     "shuffle": {
+      "expected_hits": "34/33",
+      "comparable": 34
+     },
+     "by50": {
+      "n": 34,
+      "correct": 28,
+      "skip": 0,
+      "objects": 34,
+      "full": 28
+     },
+     "by10": {
+      "n": 34,
+      "correct": 17,
+      "skip": 0,
+      "objects": 34,
+      "full": 17
+     },
+     "median": {
+      "n": 34,
+      "correct": 3,
+      "skip": 0,
+      "objects": 34,
+      "full": 3
+     },
+     "copy": {
+      "n": 34,
+      "correct": 4,
+      "skip": 0,
+      "objects": 34,
+      "full": 4
+     },
+     "true_register": {
+      "count": 34
+     }
+    },
+    "single": {
+     "score": {
+      "n": 28,
+      "correct": 10,
+      "skip": 0,
+      "objects": 28,
+      "full": 10
+     },
+     "shuffle": {
+      "expected_hits": "10",
+      "comparable": 28
+     },
+     "by50": {
+      "n": 28,
+      "correct": 2,
+      "skip": 0,
+      "objects": 28,
+      "full": 2
+     },
+     "by10": {
+      "n": 28,
+      "correct": 0,
+      "skip": 0,
+      "objects": 28,
+      "full": 0
+     },
+     "median": {
+      "n": 28,
+      "correct": 1,
+      "skip": 0,
+      "objects": 28,
+      "full": 1
+     },
+     "copy": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "true_register": {
+      "count": 28
+     }
+    },
+    "output": {
+     "forecast": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "down": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "copy": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "cases": []
+    },
+    "marker": {
+     "score": {
+      "n": 37,
+      "correct": 13,
+      "skip": 0,
+      "objects": 35,
+      "full": 11
+     },
+     "constants": {
+      "Wefab4730": {
+       "n": 37,
+       "correct": 13,
+       "skip": 0,
+       "objects": 35,
+       "full": 11
+      },
+      "W4ae36796": {
+       "n": 37,
+       "correct": 11,
+       "skip": 0,
+       "objects": 35,
+       "full": 10
+      },
+      "W6ddf4f9e": {
+       "n": 37,
+       "correct": 12,
+       "skip": 0,
+       "objects": 35,
+       "full": 11
+      }
+     },
+     "matrix": {
+      "W3f57c811 -> Wefab4730": 1,
+      "W4ae36796 -> W4ae36796": 3,
+      "W4ae36796 -> Wefab4730": 8,
+      "W6ddf4f9e -> W4ae36796": 1,
+      "W6ddf4f9e -> Wefab4730": 11,
+      "Wefab4730 -> W4ae36796": 3,
+      "Wefab4730 -> Wefab4730": 10
+     }
+    },
+    "signs": {
+     "---": [
+      0,
+      0,
+      6
+     ],
+     "--0": [
+      0,
+      1,
+      7
+     ],
+     "--+": [
+      10,
+      11,
+      14
+     ],
+     "-0-": [
+      0,
+      0,
+      6
+     ],
+     "-00": [
+      0,
+      1,
+      7
+     ],
+     "-0+": [
+      10,
+      11,
+      14
+     ],
+     "-+-": [
+      8,
+      9,
+      14
+     ],
+     "-+0": [
+      8,
+      10,
+      15
+     ],
+     "-++": [
+      18,
+      20,
+      22
+     ],
+     "0--": [
+      0,
+      1,
+      8
+     ],
+     "0-0": [
+      0,
+      2,
+      8
+     ],
+     "0-+": [
+      10,
+      12,
+      16
+     ],
+     "00-": [
+      0,
+      1,
+      8
+     ],
+     "000": [
+      0,
+      2,
+      8
+     ],
+     "00+": [
+      10,
+      12,
+      16
+     ],
+     "0+-": [
+      8,
+      10,
+      16
+     ],
+     "0+0": [
+      8,
+      11,
+      16
+     ],
+     "0++": [
+      18,
+      21,
+      24
+     ],
+     "+--": [
+      6,
+      7,
+      14
+     ],
+     "+-0": [
+      6,
+      8,
+      14
+     ],
+     "+-+": [
+      17,
+      19,
+      23
+     ],
+     "+0-": [
+      6,
+      7,
+      14
+     ],
+     "+00": [
+      6,
+      8,
+      14
+     ],
+     "+0+": [
+      17,
+      19,
+      23
+     ],
+     "++-": [
+      15,
+      17,
+      23
+     ],
+     "++0": [
+      15,
+      18,
+      23
+     ],
+     "+++": [
+      26,
+      29,
+      32
+     ]
+    },
+    "signs_n": 32
+   },
+   "inclusive": {
+    "multi": {
+     "score": {
+      "n": 83,
+      "correct": 53,
+      "skip": 0,
+      "objects": 83,
+      "full": 53
+     },
+     "shuffle": {
+      "expected_hits": "74/41",
+      "comparable": 83
+     },
+     "by50": {
+      "n": 83,
+      "correct": 52,
+      "skip": 0,
+      "objects": 83,
+      "full": 52
+     },
+     "by10": {
+      "n": 83,
+      "correct": 26,
+      "skip": 0,
+      "objects": 83,
+      "full": 26
+     },
+     "median": {
+      "n": 83,
+      "correct": 4,
+      "skip": 0,
+      "objects": 83,
+      "full": 4
+     },
+     "copy": {
+      "n": 83,
+      "correct": 4,
+      "skip": 0,
+      "objects": 83,
+      "full": 4
+     },
+     "true_register": {
+      "count": 83
+     }
+    },
+    "repeated": {
+     "score": {
+      "n": 53,
+      "correct": 34,
+      "skip": 0,
+      "objects": 53,
+      "full": 34
+     },
+     "shuffle": {
+      "expected_hits": "47/26",
+      "comparable": 53
+     },
+     "by50": {
+      "n": 53,
+      "correct": 33,
+      "skip": 0,
+      "objects": 53,
+      "full": 33
+     },
+     "by10": {
+      "n": 53,
+      "correct": 22,
+      "skip": 0,
+      "objects": 53,
+      "full": 22
+     },
+     "median": {
+      "n": 53,
+      "correct": 3,
+      "skip": 0,
+      "objects": 53,
+      "full": 3
+     },
+     "copy": {
+      "n": 53,
+      "correct": 4,
+      "skip": 0,
+      "objects": 53,
+      "full": 4
+     },
+     "true_register": {
+      "count": 53
+     }
+    },
+    "single": {
+     "score": {
+      "n": 54,
+      "correct": 20,
+      "skip": 0,
+      "objects": 54,
+      "full": 20
+     },
+     "shuffle": {
+      "expected_hits": "20",
+      "comparable": 54
+     },
+     "by50": {
+      "n": 54,
+      "correct": 4,
+      "skip": 0,
+      "objects": 54,
+      "full": 4
+     },
+     "by10": {
+      "n": 54,
+      "correct": 1,
+      "skip": 0,
+      "objects": 54,
+      "full": 1
+     },
+     "median": {
+      "n": 54,
+      "correct": 1,
+      "skip": 0,
+      "objects": 54,
+      "full": 1
+     },
+     "copy": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "true_register": {
+      "count": 51,
+      "output": 3
+     }
+    },
+    "output": {
+     "forecast": {
+      "n": 2,
+      "correct": 1,
+      "skip": 0,
+      "objects": 2,
+      "full": 1
+     },
+     "down": {
+      "n": 2,
+      "correct": 1,
+      "skip": 0,
+      "objects": 2,
+      "full": 1
+     },
+     "copy": {
+      "n": 2,
+      "correct": 0,
+      "skip": 0,
+      "objects": 2,
+      "full": 0
+     },
+     "cases": [
+      [
+       "Dd0bca386",
+       "KN Dk(2) 1077",
+       {
+        "head": "100",
+        "prior": "5",
+        "target": "10",
+        "forecast": "20",
+        "down": "20",
+        "copy": "5",
+        "strict": false
+       }
+      ],
+      [
+       "D5663195b",
+       "KN Dk(2) 1069",
+       {
+        "head": "100",
+        "prior": "19",
+        "target": "6",
+        "forecast": "6",
+        "down": "6",
+        "copy": "19",
+        "strict": false
+       }
+      ]
+     ]
+    },
+    "marker": {
+     "score": {
+      "n": 55,
+      "correct": 24,
+      "skip": 0,
+      "objects": 53,
+      "full": 22
+     },
+     "constants": {
+      "Wefab4730": {
+       "n": 55,
+       "correct": 21,
+       "skip": 0,
+       "objects": 53,
+       "full": 19
+      },
+      "W4ae36796": {
+       "n": 55,
+       "correct": 16,
+       "skip": 0,
+       "objects": 53,
+       "full": 15
+      },
+      "W6ddf4f9e": {
+       "n": 55,
+       "correct": 17,
+       "skip": 0,
+       "objects": 53,
+       "full": 16
+      }
+     },
+     "matrix": {
+      "W3f57c811 -> Wefab4730": 1,
+      "W4ae36796 -> W4ae36796": 6,
+      "W4ae36796 -> Wefab4730": 10,
+      "W6ddf4f9e -> W4ae36796": 2,
+      "W6ddf4f9e -> Wefab4730": 15,
+      "Wefab4730 -> W4ae36796": 3,
+      "Wefab4730 -> Wefab4730": 18
+     }
+    },
+    "signs": {
+     "---": [
+      1,
+      1,
+      9
+     ],
+     "--0": [
+      1,
+      2,
+      9
+     ],
+     "--+": [
+      11,
+      12,
+      16
+     ],
+     "-0-": [
+      0,
+      0,
+      8
+     ],
+     "-00": [
+      0,
+      2,
+      9
+     ],
+     "-0+": [
+      10,
+      11,
+      15
+     ],
+     "-+-": [
+      11,
+      12,
+      19
+     ],
+     "-+0": [
+      11,
+      13,
+      19
+     ],
+     "-++": [
+      21,
+      23,
+      26
+     ],
+     "0--": [
+      2,
+      4,
+      14
+     ],
+     "0-0": [
+      2,
+      5,
+      13
+     ],
+     "0-+": [
+      12,
+      15,
+      21
+     ],
+     "00-": [
+      1,
+      3,
+      13
+     ],
+     "000": [
+      1,
+      5,
+      13
+     ],
+     "00+": [
+      11,
+      14,
+      20
+     ],
+     "0+-": [
+      12,
+      15,
+      24
+     ],
+     "0+0": [
+      12,
+      16,
+      23
+     ],
+     "0++": [
+      22,
+      26,
+      31
+     ],
+     "+--": [
+      9,
+      10,
+      21
+     ],
+     "+-0": [
+      9,
+      11,
+      20
+     ],
+     "+-+": [
+      20,
+      22,
+      29
+     ],
+     "+0-": [
+      8,
+      9,
+      20
+     ],
+     "+00": [
+      8,
+      11,
+      20
+     ],
+     "+0+": [
+      19,
+      21,
+      28
+     ],
+     "++-": [
+      20,
+      22,
+      32
+     ],
+     "++0": [
+      20,
+      23,
+      31
+     ],
+     "+++": [
+      31,
+      34,
+      40
+     ]
+    },
+    "signs_n": 52
+   }
+  },
+  "PY": {
+   "register": {
+    "score": {
+     "n": 10,
+     "correct": 10,
+     "skip": 0,
+     "objects": 10,
+     "full": 10
+    },
+    "table": {
+     "assessment -> assessment": 6,
+     "control -> control": 4
+    }
+   },
+   "strict": {
+    "calls": {
+     "n": 17,
+     "correct": 10,
+     "skip": 0,
+     "objects": 5,
+     "full": 1
+    },
+    "call_matrix": {
+     "arrears -> arrears": 1,
+     "connector -> party": 4,
+     "district -> district": 4,
+     "nonpayment -> nonpayment": 3,
+     "party -> qualifier": 3,
+     "payment -> payment": 1,
+     "shortfall -> shortfall": 1
+    },
+    "status": {
+     "n": 6,
+     "correct": 6,
+     "skip": 0,
+     "objects": 3,
+     "full": 3
+    },
+    "status_swap": {
+     "n": 6,
+     "correct": 0,
+     "skip": 0,
+     "objects": 3,
+     "full": 0
+    },
+    "by_word": {
+     "a-pu-do-si": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     },
+     "o-u-di-do-si": {
+      "n": 3,
+      "correct": 3,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     },
+     "o-pe-ro": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     },
+     "o": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     }
+    },
+    "by_grade": {
+     "lexical": {
+      "n": 5,
+      "correct": 5,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     },
+     "context": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     },
+     "uncertain": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     }
+    },
+    "party": {
+     "n": 4,
+     "correct": 0,
+     "skip": 1,
+     "objects": 4,
+     "full": 0
+    },
+    "locality": {
+     "n": 5,
+     "correct": 4,
+     "skip": 1,
+     "objects": 5,
+     "full": 4
+    },
+    "control_calls": 0,
+    "paired_assessments": {
+     "n": 2,
+     "correct": 2,
+     "skip": 0,
+     "objects": 2,
+     "full": 2
+    },
+    "subtraction": {
+     "n": 1,
+     "correct": 0,
+     "skip": 0,
+     "objects": 1,
+     "full": 0
+    },
+    "copy_prior": {
+     "n": 1,
+     "correct": 0,
+     "skip": 0,
+     "objects": 1,
+     "full": 0
+    },
+    "copy_gross": {
+     "n": 1,
+     "correct": 0,
+     "skip": 0,
+     "objects": 1,
+     "full": 0
+    },
+    "subtraction_cases": [
+     [
+      "PY Ma(-) 123",
+      "*146",
+      24,
+      21,
+      3,
+      2
+     ]
+    ],
+    "ratios": {
+     "n": 9,
+     "correct": 6,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "copy_first": {
+     "n": 7,
+     "correct": 1,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "medians": {
+     "n": 9,
+     "correct": 6,
+     "skip": 0,
+     "objects": 2,
+     "full": 1
+    },
+    "shuffled": {
+     "I1873855": {
+      "expected_hits": "0",
+      "comparable": 2
+     },
+     "I3198310": {
+      "expected_hits": null,
+      "comparable": 0
+     },
+     "I5290531": {
+      "expected_hits": "0",
+      "comparable": 2
+     },
+     "I3926504": {
+      "expected_hits": "0",
+      "comparable": 2
+     },
+     "I5163673": {
+      "expected_hits": "1",
+      "comparable": 2
+     }
+    }
+   },
+   "inclusive": {
+    "calls": {
+     "n": 21,
+     "correct": 14,
+     "skip": 0,
+     "objects": 5,
+     "full": 1
+    },
+    "call_matrix": {
+     "arrears -> arrears": 1,
+     "connector -> party": 4,
+     "district -> district": 5,
+     "nonpayment -> nonpayment": 3,
+     "party -> qualifier": 3,
+     "payment -> payment": 2,
+     "shortfall -> shortfall": 3
+    },
+    "status": {
+     "n": 9,
+     "correct": 9,
+     "skip": 0,
+     "objects": 3,
+     "full": 3
+    },
+    "status_swap": {
+     "n": 9,
+     "correct": 0,
+     "skip": 0,
+     "objects": 3,
+     "full": 0
+    },
+    "by_word": {
+     "a-pu-do-si": {
+      "n": 2,
+      "correct": 2,
+      "skip": 0,
+      "objects": 2,
+      "full": 2
+     },
+     "o-u-di-do-si": {
+      "n": 3,
+      "correct": 3,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     },
+     "o-pe-ro": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     },
+     "o": {
+      "n": 3,
+      "correct": 3,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     }
+    },
+    "by_grade": {
+     "lexical": {
+      "n": 6,
+      "correct": 6,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     },
+     "context": {
+      "n": 2,
+      "correct": 2,
+      "skip": 0,
+      "objects": 2,
+      "full": 2
+     },
+     "uncertain": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     }
+    },
+    "party": {
+     "n": 4,
+     "correct": 0,
+     "skip": 1,
+     "objects": 4,
+     "full": 0
+    },
+    "locality": {
+     "n": 6,
+     "correct": 5,
+     "skip": 1,
+     "objects": 6,
+     "full": 5
+    },
+    "control_calls": 0,
+    "paired_assessments": {
+     "n": 5,
+     "correct": 4,
+     "skip": 0,
+     "objects": 5,
+     "full": 4
+    },
+    "subtraction": {
+     "n": 2,
+     "correct": 0,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "copy_prior": {
+     "n": 2,
+     "correct": 0,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "copy_gross": {
+     "n": 2,
+     "correct": 0,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "subtraction_cases": [
+     [
+      "PY Ma(-) 393",
+      "KE",
+      8,
+      5,
+      3,
+      1
+     ],
+     [
+      "PY Ma(-) 123",
+      "*146",
+      24,
+      21,
+      3,
+      2
+     ]
+    ],
+    "ratios": {
+     "n": 18,
+     "correct": 12,
+     "skip": 0,
+     "objects": 4,
+     "full": 0
+    },
+    "copy_first": {
+     "n": 14,
+     "correct": 4,
+     "skip": 0,
+     "objects": 4,
+     "full": 0
+    },
+    "medians": {
+     "n": 18,
+     "correct": 6,
+     "skip": 0,
+     "objects": 4,
+     "full": 1
+    },
+    "shuffled": {
+     "I1873855": {
+      "expected_hits": "2/3",
+      "comparable": 4
+     },
+     "I3198310": {
+      "expected_hits": "2/3",
+      "comparable": 4
+     },
+     "I5290531": {
+      "expected_hits": "1",
+      "comparable": 3
+     },
+     "I3926504": {
+      "expected_hits": "1/3",
+      "comparable": 4
+     },
+     "I5163673": {
+      "expected_hits": "1/2",
+      "comparable": 3
+     }
+    }
+   },
+   "nominations": [
+    [
+     "D1003680",
+     ".1",
+     14,
+     -1
+    ],
+    [
+     "D7190255",
+     ".1",
+     2,
+     1
+    ],
+    [
+     "D7190255",
+     ".1",
+     5,
+     1
+    ]
+   ],
+   "explicit": {
+    "changes": 2,
+    "objects": 1,
+    "nominated": 3,
+    "object_overlap": 0,
+    "positions": 0,
+    "sign": 0,
+    "opposite": 0,
+    "exact": 0
+   },
+   "possible": {
+    "changes": 1,
+    "objects": 1,
+    "nominated": 3,
+    "object_overlap": 1,
+    "positions": 1,
+    "sign": 1,
+    "opposite": 0,
+    "exact": 1
+   },
+   "inferred": {
+    "changes": 0,
+    "objects": 0,
+    "nominated": 3,
+    "object_overlap": 0,
+    "positions": 0,
+    "sign": 0,
+    "opposite": 0,
+    "exact": 0
+   }
+  }
+ },
+ "development": {
+  "KN": {
+   "register": {
+    "score": {
+     "n": 389,
+     "correct": 382,
+     "skip": 0,
+     "objects": 389,
+     "full": 382
+    },
+    "table": {
+     "control -> control": 61,
+     "count -> control": 1,
+     "count -> count": 266,
+     "output -> control": 4,
+     "output -> count": 2,
+     "output -> output": 55
+    }
+   },
+   "people": {
+    "direct": {
+     "score": {
+      "n": 55,
+      "correct": 43,
+      "skip": 12,
+      "objects": 25,
+      "full": 17
+     },
+     "pairs": {
+      "n": 42,
+      "correct": 33,
+      "skip": 9,
+      "objects": 24,
+      "full": 19
+     },
+     "swap": {
+      "n": 42,
+      "correct": 0,
+      "skip": 9,
+      "objects": 24,
+      "full": 0
+     },
+     "reuse": {
+      "n": 42,
+      "correct": 33,
+      "skip": 9,
+      "objects": 24,
+      "full": 19
+     },
+     "types": {
+      "n": 55,
+      "correct": 43,
+      "skip": 12,
+      "objects": 28,
+      "full": 19
+     },
+     "matrix": {
+      "collector -> None": 3,
+      "collector -> collector": 10,
+      "handler -> None": 4,
+      "handler -> handler": 14,
+      "place -> None": 5,
+      "place -> place": 19
+     }
+    },
+    "lexical": {
+     "score": {
+      "n": 189,
+      "correct": 164,
+      "skip": 20,
+      "objects": 163,
+      "full": 141
+     },
+     "pairs": {
+      "n": 151,
+      "correct": 140,
+      "skip": 9,
+      "objects": 151,
+      "full": 140
+     },
+     "swap": {
+      "n": 151,
+      "correct": 2,
+      "skip": 9,
+      "objects": 151,
+      "full": 2
+     },
+     "reuse": {
+      "n": 151,
+      "correct": 139,
+      "skip": 11,
+      "objects": 151,
+      "full": 139
+     },
+     "types": {
+      "n": 189,
+      "correct": 164,
+      "skip": 20,
+      "objects": 25,
+      "full": 12
+     },
+     "matrix": {
+      "collector -> None": 11,
+      "collector -> collector": 24,
+      "collector -> place": 3,
+      "place -> None": 9,
+      "place -> handler": 2,
+      "place -> place": 140
+     }
+    },
+    "adjectival": {
+     "score": {
+      "n": 7,
+      "correct": 2,
+      "skip": 2,
+      "objects": 7,
+      "full": 2
+     },
+     "pairs": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "swap": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "reuse": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "types": {
+      "n": 7,
+      "correct": 2,
+      "skip": 2,
+      "objects": 1,
+      "full": 0
+     },
+     "matrix": {
+      "collector -> None": 2,
+      "collector -> collector": 2,
+      "collector -> place": 3
+     }
+    },
+    "flagged": {
+     "score": {
+      "n": 44,
+      "correct": 28,
+      "skip": 13,
+      "objects": 38,
+      "full": 22
+     },
+     "pairs": {
+      "n": 36,
+      "correct": 22,
+      "skip": 11,
+      "objects": 34,
+      "full": 20
+     },
+     "swap": {
+      "n": 36,
+      "correct": 1,
+      "skip": 11,
+      "objects": 34,
+      "full": 1
+     },
+     "reuse": {
+      "n": 36,
+      "correct": 22,
+      "skip": 13,
+      "objects": 34,
+      "full": 20
+     },
+     "types": {
+      "n": 44,
+      "correct": 28,
+      "skip": 13,
+      "objects": 26,
+      "full": 14
+     },
+     "matrix": {
+      "collector -> None": 2,
+      "collector -> collector": 6,
+      "handler -> handler": 5,
+      "place -> None": 11,
+      "place -> collector": 2,
+      "place -> handler": 1,
+      "place -> place": 17
+     }
+    }
+   },
+   "term_map": {
+    "Wefab4730": "o",
+    "W4ae36796": "pa",
+    "W6ddf4f9e": "pe"
+   },
+   "status_occurrences": {
+    "W4ae36796 control clear": 4,
+    "W4ae36796 count clear": 38,
+    "W4ae36796 count qualified": 3,
+    "W6ddf4f9e control clear": 4,
+    "W6ddf4f9e control qualified": 1,
+    "W6ddf4f9e count clear": 32,
+    "W6ddf4f9e count qualified": 2,
+    "Wefab4730 count clear": 41,
+    "Wefab4730 count qualified": 5,
+    "Wefab4730 output clear": 22,
+    "Wefab4730 output qualified": 8
+   },
+   "status_objects": {
+    "W4ae36796 control": 3,
+    "W4ae36796 count": 38,
+    "W6ddf4f9e control": 4,
+    "W6ddf4f9e count": 32,
+    "Wefab4730 count": 41,
+    "Wefab4730 output": 22
+   },
+   "errors": [
+    [
+     "Ddff4b3b1",
+     "KN De(-) 1381",
+     20,
+     100
+    ],
+    [
+     "D6f593fcd",
+     "KN Db(-) 1232",
+     27,
+     77
+    ],
+    [
+     "Dcdb5a6e6",
+     "KN Dd(-) 5105",
+     6,
+     96
+    ],
+    [
+     "D71c39e31",
+     "KN Db(-) 1250",
+     7,
+     1
+    ],
+    [
+     "Da25e5b73",
+     "KN Dd(-) 1380",
+     4,
+     84
+    ],
+    [
+     "D27c767b6",
+     "KN Dd(-) 1291",
+     14,
+     4
+    ],
+    [
+     "Ddcb1c08e",
+     "KN De(-) 1383",
+     25,
+     15
+    ],
+    [
+     "D76af9efe",
+     "KN Df(-) 1469",
+     17,
+     27
+    ],
+    [
+     "D8e22eeff",
+     "KN Db(-) 1166",
+     4,
+     54
+    ],
+    [
+     "D550fc207",
+     "KN Db(-) 1340",
+     5,
+     25
+    ],
+    [
+     "D7c73b054",
+     "KN Db(-) 5359",
+     19,
+     89
+    ],
+    [
+     "D3b9410c3",
+     "KN Dd(-) 1283",
+     5,
+     95
+    ],
+    [
+     "Dedd90bda",
+     "KN Dc(-) 1122",
+     20,
+     70
+    ],
+    [
+     "Dc0df0f0d",
+     "KN Db(-) 5367",
+     23,
+     43
+    ],
+    [
+     "D1a50cdce",
+     "KN Db(-) 1329",
+     10,
+     60
+    ],
+    [
+     "Db93b8032",
+     "KN De(-) 1084",
+     2,
+     62
+    ],
+    [
+     "D11d4f3f0",
+     "KN Db(-) 5041",
+     10,
+     90
+    ],
+    [
+     "Dda06add1",
+     "KN Db(-) 1185",
+     36,
+     38
+    ],
+    [
+     "Dc4c5a2ad",
+     "KN De(-) 1409",
+     47,
+     27
+    ],
+    [
+     "Dd83c2304",
+     "KN Db(-) 1097",
+     2,
+     52
+    ],
+    [
+     "D797bf294",
+     "KN Db(-) 1274",
+     3,
+     53
+    ]
+   ],
+   "strict": {
+    "multi": {
+     "score": {
+      "n": 94,
+      "correct": 73,
+      "skip": 0,
+      "objects": 94,
+      "full": 73
+     },
+     "shuffle": {
+      "expected_hits": "215/93",
+      "comparable": 94
+     },
+     "by50": {
+      "n": 94,
+      "correct": 73,
+      "skip": 0,
+      "objects": 94,
+      "full": 73
+     },
+     "by10": {
+      "n": 94,
+      "correct": 43,
+      "skip": 0,
+      "objects": 94,
+      "full": 43
+     },
+     "median": {
+      "n": 94,
+      "correct": 2,
+      "skip": 0,
+      "objects": 94,
+      "full": 2
+     },
+     "copy": {
+      "n": 94,
+      "correct": 2,
+      "skip": 0,
+      "objects": 94,
+      "full": 2
+     },
+     "true_register": {
+      "count": 94
+     },
+     "draw3": {
+      "0": 52,
+      "1": 556,
+      "2": 2014,
+      "3": 2378
+     },
+     "draw4": {
+      "0": 12,
+      "1": 149,
+      "2": 894,
+      "3": 2168,
+      "4": 1777
+     },
+     "draw10": {
+      "3": 5,
+      "4": 29,
+      "5": 175,
+      "6": 540,
+      "7": 1209,
+      "8": 1569,
+      "9": 1108,
+      "10": 365
+     }
+    },
+    "repeated": {
+     "score": {
+      "n": 54,
+      "correct": 44,
+      "skip": 0,
+      "objects": 54,
+      "full": 44
+     },
+     "shuffle": {
+      "expected_hits": "82/53",
+      "comparable": 54
+     },
+     "by50": {
+      "n": 54,
+      "correct": 43,
+      "skip": 0,
+      "objects": 54,
+      "full": 43
+     },
+     "by10": {
+      "n": 54,
+      "correct": 30,
+      "skip": 0,
+      "objects": 54,
+      "full": 30
+     },
+     "median": {
+      "n": 54,
+      "correct": 1,
+      "skip": 0,
+      "objects": 54,
+      "full": 1
+     },
+     "copy": {
+      "n": 54,
+      "correct": 0,
+      "skip": 0,
+      "objects": 54,
+      "full": 0
+     },
+     "true_register": {
+      "count": 54
+     }
+    },
+    "single": {
+     "score": {
+      "n": 66,
+      "correct": 43,
+      "skip": 0,
+      "objects": 66,
+      "full": 43
+     },
+     "shuffle": {
+      "expected_hits": "43",
+      "comparable": 66
+     },
+     "by50": {
+      "n": 66,
+      "correct": 3,
+      "skip": 0,
+      "objects": 66,
+      "full": 3
+     },
+     "by10": {
+      "n": 66,
+      "correct": 0,
+      "skip": 0,
+      "objects": 66,
+      "full": 0
+     },
+     "median": {
+      "n": 66,
+      "correct": 0,
+      "skip": 0,
+      "objects": 66,
+      "full": 0
+     },
+     "copy": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "true_register": {
+      "count": 66
+     }
+    },
+    "output": {
+     "forecast": {
+      "n": 10,
+      "correct": 7,
+      "skip": 0,
+      "objects": 10,
+      "full": 7
+     },
+     "down": {
+      "n": 10,
+      "correct": 8,
+      "skip": 0,
+      "objects": 10,
+      "full": 8
+     },
+     "copy": {
+      "n": 10,
+      "correct": 0,
+      "skip": 0,
+      "objects": 10,
+      "full": 0
+     },
+     "cases": [
+      [
+       "Ddd44cc5f",
+       "KN Dk(1) 945",
+       {
+        "head": "110",
+        "prior": "8",
+        "target": "19",
+        "forecast": "39/2",
+        "down": "58/3",
+        "copy": "8",
+        "strict": true
+       }
+      ],
+      [
+       "D94d04029",
+       "KN Dk(1) 920",
+       {
+        "head": "60",
+        "prior": "8",
+        "target": "7",
+        "forecast": "7",
+        "down": "7",
+        "copy": "8",
+        "strict": true
+       }
+      ],
+      [
+       "D5b604b15",
+       "KN Dk(2) 1070",
+       {
+        "head": "100",
+        "prior": "7",
+        "target": "18",
+        "forecast": "18",
+        "down": "18",
+        "copy": "7",
+        "strict": true
+       }
+      ],
+      [
+       "D68c91738",
+       "KN Dk(2) 1071",
+       {
+        "head": "50",
+        "prior": "6",
+        "target": "19/3",
+        "forecast": "13/2",
+        "down": "19/3",
+        "copy": "6",
+        "strict": true
+       }
+      ],
+      [
+       "Dabadcc8f",
+       "KN Dk(2) 1064",
+       {
+        "head": "100",
+        "prior": "22/3",
+        "target": "53/3",
+        "forecast": "53/3",
+        "down": "53/3",
+        "copy": "22/3",
+        "strict": true
+       }
+      ],
+      [
+       "Da9ebabd5",
+       "KN Dk(2) 1072",
+       {
+        "head": "100",
+        "prior": "40/3",
+        "target": "35/3",
+        "forecast": "35/3",
+        "down": "35/3",
+        "copy": "40/3",
+        "strict": true
+       }
+      ],
+      [
+       "D3872afc6",
+       "KN Dk(2) 1076",
+       {
+        "head": "200",
+        "prior": "33",
+        "target": "17",
+        "forecast": "17",
+        "down": "17",
+        "copy": "33",
+        "strict": true
+       }
+      ],
+      [
+       "D0e9d1ec6",
+       "KN Dk(2) 1074",
+       {
+        "head": "100",
+        "prior": "19",
+        "target": "6",
+        "forecast": "6",
+        "down": "6",
+        "copy": "19",
+        "strict": true
+       }
+      ],
+      [
+       "D74383b4e",
+       "KN Dk(2) 1065",
+       {
+        "head": "100",
+        "prior": "34/3",
+        "target": "41/3",
+        "forecast": "41/3",
+        "down": "41/3",
+        "copy": "34/3",
+        "strict": true
+       }
+      ],
+      [
+       "Df6c06d0d",
+       "KN Dk(2) 1068",
+       {
+        "head": "114",
+        "prior": "26",
+        "target": "2",
+        "forecast": "5/2",
+        "down": "7/3",
+        "copy": "26",
+        "strict": true
+       }
+      ]
+     ]
+    },
+    "marker": {
+     "score": {
+      "n": 69,
+      "correct": 40,
+      "skip": 0,
+      "objects": 67,
+      "full": 38
+     },
+     "constants": {
+      "Wefab4730": {
+       "n": 69,
+       "correct": 33,
+       "skip": 0,
+       "objects": 67,
+       "full": 31
+      },
+      "W4ae36796": {
+       "n": 69,
+       "correct": 19,
+       "skip": 0,
+       "objects": 67,
+       "full": 18
+      },
+      "W6ddf4f9e": {
+       "n": 69,
+       "correct": 15,
+       "skip": 0,
+       "objects": 67,
+       "full": 14
+      }
+     },
+     "matrix": {
+      "W4ae36796 -> W4ae36796": 9,
+      "W4ae36796 -> Wefab4730": 10,
+      "W6ddf4f9e -> W4ae36796": 2,
+      "W6ddf4f9e -> Wefab4730": 13,
+      "Wb38ae1ea -> Wefab4730": 1,
+      "Wce40a5e4 -> Wefab4730": 1,
+      "Wefab4730 -> W4ae36796": 2,
+      "Wefab4730 -> Wefab4730": 31
+     }
+    },
+    "signs": {
+     "---": [
+      1,
+      1,
+      13
+     ],
+     "--0": [
+      1,
+      2,
+      13
+     ],
+     "--+": [
+      12,
+      13,
+      22
+     ],
+     "-0-": [
+      0,
+      0,
+      11
+     ],
+     "-00": [
+      0,
+      1,
+      11
+     ],
+     "-0+": [
+      11,
+      12,
+      20
+     ],
+     "-+-": [
+      13,
+      13,
+      29
+     ],
+     "-+0": [
+      13,
+      14,
+      29
+     ],
+     "-++": [
+      24,
+      25,
+      38
+     ],
+     "0--": [
+      2,
+      3,
+      13
+     ],
+     "0-0": [
+      2,
+      3,
+      12
+     ],
+     "0-+": [
+      13,
+      15,
+      22
+     ],
+     "00-": [
+      1,
+      2,
+      11
+     ],
+     "000": [
+      1,
+      2,
+      10
+     ],
+     "00+": [
+      12,
+      14,
+      20
+     ],
+     "0+-": [
+      14,
+      15,
+      29
+     ],
+     "0+0": [
+      14,
+      15,
+      28
+     ],
+     "0++": [
+      25,
+      27,
+      38
+     ],
+     "+--": [
+      18,
+      18,
+      27
+     ],
+     "+-0": [
+      18,
+      18,
+      26
+     ],
+     "+-+": [
+      30,
+      31,
+      37
+     ],
+     "+0-": [
+      17,
+      17,
+      25
+     ],
+     "+00": [
+      17,
+      17,
+      24
+     ],
+     "+0+": [
+      29,
+      30,
+      35
+     ],
+     "++-": [
+      31,
+      31,
+      43
+     ],
+     "++0": [
+      31,
+      31,
+      42
+     ],
+     "+++": [
+      43,
+      44,
+      53
+     ]
+    },
+    "signs_n": 53
+   },
+   "inclusive": {
+    "multi": {
+     "score": {
+      "n": 162,
+      "correct": 102,
+      "skip": 0,
+      "objects": 162,
+      "full": 102
+     },
+     "shuffle": {
+      "expected_hits": "606/161",
+      "comparable": 162
+     },
+     "by50": {
+      "n": 162,
+      "correct": 101,
+      "skip": 0,
+      "objects": 162,
+      "full": 101
+     },
+     "by10": {
+      "n": 162,
+      "correct": 64,
+      "skip": 0,
+      "objects": 162,
+      "full": 64
+     },
+     "median": {
+      "n": 162,
+      "correct": 4,
+      "skip": 0,
+      "objects": 162,
+      "full": 4
+     },
+     "copy": {
+      "n": 162,
+      "correct": 2,
+      "skip": 0,
+      "objects": 162,
+      "full": 2
+     },
+     "true_register": {
+      "count": 162
+     }
+    },
+    "repeated": {
+     "score": {
+      "n": 97,
+      "correct": 63,
+      "skip": 0,
+      "objects": 97,
+      "full": 63
+     },
+     "shuffle": {
+      "expected_hits": "145/48",
+      "comparable": 97
+     },
+     "by50": {
+      "n": 97,
+      "correct": 61,
+      "skip": 0,
+      "objects": 97,
+      "full": 61
+     },
+     "by10": {
+      "n": 97,
+      "correct": 46,
+      "skip": 0,
+      "objects": 97,
+      "full": 46
+     },
+     "median": {
+      "n": 97,
+      "correct": 3,
+      "skip": 0,
+      "objects": 97,
+      "full": 3
+     },
+     "copy": {
+      "n": 97,
+      "correct": 0,
+      "skip": 0,
+      "objects": 97,
+      "full": 0
+     },
+     "true_register": {
+      "count": 97
+     }
+    },
+    "single": {
+     "score": {
+      "n": 98,
+      "correct": 58,
+      "skip": 0,
+      "objects": 98,
+      "full": 58
+     },
+     "shuffle": {
+      "expected_hits": "58",
+      "comparable": 98
+     },
+     "by50": {
+      "n": 98,
+      "correct": 4,
+      "skip": 0,
+      "objects": 98,
+      "full": 4
+     },
+     "by10": {
+      "n": 98,
+      "correct": 0,
+      "skip": 0,
+      "objects": 98,
+      "full": 0
+     },
+     "median": {
+      "n": 98,
+      "correct": 0,
+      "skip": 0,
+      "objects": 98,
+      "full": 0
+     },
+     "copy": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     },
+     "true_register": {
+      "count": 98
+     }
+    },
+    "output": {
+     "forecast": {
+      "n": 14,
+      "correct": 8,
+      "skip": 0,
+      "objects": 14,
+      "full": 8
+     },
+     "down": {
+      "n": 14,
+      "correct": 10,
+      "skip": 0,
+      "objects": 14,
+      "full": 10
+     },
+     "copy": {
+      "n": 14,
+      "correct": 0,
+      "skip": 0,
+      "objects": 14,
+      "full": 0
+     },
+     "cases": [
+      [
+       "D6a09057a",
+       "KN Dk(2) 1075",
+       {
+        "head": "100",
+        "prior": "10",
+        "target": "12",
+        "forecast": "15",
+        "down": "15",
+        "copy": "10",
+        "strict": false
+       }
+      ],
+      [
+       "Ddd44cc5f",
+       "KN Dk(1) 945",
+       {
+        "head": "110",
+        "prior": "8",
+        "target": "19",
+        "forecast": "39/2",
+        "down": "58/3",
+        "copy": "8",
+        "strict": true
+       }
+      ],
+      [
+       "D98509f0d",
+       "KN Dk(-) 5403",
+       {
+        "head": "100",
+        "prior": "59/3",
+        "target": "4",
+        "forecast": "16/3",
+        "down": "16/3",
+        "copy": "59/3",
+        "strict": false
+       }
+      ],
+      [
+       "D94d04029",
+       "KN Dk(1) 920",
+       {
+        "head": "60",
+        "prior": "8",
+        "target": "7",
+        "forecast": "7",
+        "down": "7",
+        "copy": "8",
+        "strict": true
+       }
+      ],
+      [
+       "D5b604b15",
+       "KN Dk(2) 1070",
+       {
+        "head": "100",
+        "prior": "7",
+        "target": "18",
+        "forecast": "18",
+        "down": "18",
+        "copy": "7",
+        "strict": true
+       }
+      ],
+      [
+       "D68c91738",
+       "KN Dk(2) 1071",
+       {
+        "head": "50",
+        "prior": "6",
+        "target": "19/3",
+        "forecast": "13/2",
+        "down": "19/3",
+        "copy": "6",
+        "strict": true
+       }
+      ],
+      [
+       "Dabadcc8f",
+       "KN Dk(2) 1064",
+       {
+        "head": "100",
+        "prior": "22/3",
+        "target": "53/3",
+        "forecast": "53/3",
+        "down": "53/3",
+        "copy": "22/3",
+        "strict": true
+       }
+      ],
+      [
+       "Da9ebabd5",
+       "KN Dk(2) 1072",
+       {
+        "head": "100",
+        "prior": "40/3",
+        "target": "35/3",
+        "forecast": "35/3",
+        "down": "35/3",
+        "copy": "40/3",
+        "strict": true
+       }
+      ],
+      [
+       "D6a2143ab",
+       "KN Dk(2) 1073",
+       {
+        "head": "50",
+        "prior": "20/3",
+        "target": "17/3",
+        "forecast": "35/6",
+        "down": "17/3",
+        "copy": "20/3",
+        "strict": false
+       }
+      ],
+      [
+       "D777e6e9d",
+       "KN Dk(2) 5566",
+       {
+        "head": "100",
+        "prior": "9",
+        "target": "16",
+        "forecast": "16",
+        "down": "16",
+        "copy": "9",
+        "strict": false
+       }
+      ],
+      [
+       "D3872afc6",
+       "KN Dk(2) 1076",
+       {
+        "head": "200",
+        "prior": "33",
+        "target": "17",
+        "forecast": "17",
+        "down": "17",
+        "copy": "33",
+        "strict": true
+       }
+      ],
+      [
+       "D0e9d1ec6",
+       "KN Dk(2) 1074",
+       {
+        "head": "100",
+        "prior": "19",
+        "target": "6",
+        "forecast": "6",
+        "down": "6",
+        "copy": "19",
+        "strict": true
+       }
+      ],
+      [
+       "D74383b4e",
+       "KN Dk(2) 1065",
+       {
+        "head": "100",
+        "prior": "34/3",
+        "target": "41/3",
+        "forecast": "41/3",
+        "down": "41/3",
+        "copy": "34/3",
+        "strict": true
+       }
+      ],
+      [
+       "Df6c06d0d",
+       "KN Dk(2) 1068",
+       {
+        "head": "114",
+        "prior": "26",
+        "target": "2",
+        "forecast": "5/2",
+        "down": "7/3",
+        "copy": "26",
+        "strict": true
+       }
+      ]
+     ]
+    },
+    "marker": {
+     "score": {
+      "n": 117,
+      "correct": 68,
+      "skip": 0,
+      "objects": 112,
+      "full": 66
+     },
+     "constants": {
+      "Wefab4730": {
+       "n": 117,
+       "correct": 55,
+       "skip": 0,
+       "objects": 112,
+       "full": 53
+      },
+      "W4ae36796": {
+       "n": 117,
+       "correct": 34,
+       "skip": 0,
+       "objects": 112,
+       "full": 30
+      },
+      "W6ddf4f9e": {
+       "n": 117,
+       "correct": 26,
+       "skip": 0,
+       "objects": 112,
+       "full": 22
+      }
+     },
+     "matrix": {
+      "W4ae36796 -> W4ae36796": 19,
+      "W4ae36796 -> Wefab4730": 15,
+      "W6ddf4f9e -> W4ae36796": 5,
+      "W6ddf4f9e -> Wefab4730": 21,
+      "Wb38ae1ea -> Wefab4730": 1,
+      "Wce40a5e4 -> Wefab4730": 1,
+      "Wefab4730 -> W4ae36796": 6,
+      "Wefab4730 -> Wefab4730": 49
+     }
+    },
+    "signs": {
+     "---": [
+      2,
+      2,
+      19
+     ],
+     "--0": [
+      2,
+      4,
+      19
+     ],
+     "--+": [
+      17,
+      18,
+      31
+     ],
+     "-0-": [
+      1,
+      1,
+      18
+     ],
+     "-00": [
+      1,
+      4,
+      20
+     ],
+     "-0+": [
+      16,
+      17,
+      31
+     ],
+     "-+-": [
+      19,
+      19,
+      42
+     ],
+     "-+0": [
+      19,
+      21,
+      43
+     ],
+     "-++": [
+      37,
+      38,
+      57
+     ],
+     "0--": [
+      2,
+      3,
+      20
+     ],
+     "0-0": [
+      2,
+      4,
+      19
+     ],
+     "0-+": [
+      17,
+      19,
+      32
+     ],
+     "00-": [
+      1,
+      2,
+      19
+     ],
+     "000": [
+      1,
+      4,
+      20
+     ],
+     "00+": [
+      16,
+      18,
+      32
+     ],
+     "0+-": [
+      19,
+      20,
+      43
+     ],
+     "0+0": [
+      19,
+      21,
+      43
+     ],
+     "0++": [
+      37,
+      39,
+      58
+     ],
+     "+--": [
+      25,
+      26,
+      45
+     ],
+     "+-0": [
+      25,
+      27,
+      44
+     ],
+     "+-+": [
+      41,
+      43,
+      58
+     ],
+     "+0-": [
+      24,
+      25,
+      44
+     ],
+     "+00": [
+      24,
+      27,
+      45
+     ],
+     "+0+": [
+      40,
+      42,
+      58
+     ],
+     "++-": [
+      43,
+      44,
+      68
+     ],
+     "++0": [
+      43,
+      45,
+      68
+     ],
+     "+++": [
+      62,
+      64,
+      84
+     ]
+    },
+    "signs_n": 99
+   }
+  },
+  "PY": {
+   "register": {
+    "score": {
+     "n": 21,
+     "correct": 21,
+     "skip": 0,
+     "objects": 21,
+     "full": 21
+    },
+    "table": {
+     "assessment -> assessment": 12,
+     "control -> control": 9
+    }
+   },
+   "strict": {
+    "calls": {
+     "n": 48,
+     "correct": 30,
+     "skip": 0,
+     "objects": 12,
+     "full": 3
+    },
+    "call_matrix": {
+     "arrears -> arrears": 6,
+     "connector -> party": 8,
+     "district -> district": 10,
+     "nonpayment -> nonpayment": 6,
+     "party -> qualifier": 6,
+     "payment -> payment": 2,
+     "previous_year -> qualifier": 4,
+     "shortfall -> shortfall": 6
+    },
+    "status": {
+     "n": 20,
+     "correct": 20,
+     "skip": 0,
+     "objects": 11,
+     "full": 11
+    },
+    "status_swap": {
+     "n": 20,
+     "correct": 0,
+     "skip": 0,
+     "objects": 11,
+     "full": 0
+    },
+    "by_word": {
+     "a-pu-do-si": {
+      "n": 2,
+      "correct": 2,
+      "skip": 0,
+      "objects": 2,
+      "full": 2
+     },
+     "o-u-di-do-si": {
+      "n": 6,
+      "correct": 6,
+      "skip": 0,
+      "objects": 5,
+      "full": 5
+     },
+     "o-pe-ro": {
+      "n": 6,
+      "correct": 6,
+      "skip": 0,
+      "objects": 5,
+      "full": 5
+     },
+     "o": {
+      "n": 6,
+      "correct": 6,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     }
+    },
+    "by_grade": {
+     "lexical": {
+      "n": 14,
+      "correct": 14,
+      "skip": 0,
+      "objects": 11,
+      "full": 11
+     },
+     "context": {
+      "n": 6,
+      "correct": 6,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     },
+     "uncertain": {
+      "n": 0,
+      "correct": 0,
+      "skip": 0,
+      "objects": 0,
+      "full": 0
+     }
+    },
+    "party": {
+     "n": 7,
+     "correct": 0,
+     "skip": 1,
+     "objects": 6,
+     "full": 0
+    },
+    "locality": {
+     "n": 10,
+     "correct": 10,
+     "skip": 0,
+     "objects": 10,
+     "full": 10
+    },
+    "control_calls": 0,
+    "paired_assessments": {
+     "n": 11,
+     "correct": 11,
+     "skip": 0,
+     "objects": 11,
+     "full": 11
+    },
+    "subtraction": {
+     "n": 4,
+     "correct": 4,
+     "skip": 0,
+     "objects": 2,
+     "full": 2
+    },
+    "copy_prior": {
+     "n": 4,
+     "correct": 0,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "copy_gross": {
+     "n": 4,
+     "correct": 0,
+     "skip": 0,
+     "objects": 2,
+     "full": 0
+    },
+    "subtraction_cases": [
+     [
+      "PY Ma(-) 346",
+      "*146",
+      18,
+      14,
+      4,
+      4
+     ],
+     [
+      "PY Ma(-) 222",
+      "*146",
+      23,
+      10,
+      13,
+      13
+     ],
+     [
+      "PY Ma(-) 222",
+      "RI",
+      23,
+      22,
+      1,
+      1
+     ],
+     [
+      "PY Ma(-) 222",
+      "*152",
+      10,
+      8,
+      2,
+      2
+     ]
+    ],
+    "ratios": {
+     "n": 32,
+     "correct": 26,
+     "skip": 0,
+     "objects": 7,
+     "full": 4
+    },
+    "copy_first": {
+     "n": 25,
+     "correct": 7,
+     "skip": 0,
+     "objects": 7,
+     "full": 1
+    },
+    "medians": {
+     "n": 32,
+     "correct": 13,
+     "skip": 0,
+     "objects": 7,
+     "full": 2
+    },
+    "shuffled": {
+     "I1873855": {
+      "expected_hits": "1",
+      "comparable": 7
+     },
+     "I3198310": {
+      "expected_hits": "1",
+      "comparable": 7
+     },
+     "I5290531": {
+      "expected_hits": "6/5",
+      "comparable": 6
+     },
+     "I3926504": {
+      "expected_hits": "6/5",
+      "comparable": 6
+     },
+     "I5163673": {
+      "expected_hits": "6/5",
+      "comparable": 6
+     }
+    }
+   },
+   "inclusive": {
+    "calls": {
+     "n": 55,
+     "correct": 35,
+     "skip": 0,
+     "objects": 12,
+     "full": 3
+    },
+    "call_matrix": {
+     "arrears -> arrears": 7,
+     "connector -> party": 8,
+     "district -> district": 11,
+     "nonpayment -> nonpayment": 8,
+     "party -> qualifier": 7,
+     "payment -> payment": 2,
+     "previous_year -> qualifier": 5,
+     "shortfall -> shortfall": 7
+    },
+    "status": {
+     "n": 24,
+     "correct": 24,
+     "skip": 0,
+     "objects": 12,
+     "full": 12
+    },
+    "status_swap": {
+     "n": 24,
+     "correct": 0,
+     "skip": 0,
+     "objects": 12,
+     "full": 0
+    },
+    "by_word": {
+     "a-pu-do-si": {
+      "n": 2,
+      "correct": 2,
+      "skip": 0,
+      "objects": 2,
+      "full": 2
+     },
+     "o-u-di-do-si": {
+      "n": 8,
+      "correct": 8,
+      "skip": 0,
+      "objects": 7,
+      "full": 7
+     },
+     "o-pe-ro": {
+      "n": 7,
+      "correct": 7,
+      "skip": 0,
+      "objects": 6,
+      "full": 6
+     },
+     "o": {
+      "n": 7,
+      "correct": 7,
+      "skip": 0,
+      "objects": 4,
+      "full": 4
+     }
+    },
+    "by_grade": {
+     "lexical": {
+      "n": 17,
+      "correct": 17,
+      "skip": 0,
+      "objects": 12,
+      "full": 12
+     },
+     "context": {
+      "n": 6,
+      "correct": 6,
+      "skip": 0,
+      "objects": 3,
+      "full": 3
+     },
+     "uncertain": {
+      "n": 1,
+      "correct": 1,
+      "skip": 0,
+      "objects": 1,
+      "full": 1
+     }
+    },
+    "party": {
+     "n": 9,
+     "correct": 0,
+     "skip": 2,
+     "objects": 7,
+     "full": 0
+    },
+    "locality": {
+     "n": 11,
+     "correct": 11,
+     "skip": 0,
+     "objects": 11,
+     "full": 11
+    },
+    "control_calls": 0,
+    "paired_assessments": {
+     "n": 11,
+     "correct": 11,
+     "skip": 0,
+     "objects": 11,
+     "full": 11
+    },
+    "subtraction": {
+     "n": 6,
+     "correct": 5,
+     "skip": 0,
+     "objects": 3,
+     "full": 2
+    },
+    "copy_prior": {
+     "n": 6,
+     "correct": 0,
+     "skip": 0,
+     "objects": 3,
+     "full": 0
+    },
+    "copy_gross": {
+     "n": 6,
+     "correct": 0,
+     "skip": 0,
+     "objects": 3,
+     "full": 0
+    },
+    "subtraction_cases": [
+     [
+      "PY Ma(-) 346",
+      "*146",
+      18,
+      14,
+      4,
+      4
+     ],
+     [
+      "PY Ma(-) 346",
+      "RI",
+      18,
+      16,
+      2,
+      2
+     ],
+     [
+      "PY Ma(-) 216",
+      "KE",
+      20,
+      1,
+      19,
+      3
+     ],
+     [
+      "PY Ma(-) 222",
+      "*146",
+      23,
+      10,
+      13,
+      13
+     ],
+     [
+      "PY Ma(-) 222",
+      "RI",
+      23,
+      22,
+      1,
+      1
+     ],
+     [
+      "PY Ma(-) 222",
+      "*152",
+      10,
+      8,
+      2,
+      2
+     ]
+    ],
+    "ratios": {
+     "n": 54,
+     "correct": 37,
+     "skip": 0,
+     "objects": 11,
+     "full": 4
+    },
+    "copy_first": {
+     "n": 43,
+     "correct": 11,
+     "skip": 0,
+     "objects": 11,
+     "full": 0
+    },
+    "medians": {
+     "n": 54,
+     "correct": 17,
+     "skip": 0,
+     "objects": 11,
+     "full": 1
+    },
+    "shuffled": {
+     "I1873855": {
+      "expected_hits": "3/5",
+      "comparable": 11
+     },
+     "I3198310": {
+      "expected_hits": "3/5",
+      "comparable": 11
+     },
+     "I5290531": {
+      "expected_hits": "13/10",
+      "comparable": 11
+     },
+     "I3926504": {
+      "expected_hits": "16/9",
+      "comparable": 10
+     },
+     "I5163673": {
+      "expected_hits": "9/5",
+      "comparable": 11
+     }
+    }
+   },
+   "nominations": [
+    [
+     "D0897478",
+     ".1",
+     2,
+     1
+    ],
+    [
+     "D0897478",
+     ".1",
+     5,
+     1
+    ],
+    [
+     "D6934839",
+     ".1",
+     3,
+     1
+    ],
+    [
+     "D6934839",
+     ".1",
+     6,
+     1
+    ],
+    [
+     "D8083956",
+     ".1",
+     8,
+     -1
+    ],
+    [
+     "D8083956",
+     ".1",
+     13,
+     -1
+    ]
+   ],
+   "explicit": {
+    "changes": 4,
+    "objects": 3,
+    "nominated": 6,
+    "object_overlap": 1,
+    "positions": 0,
+    "sign": 0,
+    "opposite": 0,
+    "exact": 0
+   },
+   "possible": {
+    "changes": 1,
+    "objects": 1,
+    "nominated": 6,
+    "object_overlap": 0,
+    "positions": 0,
+    "sign": 0,
+    "opposite": 0,
+    "exact": 0
+   },
+   "inferred": {
+    "changes": 1,
+    "objects": 1,
+    "nominated": 6,
+    "object_overlap": 0,
+    "positions": 0,
+    "sign": 0,
+    "opposite": 0,
+    "exact": 0
+   }
+  }
+ }
+}

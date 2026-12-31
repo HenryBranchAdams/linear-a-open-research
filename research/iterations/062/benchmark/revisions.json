@@ -1,0 +1,353 @@
+{
+ "schema": 1,
+ "source": "LiBER, CNR. Apparatus on each cited tablet, inspected 31 December 2026. Original evidence notes.",
+ "positions": "Line and zero-based token index on the masked DĀMOS derivative. See PROTOCOL.md.",
+ "documents": [
+  {
+   "document": "D0069459",
+   "series": "Ma",
+   "number": 90,
+   "source": "https://liber.cnr.it/tablet/view/5093",
+   "review": "Puncta at .1 and by and below .2. No numerical correction identified.",
+   "changes": []
+  },
+  {
+   "document": "D3354325",
+   "series": "Ma",
+   "number": 120,
+   "source": "https://liber.cnr.it/tablet/view/5094",
+   "review": "Disjoined pieces 120 and 121 form one uncertain association. Erasures at .1 *152 and .2 -we.",
+   "changes": []
+  },
+  {
+   "document": "D7190255",
+   "series": "Ma",
+   "number": 123,
+   "source": "https://liber.cnr.it/tablet/view/5095",
+   "review": "Erased material between RI M 1 and ME 10 on .3, possibly KE M and *152. No amounts supplied.",
+   "changes": []
+  },
+  {
+   "document": "D4900928",
+   "series": "Ma",
+   "number": 124,
+   "source": "https://liber.cnr.it/tablet/view/5096",
+   "review": "Possible old hundreds beneath .1 ME. Palimpsest may instead explain lower .2 unit traces.",
+   "changes": [
+    {
+     "line": ".2",
+     "index": 6,
+     "before": [
+      2,
+      3
+     ],
+     "after": 1,
+     "grade": "possible",
+     "note": "Older writing may belong to another layer"
+    }
+   ]
+  },
+  {
+   "document": "D4753434",
+   "series": "Ma",
+   "number": 126,
+   "source": "https://liber.cnr.it/tablet/view/5097",
+   "review": "Possible erased O M at .2 end on a palimpsest.",
+   "changes": []
+  },
+  {
+   "document": "D3106827",
+   "series": "Ma",
+   "number": 193,
+   "source": "https://liber.cnr.it/tablet/view/5098",
+   "review": "Reworking at .1 ME 362 and in .2 and .3. Several possible numeral readings of .3 final ME. No established former number.",
+   "changes": []
+  },
+  {
+   "document": "D6814894",
+   "series": "Ma",
+   "number": 216,
+   "source": "https://liber.cnr.it/tablet/view/5099",
+   "review": "An erased M by *152 and a possible shared O with o-pe-ro at .3. No prior amount fixed.",
+   "changes": []
+  },
+  {
+   "document": "D6923705",
+   "series": "Ma",
+   "number": 221,
+   "source": "https://liber.cnr.it/tablet/view/5100",
+   "review": "Two unit revisions on .2. No prior amount assigned to upper damaged figures.",
+   "changes": [
+    {
+     "line": ".2",
+     "index": 7,
+     "before": [
+      2
+     ],
+     "after": 1,
+     "grade": "explicit",
+     "note": "First item in clause"
+    },
+    {
+     "line": ".2",
+     "index": 10,
+     "before": [
+      2
+     ],
+     "after": 1,
+     "grade": "explicit",
+     "note": "Second item in same clause"
+    }
+   ]
+  },
+  {
+   "document": "D8814598",
+   "series": "Ma",
+   "number": 222,
+   "source": "https://liber.cnr.it/tablet/view/5101",
+   "review": "Fragment addition. No numerical correction identified.",
+   "changes": []
+  },
+  {
+   "document": "D5149835",
+   "series": "Ma",
+   "number": 225,
+   "source": "https://liber.cnr.it/tablet/view/5102",
+   "review": "Two .2 unit revisions below. LiBER upper RI M reads 27 uncertain at break against DĀMOS 28. This difference is editorial.",
+   "changes": [
+    {
+     "line": ".2b",
+     "index": 15,
+     "before": [
+      2
+     ],
+     "after": 1,
+     "grade": "explicit",
+     "note": "First item following o"
+    },
+    {
+     "line": ".2b",
+     "index": 18,
+     "before": [
+      2
+     ],
+     "after": 1,
+     "grade": "explicit",
+     "note": "Second item in same clause"
+    }
+   ]
+  },
+  {
+   "document": "D5777786",
+   "series": "Ma",
+   "number": 244,
+   "source": "https://liber.cnr.it/tablet/view/5103",
+   "review": "Layers of earlier writing and erasure may coincide. Exclude .2 wording from active statements.",
+   "changes": []
+  },
+  {
+   "document": "D8083956",
+   "series": "Ma",
+   "number": 330,
+   "source": "https://liber.cnr.it/tablet/view/5104",
+   "review": "Earlier ruling or text, especially on .3. No recoverable pair of numbers.",
+   "changes": []
+  },
+  {
+   "document": "D4899622",
+   "series": "Ma",
+   "number": 333,
+   "source": "https://liber.cnr.it/tablet/view/5105",
+   "review": "Lower indications and earlier text. LiBER suggests upper 1000 may be complete.",
+   "changes": []
+  },
+  {
+   "document": "D5344387",
+   "series": "Ma",
+   "number": 346,
+   "source": "https://liber.cnr.it/tablet/view/5106",
+   "review": "Rewritten payment heading onset. Revision of the o *146 block and extensive erasure later in .2. A possible o at the break has no secure numeral.",
+   "changes": [
+    {
+     "line": ".2",
+     "index": 5,
+     "before": [
+      5
+     ],
+     "after": 4,
+     "grade": "explicit",
+     "note": "Block over erasure. Earlier surrounding quantities unknown"
+    }
+   ]
+  },
+  {
+   "document": "D5232664",
+   "series": "Ma",
+   "number": 365,
+   "source": "https://liber.cnr.it/tablet/view/5107",
+   "review": "Punctum after bare ME leaves its number open. An erased M before N in .2 involves the measure, without an explicit old quantity.",
+   "changes": []
+  },
+  {
+   "document": "D0897478",
+   "series": "Ma",
+   "number": 378,
+   "source": "https://liber.cnr.it/tablet/view/5108",
+   "review": "On .2a an uncertain unit versus a separator is editorial. At .2 KE M a second unit was erased.",
+   "changes": [
+    {
+     "line": ".2b",
+     "index": 12,
+     "before": [
+      2
+     ],
+     "after": 1,
+     "grade": "explicit",
+     "note": "Removal of second unit within overwritten block"
+    }
+   ]
+  },
+  {
+   "document": "D1003680",
+   "series": "Ma",
+   "number": 393,
+   "source": "https://liber.cnr.it/tablet/view/5109",
+   "review": "Possible upper O M correction, and a punctum after payment ME. Lower O M in LiBER against a DĀMOS zero character.",
+   "changes": [
+    {
+     "line": ".1",
+     "index": 14,
+     "before": [
+      6
+     ],
+     "after": 5,
+     "grade": "possible",
+     "note": "Apparatus states uncertainty"
+    }
+   ]
+  },
+  {
+   "document": "D6934839",
+   "series": "Ma",
+   "number": 397,
+   "source": "https://liber.cnr.it/tablet/view/5110",
+   "review": "LiBER sets the upper KE M reading at a minimum of 4, against the DĀMOS visible 2 at break. No recovered earlier number. Lower RI may lack its M.",
+   "changes": []
+  },
+  {
+   "document": "D8383183",
+   "series": "Ta",
+   "number": 641,
+   "source": "https://liber.cnr.it/tablet/view/5344",
+   "review": "Second unit and next entry on .1 over erasure. Possible initial omission. Additional erasures in .1 and .2.",
+   "changes": [
+    {
+     "line": ".1b",
+     "index": 8,
+     "before": [
+      1
+     ],
+     "after": 2,
+     "grade": "inferred",
+     "note": "Missed stroke hypothesis. No former completed total recorded"
+    }
+   ]
+  },
+  {
+   "document": "D0450063",
+   "series": "Ta",
+   "number": 642,
+   "source": "https://liber.cnr.it/tablet/view/5345",
+   "review": "Several qualifiers rewritten on .1 and .3.",
+   "changes": []
+  },
+  {
+   "document": "D7617085",
+   "series": "Ta",
+   "number": 707,
+   "source": "https://liber.cnr.it/tablet/view/5346",
+   "review": "Top-edge continuation. Multiple lexical erasures on .1 and .2.",
+   "changes": []
+  },
+  {
+   "document": "D0236464",
+   "series": "Ta",
+   "number": 708,
+   "source": "https://liber.cnr.it/tablet/view/5347",
+   "review": "Subdivided .2 with overwritten wording and possible older text.",
+   "changes": []
+  },
+  {
+   "document": "D3293717",
+   "series": "Ta",
+   "number": 709,
+   "source": "https://liber.cnr.it/tablet/view/5348",
+   "review": "Amounts and phrases on .1 and .2 over erased writing, without identified old numerals.",
+   "changes": []
+  },
+  {
+   "document": "D3173396",
+   "series": "Ta",
+   "number": 710,
+   "source": "https://liber.cnr.it/tablet/view/5349",
+   "review": "Old ruling and previous writing. No identified old amount.",
+   "changes": []
+  },
+  {
+   "document": "D6617230",
+   "series": "Ta",
+   "number": 711,
+   "source": "https://liber.cnr.it/tablet/view/5350",
+   "review": "Header onset of au- overwritten. Several .2 and .3 erasures.",
+   "changes": []
+  },
+  {
+   "document": "D0178331",
+   "series": "Ta",
+   "number": 713,
+   "source": "https://liber.cnr.it/tablet/view/5351",
+   "review": "Possible previous writing under phrase including 1 on .2. No previous figure identified.",
+   "changes": []
+  },
+  {
+   "document": "D8969241",
+   "series": "Ta",
+   "number": 714,
+   "source": "https://liber.cnr.it/tablet/view/5352",
+   "review": "Erased .2 phrase. LiBER interprets the DĀMOS final unit after po-ni-ki-pi on .2 as a divider. An editorial alternative.",
+   "changes": []
+  },
+  {
+   "document": "D0611662",
+   "series": "Ta",
+   "number": 715,
+   "source": "https://liber.cnr.it/tablet/view/5353",
+   "review": "Possible reading boundary on .1. No numerical correction identified.",
+   "changes": []
+  },
+  {
+   "document": "D8441181",
+   "series": "Ta",
+   "number": 716,
+   "source": "https://liber.cnr.it/tablet/view/5354",
+   "review": "Earlier writing and erasure by initial ku-. No numerical correction identified.",
+   "changes": []
+  },
+  {
+   "document": "D6835587",
+   "series": "Ta",
+   "number": 721,
+   "source": "https://liber.cnr.it/tablet/view/5355",
+   "review": "Ending -we incorporates earlier separator, possible .3 erasure. A former numeral is not specified by this apparatus.",
+   "changes": []
+  },
+  {
+   "document": "D8017416",
+   "series": "Ta",
+   "number": 722,
+   "source": "https://liber.cnr.it/tablet/view/5356",
+   "review": "Earlier item signs at right and multiple overwritten phrases. No numerical correction identified.",
+   "changes": []
+  }
+ ]
+}

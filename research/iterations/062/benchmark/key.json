@@ -1,0 +1,7706 @@
+{
+ "schema": 1,
+ "attribution": "DĀMOS, F. Aurora, University of Oslo, https://damos.hf.uio.no/, CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/. Selected, normalized, pseudonymized and annotated.",
+ "source_sha256": "eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2",
+ "direction_note": "Institutional context only. No direct physical direction assigned.",
+ "documents": {
+  "D0069459": {
+   "damos_id": "4721",
+   "heading_short": "PY Ma(-) 90",
+   "url": "https://damos.hf.uio.no/4721",
+   "joins": null,
+   "series": "Ma",
+   "number": 90,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D0178331": {
+   "damos_id": "4979",
+   "heading_short": "PY Ta(-) 713",
+   "url": "https://damos.hf.uio.no/4979",
+   "joins": null,
+   "series": "Ta",
+   "number": 713,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D0236464": {
+   "damos_id": "4975",
+   "heading_short": "PY Ta(-) 708",
+   "url": "https://damos.hf.uio.no/4975",
+   "joins": "+ fr.",
+   "series": "Ta",
+   "number": 708,
+   "split": "holdout",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D0450063": {
+   "damos_id": "4973",
+   "heading_short": "PY Ta(-) 642",
+   "url": "https://damos.hf.uio.no/4973",
+   "joins": "+ fr.",
+   "series": "Ta",
+   "number": 642,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D0611662": {
+   "damos_id": "4981",
+   "heading_short": "PY Ta(-) 715",
+   "url": "https://damos.hf.uio.no/4981",
+   "joins": "+ fr.",
+   "series": "Ta",
+   "number": 715,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D0897478": {
+   "damos_id": "4736",
+   "heading_short": "PY Ma(-) 378",
+   "url": "https://damos.hf.uio.no/4736",
+   "joins": null,
+   "series": "Ma",
+   "number": 378,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D1003680": {
+   "damos_id": "4737",
+   "heading_short": "PY Ma(-) 393",
+   "url": "https://damos.hf.uio.no/4737",
+   "joins": null,
+   "series": "Ma",
+   "number": 393,
+   "split": "holdout",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D3106827": {
+   "damos_id": "4726",
+   "heading_short": "PY Ma(-) 193",
+   "url": "https://damos.hf.uio.no/4726",
+   "joins": null,
+   "series": "Ma",
+   "number": 193,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D3173396": {
+   "damos_id": "4977",
+   "heading_short": "PY Ta(-) 710",
+   "url": "https://damos.hf.uio.no/4977",
+   "joins": null,
+   "series": "Ta",
+   "number": 710,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D3293717": {
+   "damos_id": "4976",
+   "heading_short": "PY Ta(-) 709",
+   "url": "https://damos.hf.uio.no/4976",
+   "joins": "+ 712 + fr.",
+   "series": "Ta",
+   "number": 709,
+   "split": "holdout",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D3354325": {
+   "damos_id": "4722",
+   "heading_short": "PY Ma(-) 120",
+   "url": "https://damos.hf.uio.no/4722",
+   "joins": "[+] 121",
+   "series": "Ma",
+   "number": 120,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D4753434": {
+   "damos_id": "4725",
+   "heading_short": "PY Ma(-) 126",
+   "url": "https://damos.hf.uio.no/4725",
+   "joins": null,
+   "series": "Ma",
+   "number": 126,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D4899622": {
+   "damos_id": "4733",
+   "heading_short": "PY Ma(-) 333",
+   "url": "https://damos.hf.uio.no/4733",
+   "joins": "[+] 526 + fr. [+] fr.",
+   "series": "Ma",
+   "number": 333,
+   "split": "holdout",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D4900928": {
+   "damos_id": "4724",
+   "heading_short": "PY Ma(-) 124",
+   "url": "https://damos.hf.uio.no/4724",
+   "joins": "+ fr.",
+   "series": "Ma",
+   "number": 124,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D5149835": {
+   "damos_id": "4730",
+   "heading_short": "PY Ma(-) 225",
+   "url": "https://damos.hf.uio.no/4730",
+   "joins": null,
+   "series": "Ma",
+   "number": 225,
+   "split": "holdout",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D5232664": {
+   "damos_id": "4735",
+   "heading_short": "PY Ma(-) 365",
+   "url": "https://damos.hf.uio.no/4735",
+   "joins": "+ frr.: 3 + fr.",
+   "series": "Ma",
+   "number": 365,
+   "split": "holdout",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D5344387": {
+   "damos_id": "4734",
+   "heading_short": "PY Ma(-) 346",
+   "url": "https://damos.hf.uio.no/4734",
+   "joins": "+ fr.",
+   "series": "Ma",
+   "number": 346,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D5777786": {
+   "damos_id": "4731",
+   "heading_short": "PY Ma(-) 244",
+   "url": "https://damos.hf.uio.no/4731",
+   "joins": "+ 335 + 1504 + frr.: 3",
+   "series": "Ma",
+   "number": 244,
+   "split": "holdout",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D6617230": {
+   "damos_id": "4978",
+   "heading_short": "PY Ta(-) 711",
+   "url": "https://damos.hf.uio.no/4978",
+   "joins": null,
+   "series": "Ta",
+   "number": 711,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D6814894": {
+   "damos_id": "4727",
+   "heading_short": "PY Ma(-) 216",
+   "url": "https://damos.hf.uio.no/4727",
+   "joins": "+ 503 + fr.",
+   "series": "Ma",
+   "number": 216,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D6835587": {
+   "damos_id": "4983",
+   "heading_short": "PY Ta(-) 721",
+   "url": "https://damos.hf.uio.no/4983",
+   "joins": null,
+   "series": "Ta",
+   "number": 721,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D6923705": {
+   "damos_id": "4728",
+   "heading_short": "PY Ma(-) 221",
+   "url": "https://damos.hf.uio.no/4728",
+   "joins": null,
+   "series": "Ma",
+   "number": 221,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D6934839": {
+   "damos_id": "4738",
+   "heading_short": "PY Ma(-) 397",
+   "url": "https://damos.hf.uio.no/4738",
+   "joins": "[+] 1048  + fr.",
+   "series": "Ma",
+   "number": 397,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D7190255": {
+   "damos_id": "4723",
+   "heading_short": "PY Ma(-) 123",
+   "url": "https://damos.hf.uio.no/4723",
+   "joins": null,
+   "series": "Ma",
+   "number": 123,
+   "split": "holdout",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D7617085": {
+   "damos_id": "4974",
+   "heading_short": "PY Ta(-) 707",
+   "url": "https://damos.hf.uio.no/4974",
+   "joins": "+ fr.",
+   "series": "Ta",
+   "number": 707,
+   "split": "holdout",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D8017416": {
+   "damos_id": "4984",
+   "heading_short": "PY Ta(-) 722",
+   "url": "https://damos.hf.uio.no/4984",
+   "joins": null,
+   "series": "Ta",
+   "number": 722,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D8083956": {
+   "damos_id": "4732",
+   "heading_short": "PY Ma(-) 330",
+   "url": "https://damos.hf.uio.no/4732",
+   "joins": "+ fr.",
+   "series": "Ma",
+   "number": 330,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D8383183": {
+   "damos_id": "4972",
+   "heading_short": "PY Ta(-) 641",
+   "url": "https://damos.hf.uio.no/4972",
+   "joins": null,
+   "series": "Ta",
+   "number": 641,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D8441181": {
+   "damos_id": "4982",
+   "heading_short": "PY Ta(-) 716",
+   "url": "https://damos.hf.uio.no/4982",
+   "joins": null,
+   "series": "Ta",
+   "number": 716,
+   "split": "holdout",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  },
+  "D8814598": {
+   "damos_id": "4729",
+   "heading_short": "PY Ma(-) 222",
+   "url": "https://damos.hf.uio.no/4729",
+   "joins": "+ fr.",
+   "series": "Ma",
+   "number": 222,
+   "split": "development",
+   "register": "assessment",
+   "direction": "inward",
+   "physical_direction": "unknown",
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ]
+  },
+  "D8969241": {
+   "damos_id": "4980",
+   "heading_short": "PY Ta(-) 714",
+   "url": "https://damos.hf.uio.no/4980",
+   "joins": null,
+   "series": "Ta",
+   "number": 714,
+   "split": "development",
+   "register": "inventory",
+   "direction": "none",
+   "physical_direction": "unknown",
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ]
+  }
+ },
+ "vocabulary": {
+  "D0069459": "4721",
+  "D0178331": "4979",
+  "D0236464": "4975",
+  "D0450063": "4973",
+  "D0611662": "4981",
+  "D0897478": "4736",
+  "D1003680": "4737",
+  "D3106827": "4726",
+  "D3173396": "4977",
+  "D3293717": "4976",
+  "D3354325": "4722",
+  "D4753434": "4725",
+  "D4899622": "4733",
+  "D4900928": "4724",
+  "D5149835": "4730",
+  "D5232664": "4735",
+  "D5344387": "4734",
+  "D5777786": "4731",
+  "D6617230": "4978",
+  "D6814894": "4727",
+  "D6835587": "4983",
+  "D6923705": "4728",
+  "D6934839": "4738",
+  "D7190255": "4723",
+  "D7617085": "4974",
+  "D8017416": "4984",
+  "D8083956": "4732",
+  "D8383183": "4972",
+  "D8441181": "4982",
+  "D8814598": "4729",
+  "D8969241": "4980",
+  "H3407764": "2",
+  "I1680250": "*214VAS",
+  "I1873855": "*146",
+  "I2044766": "*220",
+  "I3198310": "RI",
+  "I3926504": "*152",
+  "I4850560": "*202VAS",
+  "I5163673": "O",
+  "I5290531": "KE",
+  "I5620063": "*234",
+  "I6119178": "*204VAS",
+  "I6503143": "*228VAS",
+  "I7404354": "ME",
+  "I7910412": "*232",
+  "I8343312": "*203VAS",
+  "I9077301": "*200VAS",
+  "I9609148": "*201VAS",
+  "P0264498": "PY, Room 8",
+  "P0353064": "PY, Chasm + Room 7",
+  "P8594071": "PY, Room 7",
+  "P9115105": "PY, Chasm",
+  "P9390309": "PY, Room 7 + Chasm Room 7/1",
+  "P9496887": "PY, Room 7 + Chasm",
+  "U3568142": "M",
+  "U9910695": "N",
+  "W0181798": "qe-ra-na",
+  "W0196503": "au-te",
+  "W0209114": "e-ne-wo-pe-zo",
+  "W0269246": "e-ne-wo-pe-za",
+  "W0277593": "po-ru-po-de-qe",
+  "W0310007": "ko-ki-re-ja",
+  "W0444838": "wa-o",
+  "W0620189": "ri-jo",
+  "W0672173": "ku-na-ja",
+  "W0692814": "ta-ra-nu",
+  "W0723131": "pe-ra3-qo",
+  "W0810507": "ke-re-si-jo",
+  "W0843351": "ku-te-so",
+  "W0863403": "qe-to-ro-we",
+  "W0886993": "a-pu2-we",
+  "W0903868": "ko-ro-no-we-sa",
+  "W1212132": "a2-te-ro",
+  "W1299964": "to-qi-de",
+  "W1384870": "to-qi-de-qe",
+  "W1490510": "o-wi-de",
+  "W1507012": "ra-wa-ra-ta2",
+  "W1526596": "ti-ri-o-we-e",
+  "W1540491": "pe-ru-si-nu-wo",
+  "W1600914": "ku-wa-no",
+  "W1738087": "pa-ra-ku-we",
+  "W1822178": "pa-ra-ke-we-qe",
+  "W1822984": "pa-ra-ku-we-qe",
+  "W1826964": "pe-za",
+  "W1841139": "pe-to-no",
+  "W1903985": "a-no-we",
+  "W1986081": "di-pa",
+  "W2002597": "ro-u-so",
+  "W2066086": "o-pi-ke-re-mi-ni-ja",
+  "W2078134": "ra-e-ja",
+  "W2229624": "pe-ru-si-nu-wa",
+  "W2246979": "e-ne-wo",
+  "W2304295": "a-pi-qo-to",
+  "W2497027": "ku-ru-sa-pi-qe",
+  "W2546519": "me-ta-pa",
+  "W2645373": "qo-u-ka-ra",
+  "W2660703": "a-pi",
+  "W2698652": "ku-re-we",
+  "W2720269": "pe-",
+  "W2777967": "ku-wa-no-qe",
+  "W2846066": "pi-*82",
+  "W2958365": "a3-ke-u",
+  "W2962526": "a-pe-te-me-ne",
+  "W3064222": "po-de",
+  "W3070396": "ti-ri-po",
+  "W3196341": "di-pa-e",
+  "W3257545": "we-ke",
+  "W3270942": "qi-si-pe-e",
+  "W3274133": "e-ka-ma-pi",
+  "W3294723": "ti-ri-jo-we",
+  "W3314294": "a-di-ri-ja-pi-qe",
+  "W3320305": "a2-ro",
+  "W3385079": "to-qi-de-ja",
+  "W3419073": "me-wi-jo",
+  "W3458909": "o-da-a2",
+  "W3467834": "pi-ti-ro2-we-sa",
+  "W3576922": "ti-ri-po-de",
+  "W3609495": "ku-ru-so",
+  "W3662152": "a-ka-ra-no",
+  "W3681437": "to-qi-de-jo",
+  "W3686886": "za-ma-e-wi-ja",
+  "W3732936": "qe-qi-no-me-na",
+  "W3811736": "e-ka-ma-te-qe",
+  "W3957115": "me-zo-e",
+  "W4008848": "so-we-no-qe",
+  "W4026006": "ta-ra-nu-we",
+  "W4091874": "qe-qi-no-to",
+  "W4224466": "pe-ru-si-nu",
+  "W4241454": "a-pu-do-si",
+  "W4288180": "e-sa-re-wi-ja",
+  "W4433832": "a-mo-te-wi-ja",
+  "W4557436": "au-de-we-",
+  "W4609459": "a-di-ri-ja-pi",
+  "W4694383": "i-to-we-sa",
+  "W4759305": "ka-ke-we",
+  "W4763680": "ta-ra-nu-qe",
+  "W4778298": "ti-mi-to-a-ke-e",
+  "W4814374": "a-to-ro-qo",
+  "W4960730": "au-de-pi",
+  "W4995556": "o-ni-ti-ja-pi",
+  "W5013938": "so-we-ne-ja",
+  "W5031267": "di-do-si",
+  "W5047763": "ka-ra-do-ro",
+  "W5048070": "re-wo-pi-qe",
+  "W5091913": "qe-to",
+  "W5126804": "i-qo-qe",
+  "W5170096": "ke-ka-u-me-no",
+  "W5186806": "do-si-mi-ja",
+  "W5484627": "-sa-qe",
+  "W5553271": "pa-sa-ro",
+  "W5568636": "to-qi-de-we-sa",
+  "W5603891": "po-ro-e-ke-te-ri-ja",
+  "W5685837": "ku-ru-so-qe",
+  "W5805912": "ku-wa-ni-jo-qe",
+  "W5985464": "te-ke",
+  "W6046331": "we-pe-za",
+  "W6084385": "pu-ra-u-to-ro",
+  "W6115077": "a-ke-re-wa",
+  "W6122999": "e-re-pa-te-jo",
+  "W6203917": "ko-te-ri-ja",
+  "W6214097": "e-re-pa-te-ja",
+  "W6269488": "a-pu",
+  "W6296138": "se-re-mo-ka-ra-a-pi",
+  "W6302702": "za-we-te",
+  "W6424231": "ko-no-ni-pi",
+  "W6442359": "o-u-di-do-si",
+  "W6504389": "e-ka-ra",
+  "W6626675": "to-pe-zo",
+  "W6627084": "wa-na-ka",
+  "W6655808": "si-re-wa",
+  "W6674232": "pu2-ke-qi-ri",
+  "W6703858": "qa-ra-to-ro",
+  "W6734971": "re-wo-te-jo",
+  "W6803700": "e-ra-te-re-we",
+  "W7245701": "pi-je-ra3",
+  "W7357393": "to-ni-jo",
+  "W7482050": "a-di-ri-ja-te-qe",
+  "W7482208": "o-pe-ro",
+  "W7599208": "se-re-mo-ka-ra-o-re",
+  "W7806140": "a-ja-me-na",
+  "W7828941": "ku-te-se-ja",
+  "W7835631": "po-ro-e-ke",
+  "W7853811": "mi-ra2",
+  "W7866842": "we-a-re-ja",
+  "W7929136": "pa-ko-to",
+  "W8007106": "au-ke-wa",
+  "W8010190": "o-pi-ke-re-mi-ni-ja-pi",
+  "W8052670": "pu-ko-so",
+  "W8053491": "*34-ke-u",
+  "W8065099": "e-re-pa-te-ja-pi",
+  "W8068512": "ku-ru-sa-pi",
+  "W8192192": "we-to",
+  "W8232883": "e-me",
+  "W8266018": "qe-qi-no-to-qe",
+  "W8420295": "sa-ma-ra",
+  "W8467830": "a-[•]-ta2",
+  "W8525657": "i-na-ma-ta",
+  "W8552693": "to-pe-za",
+  "W8574867": "wa-na-se-wi-ja",
+  "W8703686": "po-ti-pi-qe",
+  "W8719228": "a-ne-ta-de",
+  "W8720276": "e-re-pa-te-jo-qe",
+  "W8745905": "ku-te-se-jo",
+  "W8806240": "se-re-mo-ka-ra-o-re-qe",
+  "W8816280": "o-wo-we",
+  "W8834806": "ka-ru-pi",
+  "W8917773": "ke-re-a2",
+  "W8922246": "o-te",
+  "W8983478": "e-re-pa-te",
+  "W8991381": "ka-ra-a-pi",
+  "W9161495": "to-no",
+  "W9180515": "a-ja-me-no",
+  "W9196334": "pa-ki-ja-pi",
+  "W9276304": "ka-ru-we-qe",
+  "W9370317": "u-do-pi",
+  "W9408663": "ku-te-ta-jo",
+  "W9480463": "pe-de-we-sa",
+  "W9481914": "me-no-e-ja",
+  "W9489335": "we-a2-re-jo",
+  "W9565622": "po-pi",
+  "W9578409": "da-mo-ko-ro",
+  "W9622647": "a-te-re-wi-ja",
+  "W9672051": "e-ke-e",
+  "W9678085": "re-u-ko-to-ro",
+  "W9756016": "ma-ra-ne-ni-jo",
+  "W9787266": "po-ni-ki-pi",
+  "W9831811": "o-pi-ke-wi-ri-je-u",
+  "W9857083": "ko-ru-pi-qe",
+  "W9870084": "po-ni-ke-qe",
+  "W9999444": "o"
+ },
+ "occurrences": [
+  {
+   "document": "D0069459",
+   "line": ".1",
+   "index": 0,
+   "code": "W2546519",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D0069459",
+   "line": ".2b",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D0069459",
+   "line": ".2b",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D0069459",
+   "line": ".2b",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D0069459",
+   "line": ".2b",
+   "index": 12,
+   "code": "W2698652",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Group. Particular craft uncertain"
+  },
+  {
+   "document": "D0069459",
+   "line": ".2b",
+   "index": 14,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 2,
+   "code": "W2078134",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 4,
+   "code": "W8745905",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 6,
+   "code": "W3274133",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 8,
+   "code": "W8720276",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 10,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 12,
+   "code": "W0269246",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 14,
+   "code": "W3732936",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".1",
+   "index": 16,
+   "code": "W1299964",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 2,
+   "code": "W6214097",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 4,
+   "code": "W7835631",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 6,
+   "code": "W3467834",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 8,
+   "code": "W6046331",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 10,
+   "code": "W3732936",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 12,
+   "code": "W1299964",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".2",
+   "index": 15,
+   "code": "W8552693",
+   "flags": [
+    "erased"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 2,
+   "code": "W7828941",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 6,
+   "code": "W3274133",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 8,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 10,
+   "code": "W0269246",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0178331",
+   "line": ".3",
+   "index": 12,
+   "code": "W0310007",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 0,
+   "code": "W9161495",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 2,
+   "code": "W8745905",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 4,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 6,
+   "code": "W2066086",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 8,
+   "code": "W8983478",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 11,
+   "code": "W0692814",
+   "flags": [
+    "erased",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 13,
+   "code": "W8745905",
+   "flags": [
+    "erased"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 15,
+   "code": "W9180515",
+   "flags": [
+    "erased"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 17,
+   "code": "W6122999",
+   "flags": [
+    "erased",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".1",
+   "index": 19,
+   "code": "W4960730",
+   "flags": [
+    "erased",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 0,
+   "code": "W9161495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 2,
+   "code": "W8745905",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 3,
+   "code": "W8065099",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 5,
+   "code": "W8010190",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 7,
+   "code": "W6296138",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 9,
+   "code": "W3732936",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2A",
+   "index": 11,
+   "code": "W3314294",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2B",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2B",
+   "index": 2,
+   "code": "W8745905",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2B",
+   "index": 4,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2B",
+   "index": 6,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2B",
+   "index": 8,
+   "code": "W4609459",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0236464",
+   "line": ".2B",
+   "index": 10,
+   "code": "W5048070",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 2,
+   "code": "W2078134",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 4,
+   "code": "W7866842",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 6,
+   "code": "W7806140",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 8,
+   "code": "W3320305",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 11,
+   "code": "W9370317",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 13,
+   "code": "W2777967",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 15,
+   "code": "W1822178",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 18,
+   "code": "W2246979",
+   "flags": [
+    "fragment"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".1",
+   "index": 20,
+   "code": "W2720269",
+   "flags": [
+    "fragment"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 2,
+   "code": "W2078134",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 4,
+   "code": "W9481914",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 6,
+   "code": "W8983478",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 8,
+   "code": "W7806140",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 10,
+   "code": "W4091874",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 12,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".2",
+   "index": 14,
+   "code": "W9857083",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3a",
+   "index": 0,
+   "code": "W2246979",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3a",
+   "index": 2,
+   "code": "W1826964",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 2,
+   "code": "W2078134",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 4,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 6,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 8,
+   "code": "W9565622",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 10,
+   "code": "W3811736",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 12,
+   "code": "W8266018",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0450063",
+   "line": ".3b",
+   "index": 14,
+   "code": "W1299964",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 2,
+   "code": "W7828941",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 6,
+   "code": "W3274133",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 8,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 10,
+   "code": "W0269246",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".1",
+   "index": 12,
+   "code": "W0310007",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 0,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 2,
+   "code": "W3662152",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 4,
+   "code": "W6214097",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 6,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 8,
+   "code": "W8552693",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 10,
+   "code": "W3662152",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 11,
+   "code": "W6214097",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".2",
+   "index": 13,
+   "code": "W7835631",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 0,
+   "code": "W6626675",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 2,
+   "code": "W7853811",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 4,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 6,
+   "code": "W8052670",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 8,
+   "code": "W9672051",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 10,
+   "code": "W0209114",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 12,
+   "code": "W3681437",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 14,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0611662",
+   "line": ".3",
+   "index": 16,
+   "code": "W1738087",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D0897478",
+   "line": ".1",
+   "index": 0,
+   "code": "W8420295",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D0897478",
+   "line": ".2b",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D0897478",
+   "line": ".2b",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D0897478",
+   "line": ".2b",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D0897478",
+   "line": ".2b",
+   "index": 13,
+   "code": "W1540491",
+   "flags": [],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D0897478",
+   "line": ".2b",
+   "index": 15,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D1003680",
+   "line": ".1",
+   "index": 1,
+   "code": "W3686886",
+   "flags": [
+    "fragment"
+   ],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D1003680",
+   "line": ".2",
+   "index": 1,
+   "code": "W4241454",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "payment",
+   "scope": "payment",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 93",
+    "P 293–295",
+    "M 456"
+   ],
+   "note": "Registered contribution. No receipt location, route or first-hand exchange"
+  },
+  {
+   "document": "D1003680",
+   "line": ".2",
+   "index": 4,
+   "code": "W8719228",
+   "flags": [],
+   "role": "destination",
+   "scope": "payment",
+   "grade": "uncertain",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 88"
+   ],
+   "note": "Possible allative. Cannot locate the item or identify its final recipient"
+  },
+  {
+   "document": "D1003680",
+   "line": ".2",
+   "index": 13,
+   "code": "W9999444",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D1003680",
+   "line": ".3",
+   "index": 1,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D1003680",
+   "line": ".3",
+   "index": 3,
+   "code": "W9756016",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Ethnic collective. Occupation unknown"
+  },
+  {
+   "document": "D1003680",
+   "line": ".3",
+   "index": 5,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D3106827",
+   "line": ".1",
+   "index": 0,
+   "code": "W0620189",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D3106827",
+   "line": ".2",
+   "index": 0,
+   "code": "W4224466",
+   "flags": [],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D3106827",
+   "line": ".2",
+   "index": 2,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D3106827",
+   "line": ".3",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D3106827",
+   "line": ".3",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D3106827",
+   "line": ".3",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D3106827",
+   "line": ".3",
+   "index": 12,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D3106827",
+   "line": ".3",
+   "index": 14,
+   "code": "W0723131",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "uncertain",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Possible collective with elliptical predicate"
+  },
+  {
+   "document": "D3173396",
+   "line": ".1",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3173396",
+   "line": ".1",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3173396",
+   "line": ".1",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3173396",
+   "line": ".1",
+   "index": 6,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3173396",
+   "line": ".1",
+   "index": 8,
+   "code": "W4008848",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".1",
+   "index": 0,
+   "code": "W7245701",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".1",
+   "index": 2,
+   "code": "W3385079",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".1",
+   "index": 5,
+   "code": "W7929136",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".1",
+   "index": 7,
+   "code": "W2962526",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".1",
+   "index": 10,
+   "code": "W5603891",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".1",
+   "index": 13,
+   "code": "W6203917",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2a",
+   "index": 0,
+   "code": "W5484627",
+   "flags": [
+    "fragment"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 0,
+   "code": "W0196503",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 2,
+   "code": "W6084385",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 4,
+   "code": "W6703858",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 6,
+   "code": "W6504389",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 8,
+   "code": "W2304295",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 10,
+   "code": "W9480463",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 12,
+   "code": "W6504389",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 14,
+   "code": "W4694383",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 16,
+   "code": "W9480463",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 18,
+   "code": "W5013938",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".2b",
+   "index": 20,
+   "code": "W4557436",
+   "flags": [
+    "fragment"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 0,
+   "code": "W3070396",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 2,
+   "code": "W0810507",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 4,
+   "code": "W3257545",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 6,
+   "code": "W8053491",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 9,
+   "code": "W3070396",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 11,
+   "code": "W0810507",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 13,
+   "code": "W3257545",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3293717",
+   "line": ".3",
+   "index": 15,
+   "code": "W9831811",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D3354325",
+   "line": ".1",
+   "index": 0,
+   "code": "W1841139",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D3354325",
+   "line": ".1",
+   "index": 20,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "uncertain",
+   "grade": "uncertain",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 88 n55",
+    "B 11–13",
+    "P 294"
+   ],
+   "note": "Expansion or attachment unclear. In 225 a possible deferred obligation"
+  },
+  {
+   "document": "D3354325",
+   "line": ".2",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D3354325",
+   "line": ".2",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D3354325",
+   "line": ".2",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D4753434",
+   "line": ".1a",
+   "index": 0,
+   "code": "W8525657",
+   "flags": [],
+   "role": "unknown",
+   "scope": "uncertain",
+   "grade": "unknown",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "B 11"
+   ],
+   "note": "Unscored added wording"
+  },
+  {
+   "document": "D4753434",
+   "line": ".1b",
+   "index": 0,
+   "code": "W2229624",
+   "flags": [],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D4753434",
+   "line": ".1b",
+   "index": 2,
+   "code": "W6655808",
+   "flags": [],
+   "role": "locality",
+   "scope": "uncertain",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "B 11–13"
+   ],
+   "note": "Locality. Identity, extent and precise syntactic relationship debated"
+  },
+  {
+   "document": "D4753434",
+   "line": ".1b",
+   "index": 4,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D4753434",
+   "line": ".1b",
+   "index": 6,
+   "code": "W5186806",
+   "flags": [],
+   "role": "dues",
+   "scope": "prior_balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "M discussion of Ma 126",
+    "B 11–12"
+   ],
+   "note": "Contribution-related. Land tenure and cause left open"
+  },
+  {
+   "document": "D4899622",
+   "line": ".1",
+   "index": 0,
+   "code": "W6803700",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D4900928",
+   "line": ".1",
+   "index": 0,
+   "code": "W0886993",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D4900928",
+   "line": ".2",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D4900928",
+   "line": ".2",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D4900928",
+   "line": ".2",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D5149835",
+   "line": ".1",
+   "index": 0,
+   "code": "W2846066",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2a",
+   "index": 0,
+   "code": "W9678085",
+   "flags": [],
+   "role": "locality",
+   "scope": "uncertain",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "B 11–13"
+   ],
+   "note": "Locality. Identity, extent and precise syntactic relationship debated"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2a",
+   "index": 1,
+   "code": "W6302702",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "this_year",
+   "scope": "uncertain",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 88 n55",
+    "B 11–13"
+   ],
+   "note": "Attached to preceding place or intervening in a different clause"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2b",
+   "index": 0,
+   "code": "W2229624",
+   "flags": [],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2b",
+   "index": 2,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2b",
+   "index": 7,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2b",
+   "index": 9,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2b",
+   "index": 11,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D5149835",
+   "line": ".2b",
+   "index": 13,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "uncertain",
+   "grade": "uncertain",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 88 n55",
+    "B 11–13",
+    "P 294"
+   ],
+   "note": "Expansion or attachment unclear. In 225 a possible deferred obligation"
+  },
+  {
+   "document": "D5232664",
+   "line": ".1",
+   "index": 0,
+   "code": "W2002597",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D5232664",
+   "line": ".2",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D5232664",
+   "line": ".2",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "giving",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D5232664",
+   "line": ".2",
+   "index": 4,
+   "code": "W1212132",
+   "flags": [],
+   "role": "other",
+   "scope": "other_year",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 88 n55",
+    "P 295"
+   ],
+   "note": "Other. Next period in the ordinary account interpretation"
+  },
+  {
+   "document": "D5232664",
+   "line": ".2",
+   "index": 6,
+   "code": "W8192192",
+   "flags": [],
+   "role": "year",
+   "scope": "other_year",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 88 n55",
+    "P 295"
+   ],
+   "note": "Time noun. Read with preceding modifier"
+  },
+  {
+   "document": "D5232664",
+   "line": ".2",
+   "index": 8,
+   "code": "W5031267",
+   "flags": [],
+   "role": "giving",
+   "scope": "other_year",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 295"
+   ],
+   "note": "They give. Future scheduling is contextual. No completed delivery"
+  },
+  {
+   "document": "D5344387",
+   "line": ".1",
+   "index": 0,
+   "code": "W5047763",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D5344387",
+   "line": ".2",
+   "index": 0,
+   "code": "W4241454",
+   "flags": [],
+   "role": "payment",
+   "scope": "payment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 93",
+    "P 293–295",
+    "M 456"
+   ],
+   "note": "Registered contribution. No receipt location, route or first-hand exchange"
+  },
+  {
+   "document": "D5344387",
+   "line": ".2",
+   "index": 3,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D5344387",
+   "line": ".2",
+   "index": 9,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D5777786",
+   "line": ".1",
+   "index": 0,
+   "code": "W9622647",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D5777786",
+   "line": ".2",
+   "index": 2,
+   "code": "W9622647",
+   "flags": [
+    "erased"
+   ],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D5777786",
+   "line": ".2",
+   "index": 4,
+   "code": "W1540491",
+   "flags": [
+    "erased"
+   ],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D5777786",
+   "line": ".2",
+   "index": 5,
+   "code": "W7482208",
+   "flags": [
+    "erased",
+    "uncertain"
+   ],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": false,
+   "strict": false,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 0,
+   "code": "W1490510",
+   "flags": [],
+   "role": "observation",
+   "scope": "inspection",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 2,
+   "code": "W6674232",
+   "flags": [],
+   "role": "observer",
+   "scope": "inspection",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 4,
+   "code": "W8922246",
+   "flags": [],
+   "role": "when",
+   "scope": "inspection",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 6,
+   "code": "W6627084",
+   "flags": [],
+   "role": "king",
+   "scope": "inspection",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 8,
+   "code": "W5985464",
+   "flags": [],
+   "role": "appointment",
+   "scope": "inspection",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 10,
+   "code": "W8007106",
+   "flags": [],
+   "role": "appointee",
+   "scope": "inspection",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".1",
+   "index": 12,
+   "code": "W9578409",
+   "flags": [],
+   "role": "office",
+   "scope": "inspection",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "Exact office and occasion debated"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 0,
+   "code": "W0181798",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 2,
+   "code": "W8574867",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 4,
+   "code": "W2645373",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 6,
+   "code": "W0310007",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 9,
+   "code": "W0181798",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 11,
+   "code": "W4433832",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".2",
+   "index": 13,
+   "code": "W0903868",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".3",
+   "index": 0,
+   "code": "W0181798",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".3",
+   "index": 2,
+   "code": "W8574867",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".3",
+   "index": 4,
+   "code": "W0672173",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".3",
+   "index": 6,
+   "code": "W2645373",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6617230",
+   "line": ".3",
+   "index": 8,
+   "code": "W5568636",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6814894",
+   "line": ".1",
+   "index": 0,
+   "code": "W1507012",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D6814894",
+   "line": ".3",
+   "index": 0,
+   "code": "W1540491",
+   "flags": [],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D6814894",
+   "line": ".3",
+   "index": 2,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D6814894",
+   "line": ".3",
+   "index": 10,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D6814894",
+   "line": ".3",
+   "index": 12,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D6835587",
+   "line": ".1",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".1",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".1",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".1",
+   "index": 6,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".1",
+   "index": 8,
+   "code": "W1384870",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".1",
+   "index": 10,
+   "code": "W9276304",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".2",
+   "index": 0,
+   "code": "W4026006",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".2",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".2",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".2",
+   "index": 6,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".2",
+   "index": 8,
+   "code": "W4008848",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".2",
+   "index": 10,
+   "code": "W1384870",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".3",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".3",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".3",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".3",
+   "index": 6,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".3",
+   "index": 8,
+   "code": "W4008848",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".4",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".4",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".4",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".4",
+   "index": 6,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".4",
+   "index": 8,
+   "code": "W4008848",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".5",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".5",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".5",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6835587",
+   "line": ".5",
+   "index": 6,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D6923705",
+   "line": ".1",
+   "index": 0,
+   "code": "W9196334",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D6923705",
+   "line": ".2",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D6923705",
+   "line": ".2",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D6923705",
+   "line": ".2",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D6934839",
+   "line": ".1",
+   "index": 0,
+   "code": "W8467830",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D6934839",
+   "line": ".2",
+   "index": 0,
+   "code": "W1540491",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D6934839",
+   "line": ".2",
+   "index": 2,
+   "code": "W7482208",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D6934839",
+   "line": ".3",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D6934839",
+   "line": ".3",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D6934839",
+   "line": ".3",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [
+    "uncertain"
+   ],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D7190255",
+   "line": ".1",
+   "index": 0,
+   "code": "W4778298",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D7190255",
+   "line": ".2",
+   "index": 0,
+   "code": "W4241454",
+   "flags": [],
+   "role": "payment",
+   "scope": "payment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 93",
+    "P 293–295",
+    "M 456"
+   ],
+   "note": "Registered contribution. No receipt location, route or first-hand exchange"
+  },
+  {
+   "document": "D7190255",
+   "line": ".2",
+   "index": 3,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D7190255",
+   "line": ".3",
+   "index": 0,
+   "code": "W3458909",
+   "flags": [],
+   "role": "connector",
+   "scope": "clause",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "P 293–295",
+    "M 457–458"
+   ],
+   "note": "Marks a transition here. Exact discourse sense left open"
+  },
+  {
+   "document": "D7190255",
+   "line": ".3",
+   "index": 2,
+   "code": "W4759305",
+   "flags": [],
+   "role": "party",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 89 nn61–66",
+    "P 294–295",
+    "M 457–458",
+    "R 10"
+   ],
+   "note": "Smiths. Agent of giving or negated giving"
+  },
+  {
+   "document": "D7190255",
+   "line": ".3",
+   "index": 4,
+   "code": "W6442359",
+   "flags": [],
+   "role": "nonpayment",
+   "scope": "nonpayment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 82, 88–89",
+    "P 294",
+    "R 10",
+    "M 457–458"
+   ],
+   "note": "Do not give. Exemption or deferral is contextual. Permanent remission unproved"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1a",
+   "index": 0,
+   "code": "W9408663",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 0,
+   "code": "W9161495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 2,
+   "code": "W8068512",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 4,
+   "code": "W8010190",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 6,
+   "code": "W4995556",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 8,
+   "code": "W4763680",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 10,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 12,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".1b",
+   "index": 14,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 0,
+   "code": "W9161495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 2,
+   "code": "W8745905",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 4,
+   "code": "W8065099",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 6,
+   "code": "W8010190",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 8,
+   "code": "W7599208",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 10,
+   "code": "W3732936",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 12,
+   "code": "W7482050",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".2",
+   "index": 14,
+   "code": "W8703686",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".3",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".3",
+   "index": 2,
+   "code": "W0843351",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".3",
+   "index": 4,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".3",
+   "index": 6,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D7617085",
+   "line": ".3",
+   "index": 8,
+   "code": "W4960730",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 6,
+   "code": "W4814374",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 8,
+   "code": "W5126804",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 10,
+   "code": "W0277593",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".1",
+   "index": 12,
+   "code": "W9870084",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".2",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".2",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".2",
+   "index": 4,
+   "code": "W6122999",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".2",
+   "index": 6,
+   "code": "W8991381",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".2",
+   "index": 8,
+   "code": "W6734971",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".2",
+   "index": 10,
+   "code": "W4008848",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 0,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 2,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 4,
+   "code": "W8065099",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 6,
+   "code": "W8834806",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 9,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 11,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 13,
+   "code": "W8065099",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8017416",
+   "line": ".3",
+   "index": 15,
+   "code": "W8834806",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8083956",
+   "line": ".1",
+   "index": 0,
+   "code": "W4288180",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D8083956",
+   "line": ".2",
+   "index": 0,
+   "code": "W1540491",
+   "flags": [],
+   "role": "previous_year",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 295",
+    "M 457"
+   ],
+   "note": "Dates the obligation. No guarantee of continuing arrears"
+  },
+  {
+   "document": "D8083956",
+   "line": ".2",
+   "index": 1,
+   "code": "W7482208",
+   "flags": [],
+   "role": "arrears",
+   "scope": "prior_balance",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 457",
+    "B 11–12"
+   ],
+   "note": "Deficit. Outstanding or paid against an older debt. Temporal reach on 216 unclear"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1a",
+   "index": 1,
+   "code": "W8917773",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 0,
+   "code": "W3576922",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 2,
+   "code": "W2958365",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 4,
+   "code": "W0810507",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 6,
+   "code": "W3257545",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 9,
+   "code": "W3070396",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 11,
+   "code": "W8232883",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 13,
+   "code": "W3064222",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 15,
+   "code": "W8816280",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 18,
+   "code": "W3070396",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 20,
+   "code": "W0810507",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 22,
+   "code": "W3257545",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 24,
+   "code": "W6269488",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".1b",
+   "index": 26,
+   "code": "W5170096",
+   "flags": [
+    "fragment",
+    "uncertain"
+   ],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": false,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 0,
+   "code": "W5091913",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 3,
+   "code": "W1986081",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 5,
+   "code": "W3957115",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 7,
+   "code": "W0863403",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 10,
+   "code": "W3196341",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 12,
+   "code": "W3957115",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 14,
+   "code": "W1526596",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 17,
+   "code": "W1986081",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 19,
+   "code": "W3419073",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".2",
+   "index": 21,
+   "code": "W0863403",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".3",
+   "index": 0,
+   "code": "W1986081",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".3",
+   "index": 2,
+   "code": "W3419073",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".3",
+   "index": 4,
+   "code": "W3294723",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".3",
+   "index": 7,
+   "code": "W1986081",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".3",
+   "index": 9,
+   "code": "W3419073",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8383183",
+   "line": ".3",
+   "index": 11,
+   "code": "W1903985",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8441181",
+   "line": ".1",
+   "index": 0,
+   "code": "W5553271",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8441181",
+   "line": ".1",
+   "index": 2,
+   "code": "W3609495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8441181",
+   "line": ".1",
+   "index": 4,
+   "code": "W2660703",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8441181",
+   "line": ".1",
+   "index": 6,
+   "code": "W7357393",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8441181",
+   "line": ".1",
+   "index": 8,
+   "code": "W0444838",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8441181",
+   "line": ".2",
+   "index": 0,
+   "code": "W3270942",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8814598",
+   "line": ".1",
+   "index": 0,
+   "code": "W6115077",
+   "flags": [],
+   "role": "district",
+   "scope": "assessment",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "K 36–37",
+    "P 292–295",
+    "M 456–458"
+   ],
+   "note": "Geographical account. No explicit collector or guaranteed gross figure"
+  },
+  {
+   "document": "D8814598",
+   "line": ".2",
+   "index": 0,
+   "code": "W4241454",
+   "flags": [],
+   "role": "payment",
+   "scope": "payment",
+   "grade": "lexical",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 93",
+    "P 293–295",
+    "M 456"
+   ],
+   "note": "Registered contribution. No receipt location, route or first-hand exchange"
+  },
+  {
+   "document": "D8814598",
+   "line": ".2",
+   "index": 3,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D8814598",
+   "line": ".2",
+   "index": 8,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D8814598",
+   "line": ".2",
+   "index": 16,
+   "code": "W9999444",
+   "flags": [],
+   "role": "shortfall",
+   "scope": "balance",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "D 94 n111",
+    "P 294–295",
+    "M 456"
+   ],
+   "note": "Abbreviation. Do not infer the date of settlement"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 0,
+   "code": "W9161495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 2,
+   "code": "W9489335",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 4,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 6,
+   "code": "W1600914",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 8,
+   "code": "W1822984",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 10,
+   "code": "W5685837",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".1",
+   "index": 12,
+   "code": "W2066086",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 0,
+   "code": "W7806140",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 2,
+   "code": "W3609495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 4,
+   "code": "W4609459",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 6,
+   "code": "W8806240",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 8,
+   "code": "W3609495",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 12,
+   "code": "W5685837",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".2",
+   "index": 14,
+   "code": "W9787266",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 0,
+   "code": "W5805912",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 2,
+   "code": "W9787266",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 4,
+   "code": "W0692814",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 6,
+   "code": "W9180515",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 8,
+   "code": "W1600914",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 10,
+   "code": "W1822984",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 12,
+   "code": "W5685837",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 14,
+   "code": "W2497027",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  },
+  {
+   "document": "D8969241",
+   "line": ".3",
+   "index": 16,
+   "code": "W6424231",
+   "flags": [],
+   "role": "inventory_wording",
+   "scope": "inventory",
+   "grade": "context",
+   "active": true,
+   "strict": true,
+   "sources": [
+    "T 236–237",
+    "F 233–234"
+   ],
+   "note": "No individual descriptive or fiscal gloss assigned"
+  }
+ ],
+ "numerical_links": [
+  {
+   "document": "D1003680",
+   "item": "I1873855",
+   "unit": null,
+   "assessment": [
+    ".1",
+    3
+   ],
+   "payment": [
+    ".2",
+    3
+   ],
+   "shortfall": null,
+   "nonpayment": [
+    ".3",
+    7
+   ],
+   "other": [
+    ".2",
+    6
+   ],
+   "conditional": true,
+   "qualification": "Separate possible destination. May exclude it",
+   "sources": [
+    "D 88",
+    "P 294",
+    "M 458",
+    "L 5109"
+   ]
+  },
+  {
+   "document": "D1003680",
+   "item": "I3198310",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    6
+   ],
+   "payment": [
+    ".2",
+    9
+   ],
+   "shortfall": null,
+   "nonpayment": [
+    ".3",
+    10
+   ],
+   "other": null,
+   "conditional": true,
+   "qualification": "Payment label and assessment qualified",
+   "sources": [
+    "D 88",
+    "P 294",
+    "M 458",
+    "L 5109"
+   ]
+  },
+  {
+   "document": "D1003680",
+   "item": "I5290531",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    9
+   ],
+   "payment": [
+    ".2",
+    12
+   ],
+   "shortfall": [
+    ".2",
+    15
+   ],
+   "nonpayment": [
+    ".3",
+    13
+   ],
+   "other": null,
+   "conditional": true,
+   "qualification": "Payment label and shortfall qualified",
+   "sources": [
+    "D 88",
+    "P 294",
+    "M 458",
+    "L 5109"
+   ]
+  },
+  {
+   "document": "D1003680",
+   "item": "I3926504",
+   "unit": null,
+   "assessment": [
+    ".1",
+    11
+   ],
+   "payment": [
+    ".2",
+    17
+   ],
+   "shortfall": null,
+   "nonpayment": [
+    ".3",
+    15
+   ],
+   "other": null,
+   "conditional": true,
+   "qualification": "Payment label qualified. No inferred balance",
+   "sources": [
+    "D 88",
+    "P 294",
+    "M 458",
+    "L 5109"
+   ]
+  },
+  {
+   "document": "D1003680",
+   "item": "I5163673",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    14
+   ],
+   "payment": [
+    ".2",
+    20
+   ],
+   "shortfall": null,
+   "nonpayment": [
+    ".3",
+    18
+   ],
+   "other": null,
+   "conditional": true,
+   "qualification": "Payment label qualified. DĀMOS digit zero vs LiBER O",
+   "sources": [
+    "D 88",
+    "P 294",
+    "M 458",
+    "L 5109"
+   ]
+  },
+  {
+   "document": "D1003680",
+   "item": "I7404354",
+   "unit": null,
+   "assessment": [
+    ".1",
+    16
+   ],
+   "payment": [
+    ".2",
+    22
+   ],
+   "shortfall": null,
+   "nonpayment": [
+    ".3",
+    20
+   ],
+   "other": null,
+   "conditional": true,
+   "qualification": "Payment label qualified",
+   "sources": [
+    "D 88",
+    "P 294",
+    "M 458",
+    "L 5109"
+   ]
+  },
+  {
+   "document": "D5344387",
+   "item": "I1873855",
+   "unit": null,
+   "assessment": [
+    ".1",
+    2
+   ],
+   "payment": [
+    ".2",
+    2
+   ],
+   "shortfall": [
+    ".2",
+    5
+   ],
+   "nonpayment": null,
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "P 293, 295"
+   ]
+  },
+  {
+   "document": "D5344387",
+   "item": "I3198310",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    5
+   ],
+   "payment": [
+    ".2",
+    8
+   ],
+   "shortfall": [
+    ".2",
+    10
+   ],
+   "nonpayment": null,
+   "other": null,
+   "conditional": true,
+   "qualification": "Unit understood for shortfall",
+   "sources": [
+    "P 293, 295"
+   ]
+  },
+  {
+   "document": "D5344387",
+   "item": "I5290531",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    8
+   ],
+   "payment": [
+    ".2",
+    13
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": true,
+   "qualification": "Payment measure underdotted",
+   "sources": [
+    "P 293, 295"
+   ]
+  },
+  {
+   "document": "D5344387",
+   "item": "I3926504",
+   "unit": null,
+   "assessment": [
+    ".1",
+    11
+   ],
+   "payment": [
+    ".2",
+    15
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": true,
+   "qualification": "Restored assessment",
+   "sources": [
+    "P 293, 295"
+   ]
+  },
+  {
+   "document": "D5344387",
+   "item": "I5163673",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    14
+   ],
+   "payment": [
+    ".2",
+    18
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": true,
+   "qualification": "Restored assessment",
+   "sources": [
+    "P 293, 295"
+   ]
+  },
+  {
+   "document": "D5344387",
+   "item": "I7404354",
+   "unit": null,
+   "assessment": [
+    ".1",
+    17
+   ],
+   "payment": [
+    ".2",
+    20
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": true,
+   "qualification": "Both figures qualified. No emendation",
+   "sources": [
+    "P 293, 295"
+   ]
+  },
+  {
+   "document": "D7190255",
+   "item": "I1873855",
+   "unit": null,
+   "assessment": [
+    ".1",
+    2
+   ],
+   "payment": [
+    ".2",
+    2
+   ],
+   "shortfall": [
+    ".2",
+    4
+   ],
+   "nonpayment": [
+    ".3",
+    6
+   ],
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "P 293–294"
+   ]
+  },
+  {
+   "document": "D8814598",
+   "item": "I1873855",
+   "unit": null,
+   "assessment": [
+    ".1",
+    2
+   ],
+   "payment": [
+    ".2",
+    2
+   ],
+   "shortfall": [
+    ".2",
+    4
+   ],
+   "nonpayment": null,
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "M 456",
+    "K fig. 6"
+   ]
+  },
+  {
+   "document": "D8814598",
+   "item": "I3198310",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    5
+   ],
+   "payment": [
+    ".2",
+    7
+   ],
+   "shortfall": [
+    ".2",
+    10
+   ],
+   "nonpayment": null,
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "M 456",
+    "K fig. 6"
+   ]
+  },
+  {
+   "document": "D8814598",
+   "item": "I5290531",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    8
+   ],
+   "payment": [
+    ".2",
+    13
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "M 456",
+    "K fig. 6"
+   ]
+  },
+  {
+   "document": "D8814598",
+   "item": "I3926504",
+   "unit": null,
+   "assessment": [
+    ".1",
+    10
+   ],
+   "payment": [
+    ".2",
+    15
+   ],
+   "shortfall": [
+    ".2",
+    17
+   ],
+   "nonpayment": null,
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "M 456",
+    "K fig. 6"
+   ]
+  },
+  {
+   "document": "D8814598",
+   "item": "I5163673",
+   "unit": "U3568142",
+   "assessment": [
+    ".1",
+    13
+   ],
+   "payment": [
+    ".2",
+    20
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": false,
+   "qualification": "",
+   "sources": [
+    "M 456",
+    "K fig. 6"
+   ]
+  },
+  {
+   "document": "D8814598",
+   "item": "I7404354",
+   "unit": null,
+   "assessment": [
+    ".1",
+    15
+   ],
+   "payment": [
+    ".2",
+    22
+   ],
+   "shortfall": null,
+   "nonpayment": null,
+   "other": null,
+   "conditional": true,
+   "qualification": "Right break after figure",
+   "sources": [
+    "M 456",
+    "K fig. 6"
+   ]
+  }
+ ]
+}
