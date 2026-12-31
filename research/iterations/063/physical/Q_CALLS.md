@@ -1,0 +1,5 @@
+# Photograph calls in the second sample
+
+31 December 2026 UTC. [Calls](q_calls.tsv) recorded with only the [masked selection](CHALLENGE_MASK.md) and photographs, before displaying the key. The calls represent manual positions counted from the apparent start of a row. Rulings and row numbers can diverge. A call can be on the wrong line or shifted by one or more positions. Misregistration counts against recovery. Window gives approximate top and bottom pixel numbers in the original JPEG, from zero. The second photograph was consulted as well on Q26. The metadata conflict on Q08 warranted abstention before scoring.
+
+Apply [primary criteria](CHALLENGE_PLAN.md) and [secondary criteria](SECONDARY.md). R predicts SU, P is a possible return, O other, U unreadable. Z predicts ZE by the strict criterion and E by the secondary. Both refine O in the SU test. The foot column uses one-based positions followed by J or H for RA and L or K for RI. A dash records no such match. No L or K was judged clear enough. All other positions remain negatives for those tests. This reader knew the script and selection algorithm. No other reader’s Q calls were consulted.
