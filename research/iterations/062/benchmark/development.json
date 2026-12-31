@@ -1,0 +1,5973 @@
+{
+ "schema": 1,
+ "attribution": "DĀMOS, F. Aurora, University of Oslo, https://damos.hf.uio.no/, CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/. Selected, normalized, pseudonymized and annotated.",
+ "documents": [
+  {
+   "id": "D0069459",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W2546519",
+       "x": 13,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 28,
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 28,
+       "x": 44,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 49,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 8,
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 12,
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 74,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 78,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 6,
+       "x": 82,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 600,
+       "x": 91,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2a",
+     "tokens": [
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 85,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 89,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 93,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 94,
+       "flags": [
+        "fragment"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2b",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 9,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 18,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 21,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 31,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 34,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 48,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 64,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 68,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 69,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2698652",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 103,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 110,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 114,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 119,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 123,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 127,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 134,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 138,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 143,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 147,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U9910695",
+       "x": 151,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 155,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 159,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 100,
+       "x": 164,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D0178331",
+   "hand": "H3407764",
+   "place": "P8594071",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2078134",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 36,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8745905",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 52,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3274133",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 67,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8720276",
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2304295",
+       "x": 91,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 103,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0269246",
+       "x": 106,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 121,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3732936",
+       "x": 124,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 140,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1299964",
+       "x": 143,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 154,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6214097",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7835631",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3467834",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6046331",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3732936",
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 105,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1299964",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 119,
+       "flags": []
+      },
+      {
+       "t": "mark",
+       "v": "deletion_start",
+       "x": 123,
+       "flags": [
+        "erased"
+       ]
+      },
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 124,
+       "flags": [
+        "erased"
+       ]
+      },
+      {
+       "t": "mark",
+       "v": "deletion_end",
+       "x": 132,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7828941",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3274133",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2304295",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0269246",
+       "x": 91,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 106,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0310007",
+       "x": 109,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D0450063",
+   "hand": "H3407764",
+   "place": "P0353064",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2078134",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 36,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7866842",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 51,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7806140",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3320305",
+       "x": 69,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 76,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 79,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9370317",
+       "x": 80,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 90,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2777967",
+       "x": 103,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 116,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1822178",
+       "x": 119,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 135,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 148,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2246979",
+       "x": 149,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 158,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2720269",
+       "x": 161,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 164,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2078134",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 32,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9481914",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 47,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8983478",
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7806140",
+       "x": 65,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 79,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "word",
+       "v": "W4091874",
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 96,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 99,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 109,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9857083",
+       "x": 112,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 126,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3a",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W2246979",
+       "x": 79,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1826964",
+       "x": 91,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3b",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 15,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2078134",
+       "x": 28,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2304295",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 52,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9565622",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3811736",
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 98,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8266018",
+       "x": 101,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 117,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1299964",
+       "x": 120,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D0611662",
+   "hand": "H3407764",
+   "place": "P9496887",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7828941",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 43,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 60,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3274133",
+       "x": 63,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 75,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2304295",
+       "x": 78,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 90,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0269246",
+       "x": 93,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0310007",
+       "x": 111,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3662152",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6214097",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2304295",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8552693",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3662152",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6214097",
+       "x": 99,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 114,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7835631",
+       "x": 117,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 130,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W6626675",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7853811",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2304295",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8052670",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 63,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9672051",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 74,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0209114",
+       "x": 77,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 92,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3681437",
+       "x": 95,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 110,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 122,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1738087",
+       "x": 125,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 139,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D0897478",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8420295",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 24,
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 42,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 24,
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 7,
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 68,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 75,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 82,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 5,
+       "x": 90,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 99,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 500,
+       "x": 104,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2a",
+     "tokens": [
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 87,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 135,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 60,
+       "x": 138,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2b",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 11,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 33,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 36,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 3,
+       "x": 63,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 67,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 3,
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 85,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1540491",
+       "x": 95,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 111,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 114,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 123,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 130,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 133,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 140,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 144,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 100,
+       "x": 149,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D3106827",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0620189",
+       "x": 12,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 17,
+       "x": 33,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 17,
+       "x": 47,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 5,
+       "x": 63,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 7,
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 87,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 91,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 95,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 101,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 362,
+       "x": 106,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W4224466",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 51,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 78,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 362,
+       "x": 83,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 17,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 29,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 42,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 65,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 74,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 79,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 84,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 40,
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 96,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 105,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0723131",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 119,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 126,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 129,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 136,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 137,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 143,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 144,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 149,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 152,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D3173396",
+   "hand": "H3407764",
+   "place": "P8594071",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4008848",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 82,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 95,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "vacat",
+       "v": "space",
+       "x": 79,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D3354325",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1841139",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 19,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 63,
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 44,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 63,
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 27,
+       "x": 60,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 67,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 17,
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 76,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 77,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 79,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 14,
+       "x": 82,
+       "flags": [
+        "fragment",
+        "restored",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "mark",
+       "v": "corner_start",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "mark",
+       "v": "corner_end",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 90,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1350,
+       "x": 93,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 101,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 103,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "trace",
+       "v": "unknown",
+       "x": 104,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 18,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 29,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 31,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 45,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 52,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 59,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 63,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "trace",
+       "v": "unknown",
+       "x": 66,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 94,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 96,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 97,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 99,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "trace",
+       "v": "unknown",
+       "x": 101,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 103,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 105,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D4753434",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1a",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8525657",
+       "x": 59,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".1b",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W2229624",
+       "x": 9,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6655808",
+       "x": 28,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5186806",
+       "x": 53,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 3,
+       "x": 17,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 31,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 35,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 45,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 54,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D4900928",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0886993",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 23,
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 32,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 23,
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 51,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 7,
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 65,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 5,
+       "x": 79,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 85,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 500,
+       "x": 90,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 19,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 22,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 32,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 91,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 20,
+       "x": 96,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D5344387",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W5047763",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 18,
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 42,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 18,
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 68,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 72,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 8,
+       "x": 75,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 81,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 85,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 89,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 100,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 101,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 400,
+       "x": 106,
+       "flags": [
+        "uncertain"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W4241454",
+       "x": 15,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 31,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 14,
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 16,
+       "x": 65,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 81,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 92,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 8,
+       "x": 99,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 103,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 107,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 111,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 115,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 440,
+       "x": 120,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 123,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "vacat",
+       "v": "space",
+       "x": 98,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 192,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D6617230",
+   "hand": "H3407764",
+   "place": "P8594071",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1490510",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6674232",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8922246",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 49,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6627084",
+       "x": 52,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5985464",
+       "x": 65,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8007106",
+       "x": 75,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 85,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9578409",
+       "x": 88,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0181798",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8574867",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2645373",
+       "x": 42,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0310007",
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I6119178",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0181798",
+       "x": 87,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 97,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4433832",
+       "x": 100,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 115,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0903868",
+       "x": 118,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0181798",
+       "x": 12,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 22,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8574867",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0672173",
+       "x": 44,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2645373",
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5568636",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I6119178",
+       "x": 102,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 112,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D6814894",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1507012",
+       "x": 13,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 31,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 70,
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 51,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 70,
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 63,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 70,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 20,
+       "x": 75,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 30,
+       "x": 90,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 100,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 104,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 20,
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 119,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1500,
+       "x": 122,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 127,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "vacat",
+       "v": "space",
+       "x": 107,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1540491",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 29,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 38,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 42,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 64,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 67,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 76,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 97,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 104,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 3,
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 114,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 124,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 128,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D6835587",
+   "hand": "H3407764",
+   "place": "P9115105",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 42,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 60,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1384870",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9276304",
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 115,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W4026006",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4008848",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 85,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1384870",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 104,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 3,
+       "x": 111,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4008848",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 82,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 99,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 106,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".4",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4008848",
+       "x": 69,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 82,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 96,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 103,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".5",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 21,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 36,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4960730",
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 107,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 114,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D6923705",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W9196334",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 22,
+       "x": 34,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 46,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 22,
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 64,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 7,
+       "x": 68,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 94,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 98,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 4,
+       "x": 102,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 103,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 109,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 113,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 400,
+       "x": 118,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 121,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 36,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 39,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 63,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 67,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 79,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 90,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 94,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 98,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 102,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 20,
+       "x": 107,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D6934839",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W8467830",
+       "x": 10,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "internal",
+       "x": 12,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 21,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 24,
+       "x": 28,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 33,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 24,
+       "x": 42,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 53,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 60,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 64,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 65,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 71,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 78,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 85,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 89,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 5,
+       "x": 93,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 138,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 141,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 500,
+       "x": 146,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 157,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1540491",
+       "x": 10,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 28,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 31,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 44,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 51,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 71,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 150,
+       "flags": []
+      },
+      {
+       "t": "vacat",
+       "v": "space",
+       "x": 161,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 175,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3458909",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 21,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4759305",
+       "x": 22,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 34,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6442359",
+       "x": 37,
+       "flags": [
+        "uncertain"
+       ]
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 65,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 72,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 81,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 84,
+       "flags": [
+        "fragment"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 88,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 92,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 140,
+       "flags": [
+        "restored"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "close",
+       "x": 145,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 25,
+       "x": 146,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 159,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D8017416",
+   "hand": "H3407764",
+   "place": "P9115105",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 15,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 28,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4814374",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5126804",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 93,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0277593",
+       "x": 96,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 112,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9870084",
+       "x": 115,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 131,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 138,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 23,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6122999",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8991381",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 68,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6734971",
+       "x": 71,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 84,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4008848",
+       "x": 87,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 100,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 126,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 133,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 12,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 22,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8065099",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8834806",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 74,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 81,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 85,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 95,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 98,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 110,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8065099",
+       "x": 113,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 131,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8834806",
+       "x": 134,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I2044766",
+       "x": 147,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 154,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D8083956",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W4288180",
+       "x": 13,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 29,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 42,
+       "x": 36,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 48,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 42,
+       "x": 52,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 12,
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 18,
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 87,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 91,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 8,
+       "x": 95,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 101,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 900,
+       "x": 106,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 112,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1540491",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W7482208",
+       "x": 27,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 42,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 6,
+       "x": 49,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 138,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "vacat",
+       "v": "space",
+       "x": 100,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 170,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D8383183",
+   "hand": "H3407764",
+   "place": "P9115105",
+   "lines": [
+    {
+     "line": ".1a",
+     "tokens": [
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 274,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8917773",
+       "x": 277,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 287,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I9609148",
+       "x": 289,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 299,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".1b",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W3576922",
+       "x": 9,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 22,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2958365",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 34,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0810507",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 50,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3257545",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I9609148",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 71,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3070396",
+       "x": 75,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 85,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8232883",
+       "x": 88,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 94,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3064222",
+       "x": 97,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 104,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8816280",
+       "x": 107,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I9609148",
+       "x": 117,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 127,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3070396",
+       "x": 131,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 141,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0810507",
+       "x": 144,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 157,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3257545",
+       "x": 160,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 167,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6269488",
+       "x": 170,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 176,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5170096",
+       "x": 179,
+       "flags": [
+        "fragment",
+        "uncertain"
+       ]
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 194,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W5091913",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I8343312",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 3,
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1986081",
+       "x": 34,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 41,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3957115",
+       "x": 44,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0863403",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I4850560",
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3196341",
+       "x": 84,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 93,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3957115",
+       "x": 96,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 105,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1526596",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I4850560",
+       "x": 124,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 135,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1986081",
+       "x": 139,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 146,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3419073",
+       "x": 149,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 159,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0863403",
+       "x": 162,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I4850560",
+       "x": 178,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 189,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 194,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W1986081",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 17,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3419073",
+       "x": 20,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3294723",
+       "x": 33,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I4850560",
+       "x": 47,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 57,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1986081",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 68,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3419073",
+       "x": 71,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 81,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1903985",
+       "x": 84,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I4850560",
+       "x": 94,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 104,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D8814598",
+   "hand": "H3407764",
+   "place": "P0264498",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W6115077",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 26,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 23,
+       "x": 33,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 43,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 23,
+       "x": 47,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 59,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 7,
+       "x": 63,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 73,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 93,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 5,
+       "x": 97,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 101,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 500,
+       "x": 106,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W4241454",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I1873855",
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 10,
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 13,
+       "x": 44,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3198310",
+       "x": 49,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 54,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 22,
+       "x": 58,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 62,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 66,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 70,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5290531",
+       "x": 74,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 79,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 7,
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I3926504",
+       "x": 86,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 8,
+       "x": 93,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9999444",
+       "x": 96,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 2,
+       "x": 99,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I5163673",
+       "x": 103,
+       "flags": []
+      },
+      {
+       "t": "unit",
+       "v": "U3568142",
+       "x": 107,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 5,
+       "x": 111,
+       "flags": []
+      },
+      {
+       "t": "item",
+       "v": "I7404354",
+       "x": 115,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 500,
+       "x": 120,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 139,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "vacat",
+       "v": "space",
+       "x": 94,
+       "flags": []
+      },
+      {
+       "t": "gap",
+       "v": "open",
+       "x": 208,
+       "flags": [
+        "restored"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D8969241",
+   "hand": "H3407764",
+   "place": "P8594071",
+   "lines": [
+    {
+     "line": ".1",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W9161495",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 21,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9489335",
+       "x": 24,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 37,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 40,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 52,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1600914",
+       "x": 55,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 65,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1822984",
+       "x": 68,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 84,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5685837",
+       "x": 87,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 100,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2066086",
+       "x": 103,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".2",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W7806140",
+       "x": 10,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 22,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3609495",
+       "x": 25,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 35,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W4609459",
+       "x": 38,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 53,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W8806240",
+       "x": 56,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 80,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W3609495",
+       "x": 83,
+       "flags": []
+      },
+      {
+       "t": "mark",
+       "v": "deletion_start",
+       "x": 92,
+       "flags": [
+        "erased"
+       ]
+      },
+      {
+       "t": "mark",
+       "v": "deletion_end",
+       "x": 110,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 113,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5685837",
+       "x": 116,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 129,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9787266",
+       "x": 132,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 146,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "line": ".3",
+     "tokens": [
+      {
+       "t": "word",
+       "v": "W5805912",
+       "x": 14,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 30,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9787266",
+       "x": 33,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 47,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W0692814",
+       "x": 51,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 61,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W9180515",
+       "x": 64,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 76,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1600914",
+       "x": 79,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 89,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W1822984",
+       "x": 92,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 108,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W5685837",
+       "x": 111,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 124,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W2497027",
+       "x": 127,
+       "flags": []
+      },
+      {
+       "t": "divider",
+       "v": "separator",
+       "x": 143,
+       "flags": []
+      },
+      {
+       "t": "word",
+       "v": "W6424231",
+       "x": 146,
+       "flags": []
+      },
+      {
+       "t": "number",
+       "v": 1,
+       "x": 160,
+       "flags": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
