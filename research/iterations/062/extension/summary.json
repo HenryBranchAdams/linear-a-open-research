@@ -1,0 +1,493 @@
+{
+  "source": "DĀMOS, F. Aurora, University of Oslo, https://damos.hf.uio.no/. CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/. Selected identifiers, lexical and numerical features with our annotations.",
+  "lexical": {
+    "n_documents": 61,
+    "n_terms": 87,
+    "n_forms": 18,
+    "by_form": {
+      "?-do-si": 1,
+      "?-u-te-ro": 1,
+      "a-pu-do-?": 2,
+      "a-pu-do-si": 18,
+      "di-do-?": 1,
+      "do-si-mi-ja": 1,
+      "do-so-mo": 1,
+      "e-re-u-?": 2,
+      "e-re-u-te-?": 2,
+      "e-re-u-te-ra": 11,
+      "e-re-u-te-ro": 3,
+      "e-re-u-te-ro-se": 4,
+      "o": 9,
+      "o-o-pe-ro-si": 1,
+      "o-pe-ro": 6,
+      "o-u-di-do-si": 4,
+      "o-u-di-do-to": 2,
+      "re-u-te-ra": 2
+    },
+    "cells": [
+      {
+        "form": "?-do-si",
+        "grade": "fragment",
+        "tokens": 1,
+        "documents": [
+          1620
+        ]
+      },
+      {
+        "form": "?-u-te-ro",
+        "grade": "fragment",
+        "tokens": 1,
+        "documents": [
+          4843
+        ]
+      },
+      {
+        "form": "a-pu-do-?",
+        "grade": "fragment",
+        "tokens": 2,
+        "documents": [
+          355,
+          1810
+        ]
+      },
+      {
+        "form": "a-pu-do-si",
+        "grade": "plain",
+        "tokens": 10,
+        "documents": [
+          321,
+          330,
+          389,
+          392,
+          393,
+          395,
+          475,
+          1365,
+          1804,
+          5635
+        ]
+      },
+      {
+        "form": "a-pu-do-si",
+        "grade": "qualified",
+        "tokens": 9,
+        "documents": [
+          347,
+          360,
+          377,
+          428,
+          474,
+          1364,
+          1814,
+          1821
+        ]
+      },
+      {
+        "form": "di-do-?",
+        "grade": "fragment",
+        "tokens": 1,
+        "documents": [
+          1540
+        ]
+      },
+      {
+        "form": "do-si-mi-ja",
+        "grade": "qualified",
+        "tokens": 1,
+        "documents": [
+          5576
+        ]
+      },
+      {
+        "form": "do-so-mo",
+        "grade": "erased",
+        "tokens": 1,
+        "documents": [
+          4889
+        ]
+      },
+      {
+        "form": "e-re-u-?",
+        "grade": "fragment",
+        "tokens": 2,
+        "documents": [
+          4835,
+          4890
+        ]
+      },
+      {
+        "form": "e-re-u-te-?",
+        "grade": "fragment",
+        "tokens": 2,
+        "documents": [
+          4864,
+          4890
+        ]
+      },
+      {
+        "form": "e-re-u-te-ra",
+        "grade": "plain",
+        "tokens": 6,
+        "documents": [
+          4790,
+          4793,
+          4798,
+          4825,
+          4828,
+          4857
+        ]
+      },
+      {
+        "form": "e-re-u-te-ra",
+        "grade": "qualified",
+        "tokens": 8,
+        "documents": [
+          4784,
+          4799,
+          4805,
+          4828,
+          4852,
+          4867
+        ]
+      },
+      {
+        "form": "e-re-u-te-ro",
+        "grade": "plain",
+        "tokens": 2,
+        "documents": [
+          4797,
+          4861
+        ]
+      },
+      {
+        "form": "e-re-u-te-ro",
+        "grade": "qualified",
+        "tokens": 1,
+        "documents": [
+          4791
+        ]
+      },
+      {
+        "form": "e-re-u-te-ro-se",
+        "grade": "plain",
+        "tokens": 3,
+        "documents": [
+          4812,
+          4844,
+          4858
+        ]
+      },
+      {
+        "form": "e-re-u-te-ro-se",
+        "grade": "qualified",
+        "tokens": 1,
+        "documents": [
+          4792
+        ]
+      },
+      {
+        "form": "o",
+        "grade": "contextual_o",
+        "tokens": 4,
+        "documents": [
+          395,
+          1364,
+          1365
+        ]
+      },
+      {
+        "form": "o",
+        "grade": "indeterminate_o",
+        "tokens": 6,
+        "documents": [
+          395,
+          2276,
+          2338,
+          2385,
+          3291,
+          4880
+        ]
+      },
+      {
+        "form": "o",
+        "grade": "possible_o",
+        "tokens": 5,
+        "documents": [
+          2323,
+          2338
+        ]
+      },
+      {
+        "form": "o-o-pe-ro-si",
+        "grade": "plain",
+        "tokens": 1,
+        "documents": [
+          4888
+        ]
+      },
+      {
+        "form": "o-pe-ro",
+        "grade": "plain",
+        "tokens": 9,
+        "documents": [
+          377,
+          431,
+          1364,
+          4888,
+          5574
+        ]
+      },
+      {
+        "form": "o-pe-ro",
+        "grade": "qualified",
+        "tokens": 2,
+        "documents": [
+          428,
+          1364
+        ]
+      },
+      {
+        "form": "o-u-di-do-si",
+        "grade": "plain",
+        "tokens": 2,
+        "documents": [
+          4795,
+          4844
+        ]
+      },
+      {
+        "form": "o-u-di-do-si",
+        "grade": "qualified",
+        "tokens": 3,
+        "documents": [
+          4785,
+          4791
+        ]
+      },
+      {
+        "form": "o-u-di-do-to",
+        "grade": "variant",
+        "tokens": 2,
+        "documents": [
+          4886,
+          4887
+        ]
+      },
+      {
+        "form": "re-u-te-ra",
+        "grade": "qualified",
+        "tokens": 1,
+        "documents": [
+          4808
+        ]
+      },
+      {
+        "form": "re-u-te-ra",
+        "grade": "variant",
+        "tokens": 1,
+        "documents": [
+          4817
+        ]
+      }
+    ]
+  },
+  "pylos": [
+    {
+      "id": 4790,
+      "Q": 24,
+      "E": [
+        6
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 6,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4795,
+      "Q": 20,
+      "E": [
+        10
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 10,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4798,
+      "Q": 24,
+      "E": [
+        6
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 6,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4799,
+      "Q": 30,
+      "E": [
+        10
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": true,
+      "gross_floor": 10,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4817,
+      "Q": 27,
+      "E": [
+        3
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 3,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4828,
+      "Q": 18,
+      "E": [
+        5,
+        17
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 22,
+      "net_floor": 0,
+      "gross_shortfall": 4,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4844,
+      "Q": 20,
+      "E": [
+        50
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 50,
+      "net_floor": 0,
+      "gross_shortfall": 30,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4857,
+      "Q": 29,
+      "E": [
+        2
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 2,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4861,
+      "Q": 20,
+      "E": [
+        14
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 14,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4886,
+      "Q": 1239,
+      "E": [
+        457
+      ],
+      "B": null,
+      "P": null,
+      "Q_open": false,
+      "gross_floor": 457,
+      "net_floor": 0,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4783,
+      "Nn228_index": 5,
+      "Q": null,
+      "B": 28,
+      "E": null,
+      "P": null,
+      "restored_place": false,
+      "gross_floor": 28,
+      "net_floor": 28
+    },
+    {
+      "id": 4868,
+      "Nn228_index": 7,
+      "Q": 70,
+      "B": 33,
+      "E": null,
+      "P": null,
+      "restored_place": false,
+      "gross_floor": 33,
+      "net_floor": 33,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4877,
+      "Nn228_index": 8,
+      "Q": 40,
+      "B": 38,
+      "E": null,
+      "P": null,
+      "restored_place": false,
+      "gross_floor": 38,
+      "net_floor": 38,
+      "gross_shortfall": 0,
+      "net_shortfall": 0
+    },
+    {
+      "id": 4844,
+      "Nn228_index": 1,
+      "Q": 20,
+      "B": 35,
+      "E": [
+        50
+      ],
+      "P": null,
+      "restored_place": true,
+      "gross_floor": 85,
+      "net_floor": 35,
+      "gross_shortfall": 65,
+      "net_shortfall": 15
+    }
+  ],
+  "Nn_minimum": {
+    "4888": 239,
+    "4889": 45
+  }
+}
