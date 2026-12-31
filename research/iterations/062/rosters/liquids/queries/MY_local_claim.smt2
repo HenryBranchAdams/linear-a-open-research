@@ -1,0 +1,18 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const M Real)
+(declare-const K Real)
+(declare-const T Real)
+(declare-const S Real)
+(declare-const H5 Real)
+(declare-const H6 Real)
+(declare-const H7 Real)
+(declare-const H8 Real)
+(declare-const X6 Real)
+(declare-const X7 Real)
+(declare-const Z Real)
+; order
+(assert (and (> M T) (> T 1)))
+; claim
+(assert (= 4 (+ (* 2 M) T 1)))
+(check-sat)
