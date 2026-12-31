@@ -1,0 +1,21 @@
+# A same-account test after the Pylos failures
+
+31 December 2026 UTC. Across two scripts the test is one of administrative roles. No Greek vocabulary, measure conversion, inferred tax rate or phonetics may supply an A label.
+
+## Exposure
+
+C055 already tests signed combinations and reversal of status and direction. C061 checks the immediate KI-RO lists and their exact label matches. The C048 [historical ledger](../../../campaigns/iterations/048/inherited_state/controls/context/DO_NOT_REUSE.md) records HT 86/95, 85/122, 114/121, ZA 4/15 and incompatible components. I have seen C061's overlaps and parts of the older findings. Treat these sets and any other published pairing as retrospective. A recovery of these same observations is a control. This study asks whether an independently identified third component changes any **joint reading**, and how much information a matched missing balance would add, including when it is insufficient.
+
+## Selection before the new search
+
+Use the same 1,721-record derivative as C061. All same-site tablet pairs, including fragmentary and joined entries. Keep separate views by face and physical carrier. Search by intact sign groups, retaining literal spelling. Treat common operators KU-RO, KI-RO and single KI separately. Never match two unrelated records just on the commodity or their amount. Generate the following candidate links before consulting the target equality.
+
+1. At least two distinct repeated multisign labels associated with quantitative entries across carriers, including entries with a preceding group between label and quantity. Also check when a specific additional group (such as a product or a modifier) precedes a whole row of labels. Take the same label within two faces as a separate, dependent comparison. Search group totals without assuming omitted rows are zero.
+2. One intact label and the same explicitly adjacent item in the two entries. Also search for a third occurrence of one of the multiply matched labels elsewhere at the same site. Negative controls are unquantified repeats, changed product or qualifier, a fragment, and an erased parallel. Keep all such comparisons in the audit layer, never the secure tier. Rank under both exact product and broad-family inheritance. A transfer across a different written item is an extra assumption.
+3. Inspect the sources for every apparent strict positive, major counterexample and repeated role contrast. Compare titles, hand, provenance, object boundaries, rule and face changes, recopying and visible damage. Preserve different spellings and readings. A shared label can be a repeated account, place, person, group or operator. A word in the heading of one and a row of another is a distinct relation.
+
+## Risky predictions
+
+A proposed **whole assessment, performance and remainder** requires A = P + B in comparable units for every common label, or A = P + B + E for independently distinct written noncontributions. Both reject any component exceeding its whole and any pair of disjoint observed components jointly exceeding its whole. Compare a net schedule under which E is already outside A, prior debt, overage, issue against allocation, inventory and independent periods. Check both directions and all competing orientations, then separate those chosen using the amounts. No choice of order counts as evidence of chronology by itself. With only two values, record lower bounds and the exact missing discriminator, never infer a word from an algebraic residual. A purported third role cannot be the same number counted twice. Test the case of a material boundary placing that role out of scope.
+
+Require information beyond flexible differences. For matched sets with at least two labels, compare the label-specific result against all different row assignments where feasible. Separate constant vectors, formula dependence, missing cells, fragments, headers and erasures. A prediction on a second object must specify the sign groups, unit and expected role, identify the nearest surviving rival and state where each fails. An exact hit without independent account identities, units, chronology or role is a lead. Report when the test cannot identify a single complete case. Only explicit contemporaneous evidence can privilege one flow of goods.
