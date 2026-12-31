@@ -1,0 +1,810 @@
+{
+ "schema": 1,
+ "source_sha256": "eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2",
+ "attribution": "DĀMOS, F. Aurora, University of Oslo, https://damos.hf.uio.no/, CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/. Selected, normalized, pseudonymized and annotated.",
+ "documents": {
+  "D0394788": {
+   "id": "4254",
+   "heading": "PY Ab(-) 1102",
+   "joins": null,
+   "number": 1102,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D0634187": {
+   "id": "4217",
+   "heading": "PY Ab(-) 194",
+   "joins": null,
+   "number": 194,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D0639671": {
+   "id": "4257",
+   "heading": "PY Ab(-) 1115",
+   "joins": null,
+   "number": 1115,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D1159462": {
+   "id": "4230",
+   "heading": "PY Ab(-) 553",
+   "joins": null,
+   "number": 553,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D1488637": {
+   "id": "4215",
+   "heading": "PY Ab(-) 189",
+   "joins": null,
+   "number": 189,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D1492202": {
+   "id": "4239",
+   "heading": "PY Ab(-) 573",
+   "joins": null,
+   "number": 573,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D2344703": {
+   "id": "4245",
+   "heading": "PY Ab(-) 585",
+   "joins": null,
+   "number": 585,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D2684727": {
+   "id": "4248",
+   "heading": "PY Ab(-) 746",
+   "joins": null,
+   "number": 746,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8 + Room 7",
+   "split": "development"
+  },
+  "D2962754": {
+   "id": "4224",
+   "heading": "PY Ab(-) 379",
+   "joins": null,
+   "number": 379,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D3014983": {
+   "id": "4216",
+   "heading": "PY Ab(-) 190",
+   "joins": null,
+   "number": 190,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D3063365": {
+   "id": "4237",
+   "heading": "PY Ab(-) 563",
+   "joins": "[+] 581 + 1112 + 1113 + 1506 + frr.: 3",
+   "number": 563,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D3782890": {
+   "id": "4604",
+   "heading": "PY Ab(-) 368",
+   "joins": null,
+   "number": 368,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D4081606": {
+   "id": "4246",
+   "heading": "PY Ab(-) 586",
+   "joins": null,
+   "number": 586,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4085520": {
+   "id": "4235",
+   "heading": "PY Ab(-) 560",
+   "joins": null,
+   "number": 560,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D4299725": {
+   "id": "4247",
+   "heading": "PY Ab(-) 745",
+   "joins": null,
+   "number": 745,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8 + Room 7",
+   "split": "holdout"
+  },
+  "D4312291": {
+   "id": "4220",
+   "heading": "PY Ab(-) 277",
+   "joins": null,
+   "number": 277,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4324452": {
+   "id": "4250",
+   "heading": "PY Ab(-) 899",
+   "joins": null,
+   "number": 899,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4340539": {
+   "id": "4238",
+   "heading": "PY Ab(-) 564",
+   "joins": "[+] 1105",
+   "number": 564,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4374920": {
+   "id": "4256",
+   "heading": "PY Ab(-) 1109",
+   "joins": null,
+   "number": 1109,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4411440": {
+   "id": "4253",
+   "heading": "PY Ab(-) 1099",
+   "joins": null,
+   "number": 1099,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4554132": {
+   "id": "4252",
+   "heading": "PY Ab(-) 978",
+   "joins": "+ fr.",
+   "number": 978,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4724609": {
+   "id": "4233",
+   "heading": "PY Ab(-) 558",
+   "joins": null,
+   "number": 558,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D4737259": {
+   "id": "4234",
+   "heading": "PY Ab(-) 559",
+   "joins": "[+] 1100 [+] 1101 [+] fr. + fr.",
+   "number": 559,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D5152004": {
+   "id": "4243",
+   "heading": "PY Ab(-) 582",
+   "joins": null,
+   "number": 582,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D5314419": {
+   "id": "4229",
+   "heading": "PY Ab(-) 515",
+   "joins": null,
+   "number": 515,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D5391227": {
+   "id": "4241",
+   "heading": "PY Ab(-) 578",
+   "joins": null,
+   "number": 578,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D5537887": {
+   "id": "4255",
+   "heading": "PY Ab(-) 1103",
+   "joins": null,
+   "number": 1103,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D5768431": {
+   "id": "4222",
+   "heading": "PY Ab(-) 356",
+   "joins": "[+] 1049",
+   "number": 356,
+   "series": "Ab",
+   "hand": "21/42",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D6107011": {
+   "id": "4232",
+   "heading": "PY Ab(-) 555",
+   "joins": null,
+   "number": 555,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D6200156": {
+   "id": "4242",
+   "heading": "PY Ab(-) 580",
+   "joins": null,
+   "number": 580,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D6261570": {
+   "id": "4231",
+   "heading": "PY Ab(-) 554",
+   "joins": null,
+   "number": 554,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D6351180": {
+   "id": "4244",
+   "heading": "PY Ab(-) 584",
+   "joins": "+ 1114",
+   "number": 584,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D6550623": {
+   "id": "4223",
+   "heading": "PY Ab(-) 372",
+   "joins": null,
+   "number": 372,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D6608165": {
+   "id": "4218",
+   "heading": "PY Ab(-) 210",
+   "joins": null,
+   "number": 210,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D6713595": {
+   "id": "4240",
+   "heading": "PY Ab(-) 575",
+   "joins": null,
+   "number": 575,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D6959935": {
+   "id": "4214",
+   "heading": "PY Ab(-) 186",
+   "joins": null,
+   "number": 186,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D7929870": {
+   "id": "4226",
+   "heading": "PY Ab(-) 388",
+   "joins": null,
+   "number": 388,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D8059500": {
+   "id": "4249",
+   "heading": "PY Ab(-) 789",
+   "joins": null,
+   "number": 789,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8 + Room 7",
+   "split": "holdout"
+  },
+  "D8547447": {
+   "id": "4251",
+   "heading": "PY Ab(-) 946",
+   "joins": null,
+   "number": 946,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Chasm",
+   "split": "development"
+  },
+  "D8822647": {
+   "id": "4227",
+   "heading": "PY Ab(-) 417",
+   "joins": "+ fr. [+] 1050",
+   "number": 417,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "development"
+  },
+  "D9128635": {
+   "id": "5119",
+   "heading": "PY Ab(-) 1444",
+   "joins": null,
+   "number": 1444,
+   "series": "Ab",
+   "hand": null,
+   "place": null,
+   "split": "holdout"
+  },
+  "D9289308": {
+   "id": "4221",
+   "heading": "PY Ab(-) 355",
+   "joins": null,
+   "number": 355,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D9333772": {
+   "id": "4225",
+   "heading": "PY Ab(-) 382",
+   "joins": null,
+   "number": 382,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D9366152": {
+   "id": "4228",
+   "heading": "PY Ab(-) 468",
+   "joins": "[+] fr.",
+   "number": 468,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D9429057": {
+   "id": "4236",
+   "heading": "PY Ab(-) 562",
+   "joins": null,
+   "number": 562,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D9637911": {
+   "id": "4219",
+   "heading": "PY Ab(-) 217",
+   "joins": null,
+   "number": 217,
+   "series": "Ab",
+   "hand": "21",
+   "place": "PY, Room 8",
+   "split": "holdout"
+  },
+  "D9760214": {
+   "id": "5103",
+   "heading": "PY Ab(-) 1107",
+   "joins": null,
+   "number": 1107,
+   "series": "Ab",
+   "hand": null,
+   "place": "PY, Room 8",
+   "split": "development"
+  }
+ },
+ "vocabulary": {
+  "I1525372": {
+   "form": "TA",
+   "meaning": "TA",
+   "role": "adjunct",
+   "grade": "uncertain"
+  },
+  "I1550063": {
+   "form": "GRA",
+   "meaning": "grain",
+   "role": "commodity",
+   "grade": "conventional"
+  },
+  "I2444870": {
+   "form": "MUL",
+   "meaning": "woman",
+   "role": "person",
+   "grade": "conventional"
+  },
+  "I2924759": {
+   "form": "DA",
+   "meaning": "DA",
+   "role": "adjunct",
+   "grade": "uncertain"
+  },
+  "I6303994": {
+   "form": "NI",
+   "meaning": "figs",
+   "role": "commodity",
+   "grade": "conventional"
+  },
+  "I9688551": {
+   "form": "VIR",
+   "meaning": "man",
+   "role": "person",
+   "grade": "conventional"
+  },
+  "U2872818": {
+   "form": "T",
+   "meaning": "dry subunit",
+   "role": "measure",
+   "grade": "conventional"
+  },
+  "W0160822": {
+   "form": "ko-",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W0486468": {
+   "form": "wa",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W0736755": {
+   "form": "mi-ra-ti-ra",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W1077946": {
+   "form": "re-wo-to-ro-ko-wo",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W1267011": {
+   "form": "pa-ke-te-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W1380250": {
+   "form": "me-re-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W1686450": {
+   "form": "o-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W1715994": {
+   "form": "ro",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W2498656": {
+   "form": "ra-wi-ja-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W2574377": {
+   "form": "ra-qi-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W2798992": {
+   "form": "ki-si-wi",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W2903487": {
+   "form": "ko-wo",
+   "meaning": "boys",
+   "role": "dependants",
+   "grade": "lexical"
+  },
+  "W2931806": {
+   "form": "ko",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W3067779": {
+   "form": "-wa",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W3518097": {
+   "form": "pu-ro",
+   "meaning": "Pylos",
+   "role": "place",
+   "grade": "lexical"
+  },
+  "W3627591": {
+   "form": "wo",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W3925104": {
+   "form": "ku-te-ra3",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W4349876": {
+   "form": "pu-",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W4378199": {
+   "form": "ra-pi-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W5002005": {
+   "form": "ki-ni-di-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W5115077": {
+   "form": "a-*64-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W5267305": {
+   "form": "ro-u-so",
+   "meaning": "ro-u-so",
+   "role": "place",
+   "grade": "contextual"
+  },
+  "W5542652": {
+   "form": "a-ke",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W5579235": {
+   "form": "o-pi-ro-qo",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W5645763": {
+   "form": "me-ta-pa",
+   "meaning": "me-ta-pa",
+   "role": "place",
+   "grade": "contextual"
+  },
+  "W5774948": {
+   "form": "a-ke-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W5954694": {
+   "form": "a-da-ra-te-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W6059482": {
+   "form": "e-u-de-we-ro",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W6197183": {
+   "form": "ko-wa",
+   "meaning": "girls",
+   "role": "dependants",
+   "grade": "lexical"
+  },
+  "W6203488": {
+   "form": "pe-ki-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W6216752": {
+   "form": "ne-we-wi-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W6693399": {
+   "form": "o-nu-ke-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W6875044": {
+   "form": "-ti-ra2",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W7107653": {
+   "form": "-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W7177580": {
+   "form": "ne-wo-pe-o",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W7346940": {
+   "form": "we-we-si-je-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W7355626": {
+   "form": "a-pu-ko-wo-ko",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W7572630": {
+   "form": "ti-nwa-si-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W7626451": {
+   "form": "ri-ne-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W8113922": {
+   "form": "mi-ra-ti-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W8295453": {
+   "form": "e-ke-ro-qo-no",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W8514848": {
+   "form": "ra-mi-ni-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W8597466": {
+   "form": "ke-sa-da-ra",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W8611830": {
+   "form": "ke-re-za",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W9112874": {
+   "form": "me-ki-to-ki-ri-ta",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W9637387": {
+   "form": "pa-wo-ke",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W9819559": {
+   "form": "o-wi-to-no",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  },
+  "W9953069": {
+   "form": "ko-ro-ki-ja",
+   "meaning": "unresolved",
+   "role": "word or fragment",
+   "grade": "ungraded"
+  }
+ },
+ "source_note": "DĀMOS v2. See SOURCES.md for interpretation and limits. A marked share, a computed entitlement and an actual delivery are distinct. The two adjuncts and spelling fragments carry no certain numerical role."
+}
