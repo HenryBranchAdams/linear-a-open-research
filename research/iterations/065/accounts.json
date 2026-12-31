@@ -1,0 +1,2650 @@
+{
+ "cases": [
+  {
+   "me": true,
+   "ten": true,
+   "merger": true,
+   "comparable": [
+    "KU-NI-SU",
+    "SA-RU",
+    "DI-DE-RU",
+    "QA-RA₂-WA",
+    "DA-ME",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [],
+   "uncarried_b": [],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "30",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 5,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 5,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 1,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "40",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "14",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 5,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "15",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "17/2",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "10",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "-3",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "-10",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "3",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    }
+   },
+   "exchange": {
+    "sum": {
+     "3": 480,
+     "4": 240
+    },
+    "separate": {
+     "4": 600,
+     "5": 120
+    },
+    "lot20": {
+     "5": 720
+    },
+    "lot10": {
+     "1": 720
+    },
+    "twice_a": {
+     "3": 480,
+     "4": 240
+    },
+    "twice_b": {
+     "5": 720
+    },
+    "mean": {
+     "0": 240,
+     "1": 480
+    },
+    "a_less_b": {
+     "0": 600,
+     "1": 120
+    },
+    "b_less_a": {
+     "0": 720
+    }
+   }
+  },
+  {
+   "me": true,
+   "ten": true,
+   "merger": false,
+   "comparable": [
+    "KU-NI-SU",
+    "SA-RU",
+    "DI-DE-RU",
+    "DA-ME",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [
+    "QE-RA₂-U"
+   ],
+   "uncarried_b": [
+    "QE-RA₂-U"
+   ],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "30",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "SA-RU"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 5,
+     "full_hits": 5,
+     "miss": [],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 5,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 0,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "40",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "SA-RU"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 5,
+     "full_hits": 5,
+     "miss": [],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "15",
+      "DI-DE-RU": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "10",
+      "DI-DE-RU": "0",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "-10",
+      "DI-DE-RU": "0",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "4": 120
+    },
+    "separate": {
+     "5": 120
+    },
+    "lot20": {
+     "5": 120
+    },
+    "lot10": {
+     "0": 120
+    },
+    "twice_a": {
+     "4": 120
+    },
+    "twice_b": {
+     "5": 120
+    },
+    "mean": {
+     "0": 120
+    },
+    "a_less_b": {
+     "0": 120
+    },
+    "b_less_a": {
+     "0": 120
+    }
+   }
+  },
+  {
+   "me": true,
+   "ten": false,
+   "merger": true,
+   "comparable": [
+    "KU-NI-SU",
+    "DI-DE-RU",
+    "QA-RA₂-WA",
+    "DA-ME",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [],
+   "uncarried_b": [],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 1,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "14",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "17/2",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "-3",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "3",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "3": 96,
+     "4": 24
+    },
+    "separate": {
+     "3": 96,
+     "4": 24
+    },
+    "lot20": {
+     "4": 120
+    },
+    "lot10": {
+     "1": 120
+    },
+    "twice_a": {
+     "3": 96,
+     "4": 24
+    },
+    "twice_b": {
+     "4": 120
+    },
+    "mean": {
+     "0": 24,
+     "1": 96
+    },
+    "a_less_b": {
+     "0": 120
+    },
+    "b_less_a": {
+     "0": 120
+    }
+   }
+  },
+  {
+   "me": true,
+   "ten": false,
+   "merger": false,
+   "comparable": [
+    "KU-NI-SU",
+    "DI-DE-RU",
+    "DA-ME",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [
+    "QE-RA₂-U"
+   ],
+   "uncarried_b": [
+    "QE-RA₂-U"
+   ],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 0,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "DI-DE-RU": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "DA-ME": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "4": 24
+    },
+    "separate": {
+     "4": 24
+    },
+    "lot20": {
+     "4": 24
+    },
+    "lot10": {
+     "0": 24
+    },
+    "twice_a": {
+     "4": 24
+    },
+    "twice_b": {
+     "4": 24
+    },
+    "mean": {
+     "0": 24
+    },
+    "a_less_b": {
+     "0": 24
+    },
+    "b_less_a": {
+     "0": 24
+    }
+   }
+  },
+  {
+   "me": false,
+   "ten": true,
+   "merger": true,
+   "comparable": [
+    "KU-NI-SU",
+    "SA-RU",
+    "DI-DE-RU",
+    "QA-RA₂-WA",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [],
+   "uncarried_b": [
+    "DA-ZA"
+   ],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "30",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 1,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "40",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "14",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "SA-RU",
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "15",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "17/2",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "10",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "-3",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "-10",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "3",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "DA-ME"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "2": 72,
+     "3": 48
+    },
+    "separate": {
+     "3": 96,
+     "4": 24
+    },
+    "lot20": {
+     "4": 120
+    },
+    "lot10": {
+     "1": 120
+    },
+    "twice_a": {
+     "2": 72,
+     "3": 48
+    },
+    "twice_b": {
+     "4": 120
+    },
+    "mean": {
+     "0": 48,
+     "1": 72
+    },
+    "a_less_b": {
+     "0": 96,
+     "1": 24
+    },
+    "b_less_a": {
+     "0": 120
+    }
+   }
+  },
+  {
+   "me": false,
+   "ten": true,
+   "merger": false,
+   "comparable": [
+    "KU-NI-SU",
+    "SA-RU",
+    "DI-DE-RU",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [
+    "QE-RA₂-U"
+   ],
+   "uncarried_b": [
+    "DA-ZA",
+    "QE-RA₂-U"
+   ],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "30",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "SA-RU"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 0,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "40",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "SA-RU"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 4,
+     "full_hits": 4,
+     "miss": [],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "15",
+      "DI-DE-RU": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "10",
+      "DI-DE-RU": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "SA-RU": "-10",
+      "DI-DE-RU": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "3": 24
+    },
+    "separate": {
+     "4": 24
+    },
+    "lot20": {
+     "4": 24
+    },
+    "lot10": {
+     "0": 24
+    },
+    "twice_a": {
+     "3": 24
+    },
+    "twice_b": {
+     "4": 24
+    },
+    "mean": {
+     "0": 24
+    },
+    "a_less_b": {
+     "0": 24
+    },
+    "b_less_a": {
+     "0": 24
+    }
+   }
+  },
+  {
+   "me": false,
+   "ten": false,
+   "merger": true,
+   "comparable": [
+    "KU-NI-SU",
+    "DI-DE-RU",
+    "QA-RA₂-WA",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [],
+   "uncarried_b": [
+    "DA-ZA"
+   ],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "17",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 1,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "14",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "17/2",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "-3",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "QA-RA₂-WA": "3",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "QA-RA₂-WA",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "DA-ME"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "2": 18,
+     "3": 6
+    },
+    "separate": {
+     "2": 18,
+     "3": 6
+    },
+    "lot20": {
+     "3": 24
+    },
+    "lot10": {
+     "1": 24
+    },
+    "twice_a": {
+     "2": 18,
+     "3": 6
+    },
+    "twice_b": {
+     "3": 24
+    },
+    "mean": {
+     "0": 6,
+     "1": 18
+    },
+    "a_less_b": {
+     "0": 24
+    },
+    "b_less_a": {
+     "0": 24
+    }
+   }
+  },
+  {
+   "me": false,
+   "ten": false,
+   "merger": false,
+   "comparable": [
+    "KU-NI-SU",
+    "DI-DE-RU",
+    "MI-NU-TE"
+   ],
+   "uncarried_a": [
+    "QE-RA₂-U"
+   ],
+   "uncarried_b": [
+    "DA-ZA",
+    "QE-RA₂-U"
+   ],
+   "scores": {
+    "sum": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "separate": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "lot20": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "SA-RU": "20",
+      "DI-DE-RU": "20",
+      "QA-RA₂-WA": "20",
+      "DA-ME": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 5,
+     "miss": [
+      "QA-RA₂-WA"
+     ],
+     "uncovered": []
+    },
+    "lot10": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "SA-RU": "10",
+      "DI-DE-RU": "10",
+      "QA-RA₂-WA": "10",
+      "DA-ME": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [
+      "QA-RA₂-WA"
+     ],
+     "comparable_hits": 0,
+     "full_hits": 1,
+     "miss": [
+      "KU-NI-SU",
+      "SA-RU",
+      "DI-DE-RU",
+      "DA-ME",
+      "MI-NU-TE"
+     ],
+     "uncovered": []
+    },
+    "twice_a": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "twice_b": {
+     "predicted": {
+      "KU-NI-SU": "20",
+      "DI-DE-RU": "20",
+      "MI-NU-TE": "20"
+     },
+     "hits": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "comparable_hits": 3,
+     "full_hits": 3,
+     "miss": [],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "mean": {
+     "predicted": {
+      "KU-NI-SU": "10",
+      "DI-DE-RU": "10",
+      "MI-NU-TE": "10"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "a_less_b": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    },
+    "b_less_a": {
+     "predicted": {
+      "KU-NI-SU": "0",
+      "DI-DE-RU": "0",
+      "MI-NU-TE": "0"
+     },
+     "hits": [],
+     "comparable_hits": 0,
+     "full_hits": 0,
+     "miss": [
+      "KU-NI-SU",
+      "DI-DE-RU",
+      "MI-NU-TE"
+     ],
+     "uncovered": [
+      "SA-RU",
+      "QA-RA₂-WA",
+      "DA-ME"
+     ]
+    }
+   },
+   "exchange": {
+    "sum": {
+     "3": 6
+    },
+    "separate": {
+     "3": 6
+    },
+    "lot20": {
+     "3": 6
+    },
+    "lot10": {
+     "0": 6
+    },
+    "twice_a": {
+     "3": 6
+    },
+    "twice_b": {
+     "3": 6
+    },
+    "mean": {
+     "0": 6
+    },
+    "a_less_b": {
+     "0": 6
+    },
+    "b_less_a": {
+     "0": 6
+    }
+   }
+  }
+ ],
+ "external": {
+  "due": {
+   "DAME": [
+    false,
+    false
+   ],
+   "before": null,
+   "following_A574": [
+    false,
+    false
+   ]
+  },
+  "instalment": {
+   "DAME": [
+    false,
+    false
+   ],
+   "before": null,
+   "following_A574": [
+    false,
+    false
+   ]
+  },
+  "other": {
+   "DAME": [
+    true,
+    true
+   ],
+   "before": null,
+   "following_A574": [
+    true,
+    true
+   ]
+  }
+ },
+ "global_check": {
+  "excess": 17,
+  "possible_exclusions": [
+   [
+    [
+     "a",
+     "DA-ME",
+     10
+    ],
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ]
+   ],
+   [
+    [
+     "a",
+     "MI-NU-TE",
+     10
+    ],
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ]
+   ],
+   [
+    [
+     "a",
+     "KU-NI-SU",
+     10
+    ],
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ]
+   ],
+   [
+    [
+     "a",
+     "DI-DE-RU",
+     10
+    ],
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ]
+   ],
+   [
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ],
+    [
+     "b",
+     "SA-RU",
+     10
+    ]
+   ],
+   [
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ],
+    [
+     "b",
+     "DA-ME",
+     10
+    ]
+   ],
+   [
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ],
+    [
+     "b",
+     "MI-NU-TE",
+     10
+    ]
+   ],
+   [
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ],
+    [
+     "b",
+     "KU-NI-SU",
+     10
+    ]
+   ],
+   [
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ],
+    [
+     "b",
+     "DI-DE-RU",
+     10
+    ]
+   ],
+   [
+    [
+     "a",
+     "QE-RA₂-U",
+     7
+    ],
+    [
+     "b",
+     "QE-RA₂-U",
+     10
+    ]
+   ]
+  ],
+  "dropped_both": [
+   "QE-RA₂-U"
+  ],
+  "unexplained_even_after_dropping": {
+   "KU-NI-SU": 0,
+   "SA-RU": 10,
+   "DI-DE-RU": 0,
+   "QA-RA₂-WA": -10,
+   "DA-ME": 0,
+   "MI-NU-TE": 0
+  }
+ },
+ "flows": {
+  "model_0_1": {
+   "received": {
+    "full_witness": {
+     "S": "1",
+     "U": "0",
+     "T": "1",
+     "W": "0",
+     "a0": "10",
+     "da0": "10",
+     "a1": "10",
+     "da1": "10",
+     "a2": "20",
+     "da2": "20",
+     "a3": "10",
+     "da3": "10",
+     "a4": "10",
+     "da4": "10",
+     "a5": "7",
+     "da5": "7",
+     "b0": "10",
+     "db0": "10",
+     "b1": "10",
+     "db1": "10",
+     "b2": "10",
+     "db2": "10",
+     "b3": "10",
+     "db3": "10",
+     "b4": "10",
+     "db4": "10",
+     "b5": "10",
+     "db5": "10",
+     "c0": "20",
+     "dc0": "20",
+     "c1": "20",
+     "dc1": "20",
+     "c2": "20",
+     "dc2": "20",
+     "c3": "10",
+     "dc3": "10",
+     "c4": "20",
+     "dc4": "20",
+     "c5": "20",
+     "dc5": "20"
+    },
+    "counterpart_changes": {
+     "central": 237,
+     "DA-ME": -40,
+     "MI-NU-TE": -40,
+     "SA-RU": -50,
+     "KU-NI-SU": -40,
+     "DI-DE-RU": -40,
+     "QE-RA₂-U": -17,
+     "QA-RA₂-WA": -10
+    }
+   },
+   "issued": {
+    "full_witness": {
+     "S": "-1",
+     "U": "0",
+     "T": "1",
+     "W": "0",
+     "a0": "10",
+     "da0": "-10",
+     "a1": "10",
+     "da1": "-10",
+     "a2": "20",
+     "da2": "-20",
+     "a3": "10",
+     "da3": "-10",
+     "a4": "10",
+     "da4": "-10",
+     "a5": "7",
+     "da5": "-7",
+     "b0": "10",
+     "db0": "-10",
+     "b1": "10",
+     "db1": "-10",
+     "b2": "10",
+     "db2": "-10",
+     "b3": "10",
+     "db3": "-10",
+     "b4": "10",
+     "db4": "-10",
+     "b5": "10",
+     "db5": "-10",
+     "c0": "20",
+     "dc0": "-20",
+     "c1": "20",
+     "dc1": "-20",
+     "c2": "20",
+     "dc2": "-20",
+     "c3": "10",
+     "dc3": "-10",
+     "c4": "20",
+     "dc4": "-20",
+     "c5": "20",
+     "dc5": "-20"
+    },
+    "counterpart_changes": {
+     "central": -237,
+     "DA-ME": 40,
+     "MI-NU-TE": 40,
+     "SA-RU": 50,
+     "KU-NI-SU": 40,
+     "DI-DE-RU": 40,
+     "QE-RA₂-U": 17,
+     "QA-RA₂-WA": 10
+    }
+   },
+   "no_delivery": {
+    "full_witness": {
+     "S": "0",
+     "U": "0",
+     "T": "1",
+     "W": "0",
+     "a0": "10",
+     "da0": "0",
+     "a1": "10",
+     "da1": "0",
+     "a2": "20",
+     "da2": "0",
+     "a3": "10",
+     "da3": "0",
+     "a4": "10",
+     "da4": "0",
+     "a5": "7",
+     "da5": "0",
+     "b0": "10",
+     "db0": "0",
+     "b1": "10",
+     "db1": "0",
+     "b2": "10",
+     "db2": "0",
+     "b3": "10",
+     "db3": "0",
+     "b4": "10",
+     "db4": "0",
+     "b5": "10",
+     "db5": "0",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": 0,
+     "DA-ME": 0,
+     "MI-NU-TE": 0,
+     "SA-RU": 0,
+     "KU-NI-SU": 0,
+     "DI-DE-RU": 0,
+     "QE-RA₂-U": 0,
+     "QA-RA₂-WA": 0
+    }
+   }
+  },
+  "model_1_0": {
+   "received": {
+    "full_witness": {
+     "S": "1",
+     "U": "1",
+     "T": "0",
+     "W": "0",
+     "a0": "10",
+     "da0": "10",
+     "a1": "10",
+     "da1": "10",
+     "a2": "20",
+     "da2": "20",
+     "a3": "10",
+     "da3": "10",
+     "a4": "10",
+     "da4": "10",
+     "a5": "7",
+     "da5": "7",
+     "b0": "10",
+     "db0": "10",
+     "b1": "10",
+     "db1": "10",
+     "b2": "10",
+     "db2": "10",
+     "b3": "10",
+     "db3": "10",
+     "b4": "10",
+     "db4": "10",
+     "b5": "10",
+     "db5": "10",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": 127,
+     "DA-ME": -20,
+     "MI-NU-TE": -20,
+     "SA-RU": -30,
+     "KU-NI-SU": -20,
+     "DI-DE-RU": -20,
+     "QE-RA₂-U": -17,
+     "QA-RA₂-WA": 0
+    }
+   },
+   "issued": {
+    "full_witness": {
+     "S": "-1",
+     "U": "1",
+     "T": "0",
+     "W": "0",
+     "a0": "10",
+     "da0": "-10",
+     "a1": "10",
+     "da1": "-10",
+     "a2": "20",
+     "da2": "-20",
+     "a3": "10",
+     "da3": "-10",
+     "a4": "10",
+     "da4": "-10",
+     "a5": "7",
+     "da5": "-7",
+     "b0": "10",
+     "db0": "-10",
+     "b1": "10",
+     "db1": "-10",
+     "b2": "10",
+     "db2": "-10",
+     "b3": "10",
+     "db3": "-10",
+     "b4": "10",
+     "db4": "-10",
+     "b5": "10",
+     "db5": "-10",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": -127,
+     "DA-ME": 20,
+     "MI-NU-TE": 20,
+     "SA-RU": 30,
+     "KU-NI-SU": 20,
+     "DI-DE-RU": 20,
+     "QE-RA₂-U": 17,
+     "QA-RA₂-WA": 0
+    }
+   },
+   "no_delivery": {
+    "full_witness": {
+     "S": "0",
+     "U": "1",
+     "T": "0",
+     "W": "0",
+     "a0": "10",
+     "da0": "0",
+     "a1": "10",
+     "da1": "0",
+     "a2": "20",
+     "da2": "0",
+     "a3": "10",
+     "da3": "0",
+     "a4": "10",
+     "da4": "0",
+     "a5": "7",
+     "da5": "0",
+     "b0": "10",
+     "db0": "0",
+     "b1": "10",
+     "db1": "0",
+     "b2": "10",
+     "db2": "0",
+     "b3": "10",
+     "db3": "0",
+     "b4": "10",
+     "db4": "0",
+     "b5": "10",
+     "db5": "0",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": 0,
+     "DA-ME": 0,
+     "MI-NU-TE": 0,
+     "SA-RU": 0,
+     "KU-NI-SU": 0,
+     "DI-DE-RU": 0,
+     "QE-RA₂-U": 0,
+     "QA-RA₂-WA": 0
+    }
+   }
+  },
+  "model_1_1": {
+   "received": {
+    "full_witness": {
+     "S": "1",
+     "U": "1",
+     "T": "1",
+     "W": "-10",
+     "a0": "10",
+     "da0": "10",
+     "a1": "10",
+     "da1": "10",
+     "a2": "20",
+     "da2": "20",
+     "a3": "10",
+     "da3": "10",
+     "a4": "10",
+     "da4": "10",
+     "a5": "7",
+     "da5": "7",
+     "b0": "10",
+     "db0": "10",
+     "b1": "10",
+     "db1": "10",
+     "b2": "10",
+     "db2": "10",
+     "b3": "10",
+     "db3": "10",
+     "b4": "10",
+     "db4": "10",
+     "b5": "10",
+     "db5": "10",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": 127,
+     "DA-ME": -20,
+     "MI-NU-TE": -20,
+     "SA-RU": -30,
+     "KU-NI-SU": -20,
+     "DI-DE-RU": -20,
+     "QE-RA₂-U": -17,
+     "QA-RA₂-WA": 0
+    }
+   },
+   "issued": {
+    "full_witness": {
+     "S": "-1",
+     "U": "1",
+     "T": "1",
+     "W": "-10",
+     "a0": "10",
+     "da0": "-10",
+     "a1": "10",
+     "da1": "-10",
+     "a2": "20",
+     "da2": "-20",
+     "a3": "10",
+     "da3": "-10",
+     "a4": "10",
+     "da4": "-10",
+     "a5": "7",
+     "da5": "-7",
+     "b0": "10",
+     "db0": "-10",
+     "b1": "10",
+     "db1": "-10",
+     "b2": "10",
+     "db2": "-10",
+     "b3": "10",
+     "db3": "-10",
+     "b4": "10",
+     "db4": "-10",
+     "b5": "10",
+     "db5": "-10",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": -127,
+     "DA-ME": 20,
+     "MI-NU-TE": 20,
+     "SA-RU": 30,
+     "KU-NI-SU": 20,
+     "DI-DE-RU": 20,
+     "QE-RA₂-U": 17,
+     "QA-RA₂-WA": 0
+    }
+   },
+   "no_delivery": {
+    "full_witness": {
+     "S": "0",
+     "U": "1",
+     "T": "1",
+     "W": "-10",
+     "a0": "10",
+     "da0": "0",
+     "a1": "10",
+     "da1": "0",
+     "a2": "20",
+     "da2": "0",
+     "a3": "10",
+     "da3": "0",
+     "a4": "10",
+     "da4": "0",
+     "a5": "7",
+     "da5": "0",
+     "b0": "10",
+     "db0": "0",
+     "b1": "10",
+     "db1": "0",
+     "b2": "10",
+     "db2": "0",
+     "b3": "10",
+     "db3": "0",
+     "b4": "10",
+     "db4": "0",
+     "b5": "10",
+     "db5": "0",
+     "c0": "20",
+     "dc0": "0",
+     "c1": "20",
+     "dc1": "0",
+     "c2": "20",
+     "dc2": "0",
+     "c3": "10",
+     "dc3": "0",
+     "c4": "20",
+     "dc4": "0",
+     "c5": "20",
+     "dc5": "0"
+    },
+    "counterpart_changes": {
+     "central": 0,
+     "DA-ME": 0,
+     "MI-NU-TE": 0,
+     "SA-RU": 0,
+     "KU-NI-SU": 0,
+     "DI-DE-RU": 0,
+     "QE-RA₂-U": 0,
+     "QA-RA₂-WA": 0
+    }
+   }
+  }
+ }
+}
