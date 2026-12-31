@@ -46,6 +46,7 @@ STEPS = """
 064/syntax/registers.py
 065/accounts.py
 065/adversary/check.py
+065/adversary/check_sara.py
 065/cross.py
 065/deduct.py
 065/new/catalogue.py
