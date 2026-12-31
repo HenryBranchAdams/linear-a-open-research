@@ -10,12 +10,15 @@ STEPS = """
 062/baskets/intervals.py
 062/baskets/reviewer/audit.py
 062/benchmark/verify_benchmark.py
+062/extension/independent/seals/amend.py
+062/extension/independent/seals/counterpart.py
 062/extension/independent/seals/grain.py
 062/extension/independent/seals/kh.py
 062/extension/independent/seals/kh_score.py
 062/extension/independent/seals/order.py
 062/extension/independent/seals/transfer.py
 062/extension/independent/seals/wu_score.py
+062/extension/independent/seals/za.py
 062/extension/independent/test_coverage.py
 062/extension/liability.py
 062/flocks/review.py
@@ -36,12 +39,17 @@ STEPS = """
 063/physical/copy/order_check.py
 064/challenge/check_edges.py
 064/challenge/incidence.py
+064/challenge/scale.py
+064/challenge/thickness.py
 064/challenge/units.py
 064/surface/check.py
 064/syntax/registers.py
 065/accounts.py
-065/adversary/ledger.py
-066/surfaces/selection.py
+065/adversary/check.py
+065/cross.py
+065/deduct.py
+065/new/catalogue.py
+066/surfaces/check.py
 """.strip().splitlines()
 
 
