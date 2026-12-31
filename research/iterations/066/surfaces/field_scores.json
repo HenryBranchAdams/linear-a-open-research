@@ -1,0 +1,335 @@
+{
+  "clay_extension": {
+    "both": 2,
+    "called": 3,
+    "comparisons": {
+      "S": {
+        "called": 2,
+        "eligible": 2,
+        "families": 2,
+        "family_called": "2",
+        "family_hit": "2",
+        "hit": 2,
+        "miss": [],
+        "skip": []
+      },
+      "break": {
+        "called": 2,
+        "eligible": 2,
+        "families": 2,
+        "family_called": "2",
+        "family_hit": "1",
+        "hit": 1,
+        "miss": [
+          "TYZb4"
+        ],
+        "skip": []
+      },
+      "length18": {
+        "called": 2,
+        "eligible": 2,
+        "families": 2,
+        "family_called": "2",
+        "family_hit": "1",
+        "hit": 1,
+        "miss": [
+          "TYZb4"
+        ],
+        "skip": []
+      },
+      "pair": {
+        "called": 2,
+        "eligible": 2,
+        "families": 2,
+        "family_called": "2",
+        "family_hit": "1",
+        "hit": 1,
+        "miss": [
+          "TYZb4"
+        ],
+        "skip": []
+      }
+    },
+    "cross": {
+      "LL": 1,
+      "TL": 1
+    },
+    "keyed": 2,
+    "total": 3,
+    "unkeyed_call": [
+      "ZAZb34"
+    ]
+  },
+  "clay_exterior": {
+    "both": 3,
+    "called": 3,
+    "comparisons": {
+      "S": {
+        "called": 3,
+        "eligible": 3,
+        "families": 3,
+        "family_called": "3",
+        "family_hit": "2",
+        "hit": 2,
+        "miss": [
+          "ZAZb34"
+        ],
+        "skip": []
+      },
+      "break": {
+        "called": 3,
+        "eligible": 3,
+        "families": 3,
+        "family_called": "3",
+        "family_hit": "1",
+        "hit": 1,
+        "miss": [
+          "TYZb4",
+          "ZAZb34"
+        ],
+        "skip": []
+      },
+      "length18": {
+        "called": 3,
+        "eligible": 3,
+        "families": 3,
+        "family_called": "3",
+        "family_hit": "1",
+        "hit": 1,
+        "miss": [
+          "TYZb4",
+          "ZAZb34"
+        ],
+        "skip": []
+      },
+      "pair": {
+        "called": 3,
+        "eligible": 3,
+        "families": 3,
+        "family_called": "3",
+        "family_hit": "1",
+        "hit": 1,
+        "miss": [
+          "TYZb4",
+          "ZAZb34"
+        ],
+        "skip": []
+      }
+    },
+    "cross": {
+      "LL": 1,
+      "TL": 2
+    },
+    "keyed": 3,
+    "total": 3,
+    "unkeyed_call": []
+  },
+  "combined": {
+    "both": 21,
+    "called": 27,
+    "comparisons": {
+      "S": {
+        "called": 21,
+        "eligible": 21,
+        "families": 17,
+        "family_called": "17",
+        "family_hit": "53/5",
+        "hit": 13,
+        "miss": [
+          "IOZa16",
+          "KNZa10",
+          "PRZa1",
+          "PSZa2",
+          "SYZa2",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1"
+        ],
+        "skip": []
+      },
+      "break": {
+        "called": 21,
+        "eligible": 21,
+        "families": 17,
+        "family_called": "17",
+        "family_hit": "37/5",
+        "hit": 9,
+        "miss": [
+          "APZa1",
+          "IOZa6",
+          "PKZa27",
+          "PKZa8",
+          "PSZa2",
+          "SYZa2",
+          "SYZa4",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1",
+          "VRYZa1",
+          "TYZb4"
+        ],
+        "skip": []
+      },
+      "length18": {
+        "called": 21,
+        "eligible": 21,
+        "families": 17,
+        "family_called": "17",
+        "family_hit": "42/5",
+        "hit": 10,
+        "miss": [
+          "APZa1",
+          "IOZa16",
+          "KNZa10",
+          "PKZa8",
+          "PRZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1",
+          "TYZb4"
+        ],
+        "skip": []
+      },
+      "pair": {
+        "called": 21,
+        "eligible": 21,
+        "families": 17,
+        "family_called": "17",
+        "family_hit": "48/5",
+        "hit": 12,
+        "miss": [
+          "IOZa16",
+          "KNZa10",
+          "PRZa1",
+          "PSZa2",
+          "SYZa2",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1",
+          "TYZb4"
+        ],
+        "skip": []
+      }
+    },
+    "cross": {
+      "LL": 7,
+      "LT": 3,
+      "TL": 6,
+      "TT": 5
+    },
+    "keyed": 35,
+    "total": 53,
+    "unkeyed_call": [
+      "IOZa12",
+      "IOZa3",
+      "IOZa7",
+      "PKZa10",
+      "PKZa18",
+      "ZAZb34"
+    ]
+  },
+  "stone_field": {
+    "both": 19,
+    "called": 24,
+    "comparisons": {
+      "S": {
+        "called": 19,
+        "eligible": 19,
+        "families": 15,
+        "family_called": "15",
+        "family_hit": "43/5",
+        "hit": 11,
+        "miss": [
+          "IOZa16",
+          "KNZa10",
+          "PRZa1",
+          "PSZa2",
+          "SYZa2",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1"
+        ],
+        "skip": []
+      },
+      "break": {
+        "called": 19,
+        "eligible": 19,
+        "families": 15,
+        "family_called": "15",
+        "family_hit": "32/5",
+        "hit": 8,
+        "miss": [
+          "APZa1",
+          "IOZa6",
+          "PKZa27",
+          "PKZa8",
+          "PSZa2",
+          "SYZa2",
+          "SYZa4",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1",
+          "VRYZa1"
+        ],
+        "skip": []
+      },
+      "length18": {
+        "called": 19,
+        "eligible": 19,
+        "families": 15,
+        "family_called": "15",
+        "family_hit": "37/5",
+        "hit": 9,
+        "miss": [
+          "APZa1",
+          "IOZa16",
+          "KNZa10",
+          "PKZa8",
+          "PRZa1",
+          "SYZa2",
+          "SYZa4",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1"
+        ],
+        "skip": []
+      },
+      "pair": {
+        "called": 19,
+        "eligible": 19,
+        "families": 15,
+        "family_called": "15",
+        "family_hit": "43/5",
+        "hit": 11,
+        "miss": [
+          "IOZa16",
+          "KNZa10",
+          "PRZa1",
+          "PSZa2",
+          "SYZa2",
+          "SYZa6",
+          "SYZa9",
+          "TLZa1"
+        ],
+        "skip": []
+      }
+    },
+    "cross": {
+      "LL": 6,
+      "LT": 3,
+      "TL": 5,
+      "TT": 5
+    },
+    "keyed": 33,
+    "total": 50,
+    "unkeyed_call": [
+      "IOZa12",
+      "IOZa3",
+      "IOZa7",
+      "PKZa10",
+      "PKZa18"
+    ]
+  }
+}

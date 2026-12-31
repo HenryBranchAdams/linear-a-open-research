@@ -1,0 +1,232 @@
+{
+  "all": {
+    "A550_objects": [
+      "HT23",
+      "HT32",
+      "HT35",
+      "HT81",
+      "KH12",
+      "KH36",
+      "KH60"
+    ],
+    "A550_records": [
+      "HT23a",
+      "HT23b",
+      "HT32",
+      "HT35",
+      "HT81",
+      "KH12",
+      "KH36",
+      "KH60"
+    ],
+    "all_compounds": 89,
+    "compounds": {
+      "𐛚": 8,
+      "𐛭": 9,
+      "𐜋": 12,
+      "𐜓": 14,
+      "𐜗": 12
+    },
+    "jar": {
+      "𐘆𐘆𐘾𐘈": [],
+      "𐘇𐘈": [
+        "HT132",
+        "HT81",
+        "HT93a"
+      ],
+      "𐘇𐘙𐘢𐘙𐘅": [],
+      "𐘇𐘞𐘕𐘗": [],
+      "𐘇𐘳𐘚𐙕𐘦𐘾": [],
+      "𐘠𐘠𐙂": [
+        "HT35"
+      ]
+    },
+    "label_pair_compound_hits": 1111,
+    "label_pairs": 97903,
+    "matches": [
+      {
+        "compound": "𐛚",
+        "evidence": [
+          [
+            "HT81"
+          ],
+          [
+            "HT35"
+          ]
+        ],
+        "labels": [
+          "𐘇𐘈",
+          "𐘠𐘠𐙂"
+        ],
+        "modes": {
+          "1": false,
+          "1s": false,
+          "2": false,
+          "2s": false,
+          "3": false,
+          "3s": false,
+          "direct": false
+        }
+      }
+    ],
+    "minimum": 2,
+    "non_tablet_pairs": 2,
+    "overlaps": {
+      "HTWa1019": [
+        "𐘂𐘳𐘗",
+        "𐘤𐘹"
+      ],
+      "ZAZb3": [
+        "𐘇𐘈",
+        "𐘠𐘠𐙂"
+      ]
+    },
+    "same_face_pairs": 1500,
+    "shared_types": 11,
+    "spans": [
+      [
+        "HT35",
+        "𐘠𐘠𐙂",
+        "𐛚",
+        0,
+        2,
+        [
+          "𐘚𐙂𐘳"
+        ],
+        "𐝁"
+      ],
+      [
+        "HT81",
+        "𐘇𐘈",
+        "𐛚",
+        1,
+        null,
+        [],
+        "𐝅𐝫"
+      ]
+    ],
+    "suppress": [],
+    "tablet_labels": 443,
+    "threshold": 8
+  },
+  "length3": {
+    "A550_objects": [
+      "HT23",
+      "HT32",
+      "HT35",
+      "HT81",
+      "KH12",
+      "KH36",
+      "KH60"
+    ],
+    "A550_records": [
+      "HT23a",
+      "HT23b",
+      "HT32",
+      "HT35",
+      "HT81",
+      "KH12",
+      "KH36",
+      "KH60"
+    ],
+    "all_compounds": 89,
+    "compounds": {
+      "𐛚": 8,
+      "𐛭": 9,
+      "𐜋": 12,
+      "𐜓": 14,
+      "𐜗": 12
+    },
+    "jar": {
+      "𐘆𐘆𐘾𐘈": [],
+      "𐘇𐘙𐘢𐘙𐘅": [],
+      "𐘇𐘞𐘕𐘗": [],
+      "𐘇𐘳𐘚𐙕𐘦𐘾": [],
+      "𐘠𐘠𐙂": [
+        "HT35"
+      ]
+    },
+    "label_pair_compound_hits": 322,
+    "label_pairs": 46360,
+    "matches": [],
+    "minimum": 3,
+    "non_tablet_pairs": 0,
+    "overlaps": {},
+    "same_face_pairs": 608,
+    "shared_types": 4,
+    "spans": [
+      [
+        "HT35",
+        "𐘠𐘠𐙂",
+        "𐛚",
+        0,
+        2,
+        [
+          "𐘚𐙂𐘳"
+        ],
+        "𐝁"
+      ]
+    ],
+    "suppress": [],
+    "tablet_labels": 305,
+    "threshold": 8
+  },
+  "withhold": {
+    "A550_objects": [
+      "HT23",
+      "HT32",
+      "KH12",
+      "KH36",
+      "KH60"
+    ],
+    "A550_records": [
+      "HT23a",
+      "HT23b",
+      "HT32",
+      "KH12",
+      "KH36",
+      "KH60"
+    ],
+    "all_compounds": 89,
+    "compounds": {
+      "𐛀": 7,
+      "𐛚": 6,
+      "𐛭": 9,
+      "𐜉": 7,
+      "𐜋": 12,
+      "𐜓": 14,
+      "𐜗": 12
+    },
+    "jar": {
+      "𐘆𐘆𐘾𐘈": [],
+      "𐘇𐘈": [
+        "HT132",
+        "HT93a"
+      ],
+      "𐘇𐘙𐘢𐘙𐘅": [],
+      "𐘇𐘞𐘕𐘗": [],
+      "𐘇𐘳𐘚𐙕𐘦𐘾": [],
+      "𐘠𐘠𐙂": []
+    },
+    "label_pair_compound_hits": 1337,
+    "label_pairs": 97020,
+    "matches": [],
+    "minimum": 2,
+    "non_tablet_pairs": 1,
+    "overlaps": {
+      "HTWa1019": [
+        "𐘂𐘳𐘗",
+        "𐘤𐘹"
+      ]
+    },
+    "same_face_pairs": 1499,
+    "shared_types": 10,
+    "spans": [],
+    "suppress": [
+      "HT35",
+      "HT81"
+    ],
+    "tablet_labels": 441,
+    "threshold": 6
+  }
+}

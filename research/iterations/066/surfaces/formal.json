@@ -1,0 +1,1251 @@
+{
+  "interpretation": {
+    "ATA_only": {
+      "codes": {
+        "𐘚𐙕": 0,
+        "𐘳𐘚": 1,
+        "𐙕𐘦": 2,
+        "𐙕𐘮": 3
+      },
+      "forms": [
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘡",
+        "𐘇𐘳𐘚𐙕𐘮𐘱"
+      ],
+      "length": 2,
+      "survivors": [
+        [
+          2,
+          "𐘳𐘚"
+        ],
+        [
+          3,
+          "𐘚𐙕"
+        ]
+      ]
+    },
+    "TI_variant": {
+      "codes": {
+        "𐘅𐘚": 0,
+        "𐘅𐘠": 1,
+        "𐘉𐘠": 2,
+        "𐘚𐙕": 3,
+        "𐘠𐙕": 4,
+        "𐘳𐘚": 5,
+        "𐙕𐘉": 6,
+        "𐙕𐘦": 7,
+        "𐙕𐘮": 8
+      },
+      "forms": [
+        "𐘇𐘅𐘠𐙕𐘮𐘱",
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘡",
+        "𐘇𐘳𐘚𐙕𐘮𐘱",
+        "𐘱𐘳𐘚𐙕𐘉𐘱",
+        "𐘳𐘅𐘚𐙕𐘉𐘠𐘯",
+        "𐘳𐘅𐘚𐙕𐘠"
+      ],
+      "length": 2,
+      "survivors": []
+    },
+    "double": {
+      "codes": {
+        "𐘅𐘚": 0,
+        "𐘉𐘠": 1,
+        "𐘚𐙕": 2,
+        "𐘳𐘚": 3,
+        "𐙕𐘉": 4,
+        "𐙕𐘦": 5,
+        "𐙕𐘮": 6
+      },
+      "forms": [
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘡",
+        "𐘇𐘳𐘚𐙕𐘮𐘱",
+        "𐘱𐘳𐘚𐙕𐘉𐘱",
+        "𐘳𐘅𐘚𐙕𐘉𐘠𐘯",
+        "𐘳𐘅𐘚𐙕𐘠"
+      ],
+      "length": 2,
+      "survivors": [
+        [
+          3,
+          "𐘚𐙕"
+        ]
+      ]
+    },
+    "field_open": {
+      "losses": {
+        "00": 13,
+        "01": 12,
+        "10": 9,
+        "11": 8
+      },
+      "minimum": 8,
+      "optima": [
+        [
+          1,
+          1
+        ]
+      ],
+      "records": [
+        "APZa1",
+        "IOZa16",
+        "IOZa2",
+        "IOZa6",
+        "KNZa10",
+        "KYZa2",
+        "PKZa11",
+        "PKZa12",
+        "PKZa27",
+        "PKZa8",
+        "PRZa1",
+        "PSZa2",
+        "SYZa10",
+        "SYZa2",
+        "SYZa4",
+        "SYZa6",
+        "SYZa9",
+        "TLZa1",
+        "TYZb4",
+        "VRYZa1",
+        "ZAZb3"
+      ]
+    },
+    "field_sign": {
+      "losses": {
+        "00": 13,
+        "01": 8,
+        "10": 13,
+        "11": 8
+      },
+      "minimum": 8,
+      "optima": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "records": [
+        "APZa1",
+        "IOZa16",
+        "IOZa2",
+        "IOZa6",
+        "KNZa10",
+        "KYZa2",
+        "PKZa11",
+        "PKZa12",
+        "PKZa27",
+        "PKZa8",
+        "PRZa1",
+        "PSZa2",
+        "SYZa10",
+        "SYZa2",
+        "SYZa4",
+        "SYZa6",
+        "SYZa9",
+        "TLZa1",
+        "TYZb4",
+        "VRYZa1",
+        "ZAZb3"
+      ]
+    },
+    "field_surface": {
+      "losses": {
+        "00": 13,
+        "01": 9,
+        "10": 12,
+        "11": 8
+      },
+      "minimum": 8,
+      "optima": [
+        [
+          1,
+          1
+        ]
+      ],
+      "records": [
+        "APZa1",
+        "IOZa16",
+        "IOZa2",
+        "IOZa6",
+        "KNZa10",
+        "KYZa2",
+        "PKZa11",
+        "PKZa12",
+        "PKZa27",
+        "PKZa8",
+        "PRZa1",
+        "PSZa2",
+        "SYZa10",
+        "SYZa2",
+        "SYZa4",
+        "SYZa6",
+        "SYZa9",
+        "TLZa1",
+        "TYZb4",
+        "VRYZa1",
+        "ZAZb3"
+      ]
+    },
+    "left_edge": {
+      "codes": {
+        "𐘅𐘚": 0,
+        "𐘚𐙕": 1,
+        "𐘳𐘚": 2,
+        "𐙕𐘦": 3,
+        "𐙕𐘮": 4
+      },
+      "forms": [
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘱",
+        "𐘳𐘅𐘚𐙕𐘠"
+      ],
+      "length": 2,
+      "survivors": [
+        [
+          3,
+          "𐘚𐙕"
+        ]
+      ]
+    },
+    "single": {
+      "codes": {
+        "𐘅": 0,
+        "𐘉": 1,
+        "𐘚": 2,
+        "𐘠": 3,
+        "𐘦": 4,
+        "𐘮": 5,
+        "𐘳": 6,
+        "𐙕": 7
+      },
+      "forms": [
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘡",
+        "𐘇𐘳𐘚𐙕𐘮𐘱",
+        "𐘱𐘳𐘚𐙕𐘉𐘱",
+        "𐘳𐘅𐘚𐙕𐘉𐘠𐘯",
+        "𐘳𐘅𐘚𐙕𐘠"
+      ],
+      "length": 1,
+      "survivors": [
+        [
+          3,
+          "𐘚"
+        ],
+        [
+          4,
+          "𐙕"
+        ]
+      ]
+    },
+    "stone_form": {
+      "losses": {
+        "00": 20,
+        "01": 13,
+        "10": 11,
+        "11": 4
+      },
+      "minimum": 4,
+      "optima": [
+        [
+          1,
+          1
+        ]
+      ],
+      "records": [
+        "APZa1",
+        "IOZa12",
+        "IOZa16",
+        "IOZa2",
+        "IOZa3",
+        "IOZa6",
+        "IOZa7",
+        "KNZa10",
+        "KYZa2",
+        "PKZa10",
+        "PKZa11",
+        "PKZa12",
+        "PKZa18",
+        "PKZa27",
+        "PKZa8",
+        "PRZa1",
+        "PSZa2",
+        "SYZa10",
+        "SYZa2",
+        "SYZa4",
+        "SYZa6",
+        "SYZa9",
+        "TLZa1",
+        "VRYZa1"
+      ]
+    },
+    "stone_surface": {
+      "losses": {
+        "00": 8,
+        "01": 6,
+        "10": 10,
+        "11": 8
+      },
+      "minimum": 6,
+      "optima": [
+        [
+          0,
+          1
+        ]
+      ],
+      "records": [
+        "APZa1",
+        "IOZa16",
+        "IOZa2",
+        "IOZa6",
+        "KYZa2",
+        "PKZa11",
+        "PKZa27",
+        "PKZa8",
+        "PSZa2",
+        "SYZa10",
+        "SYZa2",
+        "SYZa4",
+        "SYZa6",
+        "SYZa9",
+        "TLZa1",
+        "VRYZa1"
+      ]
+    },
+    "triple": {
+      "codes": {
+        "𐘅𐘚𐙕": 0,
+        "𐘚𐙕𐘉": 1,
+        "𐘚𐙕𐘦": 2,
+        "𐘚𐙕𐘮": 3,
+        "𐘳𐘚𐙕": 4,
+        "𐙕𐘉𐘠": 5
+      },
+      "forms": [
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘡",
+        "𐘇𐘳𐘚𐙕𐘮𐘱",
+        "𐘱𐘳𐘚𐙕𐘉𐘱",
+        "𐘳𐘅𐘚𐙕𐘉𐘠𐘯",
+        "𐘳𐘅𐘚𐙕𐘠"
+      ],
+      "length": 3,
+      "survivors": []
+    },
+    "without_common": {
+      "codes": {
+        "𐘅𐘚": 0,
+        "𐘉𐘠": 1,
+        "𐘚𐙕": 2,
+        "𐘳𐘚": 3,
+        "𐙕𐘉": 4,
+        "𐙕𐘦": 5,
+        "𐙕𐘮": 6
+      },
+      "forms": [
+        "𐘇𐘳𐘚𐙕𐘦𐘾",
+        "𐘇𐘳𐘚𐙕𐘮𐘡",
+        "𐘱𐘳𐘚𐙕𐘉𐘱",
+        "𐘳𐘅𐘚𐙕𐘉𐘠𐘯",
+        "𐘳𐘅𐘚𐙕𐘠"
+      ],
+      "length": 2,
+      "survivors": [
+        [
+          3,
+          "𐘚𐙕"
+        ]
+      ]
+    }
+  },
+  "queries": {
+    "ATA_only_base": {
+      "assignments": 12,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "ATA_only_block_1": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 3
+      }
+    },
+    "ATA_only_block_2": {
+      "assignments": 0,
+      "core": [
+        "form_1",
+        "form_3",
+        "exclude_1",
+        "exclude_2"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "sequence": "1",
+          "slot": "2"
+        },
+        "exclude_2": {
+          "sequence": "0",
+          "slot": "3"
+        },
+        "form_1": {
+          "sequence": "3",
+          "slot": "4"
+        },
+        "form_3": {
+          "sequence": "2",
+          "slot": "4"
+        }
+      },
+      "status": "unsat"
+    },
+    "ATA_only_common": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "sequence": 1,
+        "slot": 2
+      }
+    },
+    "ATA_only_pair_no": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 1,
+        "slot": 2
+      }
+    },
+    "ATA_only_pair_yes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 3
+      }
+    },
+    "TI_variant_base": {
+      "assignments": 36,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "TI_variant_common": {
+      "assignments": 0,
+      "core": [
+        "form_1",
+        "form_7"
+      ],
+      "deletion_witnesses": {
+        "form_1": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_7": {
+          "sequence": "1",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "TI_variant_pair_no": {
+      "assignments": 0,
+      "core": [
+        "form_5",
+        "form_7",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "sequence": "3",
+          "slot": "3"
+        },
+        "form_5": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_7": {
+          "sequence": "5",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "TI_variant_pair_yes": {
+      "assignments": 0,
+      "core": [
+        "form_1",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "sequence": "1",
+          "slot": "2"
+        },
+        "form_1": {
+          "sequence": "3",
+          "slot": "3"
+        }
+      },
+      "status": "unsat"
+    },
+    "double_base": {
+      "assignments": 28,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "double_block_1": {
+      "assignments": 0,
+      "core": [
+        "form_4",
+        "form_6",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "sequence": "2",
+          "slot": "3"
+        },
+        "form_4": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_6": {
+          "sequence": "3",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "double_common": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 2,
+        "slot": 3
+      }
+    },
+    "double_pair_no": {
+      "assignments": 0,
+      "core": [
+        "form_4",
+        "form_6",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "sequence": "2",
+          "slot": "3"
+        },
+        "form_4": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_6": {
+          "sequence": "3",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "double_pair_yes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 2,
+        "slot": 3
+      }
+    },
+    "field_open_base": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 0
+      }
+    },
+    "field_open_better": {
+      "assignments": 0,
+      "core": [
+        "better"
+      ],
+      "deletion_witnesses": {
+        "better": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_open_block_1": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_open_minimum": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "field_open_registered_no": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "field_open_registered_yes": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "0",
+          "present": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_open_strict": {
+      "assignments": 0,
+      "core": [
+        "VRYZa1",
+        "ZAZb3"
+      ],
+      "deletion_witnesses": {
+        "VRYZa1": {
+          "absent": "1",
+          "present": "0"
+        },
+        "ZAZb3": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_sign_base": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 0
+      }
+    },
+    "field_sign_better": {
+      "assignments": 0,
+      "core": [
+        "better"
+      ],
+      "deletion_witnesses": {
+        "better": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_sign_block_1": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "field_sign_block_2": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "exclude_1",
+        "exclude_2"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "absent": "0",
+          "present": "1"
+        },
+        "exclude_2": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "2",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_sign_minimum": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 1
+      }
+    },
+    "field_sign_registered_no": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "field_sign_registered_yes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 1
+      }
+    },
+    "field_sign_strict": {
+      "assignments": 0,
+      "core": [
+        "TLZa1",
+        "ZAZb3"
+      ],
+      "deletion_witnesses": {
+        "TLZa1": {
+          "absent": "0",
+          "present": "1"
+        },
+        "ZAZb3": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_surface_base": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 0
+      }
+    },
+    "field_surface_better": {
+      "assignments": 0,
+      "core": [
+        "better"
+      ],
+      "deletion_witnesses": {
+        "better": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_surface_block_1": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_surface_minimum": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "field_surface_registered_no": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "field_surface_registered_yes": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "0",
+          "present": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "field_surface_strict": {
+      "assignments": 0,
+      "core": [
+        "TYZb4",
+        "VRYZa1"
+      ],
+      "deletion_witnesses": {
+        "TYZb4": {
+          "absent": "0",
+          "present": "0"
+        },
+        "VRYZa1": {
+          "absent": "1",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "left_edge_base": {
+      "assignments": 15,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "left_edge_block_1": {
+      "assignments": 0,
+      "core": [
+        "form_2",
+        "form_3",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "sequence": "1",
+          "slot": "3"
+        },
+        "form_2": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_3": {
+          "sequence": "2",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "left_edge_common": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 1,
+        "slot": 3
+      }
+    },
+    "left_edge_pair_no": {
+      "assignments": 0,
+      "core": [
+        "form_2",
+        "form_3",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "sequence": "1",
+          "slot": "3"
+        },
+        "form_2": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_3": {
+          "sequence": "2",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "left_edge_pair_yes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 1,
+        "slot": 3
+      }
+    },
+    "single_base": {
+      "assignments": 40,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "single_block_1": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 7,
+        "slot": 4
+      }
+    },
+    "single_block_2": {
+      "assignments": 0,
+      "core": [
+        "form_4",
+        "form_6",
+        "exclude_1",
+        "exclude_2"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "sequence": "2",
+          "slot": "3"
+        },
+        "exclude_2": {
+          "sequence": "7",
+          "slot": "4"
+        },
+        "form_4": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_6": {
+          "sequence": "1",
+          "slot": "5"
+        }
+      },
+      "status": "unsat"
+    },
+    "single_common": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "sequence": 2,
+        "slot": 3
+      }
+    },
+    "stone_form_base": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 0
+      }
+    },
+    "stone_form_better": {
+      "assignments": 0,
+      "core": [
+        "better"
+      ],
+      "deletion_witnesses": {
+        "better": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_form_block_1": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_form_minimum": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "stone_form_registered_no": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 1,
+        "present": 1
+      }
+    },
+    "stone_form_registered_yes": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "absent": "1",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "0",
+          "present": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_form_strict": {
+      "assignments": 0,
+      "core": [
+        "SYZa4",
+        "TLZa1"
+      ],
+      "deletion_witnesses": {
+        "SYZa4": {
+          "absent": "0",
+          "present": "0"
+        },
+        "TLZa1": {
+          "absent": "0",
+          "present": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_surface_base": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 0
+      }
+    },
+    "stone_surface_better": {
+      "assignments": 0,
+      "core": [
+        "better"
+      ],
+      "deletion_witnesses": {
+        "better": {
+          "absent": "0",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_surface_block_1": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "absent": "0",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "-1",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_surface_minimum": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 1
+      }
+    },
+    "stone_surface_registered_no": {
+      "assignments": 0,
+      "core": [
+        "minimum",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "absent": "0",
+          "present": "1"
+        },
+        "minimum": {
+          "absent": "-1",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "stone_surface_registered_yes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "absent": 0,
+        "present": 1
+      }
+    },
+    "stone_surface_strict": {
+      "assignments": 0,
+      "core": [
+        "SYZa9",
+        "VRYZa1"
+      ],
+      "deletion_witnesses": {
+        "SYZa9": {
+          "absent": "0",
+          "present": "0"
+        },
+        "VRYZa1": {
+          "absent": "1",
+          "present": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "triple_base": {
+      "assignments": 18,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "triple_common": {
+      "assignments": 0,
+      "core": [
+        "form_4",
+        "form_6"
+      ],
+      "deletion_witnesses": {
+        "form_4": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_6": {
+          "sequence": "4",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "without_common_base": {
+      "assignments": 28,
+      "status": "sat",
+      "witness": {
+        "sequence": 0,
+        "slot": 2
+      }
+    },
+    "without_common_block_1": {
+      "assignments": 0,
+      "core": [
+        "form_3",
+        "form_5",
+        "exclude_1"
+      ],
+      "deletion_witnesses": {
+        "exclude_1": {
+          "sequence": "2",
+          "slot": "3"
+        },
+        "form_3": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_5": {
+          "sequence": "3",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "without_common_common": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 2,
+        "slot": 3
+      }
+    },
+    "without_common_pair_no": {
+      "assignments": 0,
+      "core": [
+        "form_3",
+        "form_5",
+        "claim"
+      ],
+      "deletion_witnesses": {
+        "claim": {
+          "sequence": "2",
+          "slot": "3"
+        },
+        "form_3": {
+          "sequence": "0",
+          "slot": "2"
+        },
+        "form_5": {
+          "sequence": "3",
+          "slot": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "without_common_pair_yes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "sequence": 2,
+        "slot": 3
+      }
+    }
+  },
+  "solver": "4.13.3.0"
+}

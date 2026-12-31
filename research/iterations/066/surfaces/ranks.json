@@ -1,0 +1,621 @@
+{
+  "0": {
+    "eligible_types": 611,
+    "focal": {
+      "*301-I": {},
+      "*301-WA": {
+        "hits": 9,
+        "records": 9,
+        "row_start": 9,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 5,
+        "slot_34": 0,
+        "spellings": 2,
+        "strict": 0,
+        "supports": 1,
+        "text_start": 9
+      },
+      "I-*301": {
+        "hits": 13,
+        "records": 13,
+        "row_start": 13,
+        "row_strict": 13,
+        "row_variants": 6,
+        "sites": 8,
+        "slot_34": 13,
+        "spellings": 6,
+        "strict": 11,
+        "supports": 2,
+        "text_start": 11
+      },
+      "RA-TE": {
+        "hits": 2,
+        "records": 2,
+        "row_start": 1,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 2,
+        "slot_34": 2,
+        "spellings": 2,
+        "strict": 0,
+        "supports": 1,
+        "text_start": 1
+      },
+      "TA-I": {
+        "hits": 17,
+        "records": 17,
+        "row_start": 16,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 8,
+        "slot_34": 1,
+        "spellings": 8,
+        "strict": 0,
+        "supports": 3,
+        "text_start": 12
+      },
+      "TI-*301": {}
+    },
+    "pairs": 886,
+    "positions": 1774,
+    "winners": {
+      "form_right": {
+        "best": 11,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "row_variants": {
+        "best": 6,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "sites": {
+        "best": 10,
+        "greater": 2,
+        "ties": [
+          "SA-RA"
+        ]
+      },
+      "spellings": {
+        "best": 12,
+        "greater": 8,
+        "ties": [
+          "TA-NA"
+        ]
+      },
+      "supports": {
+        "best": 6,
+        "greater": 37,
+        "ties": [
+          "JA-SA"
+        ]
+      },
+      "surface_right": {
+        "best": 11,
+        "greater": 1,
+        "ties": [
+          "TA-I"
+        ]
+      }
+    }
+  },
+  "1": {
+    "eligible_types": 186,
+    "focal": {
+      "*301-I": {},
+      "*301-WA": {
+        "hits": 9,
+        "records": 9,
+        "row_start": 9,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 5,
+        "slot_34": 0,
+        "spellings": 2,
+        "strict": 0,
+        "supports": 1,
+        "text_start": 9
+      },
+      "I-*301": {
+        "hits": 13,
+        "records": 13,
+        "row_start": 13,
+        "row_strict": 13,
+        "row_variants": 6,
+        "sites": 8,
+        "slot_34": 13,
+        "spellings": 6,
+        "strict": 11,
+        "supports": 2,
+        "text_start": 11
+      },
+      "RA-TE": {
+        "hits": 1,
+        "records": 1,
+        "row_start": 0,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 1,
+        "slot_34": 1,
+        "spellings": 1,
+        "strict": 0,
+        "supports": 1,
+        "text_start": 0
+      },
+      "TA-I": {
+        "hits": 12,
+        "records": 12,
+        "row_start": 11,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 7,
+        "slot_34": 1,
+        "spellings": 5,
+        "strict": 0,
+        "supports": 2,
+        "text_start": 10
+      },
+      "TI-*301": {}
+    },
+    "pairs": 264,
+    "positions": 380,
+    "winners": {
+      "form_right": {
+        "best": 11,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "row_variants": {
+        "best": 6,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "sites": {
+        "best": 8,
+        "greater": 0,
+        "ties": [
+          "I-*301",
+          "SA-SA",
+          "SA-RA"
+        ]
+      },
+      "spellings": {
+        "best": 6,
+        "greater": 0,
+        "ties": [
+          "I-*301",
+          "SA-RA"
+        ]
+      },
+      "supports": {
+        "best": 4,
+        "greater": 3,
+        "ties": [
+          "SA-SA"
+        ]
+      },
+      "surface_right": {
+        "best": 11,
+        "greater": 1,
+        "ties": [
+          "TA-I"
+        ]
+      }
+    }
+  },
+  "2": {
+    "eligible_types": 27,
+    "focal": {
+      "*301-I": {},
+      "*301-WA": {},
+      "I-*301": {
+        "hits": 12,
+        "records": 12,
+        "row_start": 12,
+        "row_strict": 12,
+        "row_variants": 5,
+        "sites": 7,
+        "slot_34": 12,
+        "spellings": 5,
+        "strict": 11,
+        "supports": 2,
+        "text_start": 11
+      },
+      "RA-TE": {
+        "hits": 1,
+        "records": 1,
+        "row_start": 0,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 1,
+        "slot_34": 1,
+        "spellings": 1,
+        "strict": 0,
+        "supports": 1,
+        "text_start": 0
+      },
+      "TA-I": {
+        "hits": 1,
+        "records": 1,
+        "row_start": 0,
+        "row_strict": 0,
+        "row_variants": 0,
+        "sites": 1,
+        "slot_34": 1,
+        "spellings": 1,
+        "strict": 0,
+        "supports": 1,
+        "text_start": 0
+      },
+      "TI-*301": {}
+    },
+    "pairs": 65,
+    "positions": 79,
+    "winners": {
+      "form_right": {
+        "best": 10,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "row_variants": {
+        "best": 5,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "sites": {
+        "best": 7,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 5,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "supports": {
+        "best": 2,
+        "greater": 0,
+        "ties": [
+          "I-*301",
+          "SU-MA"
+        ]
+      },
+      "surface_right": {
+        "best": 11,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      }
+    }
+  },
+  "all": {
+    "1": {
+      "focal": {
+        "hits": 13,
+        "records": 13,
+        "row_start": 13,
+        "row_strict": 13,
+        "row_variants": 6,
+        "sites": 8,
+        "slot_34": 13,
+        "spellings": 6,
+        "strict": 11,
+        "supports": 2,
+        "text_start": 11
+      },
+      "row_variants": {
+        "best": 6,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 6,
+        "greater": 0,
+        "ties": [
+          "I-*301",
+          "SA-RA"
+        ]
+      }
+    },
+    "2": {
+      "focal": {
+        "hits": 12,
+        "records": 12,
+        "row_start": 12,
+        "row_strict": 12,
+        "row_variants": 5,
+        "sites": 7,
+        "slot_34": 12,
+        "spellings": 5,
+        "strict": 11,
+        "supports": 2,
+        "text_start": 11
+      },
+      "row_variants": {
+        "best": 5,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 5,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      }
+    }
+  },
+  "marked_signs": {
+    "IS": [
+      "SYZa1",
+      "SYZa3",
+      "SYZa8"
+    ],
+    "S": [
+      "DRAZg1",
+      "HT55a",
+      "HTWa1025",
+      "HTWa1026",
+      "IOZa4",
+      "IOZa8",
+      "KH58",
+      "KH84",
+      "SKOZc1",
+      "SYZa1",
+      "SYZa3",
+      "SYZa8",
+      "TIZb1"
+    ],
+    "TI_S": [
+      "IOZa8"
+    ]
+  },
+  "omit_IO": {
+    "1": {
+      "focal": {
+        "hits": 9,
+        "records": 9,
+        "row_start": 9,
+        "row_strict": 9,
+        "row_variants": 5,
+        "sites": 7,
+        "slot_34": 9,
+        "spellings": 5,
+        "strict": 7,
+        "supports": 2,
+        "text_start": 7
+      },
+      "row_variants": {
+        "best": 5,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 6,
+        "greater": 1,
+        "ties": [
+          "SA-RA"
+        ]
+      }
+    },
+    "2": {
+      "focal": {
+        "hits": 8,
+        "records": 8,
+        "row_start": 8,
+        "row_strict": 8,
+        "row_variants": 4,
+        "sites": 6,
+        "slot_34": 8,
+        "spellings": 4,
+        "strict": 7,
+        "supports": 2,
+        "text_start": 7
+      },
+      "row_variants": {
+        "best": 4,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 4,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      }
+    }
+  },
+  "omit_IO_AP_ZA": {
+    "1": {
+      "focal": {
+        "hits": 7,
+        "records": 7,
+        "row_start": 7,
+        "row_strict": 7,
+        "row_variants": 3,
+        "sites": 5,
+        "slot_34": 7,
+        "spellings": 3,
+        "strict": 6,
+        "supports": 1,
+        "text_start": 6
+      },
+      "row_variants": {
+        "best": 3,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 6,
+        "greater": 3,
+        "ties": [
+          "SA-RA"
+        ]
+      }
+    },
+    "2": {
+      "focal": {
+        "hits": 6,
+        "records": 6,
+        "row_start": 6,
+        "row_strict": 6,
+        "row_variants": 2,
+        "sites": 4,
+        "slot_34": 6,
+        "spellings": 2,
+        "strict": 6,
+        "supports": 1,
+        "text_start": 6
+      },
+      "row_variants": {
+        "best": 2,
+        "greater": 0,
+        "ties": [
+          "I-*301",
+          "SU-MA"
+        ]
+      },
+      "spellings": {
+        "best": 2,
+        "greater": 0,
+        "ties": [
+          "I-*301",
+          "SU-MA"
+        ]
+      }
+    }
+  },
+  "omit_common_group": {
+    "1": {
+      "focal": {
+        "hits": 5,
+        "records": 5,
+        "row_start": 5,
+        "row_strict": 5,
+        "row_variants": 5,
+        "sites": 5,
+        "slot_34": 5,
+        "spellings": 5,
+        "strict": 3,
+        "supports": 2,
+        "text_start": 3
+      },
+      "row_variants": {
+        "best": 5,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 6,
+        "greater": 1,
+        "ties": [
+          "SA-RA"
+        ]
+      }
+    },
+    "2": {
+      "focal": {
+        "hits": 4,
+        "records": 4,
+        "row_start": 4,
+        "row_strict": 4,
+        "row_variants": 4,
+        "sites": 4,
+        "slot_34": 4,
+        "spellings": 4,
+        "strict": 3,
+        "supports": 2,
+        "text_start": 3
+      },
+      "row_variants": {
+        "best": 4,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      },
+      "spellings": {
+        "best": 4,
+        "greater": 0,
+        "ties": [
+          "I-*301"
+        ]
+      }
+    }
+  },
+  "types": 713,
+  "visible_only": {
+    "I": [
+      "APZa1",
+      "IOZa2",
+      "IOZa6",
+      "PKZa11",
+      "PKZa8",
+      "PSZa2",
+      "SYZa2",
+      "SYZa4",
+      "TLZa1"
+    ],
+    "IS": [
+      "APZa1",
+      "IOZa2",
+      "IOZa6",
+      "PKZa11",
+      "PSZa2",
+      "SYZa2",
+      "SYZa4",
+      "TLZa1"
+    ],
+    "RA_TE": [
+      "IOZa2",
+      "SYZa6"
+    ],
+    "S": [
+      "APZa1",
+      "IOZa2",
+      "IOZa6",
+      "PKZa11",
+      "PSZa2",
+      "SYZa2",
+      "SYZa4",
+      "TLZa1"
+    ],
+    "opening": [
+      "IOZa2",
+      "SYZa2",
+      "SYZa4",
+      "TLZa1"
+    ]
+  }
+}

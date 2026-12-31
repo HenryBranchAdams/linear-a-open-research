@@ -1,0 +1,8174 @@
+{
+  "full_key": {
+    "surface": {
+      "both": 16,
+      "called": 26,
+      "comparisons": {
+        "A520": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "15/2",
+          "hit": 9,
+          "miss": [
+            "IOZa16",
+            "PKZa8",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "31/4",
+          "hit": 10,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "21/4",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "PKZa27",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "15/2",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/4",
+          "hit": 5,
+          "miss": [
+            "APZa1",
+            "IOZa6",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 12,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "12",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa2",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ]
+        },
+        "family_breaks": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "35/4",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 6,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "9/2",
+          "family_hit": "1/4",
+          "hit": 1,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "SYZa10",
+            "SYZa2",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "family_form": {
+          "called": 7,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "25/4",
+          "family_hit": "5/4",
+          "hit": 2,
+          "miss": [
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "family_nearest": {
+          "called": 13,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "10",
+          "family_hit": "15/4",
+          "hit": 6,
+          "miss": [
+            "IOZa6",
+            "PKZa27",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa6",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2",
+            "PKZa8"
+          ]
+        },
+        "family_plan": {
+          "called": 9,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "27/4",
+          "family_hit": "5/2",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "family_support": {
+          "called": 12,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "12",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa2",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ]
+        },
+        "first_IS": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "29/4",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa8",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "9/2",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa4",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "9/4",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "35/4",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 7,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "25/4",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "site_form": {
+          "called": 9,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "15/2",
+          "family_hit": "9/4",
+          "hit": 3,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa6",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_nearest": {
+          "called": 13,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "10",
+          "family_hit": "19/4",
+          "hit": 7,
+          "miss": [
+            "IOZa6",
+            "PKZa27",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2",
+            "PKZa8"
+          ]
+        },
+        "site_plan": {
+          "called": 3,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "9/4",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "site_support": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "9/4",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 5,
+        "LT": 3,
+        "TL": 3,
+        "TT": 5
+      },
+      "keyed": 30,
+      "keyed_abstention": [
+        "IOZa11",
+        "IOZa15",
+        "IOZa9",
+        "KANZa1",
+        "PKZa14",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5",
+        "SYZa8",
+        "ZOZa1"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 3985,
+          "at_most": 12021,
+          "distribution": {
+            "0": 1,
+            "1": 64,
+            "2": 784,
+            "3": 3136,
+            "4": 4900,
+            "5": 3136,
+            "6": 784,
+            "7": 64,
+            "8": 1
+          },
+          "informative_records": 16,
+          "observed": 5,
+          "strata": 1,
+          "total": 12870,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 90,
+          "at_most": 338,
+          "distribution": {
+            "1": 1,
+            "2": 18,
+            "3": 93,
+            "4": 148,
+            "5": 78,
+            "6": 12
+          },
+          "informative_records": 12,
+          "observed": 5,
+          "strata": 6,
+          "total": 350,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 6,
+          "at_most": 6,
+          "distribution": {
+            "5": 6
+          },
+          "informative_records": 0,
+          "observed": 5,
+          "strata": 13,
+          "total": 6,
+          "variable": 0
+        },
+        "form": {
+          "at_least": 658,
+          "at_most": 1583,
+          "distribution": {
+            "1": 1,
+            "2": 42,
+            "3": 315,
+            "4": 700,
+            "5": 525,
+            "6": 126,
+            "7": 7
+          },
+          "informative_records": 13,
+          "observed": 5,
+          "strata": 3,
+          "total": 1716,
+          "variable": 1
+        },
+        "length18": {
+          "at_least": 1470,
+          "at_most": 4830,
+          "distribution": {
+            "2": 210,
+            "3": 1260,
+            "4": 2100,
+            "5": 1260,
+            "6": 210
+          },
+          "informative_records": 16,
+          "observed": 5,
+          "strata": 2,
+          "total": 5040,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 308,
+          "at_most": 1688,
+          "distribution": {
+            "1": 8,
+            "2": 140,
+            "3": 560,
+            "4": 700,
+            "5": 280,
+            "6": 28
+          },
+          "informative_records": 13,
+          "observed": 5,
+          "strata": 3,
+          "total": 1716,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 295,
+          "at_most": 1482,
+          "distribution": {
+            "0": 1,
+            "1": 25,
+            "2": 166,
+            "3": 460,
+            "4": 565,
+            "5": 265,
+            "6": 30
+          },
+          "informative_records": 16,
+          "observed": 5,
+          "strata": 3,
+          "total": 1512,
+          "variable": 3
+        },
+        "site": {
+          "at_least": 15,
+          "at_most": 27,
+          "distribution": {
+            "3": 2,
+            "4": 13,
+            "5": 12,
+            "6": 3
+          },
+          "informative_records": 8,
+          "observed": 5,
+          "strata": 8,
+          "total": 30,
+          "variable": 2
+        },
+        "site+form": {
+          "at_least": 15,
+          "at_most": 27,
+          "distribution": {
+            "3": 2,
+            "4": 13,
+            "5": 12,
+            "6": 3
+          },
+          "informative_records": 8,
+          "observed": 5,
+          "strata": 9,
+          "total": 30,
+          "variable": 2
+        },
+        "site+form+length18": {
+          "at_least": 3,
+          "at_most": 8,
+          "distribution": {
+            "3": 1,
+            "4": 4,
+            "5": 3
+          },
+          "informative_records": 6,
+          "observed": 5,
+          "strata": 12,
+          "total": 8,
+          "variable": 2
+        },
+        "site+length18": {
+          "at_least": 3,
+          "at_most": 8,
+          "distribution": {
+            "3": 1,
+            "4": 4,
+            "5": 3
+          },
+          "informative_records": 6,
+          "observed": 5,
+          "strata": 11,
+          "total": 8,
+          "variable": 2
+        },
+        "site+plan": {
+          "at_least": 3,
+          "at_most": 12,
+          "distribution": {
+            "3": 2,
+            "4": 7,
+            "5": 3
+          },
+          "informative_records": 7,
+          "observed": 5,
+          "strata": 10,
+          "total": 12,
+          "variable": 2
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 3,
+        "Kythera": 1,
+        "Palaikastro": 3,
+        "Psykhro": 1,
+        "Syme": 5,
+        "Troullos": 1,
+        "Vrysinas": 1
+      },
+      "total": 55,
+      "unkeyed_call": [
+        "IOZa12",
+        "IOZa3",
+        "IOZa7",
+        "IOZa<1>",
+        "KNZa10",
+        "KOZa1",
+        "PKZa10",
+        "PKZa12",
+        "PKZa18",
+        "PRZa1"
+      ]
+    },
+    "table": {
+      "both": 24,
+      "called": 26,
+      "comparisons": {
+        "A520": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "55/7",
+          "hit": 13,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa27",
+            "PRZa1",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "30/7",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "30/7",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "29/7",
+          "hit": 5,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "73/7",
+          "hit": 13,
+          "miss": [
+            "APZa1",
+            "IOZa3",
+            "IOZa7",
+            "PKZa10",
+            "PKZa18",
+            "PRZa1",
+            "SYZa10",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_breaks": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 19,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "97/7",
+          "family_hit": "76/7",
+          "hit": 16,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1"
+          ]
+        },
+        "family_nearest": {
+          "called": 23,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "17",
+          "family_hit": "88/7",
+          "hit": 16,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa8",
+            "PRZa1",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ],
+          "skip": [
+            "IOZa16"
+          ]
+        },
+        "family_plan": {
+          "called": 18,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "96/7",
+          "family_hit": "96/7",
+          "hit": 18,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa18",
+            "PRZa1",
+            "TLZa1"
+          ]
+        },
+        "family_support": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "first_IS": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "31/7",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa3",
+            "IOZa6",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PSZa2",
+            "SYZa10",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "27/7",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "85/7",
+          "hit": 13,
+          "miss": [
+            "APZa1",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KYZa2",
+            "PKZa11",
+            "PKZa12",
+            "PRZa1",
+            "PSZa2",
+            "SYZa2",
+            "SYZa4"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 14,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "74/7",
+          "family_hit": "53/7",
+          "hit": 11,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "site_nearest": {
+          "called": 21,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "15",
+          "family_hit": "73/7",
+          "hit": 13,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa8",
+            "PRZa1",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ],
+          "skip": [
+            "IOZa16",
+            "SYZa10",
+            "SYZa6"
+          ]
+        },
+        "site_plan": {
+          "called": 18,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "96/7",
+          "family_hit": "96/7",
+          "hit": 18,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa18",
+            "PRZa1",
+            "TLZa1"
+          ]
+        },
+        "site_support": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 9,
+        "LT": 2,
+        "TL": 11,
+        "TT": 2
+      },
+      "keyed": 52,
+      "keyed_abstention": [
+        "APZa2",
+        "IOZa11",
+        "IOZa13",
+        "IOZa14",
+        "IOZa15",
+        "IOZa4",
+        "IOZa5",
+        "IOZa8",
+        "IOZa9",
+        "KANZa1",
+        "KNZa17",
+        "KNZa18",
+        "KNZa19",
+        "PKZa14",
+        "PKZa15",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "PKZa4",
+        "PKZa9",
+        "SYZa1",
+        "SYZa11",
+        "SYZa12",
+        "SYZa3",
+        "SYZa5",
+        "SYZa8",
+        "ZOZa1"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 8151,
+          "at_most": 6765,
+          "distribution": {
+            "10": 3146,
+            "11": 715,
+            "7": 330,
+            "8": 2145,
+            "9": 4290
+          },
+          "informative_records": 24,
+          "observed": 9,
+          "strata": 1,
+          "total": 10626,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 147,
+          "at_most": 192,
+          "distribution": {
+            "10": 42,
+            "7": 15,
+            "8": 72,
+            "9": 105
+          },
+          "informative_records": 16,
+          "observed": 9,
+          "strata": 6,
+          "total": 234,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 7,
+          "at_most": 7,
+          "distribution": {
+            "9": 7
+          },
+          "informative_records": 0,
+          "observed": 9,
+          "strata": 18,
+          "total": 7,
+          "variable": 0
+        },
+        "length18": {
+          "at_least": 1746,
+          "at_most": 2460,
+          "distribution": {
+            "10": 396,
+            "7": 150,
+            "8": 960,
+            "9": 1350
+          },
+          "informative_records": 24,
+          "observed": 9,
+          "strata": 2,
+          "total": 2856,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 40,
+          "at_most": 68,
+          "distribution": {
+            "8": 28,
+            "9": 40
+          },
+          "informative_records": 17,
+          "observed": 9,
+          "strata": 5,
+          "total": 68,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 12,
+          "at_most": 12,
+          "distribution": {
+            "10": 3,
+            "8": 3,
+            "9": 9
+          },
+          "informative_records": 6,
+          "observed": 9,
+          "strata": 3,
+          "total": 15,
+          "variable": 1
+        },
+        "site": {
+          "at_least": 6,
+          "at_most": 4,
+          "distribution": {
+            "10": 2,
+            "9": 4
+          },
+          "informative_records": 6,
+          "observed": 9,
+          "strata": 10,
+          "total": 6,
+          "variable": 1
+        },
+        "site+length18": {
+          "at_least": 2,
+          "at_most": 2,
+          "distribution": {
+            "9": 2
+          },
+          "informative_records": 0,
+          "observed": 9,
+          "strata": 13,
+          "total": 2,
+          "variable": 0
+        },
+        "site+plan": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "9": 1
+          },
+          "informative_records": 0,
+          "observed": 9,
+          "strata": 15,
+          "total": 1,
+          "variable": 0
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 6,
+        "Knossos": 1,
+        "Kythera": 1,
+        "Palaikastro": 6,
+        "Prassa": 1,
+        "Psykhro": 1,
+        "Syme": 5,
+        "Troullos": 1,
+        "Vrysinas": 1
+      },
+      "total": 55,
+      "unkeyed_call": [
+        "IOZa<1>",
+        "KOZa1"
+      ]
+    }
+  },
+  "marked": {
+    "surface": {
+      "both": 17,
+      "called": 27,
+      "comparisons": {
+        "A520": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "33/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "38/5",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PKZa8",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "43/5",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "39/5",
+          "hit": 11,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "43/5",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "33/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "33/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "27/5",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "PKZa27",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "38/5",
+          "hit": 10,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "22/5",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa6",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "32/5",
+          "hit": 8,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa8",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "33/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 6,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "6",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "IOZa2",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa8",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "family_breaks": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "43/5",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10",
+            "SYZa8"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 9,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "33/5",
+          "family_hit": "1/5",
+          "hit": 1,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "SYZa10",
+            "SYZa2",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1"
+          ]
+        },
+        "family_form": {
+          "called": 12,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "56/5",
+          "family_hit": "6/5",
+          "hit": 2,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa2",
+            "IOZa6",
+            "SYZa2",
+            "SYZa4",
+            "SYZa8"
+          ]
+        },
+        "family_nearest": {
+          "called": 12,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "8",
+          "family_hit": "19/5",
+          "hit": 7,
+          "miss": [
+            "IOZa6",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa6"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "VRYZa1"
+          ]
+        },
+        "family_plan": {
+          "called": 8,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "24/5",
+          "family_hit": "2/5",
+          "hit": 2,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "PKZa11",
+            "SYZa10",
+            "SYZa8"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "family_support": {
+          "called": 6,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "6",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "IOZa2",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa8",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "first_IS": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "43/5",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "37/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa8",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "33/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "42/5",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "23/5",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa4",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 10,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "34/5",
+          "family_hit": "7/5",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "site_breaks": {
+          "called": 17,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "43/5",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10",
+            "SYZa8"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 7,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "31/5",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "site_form": {
+          "called": 10,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "42/5",
+          "family_hit": "11/5",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa6",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9"
+          ]
+        },
+        "site_nearest": {
+          "called": 12,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "8",
+          "family_hit": "24/5",
+          "hit": 8,
+          "miss": [
+            "IOZa6",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "VRYZa1"
+          ]
+        },
+        "site_plan": {
+          "called": 3,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "11/5",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "site_support": {
+          "called": 10,
+          "eligible": 17,
+          "families": 13,
+          "family_called": "34/5",
+          "family_hit": "7/5",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        }
+      },
+      "cross": {
+        "LL": 5,
+        "LT": 4,
+        "TL": 3,
+        "TT": 5
+      },
+      "keyed": 28,
+      "keyed_abstention": [
+        "IOZa11",
+        "IOZa15",
+        "IOZa9",
+        "PKZa14",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 9705,
+          "at_most": 21661,
+          "distribution": {
+            "0": 1,
+            "1": 72,
+            "2": 1008,
+            "3": 4704,
+            "4": 8820,
+            "5": 7056,
+            "6": 2352,
+            "7": 288,
+            "8": 9
+          },
+          "informative_records": 17,
+          "observed": 5,
+          "strata": 1,
+          "total": 24310,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 268,
+          "at_most": 642,
+          "distribution": {
+            "1": 1,
+            "2": 21,
+            "3": 135,
+            "4": 275,
+            "5": 210,
+            "6": 54,
+            "7": 4
+          },
+          "informative_records": 13,
+          "observed": 5,
+          "strata": 6,
+          "total": 700,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 10,
+          "at_most": 10,
+          "distribution": {
+            "5": 10
+          },
+          "informative_records": 0,
+          "observed": 5,
+          "strata": 13,
+          "total": 10,
+          "variable": 0
+        },
+        "form": {
+          "at_least": 1716,
+          "at_most": 2941,
+          "distribution": {
+            "1": 1,
+            "2": 49,
+            "3": 441,
+            "4": 1225,
+            "5": 1225,
+            "6": 441,
+            "7": 49,
+            "8": 1
+          },
+          "informative_records": 14,
+          "observed": 5,
+          "strata": 3,
+          "total": 3432,
+          "variable": 1
+        },
+        "length18": {
+          "at_least": 3920,
+          "at_most": 8260,
+          "distribution": {
+            "2": 210,
+            "3": 1610,
+            "4": 3500,
+            "5": 2940,
+            "6": 910,
+            "7": 70
+          },
+          "informative_records": 17,
+          "observed": 5,
+          "strata": 2,
+          "total": 9240,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 1016,
+          "at_most": 3256,
+          "distribution": {
+            "1": 8,
+            "2": 168,
+            "3": 840,
+            "4": 1400,
+            "5": 840,
+            "6": 168,
+            "7": 8
+          },
+          "informative_records": 14,
+          "observed": 5,
+          "strata": 3,
+          "total": 3432,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 1345,
+          "at_most": 3435,
+          "distribution": {
+            "0": 1,
+            "1": 28,
+            "2": 235,
+            "3": 826,
+            "4": 1345,
+            "5": 1000,
+            "6": 315,
+            "7": 30
+          },
+          "informative_records": 17,
+          "observed": 5,
+          "strata": 3,
+          "total": 3780,
+          "variable": 3
+        },
+        "site": {
+          "at_least": 39,
+          "at_most": 48,
+          "distribution": {
+            "3": 2,
+            "4": 19,
+            "5": 27,
+            "6": 11,
+            "7": 1
+          },
+          "informative_records": 9,
+          "observed": 5,
+          "strata": 8,
+          "total": 60,
+          "variable": 2
+        },
+        "site+form": {
+          "at_least": 39,
+          "at_most": 48,
+          "distribution": {
+            "3": 2,
+            "4": 19,
+            "5": 27,
+            "6": 11,
+            "7": 1
+          },
+          "informative_records": 9,
+          "observed": 5,
+          "strata": 9,
+          "total": 60,
+          "variable": 2
+        },
+        "site+form+length18": {
+          "at_least": 12,
+          "at_most": 17,
+          "distribution": {
+            "3": 1,
+            "4": 7,
+            "5": 9,
+            "6": 3
+          },
+          "informative_records": 7,
+          "observed": 5,
+          "strata": 12,
+          "total": 20,
+          "variable": 2
+        },
+        "site+length18": {
+          "at_least": 12,
+          "at_most": 17,
+          "distribution": {
+            "3": 1,
+            "4": 7,
+            "5": 9,
+            "6": 3
+          },
+          "informative_records": 7,
+          "observed": 5,
+          "strata": 11,
+          "total": 20,
+          "variable": 2
+        },
+        "site+plan": {
+          "at_least": 15,
+          "at_most": 27,
+          "distribution": {
+            "3": 2,
+            "4": 13,
+            "5": 12,
+            "6": 3
+          },
+          "informative_records": 8,
+          "observed": 5,
+          "strata": 10,
+          "total": 30,
+          "variable": 2
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 3,
+        "Kythera": 1,
+        "Palaikastro": 3,
+        "Psykhro": 1,
+        "Syme": 6,
+        "Troullos": 1,
+        "Vrysinas": 1
+      },
+      "total": 50,
+      "unkeyed_call": [
+        "IOZa12",
+        "IOZa3",
+        "IOZa7",
+        "KNZa10",
+        "PKZa10",
+        "PKZa12",
+        "PKZa18",
+        "PRZa1",
+        "SYZa1",
+        "SYZa3"
+      ]
+    },
+    "table": {
+      "both": 27,
+      "called": 27,
+      "comparisons": {
+        "A520": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "31/10",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "77/10",
+          "hit": 14,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa27",
+            "PRZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "28/5",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "21/5",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "28/5",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "31/10",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "31/10",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "21/5",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/10",
+          "hit": 5,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "103/10",
+          "hit": 13,
+          "miss": [
+            "APZa1",
+            "IOZa3",
+            "IOZa7",
+            "PKZa10",
+            "PKZa18",
+            "PRZa1",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "31/10",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_breaks": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 22,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "139/10",
+          "family_hit": "109/10",
+          "hit": 19,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1"
+          ]
+        },
+        "family_nearest": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "68/5",
+          "hit": 19,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa8",
+            "PRZa1",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_plan": {
+          "called": 21,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "69/5",
+          "family_hit": "69/5",
+          "hit": 21,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa18",
+            "PRZa1",
+            "TLZa1"
+          ]
+        },
+        "family_support": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "first_IS": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "28/5",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "43/10",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa3",
+            "IOZa6",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "18/5",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa3",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "59/10",
+          "hit": 14,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "121/10",
+          "hit": 13,
+          "miss": [
+            "APZa1",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KYZa2",
+            "PKZa11",
+            "PKZa12",
+            "PRZa1",
+            "PSZa2",
+            "SYZa1",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa8"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 14,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "52/5",
+          "family_hit": "37/5",
+          "hit": 11,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "SYZa1",
+            "SYZa10",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "SYZa6",
+            "SYZa8",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "site_nearest": {
+          "called": 25,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "16",
+          "family_hit": "23/2",
+          "hit": 16,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa8",
+            "PRZa1",
+            "SYZa2",
+            "SYZa3",
+            "SYZa4",
+            "TLZa1"
+          ],
+          "skip": [
+            "SYZa10",
+            "SYZa6"
+          ]
+        },
+        "site_plan": {
+          "called": 21,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "69/5",
+          "family_hit": "69/5",
+          "hit": 21,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa18",
+            "PRZa1",
+            "TLZa1"
+          ]
+        },
+        "site_support": {
+          "called": 27,
+          "eligible": 27,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "149/10",
+          "hit": 23,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 12,
+        "LT": 2,
+        "TL": 11,
+        "TT": 2
+      },
+      "keyed": 50,
+      "keyed_abstention": [
+        "APZa2",
+        "IOZa11",
+        "IOZa13",
+        "IOZa14",
+        "IOZa15",
+        "IOZa4",
+        "IOZa5",
+        "IOZa8",
+        "IOZa9",
+        "KNZa17",
+        "KNZa18",
+        "KNZa19",
+        "PKZa14",
+        "PKZa15",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "PKZa4",
+        "PKZa9",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 11817,
+          "at_most": 12831,
+          "distribution": {
+            "10": 1001,
+            "11": 4732,
+            "12": 7098,
+            "13": 4004,
+            "14": 715
+          },
+          "informative_records": 27,
+          "observed": 12,
+          "strata": 1,
+          "total": 17550,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 147,
+          "at_most": 192,
+          "distribution": {
+            "10": 15,
+            "11": 72,
+            "12": 105,
+            "13": 42
+          },
+          "informative_records": 16,
+          "observed": 12,
+          "strata": 6,
+          "total": 234,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 10,
+          "at_most": 10,
+          "distribution": {
+            "12": 10
+          },
+          "informative_records": 0,
+          "observed": 12,
+          "strata": 18,
+          "total": 10,
+          "variable": 0
+        },
+        "length18": {
+          "at_least": 1962,
+          "at_most": 3594,
+          "distribution": {
+            "10": 420,
+            "11": 1608,
+            "12": 1566,
+            "13": 396
+          },
+          "informative_records": 27,
+          "observed": 12,
+          "strata": 2,
+          "total": 3990,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 60,
+          "at_most": 114,
+          "distribution": {
+            "11": 54,
+            "12": 60
+          },
+          "informative_records": 19,
+          "observed": 12,
+          "strata": 5,
+          "total": 114,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 12,
+          "at_most": 12,
+          "distribution": {
+            "11": 3,
+            "12": 9,
+            "13": 3
+          },
+          "informative_records": 6,
+          "observed": 12,
+          "strata": 3,
+          "total": 15,
+          "variable": 1
+        },
+        "site": {
+          "at_least": 6,
+          "at_most": 4,
+          "distribution": {
+            "12": 4,
+            "13": 2
+          },
+          "informative_records": 6,
+          "observed": 12,
+          "strata": 10,
+          "total": 6,
+          "variable": 1
+        },
+        "site+length18": {
+          "at_least": 2,
+          "at_most": 2,
+          "distribution": {
+            "12": 2
+          },
+          "informative_records": 0,
+          "observed": 12,
+          "strata": 13,
+          "total": 2,
+          "variable": 0
+        },
+        "site+plan": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "12": 1
+          },
+          "informative_records": 0,
+          "observed": 12,
+          "strata": 15,
+          "total": 1,
+          "variable": 0
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 6,
+        "Knossos": 1,
+        "Kythera": 1,
+        "Palaikastro": 6,
+        "Prassa": 1,
+        "Psykhro": 1,
+        "Syme": 8,
+        "Troullos": 1,
+        "Vrysinas": 1
+      },
+      "total": 50,
+      "unkeyed_call": []
+    }
+  },
+  "no_open": {
+    "surface": {
+      "both": 12,
+      "called": 17,
+      "comparisons": {
+        "A520": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "7",
+          "hit": 7,
+          "miss": [
+            "IOZa16",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "7",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "PKZa27",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "7",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa6",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "family_breaks": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 7,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "7",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "SYZa10",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "family_form": {
+          "called": 10,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "10",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2"
+          ]
+        },
+        "family_nearest": {
+          "called": 10,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "10",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2"
+          ]
+        },
+        "family_plan": {
+          "called": 4,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "4",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ]
+        },
+        "family_support": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "first_IS": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "7",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 4,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "4",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_form": {
+          "called": 10,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "10",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2"
+          ]
+        },
+        "site_nearest": {
+          "called": 10,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "10",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa16",
+            "IOZa6",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2"
+          ]
+        },
+        "site_plan": {
+          "called": 2,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "2",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ]
+        },
+        "site_support": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 3,
+        "LT": 1,
+        "TL": 3,
+        "TT": 5
+      },
+      "keyed": 24,
+      "keyed_abstention": [
+        "IOZa11",
+        "IOZa15",
+        "IOZa9",
+        "PKZa14",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5",
+        "SYZa8"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 252,
+          "at_most": 896,
+          "distribution": {
+            "0": 28,
+            "1": 224,
+            "2": 420,
+            "3": 224,
+            "4": 28
+          },
+          "informative_records": 12,
+          "observed": 3,
+          "strata": 1,
+          "total": 924,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 12,
+          "at_most": 60,
+          "distribution": {
+            "1": 12,
+            "2": 36,
+            "3": 12
+          },
+          "informative_records": 6,
+          "observed": 3,
+          "strata": 5,
+          "total": 60,
+          "variable": 1
+        },
+        "family": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "3": 1
+          },
+          "informative_records": 0,
+          "observed": 3,
+          "strata": 12,
+          "total": 1,
+          "variable": 0
+        },
+        "form": {
+          "at_least": 126,
+          "at_most": 231,
+          "distribution": {
+            "1": 21,
+            "2": 105,
+            "3": 105,
+            "4": 21
+          },
+          "informative_records": 10,
+          "observed": 3,
+          "strata": 3,
+          "total": 252,
+          "variable": 1
+        },
+        "length18": {
+          "at_least": 133,
+          "at_most": 357,
+          "distribution": {
+            "1": 70,
+            "2": 175,
+            "3": 112,
+            "4": 21
+          },
+          "informative_records": 12,
+          "observed": 3,
+          "strata": 2,
+          "total": 378,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 196,
+          "at_most": 434,
+          "distribution": {
+            "1": 56,
+            "2": 210,
+            "3": 168,
+            "4": 28
+          },
+          "informative_records": 11,
+          "observed": 3,
+          "strata": 2,
+          "total": 462,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 42,
+          "at_most": 207,
+          "distribution": {
+            "0": 12,
+            "1": 66,
+            "2": 90,
+            "3": 39,
+            "4": 3
+          },
+          "informative_records": 9,
+          "observed": 3,
+          "strata": 3,
+          "total": 210,
+          "variable": 2
+        },
+        "site": {
+          "at_least": 3,
+          "at_most": 9,
+          "distribution": {
+            "2": 6,
+            "3": 3
+          },
+          "informative_records": 3,
+          "observed": 3,
+          "strata": 7,
+          "total": 9,
+          "variable": 1
+        },
+        "site+form": {
+          "at_least": 3,
+          "at_most": 9,
+          "distribution": {
+            "2": 6,
+            "3": 3
+          },
+          "informative_records": 3,
+          "observed": 3,
+          "strata": 8,
+          "total": 9,
+          "variable": 1
+        },
+        "site+form+length18": {
+          "at_least": 3,
+          "at_most": 6,
+          "distribution": {
+            "2": 3,
+            "3": 3
+          },
+          "informative_records": 2,
+          "observed": 3,
+          "strata": 9,
+          "total": 6,
+          "variable": 1
+        },
+        "site+length18": {
+          "at_least": 3,
+          "at_most": 6,
+          "distribution": {
+            "2": 3,
+            "3": 3
+          },
+          "informative_records": 2,
+          "observed": 3,
+          "strata": 9,
+          "total": 6,
+          "variable": 1
+        },
+        "site+plan": {
+          "at_least": 3,
+          "at_most": 9,
+          "distribution": {
+            "2": 6,
+            "3": 3
+          },
+          "informative_records": 3,
+          "observed": 3,
+          "strata": 8,
+          "total": 9,
+          "variable": 1
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 2,
+        "Kythera": 1,
+        "Palaikastro": 3,
+        "Psykhro": 1,
+        "Syme": 3,
+        "Vrysinas": 1
+      },
+      "total": 43,
+      "unkeyed_call": [
+        "IOZa12",
+        "KNZa10",
+        "PKZa10",
+        "PKZa18",
+        "PRZa1"
+      ]
+    },
+    "table": {
+      "both": 17,
+      "called": 17,
+      "comparisons": {
+        "A520": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "7",
+          "hit": 7,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa27",
+            "PRZa1",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "APZa1",
+            "PKZa10",
+            "PKZa18",
+            "PRZa1",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "family_breaks": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 13,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "13",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2"
+          ]
+        },
+        "family_nearest": {
+          "called": 16,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "16",
+          "family_hit": "11",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa8",
+            "PRZa1"
+          ],
+          "skip": [
+            "PSZa2"
+          ]
+        },
+        "family_plan": {
+          "called": 13,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "13",
+          "family_hit": "13",
+          "hit": 13,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa18",
+            "PRZa1"
+          ]
+        },
+        "family_support": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "first_IS": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "12",
+          "hit": 12,
+          "miss": [
+            "APZa1",
+            "KYZa2",
+            "PKZa11",
+            "PRZa1",
+            "PSZa2"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 10,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "10",
+          "family_hit": "7",
+          "hit": 7,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_nearest": {
+          "called": 14,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "14",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa8",
+            "PRZa1"
+          ],
+          "skip": [
+            "PSZa2",
+            "SYZa10",
+            "SYZa6"
+          ]
+        },
+        "site_plan": {
+          "called": 13,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "13",
+          "family_hit": "13",
+          "hit": 13,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa18",
+            "PRZa1"
+          ]
+        },
+        "site_support": {
+          "called": 17,
+          "eligible": 17,
+          "families": 17,
+          "family_called": "17",
+          "family_hit": "14",
+          "hit": 14,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 3,
+        "LT": 1,
+        "TL": 11,
+        "TT": 2
+      },
+      "keyed": 43,
+      "keyed_abstention": [
+        "APZa2",
+        "IOZa11",
+        "IOZa13",
+        "IOZa14",
+        "IOZa15",
+        "IOZa4",
+        "IOZa5",
+        "IOZa8",
+        "IOZa9",
+        "KNZa17",
+        "KNZa18",
+        "KNZa19",
+        "PKZa14",
+        "PKZa15",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "PKZa4",
+        "PKZa9",
+        "SYZa1",
+        "SYZa11",
+        "SYZa12",
+        "SYZa3",
+        "SYZa5",
+        "SYZa8"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 598,
+          "at_most": 394,
+          "distribution": {
+            "1": 4,
+            "2": 78,
+            "3": 312,
+            "4": 286
+          },
+          "informative_records": 17,
+          "observed": 3,
+          "strata": 1,
+          "total": 680,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 91,
+          "at_most": 66,
+          "distribution": {
+            "1": 1,
+            "2": 16,
+            "3": 49,
+            "4": 42
+          },
+          "informative_records": 12,
+          "observed": 3,
+          "strata": 5,
+          "total": 108,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "3": 1
+          },
+          "informative_records": 0,
+          "observed": 3,
+          "strata": 17,
+          "total": 1,
+          "variable": 0
+        },
+        "length18": {
+          "at_least": 222,
+          "at_most": 207,
+          "distribution": {
+            "1": 2,
+            "2": 49,
+            "3": 156,
+            "4": 66
+          },
+          "informative_records": 17,
+          "observed": 3,
+          "strata": 2,
+          "total": 273,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 20,
+          "at_most": 26,
+          "distribution": {
+            "2": 6,
+            "3": 20
+          },
+          "informative_records": 13,
+          "observed": 3,
+          "strata": 4,
+          "total": 26,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 4,
+          "at_most": 3,
+          "distribution": {
+            "3": 3,
+            "4": 1
+          },
+          "informative_records": 4,
+          "observed": 3,
+          "strata": 3,
+          "total": 4,
+          "variable": 1
+        },
+        "site": {
+          "at_least": 3,
+          "at_most": 1,
+          "distribution": {
+            "3": 1,
+            "4": 2
+          },
+          "informative_records": 3,
+          "observed": 3,
+          "strata": 9,
+          "total": 3,
+          "variable": 1
+        },
+        "site+length18": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "3": 1
+          },
+          "informative_records": 0,
+          "observed": 3,
+          "strata": 11,
+          "total": 1,
+          "variable": 0
+        },
+        "site+plan": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "3": 1
+          },
+          "informative_records": 0,
+          "observed": 3,
+          "strata": 12,
+          "total": 1,
+          "variable": 0
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 3,
+        "Knossos": 1,
+        "Kythera": 1,
+        "Palaikastro": 5,
+        "Prassa": 1,
+        "Psykhro": 1,
+        "Syme": 3,
+        "Vrysinas": 1
+      },
+      "total": 43,
+      "unkeyed_call": []
+    }
+  },
+  "primary": {
+    "surface": {
+      "both": 16,
+      "called": 24,
+      "comparisons": {
+        "A520": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "15/2",
+          "hit": 9,
+          "miss": [
+            "IOZa16",
+            "PKZa8",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "31/4",
+          "hit": 10,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "21/4",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "PKZa27",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "15/2",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/4",
+          "hit": 5,
+          "miss": [
+            "APZa1",
+            "IOZa6",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 12,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "12",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa2",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ]
+        },
+        "family_breaks": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "35/4",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 6,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "9/2",
+          "family_hit": "1/4",
+          "hit": 1,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "SYZa10",
+            "SYZa2",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "PKZa8",
+            "PSZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "family_form": {
+          "called": 7,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "25/4",
+          "family_hit": "5/4",
+          "hit": 2,
+          "miss": [
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "PKZa11",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "family_nearest": {
+          "called": 13,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "10",
+          "family_hit": "15/4",
+          "hit": 6,
+          "miss": [
+            "IOZa6",
+            "PKZa27",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa6",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2",
+            "PKZa8"
+          ]
+        },
+        "family_plan": {
+          "called": 9,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "27/4",
+          "family_hit": "5/2",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "family_support": {
+          "called": 12,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "12",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": [
+            "IOZa2",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ]
+        },
+        "first_IS": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "29/4",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "PKZa8",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "13/2",
+          "hit": 8,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa6",
+            "PKZa11",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "17/2",
+          "hit": 10,
+          "miss": [
+            "IOZa16",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "9/2",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa4",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "9/4",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "35/4",
+          "hit": 11,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "KYZa2",
+            "PKZa11",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 7,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "25/4",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "site_form": {
+          "called": 9,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "15/2",
+          "family_hit": "9/4",
+          "hit": 3,
+          "miss": [
+            "IOZa16",
+            "IOZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "IOZa6",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_nearest": {
+          "called": 13,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "10",
+          "family_hit": "19/4",
+          "hit": 7,
+          "miss": [
+            "IOZa6",
+            "PKZa27",
+            "PSZa2",
+            "SYZa2",
+            "SYZa6",
+            "VRYZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KYZa2",
+            "PKZa8"
+          ]
+        },
+        "site_plan": {
+          "called": 3,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "9/4",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2"
+          ],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa11",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ]
+        },
+        "site_support": {
+          "called": 16,
+          "eligible": 16,
+          "families": 13,
+          "family_called": "13",
+          "family_hit": "9/4",
+          "hit": 3,
+          "miss": [
+            "APZa1",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 5,
+        "LT": 3,
+        "TL": 3,
+        "TT": 5
+      },
+      "keyed": 28,
+      "keyed_abstention": [
+        "IOZa11",
+        "IOZa15",
+        "IOZa9",
+        "PKZa14",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5",
+        "SYZa8"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 3985,
+          "at_most": 12021,
+          "distribution": {
+            "0": 1,
+            "1": 64,
+            "2": 784,
+            "3": 3136,
+            "4": 4900,
+            "5": 3136,
+            "6": 784,
+            "7": 64,
+            "8": 1
+          },
+          "informative_records": 16,
+          "observed": 5,
+          "strata": 1,
+          "total": 12870,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 90,
+          "at_most": 338,
+          "distribution": {
+            "1": 1,
+            "2": 18,
+            "3": 93,
+            "4": 148,
+            "5": 78,
+            "6": 12
+          },
+          "informative_records": 12,
+          "observed": 5,
+          "strata": 6,
+          "total": 350,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 6,
+          "at_most": 6,
+          "distribution": {
+            "5": 6
+          },
+          "informative_records": 0,
+          "observed": 5,
+          "strata": 13,
+          "total": 6,
+          "variable": 0
+        },
+        "form": {
+          "at_least": 658,
+          "at_most": 1583,
+          "distribution": {
+            "1": 1,
+            "2": 42,
+            "3": 315,
+            "4": 700,
+            "5": 525,
+            "6": 126,
+            "7": 7
+          },
+          "informative_records": 13,
+          "observed": 5,
+          "strata": 3,
+          "total": 1716,
+          "variable": 1
+        },
+        "length18": {
+          "at_least": 1470,
+          "at_most": 4830,
+          "distribution": {
+            "2": 210,
+            "3": 1260,
+            "4": 2100,
+            "5": 1260,
+            "6": 210
+          },
+          "informative_records": 16,
+          "observed": 5,
+          "strata": 2,
+          "total": 5040,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 308,
+          "at_most": 1688,
+          "distribution": {
+            "1": 8,
+            "2": 140,
+            "3": 560,
+            "4": 700,
+            "5": 280,
+            "6": 28
+          },
+          "informative_records": 13,
+          "observed": 5,
+          "strata": 3,
+          "total": 1716,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 295,
+          "at_most": 1482,
+          "distribution": {
+            "0": 1,
+            "1": 25,
+            "2": 166,
+            "3": 460,
+            "4": 565,
+            "5": 265,
+            "6": 30
+          },
+          "informative_records": 16,
+          "observed": 5,
+          "strata": 3,
+          "total": 1512,
+          "variable": 3
+        },
+        "site": {
+          "at_least": 15,
+          "at_most": 27,
+          "distribution": {
+            "3": 2,
+            "4": 13,
+            "5": 12,
+            "6": 3
+          },
+          "informative_records": 8,
+          "observed": 5,
+          "strata": 8,
+          "total": 30,
+          "variable": 2
+        },
+        "site+form": {
+          "at_least": 15,
+          "at_most": 27,
+          "distribution": {
+            "3": 2,
+            "4": 13,
+            "5": 12,
+            "6": 3
+          },
+          "informative_records": 8,
+          "observed": 5,
+          "strata": 9,
+          "total": 30,
+          "variable": 2
+        },
+        "site+form+length18": {
+          "at_least": 3,
+          "at_most": 8,
+          "distribution": {
+            "3": 1,
+            "4": 4,
+            "5": 3
+          },
+          "informative_records": 6,
+          "observed": 5,
+          "strata": 12,
+          "total": 8,
+          "variable": 2
+        },
+        "site+length18": {
+          "at_least": 3,
+          "at_most": 8,
+          "distribution": {
+            "3": 1,
+            "4": 4,
+            "5": 3
+          },
+          "informative_records": 6,
+          "observed": 5,
+          "strata": 11,
+          "total": 8,
+          "variable": 2
+        },
+        "site+plan": {
+          "at_least": 3,
+          "at_most": 12,
+          "distribution": {
+            "3": 2,
+            "4": 7,
+            "5": 3
+          },
+          "informative_records": 7,
+          "observed": 5,
+          "strata": 10,
+          "total": 12,
+          "variable": 2
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 3,
+        "Kythera": 1,
+        "Palaikastro": 3,
+        "Psykhro": 1,
+        "Syme": 5,
+        "Troullos": 1,
+        "Vrysinas": 1
+      },
+      "total": 50,
+      "unkeyed_call": [
+        "IOZa12",
+        "IOZa3",
+        "IOZa7",
+        "KNZa10",
+        "PKZa10",
+        "PKZa12",
+        "PKZa18",
+        "PRZa1"
+      ]
+    },
+    "table": {
+      "both": 24,
+      "called": 24,
+      "comparisons": {
+        "A520": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "55/7",
+          "hit": 13,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa27",
+            "PRZa1",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "30/7",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "30/7",
+          "hit": 6,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "29/7",
+          "hit": 5,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "73/7",
+          "hit": 13,
+          "miss": [
+            "APZa1",
+            "IOZa3",
+            "IOZa7",
+            "PKZa10",
+            "PKZa18",
+            "PRZa1",
+            "SYZa10",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "22/7",
+          "hit": 4,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa12",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_breaks": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 19,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "97/7",
+          "family_hit": "76/7",
+          "hit": 16,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "TLZa1"
+          ]
+        },
+        "family_nearest": {
+          "called": 23,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "17",
+          "family_hit": "88/7",
+          "hit": 16,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa8",
+            "PRZa1",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ],
+          "skip": [
+            "IOZa16"
+          ]
+        },
+        "family_plan": {
+          "called": 18,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "96/7",
+          "family_hit": "96/7",
+          "hit": 18,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa18",
+            "PRZa1",
+            "TLZa1"
+          ]
+        },
+        "family_support": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "first_IS": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "31/7",
+          "hit": 7,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "IOZa3",
+            "IOZa6",
+            "IOZa7",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PSZa2",
+            "SYZa10",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "27/7",
+          "hit": 9,
+          "miss": [
+            "APZa1",
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa11",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "41/7",
+          "hit": 11,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa6",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1",
+            "VRYZa1"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "85/7",
+          "hit": 13,
+          "miss": [
+            "APZa1",
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KYZa2",
+            "PKZa11",
+            "PKZa12",
+            "PRZa1",
+            "PSZa2",
+            "SYZa2",
+            "SYZa4"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 14,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "74/7",
+          "family_hit": "53/7",
+          "hit": 11,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "APZa1",
+            "KNZa10",
+            "PKZa8",
+            "PSZa2",
+            "SYZa10",
+            "SYZa2",
+            "SYZa4",
+            "SYZa6",
+            "SYZa9",
+            "TLZa1"
+          ]
+        },
+        "site_nearest": {
+          "called": 21,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "15",
+          "family_hit": "73/7",
+          "hit": 13,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa8",
+            "PRZa1",
+            "SYZa2",
+            "SYZa4",
+            "TLZa1"
+          ],
+          "skip": [
+            "IOZa16",
+            "SYZa10",
+            "SYZa6"
+          ]
+        },
+        "site_plan": {
+          "called": 18,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "96/7",
+          "family_hit": "96/7",
+          "hit": 18,
+          "miss": [],
+          "skip": [
+            "IOZa6",
+            "KYZa2",
+            "PKZa12",
+            "PKZa18",
+            "PRZa1",
+            "TLZa1"
+          ]
+        },
+        "site_support": {
+          "called": 24,
+          "eligible": 24,
+          "families": 18,
+          "family_called": "18",
+          "family_hit": "104/7",
+          "hit": 20,
+          "miss": [
+            "IOZa6",
+            "KYZa2",
+            "PRZa1",
+            "TLZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "LL": 9,
+        "LT": 2,
+        "TL": 11,
+        "TT": 2
+      },
+      "keyed": 50,
+      "keyed_abstention": [
+        "APZa2",
+        "IOZa11",
+        "IOZa13",
+        "IOZa14",
+        "IOZa15",
+        "IOZa4",
+        "IOZa5",
+        "IOZa8",
+        "IOZa9",
+        "KNZa17",
+        "KNZa18",
+        "KNZa19",
+        "PKZa14",
+        "PKZa15",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "PKZa4",
+        "PKZa9",
+        "SYZa1",
+        "SYZa11",
+        "SYZa12",
+        "SYZa3",
+        "SYZa5",
+        "SYZa8"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 8151,
+          "at_most": 6765,
+          "distribution": {
+            "10": 3146,
+            "11": 715,
+            "7": 330,
+            "8": 2145,
+            "9": 4290
+          },
+          "informative_records": 24,
+          "observed": 9,
+          "strata": 1,
+          "total": 10626,
+          "variable": 1
+        },
+        "context": {
+          "at_least": 147,
+          "at_most": 192,
+          "distribution": {
+            "10": 42,
+            "7": 15,
+            "8": 72,
+            "9": 105
+          },
+          "informative_records": 16,
+          "observed": 9,
+          "strata": 6,
+          "total": 234,
+          "variable": 2
+        },
+        "family": {
+          "at_least": 7,
+          "at_most": 7,
+          "distribution": {
+            "9": 7
+          },
+          "informative_records": 0,
+          "observed": 9,
+          "strata": 18,
+          "total": 7,
+          "variable": 0
+        },
+        "length18": {
+          "at_least": 1746,
+          "at_most": 2460,
+          "distribution": {
+            "10": 396,
+            "7": 150,
+            "8": 960,
+            "9": 1350
+          },
+          "informative_records": 24,
+          "observed": 9,
+          "strata": 2,
+          "total": 2856,
+          "variable": 2
+        },
+        "material": {
+          "at_least": 40,
+          "at_most": 68,
+          "distribution": {
+            "8": 28,
+            "9": 40
+          },
+          "informative_records": 17,
+          "observed": 9,
+          "strata": 5,
+          "total": 68,
+          "variable": 1
+        },
+        "plan": {
+          "at_least": 12,
+          "at_most": 12,
+          "distribution": {
+            "10": 3,
+            "8": 3,
+            "9": 9
+          },
+          "informative_records": 6,
+          "observed": 9,
+          "strata": 3,
+          "total": 15,
+          "variable": 1
+        },
+        "site": {
+          "at_least": 6,
+          "at_most": 4,
+          "distribution": {
+            "10": 2,
+            "9": 4
+          },
+          "informative_records": 6,
+          "observed": 9,
+          "strata": 10,
+          "total": 6,
+          "variable": 1
+        },
+        "site+length18": {
+          "at_least": 2,
+          "at_most": 2,
+          "distribution": {
+            "9": 2
+          },
+          "informative_records": 0,
+          "observed": 9,
+          "strata": 13,
+          "total": 2,
+          "variable": 0
+        },
+        "site+plan": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "9": 1
+          },
+          "informative_records": 0,
+          "observed": 9,
+          "strata": 15,
+          "total": 1,
+          "variable": 0
+        }
+      },
+      "sites": {
+        "Apodoulou": 1,
+        "Iouktas": 6,
+        "Knossos": 1,
+        "Kythera": 1,
+        "Palaikastro": 6,
+        "Prassa": 1,
+        "Psykhro": 1,
+        "Syme": 5,
+        "Troullos": 1,
+        "Vrysinas": 1
+      },
+      "total": 50,
+      "unkeyed_call": []
+    }
+  },
+  "screen": {
+    "surface": {
+      "both": 7,
+      "called": 12,
+      "comparisons": {
+        "A520": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa16",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "IOZa16",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 3,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "3",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10"
+          ]
+        },
+        "family_breaks": {
+          "called": 5,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "5",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "KYZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "PKZa27",
+            "PKZa8"
+          ]
+        },
+        "family_context": {
+          "called": 2,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "2",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "SYZa10"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "family_form": {
+          "called": 6,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "6",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2"
+          ]
+        },
+        "family_nearest": {
+          "called": 5,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "5",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6"
+          ],
+          "skip": [
+            "KYZa2",
+            "SYZa9"
+          ]
+        },
+        "family_plan": {
+          "called": 2,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "2",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "SYZa10"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "family_support": {
+          "called": 3,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "3",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10"
+          ]
+        },
+        "first_IS": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa16",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa16",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 6,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "6",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2"
+          ]
+        },
+        "site_breaks": {
+          "called": 7,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "7",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 1,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "1",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16"
+          ],
+          "skip": [
+            "KYZa2",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_form": {
+          "called": 6,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "6",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2"
+          ]
+        },
+        "site_nearest": {
+          "called": 6,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "6",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2"
+          ]
+        },
+        "site_plan": {
+          "called": 3,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "3",
+          "family_hit": "0",
+          "hit": 0,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8"
+          ],
+          "skip": [
+            "KYZa2",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_support": {
+          "called": 6,
+          "eligible": 7,
+          "families": 7,
+          "family_called": "6",
+          "family_hit": "1",
+          "hit": 1,
+          "miss": [
+            "IOZa16",
+            "PKZa27",
+            "PKZa8",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": [
+            "KYZa2"
+          ]
+        }
+      },
+      "cross": {
+        "TL": 3,
+        "TT": 4
+      },
+      "keyed": 17,
+      "keyed_abstention": [
+        "IOZa11",
+        "IOZa9",
+        "PKZa14",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 35,
+          "at_most": 35,
+          "distribution": {
+            "0": 35
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 1,
+          "total": 35,
+          "variable": 0
+        },
+        "context": {
+          "at_least": 9,
+          "at_most": 9,
+          "distribution": {
+            "0": 9
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 3,
+          "total": 9,
+          "variable": 0
+        },
+        "family": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "0": 1
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 7,
+          "total": 1,
+          "variable": 0
+        },
+        "form": {
+          "at_least": 20,
+          "at_most": 20,
+          "distribution": {
+            "0": 20
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 2,
+          "total": 20,
+          "variable": 0
+        },
+        "length18": {
+          "at_least": 20,
+          "at_most": 20,
+          "distribution": {
+            "0": 20
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 2,
+          "total": 20,
+          "variable": 0
+        },
+        "material": {
+          "at_least": 35,
+          "at_most": 35,
+          "distribution": {
+            "0": 35
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 1,
+          "total": 35,
+          "variable": 0
+        },
+        "plan": {
+          "at_least": 9,
+          "at_most": 9,
+          "distribution": {
+            "0": 9
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 3,
+          "total": 9,
+          "variable": 0
+        },
+        "site": {
+          "at_least": 3,
+          "at_most": 3,
+          "distribution": {
+            "0": 3
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 4,
+          "total": 3,
+          "variable": 0
+        },
+        "site+form": {
+          "at_least": 3,
+          "at_most": 3,
+          "distribution": {
+            "0": 3
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 4,
+          "total": 3,
+          "variable": 0
+        },
+        "site+form+length18": {
+          "at_least": 3,
+          "at_most": 3,
+          "distribution": {
+            "0": 3
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 5,
+          "total": 3,
+          "variable": 0
+        },
+        "site+length18": {
+          "at_least": 3,
+          "at_most": 3,
+          "distribution": {
+            "0": 3
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 5,
+          "total": 3,
+          "variable": 0
+        },
+        "site+plan": {
+          "at_least": 3,
+          "at_most": 3,
+          "distribution": {
+            "0": 3
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 4,
+          "total": 3,
+          "variable": 0
+        }
+      },
+      "sites": {
+        "Iouktas": 1,
+        "Kythera": 1,
+        "Palaikastro": 2,
+        "Syme": 3
+      },
+      "total": 32,
+      "unkeyed_call": [
+        "IOZa12",
+        "KNZa10",
+        "PKZa10",
+        "PKZa18",
+        "PRZa1"
+      ]
+    },
+    "table": {
+      "both": 12,
+      "called": 12,
+      "comparisons": {
+        "A520": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "I": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "4",
+          "hit": 4,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa27",
+            "PRZa1",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "IS": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "RA_TE": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "S": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "SI": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "TI_S": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_KA": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "U_NA_RU_KA": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "break": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "PKZa10",
+            "PKZa18",
+            "PRZa1",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "constant_L": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "constant_T": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "family_any": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "family_breaks": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "family_context": {
+          "called": 11,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "11",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "KNZa10",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "PKZa8"
+          ]
+        },
+        "family_nearest": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "8",
+          "hit": 8,
+          "miss": [
+            "IOZa16",
+            "KNZa10",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "family_plan": {
+          "called": 9,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "9",
+          "family_hit": "9",
+          "hit": 9,
+          "miss": [],
+          "skip": [
+            "KYZa2",
+            "PKZa18",
+            "PRZa1"
+          ]
+        },
+        "family_support": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "first_IS": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "length18": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "3",
+          "hit": 3,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "opening": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "pair": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "2",
+          "hit": 2,
+          "miss": [
+            "IOZa12",
+            "IOZa16",
+            "KNZa10",
+            "PKZa10",
+            "PKZa18",
+            "PKZa27",
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ],
+          "skip": []
+        },
+        "reverse": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "site_any": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "site_breaks": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        },
+        "site_context": {
+          "called": 8,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "8",
+          "family_hit": "5",
+          "hit": 5,
+          "miss": [
+            "KNZa10",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "PKZa8",
+            "SYZa10",
+            "SYZa6",
+            "SYZa9"
+          ]
+        },
+        "site_nearest": {
+          "called": 10,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "10",
+          "family_hit": "6",
+          "hit": 6,
+          "miss": [
+            "IOZa16",
+            "KNZa10",
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": [
+            "SYZa10",
+            "SYZa6"
+          ]
+        },
+        "site_plan": {
+          "called": 9,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "9",
+          "family_hit": "9",
+          "hit": 9,
+          "miss": [],
+          "skip": [
+            "KYZa2",
+            "PKZa18",
+            "PRZa1"
+          ]
+        },
+        "site_support": {
+          "called": 12,
+          "eligible": 12,
+          "families": 12,
+          "family_called": "12",
+          "family_hit": "10",
+          "hit": 10,
+          "miss": [
+            "KYZa2",
+            "PRZa1"
+          ],
+          "skip": []
+        }
+      },
+      "cross": {
+        "TL": 10,
+        "TT": 2
+      },
+      "keyed": 32,
+      "keyed_abstention": [
+        "APZa2",
+        "IOZa11",
+        "IOZa13",
+        "IOZa4",
+        "IOZa5",
+        "IOZa9",
+        "KNZa17",
+        "KNZa18",
+        "KNZa19",
+        "PKZa14",
+        "PKZa15",
+        "PKZa16",
+        "PKZa17",
+        "PKZa20",
+        "PKZa28",
+        "PKZa4",
+        "PKZa9",
+        "SYZa11",
+        "SYZa12",
+        "SYZa5"
+      ],
+      "shuffles": {
+        "all": {
+          "at_least": 66,
+          "at_most": 66,
+          "distribution": {
+            "0": 66
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 1,
+          "total": 66,
+          "variable": 0
+        },
+        "context": {
+          "at_least": 12,
+          "at_most": 12,
+          "distribution": {
+            "0": 12
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 4,
+          "total": 12,
+          "variable": 0
+        },
+        "family": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "0": 1
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 12,
+          "total": 1,
+          "variable": 0
+        },
+        "length18": {
+          "at_least": 55,
+          "at_most": 55,
+          "distribution": {
+            "0": 55
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 2,
+          "total": 55,
+          "variable": 0
+        },
+        "material": {
+          "at_least": 18,
+          "at_most": 18,
+          "distribution": {
+            "0": 18
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 3,
+          "total": 18,
+          "variable": 0
+        },
+        "plan": {
+          "at_least": 3,
+          "at_most": 3,
+          "distribution": {
+            "0": 3
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 3,
+          "total": 3,
+          "variable": 0
+        },
+        "site": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "0": 1
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 6,
+          "total": 1,
+          "variable": 0
+        },
+        "site+length18": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "0": 1
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 7,
+          "total": 1,
+          "variable": 0
+        },
+        "site+plan": {
+          "at_least": 1,
+          "at_most": 1,
+          "distribution": {
+            "0": 1
+          },
+          "informative_records": 0,
+          "observed": 0,
+          "strata": 8,
+          "total": 1,
+          "variable": 0
+        }
+      },
+      "sites": {
+        "Iouktas": 2,
+        "Knossos": 1,
+        "Kythera": 1,
+        "Palaikastro": 4,
+        "Prassa": 1,
+        "Syme": 3
+      },
+      "total": 32,
+      "unkeyed_call": []
+    }
+  }
+}
