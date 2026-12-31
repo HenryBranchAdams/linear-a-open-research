@@ -1,0 +1,21 @@
+# Did a second record travel with ZA Wc 2?
+
+[Design](COUNTERPART_PLAN.md) · [face observations](counterpart.csv) · [checker](counterpart.py) · [roundel readings](ZA.md). Run `python3 -B counterpart.py` in this directory. Perna's seal association was exposed before registration. The seal catalogue's qualification and the explicit-pair screen were read afterwards.
+
+## Independent physical test
+
+The shared matrix is **possible**, and the second object is indeed a packet sealing. The strong claim of a matching counted shipment fails on what is preserved.
+
+| Object | What is physically reported | Required by a specific pair |
+|---|---|---|
+| HMPin 84, ZA Wc 2 | House A VII, writing on one face. Two very incomplete, identically oriented seal impressions, apparently from the same metal ring bezel. A woman in a skirt, knees flexed. | A uniquely identifying mark or related text on the second record. |
+| HMs 1132, Levi 191 | House A VII, horizontal disk packet sealing. One incomplete impression with poor preservation, damaged surface, female figure and possible animal. | No explicit pair of units, item KO or label reported. |
+| ZA 1a and b | ZA 1a gives *516, KI-RE-ZA, NI 42 with fractional mark, ZA 5 and loss. Damaged E-MI and RO on b, GRA 47 and loss. | No written 2 or 4. No common complete hypothesized group or even adjacent sign pair with the six signs A-TI-KA-A-DU-KO. |
+
+[CMS II,7, nos. 25 and 26, pp. 33–34](https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/148/186/7523#page=73) catalogues these separately. The two comments reciprocally state that a common ring cannot be excluded. The roundel preserves only part of its impression, dimensions about 1.20 by 1.30 cm. The ring reconstructed on the packet sealing is about 2.10 by 1.40–1.50 cm. The different dimensions do not separate complete rings because the first is a surviving fragment. The animal is faint on 1132 and unverified on the roundel. Both entries also note a reversed figure from HT, Levi 120. Similar iconography has insufficient specificity. The catalogue entries supply no third securely identical seal use. CMS supports Perna's count of two on Wc 2 against the conflicting four in Anastasiadou 2026.
+
+M. Perna [1994, pp. 29–35, pls. 5–7](https://www.academia.edu/2077118/The_Roundel_in_Linear_A_from_Zakro_Wc_2_HM_84_) invokes a common seal and clay to suggest a common official. More informative is his reconstruction of the underside of 1132. A perishable roll with folded ends was apparently tied with fine cord. Clay pressed over it, cord ends embedded from the upper side, then the seal pressed on the flattened clay. Displacement of an end during sealing could explain a crack through the design. The reverse and cord observations support a seal closing rolled material. Parchment, the contents of the roll and its association with the items counted on Wc 2 are interpretations. A textile impression on the separate roundel rim does not identify that roll.
+
+Perna locates the small group in VIII. T. G. Palaima [1990, p. 95 n. 42](https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%205%20%281990%29.%20Aegean%20Seals%2C%20Sealings%20and%20Administration/Palaima.pdf#page=13) locates ZA Wc 2 and ZA 1 at the southwest margin of VII, possibly fallen from above, near the entrance to storage room VIII. This may explain the room discrepancy. The abundance of sealings and nearby storage pots create many possible links. The catalogue does not certify simultaneous use. ZA 1 is checked on both faces in the 1,721 index with the repository SigLA sequences as an edition cross-check. SigLA credits and license are in [ZA.md](ZA.md). The screen looks at actual written groups, leaving gaps and unattested conversions unfilled. It does not infer an exact total from 42 and 5 because a fractional mark and distinct labels intervene.
+
+**Survivors.** Even an identical ring on both supports allows a keeper receiving a rolled account and issuing two units, or one issuing a sealed account and receiving two units. Each could keep a local roundel. No arrow of goods movement follows from sealing the roll. A paired package identified by an exclusive sequence, counted tally and attachment residue or a separate emplacement linked to departure or receipt would cut into this ambiguity. No such directed transition has been verified.
