@@ -1,0 +1,7 @@
+# Parallel Q comparison, awaiting reconciliation
+
+31 December 2026 UTC, 22:52. An interrupted agent resumed in parallel with a replacement agent. This permits two sets of masked calls on the same photographs. These are separate judgments on identical ancient material. The reader here knows the same form descriptions, first sample findings and selection. A shared mistake is possible.
+
+**For integration, preserve the hashes and both sets of calls before scoring if possible.** The [parallel calls](challenge_calls.tsv) were recorded before any viewing of the Q labels, the other reader's judgments, contents of the other response file or interpretation of the outcomes. SHA-256 of the TSV was fixed at 22:51 UTC as `b7e1d48ea742d1f87a7d00bbb0202eb0c45ea494474afb7a0dddc0f752dea038`. The calls are distinct from the other worktree's files and should remain under `physical/control/`. See [description and exposure audit](CHALLENGE_CALLS.md).
+
+Compare direction and accuracy for each reader separately, then classify by intersection and union of strict R at the **same positions**. Preserve abstentions and separately tabulate positions both judged readable. Repeat for R plus P. Identify disagreements and exact false positives. Compare agreement on positives against agreement on negatives, reporting raw counts in a complete confusion table. Agreement through a shared refrain or a high rate of negative positions needs separate attention.
