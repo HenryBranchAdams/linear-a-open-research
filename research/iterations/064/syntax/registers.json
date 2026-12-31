@@ -1,0 +1,3658 @@
+{
+ "counts": {
+  "KH.A100-102.solo.open": {
+   "single": 1
+  },
+  "KH.A100-102.solo.outer": {
+   "number": 3
+  },
+  "KH.A302.solo.open": {
+   "absent": 1
+  },
+  "KH.A302.solo.outer": {
+   "number": 1
+  },
+  "KH.A303.final.intact": {
+   "fraction": 2
+  },
+  "KH.A303.final.open": {
+   "fraction": 1
+  },
+  "KH.A303.final.outer": {
+   "fraction": 1
+  },
+  "KH.A303.solo.intact": {
+   "fraction": 4,
+   "number": 2
+  },
+  "KH.A303.solo.open": {
+   "absent": 4,
+   "fraction": 12,
+   "number": 4,
+   "single": 1
+  },
+  "KH.A303.solo.outer": {
+   "fraction": 8,
+   "number": 1
+  },
+  "KH.A624.solo.intact": {
+   "fraction": 7,
+   "number": 1
+  },
+  "KH.A624.solo.open": {
+   "fraction": 1,
+   "number": 1,
+   "single": 1
+  },
+  "KH.A624.solo.outer": {
+   "fraction": 5,
+   "number": 1
+  },
+  "KH.A626.final.open": {
+   "absent": 1
+  },
+  "KH.A626.solo.intact": {
+   "fraction": 3,
+   "number": 2
+  },
+  "KH.A626.solo.open": {
+   "fraction": 1,
+   "single": 1
+  },
+  "KH.A626.solo.outer": {
+   "number": 4
+  },
+  "KH.A627.solo.intact": {
+   "number": 1
+  },
+  "KH.AB030.solo.intact": {
+   "fraction": 5,
+   "number": 4,
+   "single": 1
+  },
+  "KH.AB030.solo.open": {
+   "absent": 4,
+   "single": 4
+  },
+  "KH.AB030.solo.outer": {
+   "fraction": 3,
+   "number": 4
+  },
+  "KH.AB077.solo.outer": {
+   "mark": 1
+  },
+  "KH.AB120.solo.intact": {
+   "fraction": 1,
+   "number": 4
+  },
+  "KH.AB120.solo.open": {
+   "absent": 1,
+   "number": 1
+  },
+  "KH.AB120.solo.outer": {
+   "fraction": 1
+  },
+  "KH.AB131A.solo.intact": {
+   "fraction": 1,
+   "number": 1
+  },
+  "KH.AB131A.solo.open": {
+   "absent": 2,
+   "single": 3
+  },
+  "else.A100-102.solo.intact": {
+   "label": 1,
+   "mark": 2,
+   "number": 12
+  },
+  "else.A100-102.solo.open": {
+   "absent": 1,
+   "label": 1,
+   "number": 2,
+   "single": 1
+  },
+  "else.A100-102.solo.outer": {
+   "number": 3,
+   "single": 1
+  },
+  "else.A302.solo.intact": {
+   "fraction": 1,
+   "number": 5
+  },
+  "else.A302.solo.open": {
+   "absent": 5,
+   "fraction": 1,
+   "number": 4
+  },
+  "else.A302.solo.outer": {
+   "number": 2
+  },
+  "else.A303.final.intact": {
+   "number": 1
+  },
+  "else.A303.solo.intact": {
+   "fraction": 4,
+   "number": 6
+  },
+  "else.A303.solo.open": {
+   "absent": 1,
+   "number": 1
+  },
+  "else.A303.solo.outer": {
+   "number": 3
+  },
+  "else.A626.solo.intact": {
+   "number": 2
+  },
+  "else.AB030.solo.intact": {
+   "fraction": 5,
+   "mark": 2,
+   "number": 23
+  },
+  "else.AB030.solo.open": {
+   "absent": 2,
+   "single": 1
+  },
+  "else.AB030.solo.outer": {
+   "mark": 2,
+   "number": 9
+  },
+  "else.AB077.solo.intact": {
+   "fraction": 1,
+   "number": 6
+  },
+  "else.AB077.solo.open": {
+   "absent": 2,
+   "number": 1,
+   "single": 3
+  },
+  "else.AB077.solo.outer": {
+   "mark": 1,
+   "number": 2
+  },
+  "else.AB120.solo.intact": {
+   "fraction": 2,
+   "label": 2,
+   "mark": 2,
+   "number": 26
+  },
+  "else.AB120.solo.open": {
+   "absent": 3,
+   "fraction": 2,
+   "number": 6,
+   "single": 2
+  },
+  "else.AB120.solo.outer": {
+   "mark": 1,
+   "number": 8
+  },
+  "else.AB122.solo.intact": {
+   "fraction": 2,
+   "number": 12
+  },
+  "else.AB122.solo.open": {
+   "absent": 1,
+   "number": 2,
+   "single": 1
+  },
+  "else.AB122.solo.outer": {
+   "number": 6
+  },
+  "else.AB131A.solo.intact": {
+   "fraction": 5,
+   "mark": 3,
+   "number": 17
+  },
+  "else.AB131A.solo.open": {
+   "absent": 2,
+   "mark": 2
+  },
+  "else.AB131A.solo.outer": {
+   "fraction": 2,
+   "mark": 1,
+   "number": 5
+  }
+ },
+ "links": [
+  {
+   "carrier": "HT12",
+   "confidence": "intact",
+   "face": "HT12",
+   "following": "𐄉",
+   "group": "𐜚",
+   "hand": "HT Scribe 11",
+   "offset": 22,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Haghia Triada",
+   "slot": 21,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=60",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT23",
+   "confidence": "intact",
+   "face": "HT23a",
+   "following": "𐝁",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 3,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 2,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=76",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT23",
+   "confidence": "intact",
+   "face": "HT23b",
+   "following": "𐝁",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 2,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 1,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=76",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT27",
+   "confidence": "intact",
+   "face": "HT27a",
+   "following": "𐄏",
+   "group": "𐙗",
+   "hand": "HT Scribe 11",
+   "offset": 38,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 37,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=84",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT30",
+   "confidence": "open",
+   "face": "HT30",
+   "following": "𐝫𐄐𐄊",
+   "group": "𐙗𐝫",
+   "hand": "HT Scribe 1",
+   "offset": 6,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 4,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=92",
+   "type": "number",
+   "wrap": 1
+  },
+  {
+   "carrier": "HT30",
+   "confidence": "intact",
+   "face": "HT30",
+   "following": "𐄎",
+   "group": "𐙗",
+   "hand": "HT Scribe 1",
+   "offset": 32,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 31,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=92",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT35",
+   "confidence": "intact",
+   "face": "HT35",
+   "following": "𐄇",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 7,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=102",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT89",
+   "confidence": "intact",
+   "face": "HT89",
+   "following": "𐄈",
+   "group": "𐙗",
+   "hand": "HT Scribe 2",
+   "offset": 23,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 22,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=176",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT94",
+   "confidence": "intact",
+   "face": "HT94a",
+   "following": "𐄋",
+   "group": "𐙗",
+   "hand": "HT Scribe 9",
+   "offset": 21,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 20,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT94",
+   "confidence": "intact",
+   "face": "HT94a",
+   "following": "𐝂𐝂",
+   "group": "𐙗",
+   "hand": "HT Scribe 9",
+   "offset": 33,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 32,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=186",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT99",
+   "confidence": "outer",
+   "face": "HT99a",
+   "following": "𐄊𐝫",
+   "group": "𐙗",
+   "hand": "HT Scribe 2",
+   "offset": 5,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 4,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=198",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT100",
+   "confidence": "intact",
+   "face": "HT100",
+   "following": "𐄋",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 23,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 22,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=200",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT106",
+   "confidence": "outer",
+   "face": "HT106",
+   "following": "𐄌𐝫",
+   "group": "𐙗",
+   "hand": "HT Scribe 19",
+   "offset": 2,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 1,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=208",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT110",
+   "confidence": "intact",
+   "face": "HT110a",
+   "following": "𐄑",
+   "group": "𐜚",
+   "hand": "",
+   "offset": 2,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Haghia Triada",
+   "slot": 1,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=214",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT112",
+   "confidence": "outer",
+   "face": "HT112b",
+   "following": "𐄌𐝫",
+   "group": "𐝫𐙗",
+   "hand": "HT Scribe 9",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=218",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "HT130",
+   "confidence": "open",
+   "face": "HT130",
+   "following": "𐝫",
+   "group": "𐙗𐝫",
+   "hand": "HT Scribe 19",
+   "offset": 8,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=260",
+   "type": "absent",
+   "wrap": 1
+  },
+  {
+   "carrier": "HT130",
+   "confidence": "intact",
+   "face": "HT130",
+   "following": "𐄎",
+   "group": "𐘤𐙗",
+   "hand": "HT Scribe 19",
+   "offset": 17,
+   "place": "final",
+   "sign": "A303",
+   "site": "Haghia Triada",
+   "slot": 16,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=260",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH2",
+   "confidence": "open",
+   "face": "KH2",
+   "following": "𐝃",
+   "group": "𐙗𐝫",
+   "hand": "",
+   "offset": 7,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=46",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH2",
+   "confidence": "open",
+   "face": "KH2",
+   "following": "𐝫",
+   "group": "𐙚𐜚𐝫",
+   "hand": "",
+   "offset": 11,
+   "place": "final",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 9,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=46",
+   "type": "absent",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH4",
+   "confidence": "outer",
+   "face": "KH4",
+   "following": "𐝁𐝫",
+   "group": "𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 6,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 5,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=49",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH5",
+   "confidence": "intact",
+   "face": "KH5",
+   "following": "𐄈",
+   "group": "𐜚",
+   "hand": "KH Scribe 2",
+   "offset": 7,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=48",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH5",
+   "confidence": "open",
+   "face": "KH5",
+   "following": "𐄉𐝫",
+   "group": "𐙗𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 18,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=48",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "outer",
+   "face": "KH6",
+   "following": "𐝆",
+   "group": "𐝫𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "intact",
+   "face": "KH6",
+   "following": "𐝆",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 9,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 8,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "open",
+   "face": "KH6",
+   "following": "𐝆",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 14,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 13,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "open",
+   "face": "KH6",
+   "following": "𐝫𐘑",
+   "group": "𐜙𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 17,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "single",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "intact",
+   "face": "KH6",
+   "following": "𐝆",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 23,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 22,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "intact",
+   "face": "KH6",
+   "following": "𐝆",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 36,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 35,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "outer",
+   "face": "KH6",
+   "following": "𐝆",
+   "group": "𐝫𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 41,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 40,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH6",
+   "confidence": "intact",
+   "face": "KH6",
+   "following": "𐄈",
+   "group": "𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 51,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 50,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=51",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "outer",
+   "face": "KH7a",
+   "following": "𐄇𐝫",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 7,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "intact",
+   "face": "KH7a",
+   "following": "𐝇",
+   "group": "𐜚",
+   "hand": "KH Scribe 2",
+   "offset": 11,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 10,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "intact",
+   "face": "KH7a",
+   "following": "𐝆",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 18,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "intact",
+   "face": "KH7a",
+   "following": "𐝁",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 31,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 30,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "intact",
+   "face": "KH7a",
+   "following": "𐄇",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 43,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 42,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "outer",
+   "face": "KH7b",
+   "following": "𐝆𐝫",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 6,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 5,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=52",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "intact",
+   "face": "KH7b",
+   "following": "𐝆",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 10,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 9,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=52",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH7",
+   "confidence": "intact",
+   "face": "KH7b",
+   "following": "𐄈",
+   "group": "𐜛",
+   "hand": "KH Scribe 2",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A627",
+   "site": "Khania",
+   "slot": 18,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=52",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH8",
+   "confidence": "intact",
+   "face": "KH8",
+   "following": "𐝆",
+   "group": "𐜙",
+   "hand": "KH Scribe 1",
+   "offset": 8,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 7,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=57",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH8",
+   "confidence": "intact",
+   "face": "KH8",
+   "following": "𐝃",
+   "group": "𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 20,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 19,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=57",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH9",
+   "confidence": "outer",
+   "face": "KH9",
+   "following": "𐝆𐝫",
+   "group": "𐜙",
+   "hand": "KH Scribe 1",
+   "offset": 14,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 13,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=59",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH9",
+   "confidence": "intact",
+   "face": "KH9",
+   "following": "𐝃",
+   "group": "𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 18,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=59",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH9",
+   "confidence": "outer",
+   "face": "KH9",
+   "following": "𐝃𐝉𐝫",
+   "group": "𐝫𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 24,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 23,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=59",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH11",
+   "confidence": "intact",
+   "face": "KH11",
+   "following": "𐝇",
+   "group": "𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 4,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 3,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=63",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH11",
+   "confidence": "intact",
+   "face": "KH11",
+   "following": "𐝇𐝉",
+   "group": "𐜚",
+   "hand": "KH Scribe 2",
+   "offset": 10,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 9,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=63",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH11",
+   "confidence": "intact",
+   "face": "KH11",
+   "following": "𐝁",
+   "group": "𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 18,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=63",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH11",
+   "confidence": "intact",
+   "face": "KH11",
+   "following": "𐝇𐝉",
+   "group": "𐚈𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 22,
+   "place": "final",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 21,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=63",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH11",
+   "confidence": "intact",
+   "face": "KH11",
+   "following": "𐄉",
+   "group": "𐜚",
+   "hand": "KH Scribe 2",
+   "offset": 26,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 25,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=63",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH11",
+   "confidence": "intact",
+   "face": "KH11",
+   "following": "𐝇𐝉",
+   "group": "𐘤𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 42,
+   "place": "final",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 41,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=63",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH12",
+   "confidence": "open",
+   "face": "KH12",
+   "following": "𐄈",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=64",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH13",
+   "confidence": "outer",
+   "face": "KH13",
+   "following": "𐝁𐝫",
+   "group": "𐙘𐝫𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 10,
+   "place": "final",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 9,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=66",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH14",
+   "confidence": "outer",
+   "face": "KH14",
+   "following": "𐄌𐝫",
+   "group": "𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 6,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 5,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=69",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH14",
+   "confidence": "outer",
+   "face": "KH14",
+   "following": "𐝃",
+   "group": "𐝫𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 9,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 8,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=69",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH14",
+   "confidence": "outer",
+   "face": "KH14",
+   "following": "𐝇𐝫",
+   "group": "𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 15,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 14,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=69",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH14",
+   "confidence": "open",
+   "face": "KH14",
+   "following": "𐝫",
+   "group": "𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 25,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 23,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=69",
+   "type": "absent",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH15",
+   "confidence": "open",
+   "face": "KH15",
+   "following": "𐝆",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=70",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH16",
+   "confidence": "outer",
+   "face": "KH16",
+   "following": "𐝇𐝉𐝫",
+   "group": "𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 3,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 2,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=70",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH16",
+   "confidence": "open",
+   "face": "KH16",
+   "following": "𐝫𐝆",
+   "group": "𐜙𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 8,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=70",
+   "type": "fraction",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH20",
+   "confidence": "open",
+   "face": "KH20",
+   "following": "𐝫𐝁",
+   "group": "𐜚𐝫",
+   "hand": "KH Scribe 3",
+   "offset": 8,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=77",
+   "type": "fraction",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH20",
+   "confidence": "intact",
+   "face": "KH20",
+   "following": "𐝆",
+   "group": "𐜚",
+   "hand": "KH Scribe 3",
+   "offset": 13,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 12,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=77",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH21",
+   "confidence": "outer",
+   "face": "KH21",
+   "following": "𐝍",
+   "group": "𐝫𐙗",
+   "hand": "",
+   "offset": 3,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 2,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=78",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH22",
+   "confidence": "open",
+   "face": "KH22",
+   "following": "𐝫𐘤",
+   "group": "𐜚𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 7,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 5,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=79",
+   "type": "single",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH22",
+   "confidence": "open",
+   "face": "KH22",
+   "following": "𐝫",
+   "group": "𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 12,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 10,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=79",
+   "type": "absent",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH23",
+   "confidence": "open",
+   "face": "KH23",
+   "following": "𐝫",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 4,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 2,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=80",
+   "type": "absent",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH29",
+   "confidence": "outer",
+   "face": "KH29",
+   "following": "𐝆𐝫",
+   "group": "𐙗",
+   "hand": "KH Scribe 1",
+   "offset": 11,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 10,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=84",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH33",
+   "confidence": "open",
+   "face": "KH33",
+   "following": "𐝫𐄇",
+   "group": "𐝫𐜙𐝫",
+   "hand": "",
+   "offset": 4,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 2,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=86",
+   "type": "number",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH34",
+   "confidence": "outer",
+   "face": "KH34",
+   "following": "𐄈",
+   "group": "𐝫𐜚",
+   "hand": "KH Scribe 1",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=89",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH35",
+   "confidence": "open",
+   "face": "KH35",
+   "following": "𐝫",
+   "group": "𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 8,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 6,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=88",
+   "type": "absent",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH38",
+   "confidence": "outer",
+   "face": "KH38",
+   "following": "𐝆𐝫",
+   "group": "𐜙",
+   "hand": "KH Scribe 2",
+   "offset": 5,
+   "place": "solo",
+   "sign": "A624",
+   "site": "Khania",
+   "slot": 4,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=90",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH54",
+   "confidence": "outer",
+   "face": "KH54",
+   "following": "𐄇",
+   "group": "𐝫𐜚",
+   "hand": "KH Scribe 1",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=100",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH57",
+   "confidence": "open",
+   "face": "KH57",
+   "following": "𐝃𐝫",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 4",
+   "offset": 8,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 7,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=102",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH58",
+   "confidence": "open",
+   "face": "KH58",
+   "following": "𐄊",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 5,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 4,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=104",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH58",
+   "confidence": "outer",
+   "face": "KH58",
+   "following": "𐄇",
+   "group": "𐝫𐜚",
+   "hand": "KH Scribe 1",
+   "offset": 10,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 9,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=104",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH58",
+   "confidence": "outer",
+   "face": "KH58",
+   "following": "𐄊𐝫",
+   "group": "𐝫𐜚",
+   "hand": "KH Scribe 1",
+   "offset": 16,
+   "place": "solo",
+   "sign": "A626",
+   "site": "Khania",
+   "slot": 15,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=104",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH58",
+   "confidence": "open",
+   "face": "KH58",
+   "following": "𐝆",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 19,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 18,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=104",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH60",
+   "confidence": "open",
+   "face": "KH60",
+   "following": "𐝫𐝂",
+   "group": "𐘷𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 7,
+   "place": "final",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 5,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=106",
+   "type": "fraction",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH61",
+   "confidence": "open",
+   "face": "KH61",
+   "following": "𐄈",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 14,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 13,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=106",
+   "type": "number",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH75",
+   "confidence": "open",
+   "face": "KH75",
+   "following": "𐝇𐝉",
+   "group": "𐝫𐙗𐝫",
+   "hand": "",
+   "offset": 5,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 4,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=116",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH76",
+   "confidence": "open",
+   "face": "KH76",
+   "following": "𐝃𐝌",
+   "group": "𐝫𐙗𐝫",
+   "hand": "",
+   "offset": 6,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 5,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=117",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH77",
+   "confidence": "open",
+   "face": "KH77",
+   "following": "𐝍",
+   "group": "𐝫𐙗𐝫",
+   "hand": "",
+   "offset": 1,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 0,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=118",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH84",
+   "confidence": "outer",
+   "face": "KH84",
+   "following": "𐝆𐝫",
+   "group": "𐝫𐙗",
+   "hand": "KH Scribe 2",
+   "offset": 3,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 2,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=122",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH85",
+   "confidence": "open",
+   "face": "KH85",
+   "following": "𐝂𐝫",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 1",
+   "offset": 15,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 14,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=122",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH86",
+   "confidence": "open",
+   "face": "KH86",
+   "following": "𐝫𐙗𐝫",
+   "group": "𐙗𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 3,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 1,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=124",
+   "type": "single",
+   "wrap": 1
+  },
+  {
+   "carrier": "KH86",
+   "confidence": "open",
+   "face": "KH86",
+   "following": "𐝀𐝁𐝁",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 4,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 3,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=124",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH86",
+   "confidence": "open",
+   "face": "KH86",
+   "following": "𐝕𐝫",
+   "group": "𐝫𐙗𐝫",
+   "hand": "KH Scribe 2",
+   "offset": 11,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 10,
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=124",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH101",
+   "confidence": "open",
+   "face": "KH101",
+   "following": "𐝫𐝕𐝫",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 3,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 1,
+   "source": "https://www.ijte.org/articoli.php?chiave=201433301&rivista=333",
+   "type": "fraction",
+   "wrap": 1
+  },
+  {
+   "carrier": "PH1",
+   "confidence": "intact",
+   "face": "PH1a",
+   "following": "𐝅",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 11,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Phaistos",
+   "slot": 10,
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=322",
+   "type": "fraction",
+   "wrap": 0
+  },
+  {
+   "carrier": "KH103",
+   "confidence": "intact",
+   "face": "KH103",
+   "following": "𐄑𐄉",
+   "group": "𐙗",
+   "hand": "",
+   "offset": 12,
+   "place": "solo",
+   "sign": "A303",
+   "site": "Khania",
+   "slot": 11,
+   "source": "https://www.ijte.org/articoli.php?chiave=201433301&rivista=333",
+   "type": "number",
+   "wrap": 0
+  }
+ ],
+ "ranked_fragment_openings": [
+  [
+   "KH41",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐄉"
+    ],
+    [
+     2,
+     "𐝫𐘾𐘳𐘙𐝫"
+    ],
+    [
+     4,
+     "𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH54",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐜚"
+    ],
+    [
+     1,
+     "𐄇"
+    ],
+    [
+     3,
+     "𐙉𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH36",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐘾"
+    ],
+    [
+     1,
+     "𐄁"
+    ],
+    [
+     2,
+     "𐛚"
+    ]
+   ]
+  ],
+  [
+   "KH15",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐙗𐝫"
+    ],
+    [
+     1,
+     "𐝆"
+    ],
+    [
+     3,
+     "𐘝"
+    ]
+   ]
+  ],
+  [
+   "KH53",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐘇𐘋𐙌"
+    ],
+    [
+     1,
+     "𐄁"
+    ],
+    [
+     3,
+     "𐘗𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH19",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐙚𐛨"
+    ],
+    [
+     1,
+     "𐄐𐄉𐝫"
+    ],
+    [
+     3,
+     "𐝫𐄈"
+    ]
+   ]
+  ],
+  [
+   "KH60",
+   "long",
+   [
+    [
+     0,
+     "𐝫𐘴𐘸𐘳𐘅𐘤𐝫"
+    ],
+    [
+     2,
+     "𐝫𐙏"
+    ],
+    [
+     3,
+     "𐝍"
+    ]
+   ]
+  ],
+  [
+   "KH61",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫𐄑𐝫"
+    ],
+    [
+     4,
+     "𐝫𐄇"
+    ]
+   ]
+  ],
+  [
+   "KH13",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫𐄈"
+    ],
+    [
+     3,
+     "𐝆𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH72",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫"
+    ],
+    [
+     4,
+     "𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH49",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫𐘘𐝫"
+    ],
+    [
+     4,
+     "𐝫𐙂𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH33",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫𐜙𐝫"
+    ],
+    [
+     4,
+     "𐝫𐄇"
+    ]
+   ]
+  ],
+  [
+   "KH17",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫"
+    ],
+    [
+     4,
+     "𐝫𐄊"
+    ]
+   ]
+  ],
+  [
+   "KH70",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫"
+    ],
+    [
+     4,
+     "𐝫"
+    ]
+   ]
+  ],
+  [
+   "KH31",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫𐜨"
+    ],
+    [
+     4,
+     "—"
+    ]
+   ]
+  ],
+  [
+   "KH30",
+   "short",
+   [
+    [
+     0,
+     "𐝫"
+    ],
+    [
+     2,
+     "𐝫𐝉𐝫"
+    ],
+    [
+     4,
+     "𐝫𐘝"
+    ]
+   ]
+  ]
+ ],
+ "windows": {
+  "𐘙": [
+   [
+    "HT1",
+    15,
+    "𐘇𐘴𐘅𐘙",
+    false
+   ],
+   [
+    "HT2",
+    11,
+    "𐝫𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT3",
+    21,
+    "𐝫𐘤𐘹𐘽𐘙",
+    false
+   ],
+   [
+    "HT4",
+    2,
+    "𐝫𐙚𐘠𐘾𐘇𐘙𐝫",
+    false
+   ],
+   [
+    "HT4",
+    7,
+    "𐘂𐘙𐝫",
+    false
+   ],
+   [
+    "HT6b",
+    7,
+    "𐙁𐘭𐘙𐘚",
+    false
+   ],
+   [
+    "HT7a",
+    13,
+    "𐘀𐘙",
+    false
+   ],
+   [
+    "HT8a",
+    21,
+    "𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT8b",
+    17,
+    "𐘂𐘱𐘙",
+    false
+   ],
+   [
+    "HT10a",
+    10,
+    "𐘀𐘙",
+    false
+   ],
+   [
+    "HT10b",
+    3,
+    "𐘀𐘙",
+    false
+   ],
+   [
+    "HT13",
+    6,
+    "𐘙𐘍",
+    false
+   ],
+   [
+    "HT17",
+    10,
+    "𐘤𐘀𐘙",
+    false
+   ],
+   [
+    "HT20",
+    6,
+    "𐘿𐙂𐘙",
+    false
+   ],
+   [
+    "HT20",
+    14,
+    "𐘞𐘙𐘶",
+    false
+   ],
+   [
+    "HT25a",
+    9,
+    "𐘉𐘙𐘣",
+    false
+   ],
+   [
+    "HT27a",
+    13,
+    "𐘙",
+    true
+   ],
+   [
+    "HT27b",
+    14,
+    "𐘙",
+    true
+   ],
+   [
+    "HT27b",
+    31,
+    "𐘙",
+    true
+   ],
+   [
+    "HT27b",
+    41,
+    "𐘙𐝫",
+    true
+   ],
+   [
+    "HT29",
+    6,
+    "𐘂𐘱𐘙",
+    false
+   ],
+   [
+    "HT29",
+    19,
+    "𐘇𐘙𐘀𐘚",
+    false
+   ],
+   [
+    "HT32",
+    20,
+    "𐘲𐘙",
+    false
+   ],
+   [
+    "HT32",
+    29,
+    "𐝫𐘙",
+    true
+   ],
+   [
+    "HT37",
+    8,
+    "𐝫𐘙𐘲𐝫",
+    false
+   ],
+   [
+    "HT37",
+    16,
+    "𐘸𐙠𐘙",
+    false
+   ],
+   [
+    "HT39",
+    3,
+    "𐝫𐙂𐘙𐘶",
+    false
+   ],
+   [
+    "HT39",
+    11,
+    "𐙂𐘙𐝫",
+    false
+   ],
+   [
+    "HT41a",
+    12,
+    "𐘙",
+    true
+   ],
+   [
+    "HT42+59",
+    31,
+    "𐝫𐘙𐘹",
+    false
+   ],
+   [
+    "HT47b",
+    0,
+    "𐝫𐘴𐘅𐘙𐝫",
+    false
+   ],
+   [
+    "HT51a",
+    14,
+    "𐝫𐘙𐝫",
+    true
+   ],
+   [
+    "HT53b",
+    8,
+    "𐝫𐙂𐘙𐝫",
+    false
+   ],
+   [
+    "HT55a",
+    3,
+    "𐙁𐘙",
+    false
+   ],
+   [
+    "HT66",
+    12,
+    "𐝫𐘙",
+    true
+   ],
+   [
+    "HT85a",
+    25,
+    "𐘀𐘙",
+    false
+   ],
+   [
+    "HT85b",
+    3,
+    "𐘸𐘙𐘷",
+    false
+   ],
+   [
+    "HT85b",
+    24,
+    "𐘙𐘆𐘈",
+    false
+   ],
+   [
+    "HT87",
+    8,
+    "𐘱𐘙𐘻",
+    false
+   ],
+   [
+    "HT88",
+    4,
+    "𐘙𐘍",
+    false
+   ],
+   [
+    "HT88",
+    24,
+    "𐘂𐘱𐘙",
+    false
+   ],
+   [
+    "HT88",
+    30,
+    "𐘀𐘳𐘙",
+    false
+   ],
+   [
+    "HT96b",
+    3,
+    "𐘌𐙈𐘴𐘙",
+    false
+   ],
+   [
+    "HT98a",
+    11,
+    "𐘆𐘙𐘆𐘅",
+    false
+   ],
+   [
+    "HT108",
+    0,
+    "𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT109",
+    2,
+    "𐝫𐘙",
+    true
+   ],
+   [
+    "HT117a",
+    28,
+    "𐘻𐘘𐘳𐘴𐘙",
+    false
+   ],
+   [
+    "HT117a",
+    31,
+    "𐘃𐘱𐘙",
+    false
+   ],
+   [
+    "HT117a",
+    34,
+    "𐘅𐘀𐘙",
+    false
+   ],
+   [
+    "HT117b",
+    3,
+    "𐙂𐘙𐘶",
+    false
+   ],
+   [
+    "HT120",
+    16,
+    "𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT122a",
+    22,
+    "𐘱𐘻𐘀𐘙",
+    false
+   ],
+   [
+    "HT122a",
+    25,
+    "𐘤𐘀𐘙",
+    false
+   ],
+   [
+    "HT122b",
+    18,
+    "𐘀𐘙",
+    false
+   ],
+   [
+    "HT125b",
+    6,
+    "𐝫𐘙𐘷",
+    false
+   ],
+   [
+    "HT128a",
+    9,
+    "𐘮𐘹𐙁𐘙",
+    false
+   ],
+   [
+    "HT129",
+    0,
+    "𐘸𐘙𐘷",
+    false
+   ],
+   [
+    "HT132",
+    5,
+    "𐘌𐘙𐘄",
+    false
+   ],
+   [
+    "KH4",
+    0,
+    "𐘇𐘬𐘙𐝫",
+    false
+   ],
+   [
+    "KH6",
+    5,
+    "𐝫𐘃𐘯𐘙𐝫",
+    false
+   ],
+   [
+    "KH6",
+    30,
+    "𐝫𐘙",
+    true
+   ],
+   [
+    "KH6",
+    43,
+    "𐙄𐘙𐘃",
+    false
+   ],
+   [
+    "KH8",
+    2,
+    "𐝫𐘙𐝫",
+    true
+   ],
+   [
+    "KH13",
+    5,
+    "𐝫𐘇𐘈𐘙𐘍𐝫",
+    false
+   ],
+   [
+    "KH20",
+    10,
+    "𐝫𐘬𐘙𐘍",
+    false
+   ],
+   [
+    "KH41",
+    2,
+    "𐝫𐘾𐘳𐘙𐝫",
+    false
+   ],
+   [
+    "KH43",
+    0,
+    "𐝫𐛢𐘙",
+    false
+   ],
+   [
+    "KH86",
+    0,
+    "𐝫𐘙𐘍",
+    false
+   ],
+   [
+    "KH97a",
+    0,
+    "𐝫𐘙𐘇𐘱𐝫",
+    false
+   ],
+   [
+    "PE1",
+    0,
+    "𐘉𐘾𐘙𐘇𐘈𐘤𐘅",
+    false
+   ],
+   [
+    "PE2",
+    21,
+    "𐘄𐘪𐘙",
+    false
+   ],
+   [
+    "PH30",
+    5,
+    "𐝫𐙁𐘙𐘭𐘻𐘦𐝫",
+    false
+   ],
+   [
+    "PH(?)31a",
+    19,
+    "𐙄𐘤𐘙",
+    false
+   ],
+   [
+    "PH(?)31b",
+    28,
+    "𐙄𐘤𐘙",
+    false
+   ],
+   [
+    "PK1",
+    13,
+    "𐘷𐘳𐘙",
+    false
+   ],
+   [
+    "ZA1a",
+    3,
+    "𐘸𐘙𐘍",
+    false
+   ],
+   [
+    "ZA4a",
+    27,
+    "𐘛𐘯𐙁𐘙",
+    false
+   ],
+   [
+    "ZA5b",
+    0,
+    "𐘛𐘯𐙁𐘙",
+    false
+   ],
+   [
+    "ZA7a",
+    6,
+    "𐘇𐘙𐘹𐘻𐝫",
+    false
+   ],
+   [
+    "ZA8",
+    3,
+    "𐘇𐘳𐘙",
+    false
+   ],
+   [
+    "ZA8",
+    8,
+    "𐙂𐘹𐘺𐘙",
+    false
+   ],
+   [
+    "ZA9",
+    26,
+    "𐘣𐘴𐘙𐘻𐘃",
+    false
+   ],
+   [
+    "ZA10a",
+    21,
+    "𐘬𐘙𐘍𐘈",
+    false
+   ],
+   [
+    "ZA10b",
+    3,
+    "𐘬𐘙𐘍𐘈",
+    false
+   ],
+   [
+    "ZA10b",
+    25,
+    "𐘽𐘁𐘙",
+    false
+   ],
+   [
+    "ZA10b",
+    28,
+    "𐘂𐘱𐘙",
+    false
+   ],
+   [
+    "ZA15a",
+    14,
+    "𐘛𐘯𐙁𐘙",
+    false
+   ],
+   [
+    "ZA18a",
+    0,
+    "𐘀𐘙𐙂𐝫",
+    false
+   ],
+   [
+    "ZA20",
+    2,
+    "𐝫𐘬𐘙𐘍𐘈𐝫",
+    false
+   ],
+   [
+    "ZA23",
+    6,
+    "𐝫𐘻𐘙𐝫",
+    false
+   ],
+   [
+    "ARKH1b",
+    2,
+    "𐝫𐘱𐘙",
+    false
+   ],
+   [
+    "ARKH4a",
+    6,
+    "𐘙",
+    true
+   ],
+   [
+    "ARKH4b",
+    4,
+    "𐝫𐘙",
+    true
+   ],
+   [
+    "GO2v",
+    10,
+    "𐘙",
+    true
+   ],
+   [
+    "KH104",
+    4,
+    "𐘀𐘙",
+    false
+   ]
+  ],
+  "𐘳": [
+   [
+    "HT2",
+    11,
+    "𐝫𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT4",
+    9,
+    "𐝫𐘳𐘢𐘤𐘆",
+    false
+   ],
+   [
+    "HT6a",
+    3,
+    "𐘀𐘳𐘴",
+    false
+   ],
+   [
+    "HT6a",
+    10,
+    "𐘢𐘳𐘱",
+    false
+   ],
+   [
+    "HT6a",
+    29,
+    "𐘿𐘢𐘳",
+    false
+   ],
+   [
+    "HT7a",
+    10,
+    "𐘳𐘅𐘠",
+    false
+   ],
+   [
+    "HT8a",
+    21,
+    "𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT9a",
+    25,
+    "𐘳𐘚𐙌",
+    false
+   ],
+   [
+    "HT9b",
+    25,
+    "𐘳𐘚𐙌",
+    false
+   ],
+   [
+    "HT10b",
+    6,
+    "𐘳𐘭𐘅",
+    false
+   ],
+   [
+    "HT10b",
+    9,
+    "𐙢𐘳",
+    false
+   ],
+   [
+    "HT10b",
+    16,
+    "𐘳𐘅𐘠",
+    false
+   ],
+   [
+    "HT13",
+    0,
+    "𐘾𐘉𐘦𐘳",
+    false
+   ],
+   [
+    "HT21",
+    0,
+    "𐘢𐘳𐘾𐘈",
+    false
+   ],
+   [
+    "HT25a",
+    15,
+    "𐘇𐘭𐘝𐘳",
+    false
+   ],
+   [
+    "HT26a",
+    6,
+    "𐘳𐘠",
+    false
+   ],
+   [
+    "HT27a",
+    0,
+    "𐘠𐘝𐘳",
+    false
+   ],
+   [
+    "HT28a",
+    43,
+    "𐘚𐘳𐘱",
+    false
+   ],
+   [
+    "HT29",
+    0,
+    "𐘘𐙁𐘳",
+    false
+   ],
+   [
+    "HT29",
+    16,
+    "𐝫𐘸𐘳",
+    false
+   ],
+   [
+    "HT31",
+    32,
+    "𐚢𐘂𐘳𐘿",
+    false
+   ],
+   [
+    "HT35",
+    5,
+    "𐘚𐙂𐘳",
+    false
+   ],
+   [
+    "HT39",
+    0,
+    "𐘳𐘚𐙌",
+    false
+   ],
+   [
+    "HT40",
+    7,
+    "𐘸𐘀𐘳",
+    false
+   ],
+   [
+    "HT42+59",
+    0,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "HT49a",
+    5,
+    "𐝫𐘳𐘅𐘠",
+    false
+   ],
+   [
+    "HT49b",
+    5,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "HT51b",
+    0,
+    "𐝫𐙂𐘋𐘳",
+    false
+   ],
+   [
+    "HT66",
+    8,
+    "𐘳𐝫",
+    true
+   ],
+   [
+    "HT66",
+    10,
+    "𐝫𐘳𐘻𐝫",
+    false
+   ],
+   [
+    "HT87",
+    5,
+    "𐘢𐘳𐘥𐘤",
+    false
+   ],
+   [
+    "HT88",
+    30,
+    "𐘀𐘳𐘙",
+    false
+   ],
+   [
+    "HT89",
+    16,
+    "𐘳𐘴",
+    false
+   ],
+   [
+    "HT94a",
+    13,
+    "𐘳",
+    true
+   ],
+   [
+    "HT94b",
+    6,
+    "𐘂𐘳𐘗",
+    false
+   ],
+   [
+    "HT95a",
+    0,
+    "𐘀𐘬𐙁𐘳",
+    false
+   ],
+   [
+    "HT96a",
+    7,
+    "𐘤𐘻𐘳",
+    false
+   ],
+   [
+    "HT96a",
+    17,
+    "𐘢𐘳𐘴",
+    false
+   ],
+   [
+    "HT97a",
+    34,
+    "𐘳𐘠",
+    false
+   ],
+   [
+    "HT98a",
+    8,
+    "𐘳𐘅𐘠",
+    false
+   ],
+   [
+    "HT99b",
+    9,
+    "𐘘𐙁𐘳",
+    false
+   ],
+   [
+    "HT104",
+    0,
+    "𐘳𐘂",
+    false
+   ],
+   [
+    "HT108",
+    0,
+    "𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT109",
+    7,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "HT115a",
+    6,
+    "𐘭𐘳𐙁𐘯𐘣",
+    false
+   ],
+   [
+    "HT115b",
+    29,
+    "𐙂𐘳𐝫",
+    false
+   ],
+   [
+    "HT116a",
+    0,
+    "𐘉𐘳𐘁",
+    false
+   ],
+   [
+    "HT117a",
+    28,
+    "𐘻𐘘𐘳𐘴𐘙",
+    false
+   ],
+   [
+    "HT117a",
+    42,
+    "𐘞𐘳",
+    false
+   ],
+   [
+    "HT120",
+    16,
+    "𐘸𐘙𐘳𐘅",
+    false
+   ],
+   [
+    "HT122a",
+    37,
+    "𐘂𐘳𐘗",
+    false
+   ],
+   [
+    "HT123+124a",
+    0,
+    "𐘸𐘳𐘚",
+    false
+   ],
+   [
+    "HT123+124b",
+    7,
+    "𐘠𐘀𐘳",
+    false
+   ],
+   [
+    "HT128a",
+    13,
+    "𐝫𐘻𐘳",
+    false
+   ],
+   [
+    "HT135b",
+    3,
+    "𐝫𐘳𐘗𐝫",
+    false
+   ],
+   [
+    "HT146",
+    11,
+    "𐘭𐘾𐘳",
+    false
+   ],
+   [
+    "HT154a",
+    11,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "KH6",
+    16,
+    "𐘭𐘳𐘧",
+    false
+   ],
+   [
+    "KH7a",
+    23,
+    "𐘳𐘳",
+    false
+   ],
+   [
+    "KH7b",
+    4,
+    "𐘉𐘳𐘚𐘈",
+    false
+   ],
+   [
+    "KH8",
+    4,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "KH11",
+    34,
+    "𐘇𐘳𐚊",
+    false
+   ],
+   [
+    "KH16",
+    5,
+    "𐝫𐘉𐘳𐘚𐘤",
+    false
+   ],
+   [
+    "KH16",
+    10,
+    "𐘳𐝫",
+    true
+   ],
+   [
+    "KH39",
+    0,
+    "𐘇𐘳𐝫",
+    false
+   ],
+   [
+    "KH41",
+    2,
+    "𐝫𐘾𐘳𐘙𐝫",
+    false
+   ],
+   [
+    "KH50",
+    2,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "KH52",
+    4,
+    "𐝫𐘳𐘉𐝫",
+    false
+   ],
+   [
+    "KH60",
+    0,
+    "𐝫𐘴𐘸𐘳𐘅𐘤𐝫",
+    false
+   ],
+   [
+    "KH64",
+    2,
+    "𐝫𐘳𐝫",
+    true
+   ],
+   [
+    "KH79+89",
+    2,
+    "𐝫𐘂𐘳",
+    false
+   ],
+   [
+    "KH90",
+    5,
+    "𐝫𐙁𐘳𐘭𐘳𐝫",
+    false
+   ],
+   [
+    "KN32a",
+    4,
+    "𐘇𐘾𐘳𐝫",
+    false
+   ],
+   [
+    "MA4a",
+    0,
+    "𐘳𐜅",
+    false
+   ],
+   [
+    "PH3a",
+    3,
+    "𐘳",
+    true
+   ],
+   [
+    "PH6",
+    5,
+    "𐘚𐙀𐘭𐘝𐘳",
+    false
+   ],
+   [
+    "PH7b",
+    2,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "PH(?)31a",
+    22,
+    "𐘂𐘳𐘀𐝫",
+    false
+   ],
+   [
+    "PK1",
+    13,
+    "𐘷𐘳𐘙",
+    false
+   ],
+   [
+    "PK1",
+    50,
+    "𐙁𐘾𐘚𐘳",
+    false
+   ],
+   [
+    "ZA5a",
+    7,
+    "𐘵𐘳𐘝𐘍𐘈",
+    false
+   ],
+   [
+    "ZA5b",
+    7,
+    "𐙁𐘾𐘚𐘳",
+    false
+   ],
+   [
+    "ZA8",
+    3,
+    "𐘇𐘳𐘙",
+    false
+   ],
+   [
+    "ZA8",
+    11,
+    "𐘇𐘭𐘝𐘳",
+    false
+   ],
+   [
+    "ZA8",
+    15,
+    "𐘳𐘚𐘯𐙁𐘂",
+    false
+   ],
+   [
+    "ZA8",
+    22,
+    "𐘀𐘚𐘢𐘳",
+    false
+   ],
+   [
+    "ZA9",
+    15,
+    "𐘇𐘳𐘅𐝫",
+    false
+   ],
+   [
+    "ZA10a",
+    0,
+    "𐘳𐘅𐘃",
+    false
+   ],
+   [
+    "ZA10a",
+    9,
+    "𐘇𐘳𐘅𐘃",
+    false
+   ],
+   [
+    "ZA10a",
+    18,
+    "𐘀𐘚𐘢𐘳",
+    false
+   ],
+   [
+    "ZA10b",
+    22,
+    "𐘇𐘻𐘳",
+    false
+   ],
+   [
+    "ZA10b",
+    34,
+    "𐘳",
+    true
+   ],
+   [
+    "ZA20",
+    17,
+    "𐘘𐙁𐘳𐘈",
+    false
+   ],
+   [
+    "ZA21a",
+    12,
+    "𐘳𐘥𐝫",
+    false
+   ],
+   [
+    "ZA21a",
+    19,
+    "𐘳𐙁𐘢𐝫",
+    false
+   ],
+   [
+    "ZA24b",
+    0,
+    "𐝫𐘳𐝫",
+    true
+   ],
+   [
+    "ARKH1a",
+    0,
+    "𐝫𐘳𐘢",
+    false
+   ],
+   [
+    "ARKH4a",
+    2,
+    "𐝫𐘝𐘳𐝫",
+    false
+   ],
+   [
+    "ARKH4a",
+    4,
+    "𐝫𐘳",
+    true
+   ],
+   [
+    "ARKH5",
+    0,
+    "𐘇𐘬𐘝𐘳𐘅",
+    false
+   ],
+   [
+    "KH103",
+    6,
+    "𐙖𐘳",
+    false
+   ]
+  ],
+  "𐘳𐘙": [
+   [
+    "HT88",
+    30,
+    "𐘀𐘳𐘙",
+    false
+   ],
+   [
+    "KH41",
+    2,
+    "𐝫𐘾𐘳𐘙𐝫",
+    false
+   ],
+   [
+    "PK1",
+    13,
+    "𐘷𐘳𐘙",
+    false
+   ],
+   [
+    "ZA8",
+    3,
+    "𐘇𐘳𐘙",
+    false
+   ]
+  ],
+  "𐘾": [
+   [
+    "HT2",
+    0,
+    "𐘇𐘾𐘘",
+    false
+   ],
+   [
+    "HT4",
+    2,
+    "𐝫𐙚𐘠𐘾𐘇𐘙𐝫",
+    false
+   ],
+   [
+    "HT6a",
+    0,
+    "𐘾𐘂",
+    false
+   ],
+   [
+    "HT6a",
+    22,
+    "𐘾𐘂𐘿",
+    false
+   ],
+   [
+    "HT8a",
+    4,
+    "𐘰𐘾𐘴𐘠",
+    false
+   ],
+   [
+    "HT8b",
+    14,
+    "𐘾𐘂",
+    false
+   ],
+   [
+    "HT9b",
+    7,
+    "𐘾𐙙",
+    false
+   ],
+   [
+    "HT10b",
+    13,
+    "𐘾𐘞𐘘",
+    false
+   ],
+   [
+    "HT11a",
+    4,
+    "𐘾𐘁𐘅",
+    false
+   ],
+   [
+    "HT11b",
+    4,
+    "𐙅𐘾",
+    false
+   ],
+   [
+    "HT11b",
+    7,
+    "𐘾",
+    true
+   ],
+   [
+    "HT11b",
+    10,
+    "𐘾",
+    true
+   ],
+   [
+    "HT11b",
+    14,
+    "𐘾",
+    true
+   ],
+   [
+    "HT11b",
+    19,
+    "𐘾",
+    true
+   ],
+   [
+    "HT13",
+    0,
+    "𐘾𐘉𐘦𐘳",
+    false
+   ],
+   [
+    "HT16",
+    0,
+    "𐘾𐙂𐘂",
+    false
+   ],
+   [
+    "HT21",
+    0,
+    "𐘢𐘳𐘾𐘈",
+    false
+   ],
+   [
+    "HT23a",
+    0,
+    "𐘾𐘅",
+    false
+   ],
+   [
+    "HT26b",
+    9,
+    "𐘾𐘉𐙀𐘝",
+    false
+   ],
+   [
+    "HT28a",
+    0,
+    "𐘇𐘤𐘱𐘾",
+    false
+   ],
+   [
+    "HT28b",
+    0,
+    "𐘇𐘤𐘱𐘾",
+    false
+   ],
+   [
+    "HT29",
+    22,
+    "𐘾𐘬𐙁𐘗",
+    false
+   ],
+   [
+    "HT31",
+    16,
+    "𐝫𐚰𐘾𐘁𐘰",
+    false
+   ],
+   [
+    "HT37",
+    3,
+    "𐘾𐘸",
+    false
+   ],
+   [
+    "HT37",
+    22,
+    "𐘾𐘸",
+    false
+   ],
+   [
+    "HT47a",
+    0,
+    "𐘾𐝫",
+    true
+   ],
+   [
+    "HT49b",
+    11,
+    "𐝫𐘾𐝫",
+    true
+   ],
+   [
+    "HT52a",
+    7,
+    "𐘆𐘾𐘸𐝫",
+    false
+   ],
+   [
+    "HT62+73",
+    12,
+    "𐘾𐙂",
+    false
+   ],
+   [
+    "HT62+73",
+    26,
+    "𐘾𐝫",
+    true
+   ],
+   [
+    "HT63",
+    5,
+    "𐘾𐘠",
+    false
+   ],
+   [
+    "HT75",
+    0,
+    "𐘾𐘘𐝫",
+    false
+   ],
+   [
+    "HT79+83",
+    4,
+    "𐝫𐘾",
+    true
+   ],
+   [
+    "HT85b",
+    6,
+    "𐘿𐘾",
+    false
+   ],
+   [
+    "HT85b",
+    15,
+    "𐘾",
+    true
+   ],
+   [
+    "HT86a",
+    0,
+    "𐘇𐘾𐘘",
+    false
+   ],
+   [
+    "HT86b",
+    0,
+    "𐘇𐘾𐘘",
+    false
+   ],
+   [
+    "HT87",
+    2,
+    "𐙁𐘾𐘭𐘃",
+    false
+   ],
+   [
+    "HT88",
+    18,
+    "𐘾𐘶",
+    false
+   ],
+   [
+    "HT91",
+    0,
+    "𐘚𐘾",
+    false
+   ],
+   [
+    "HT93a",
+    58,
+    "𐝫𐘾",
+    true
+   ],
+   [
+    "HT94a",
+    0,
+    "𐘾𐘂",
+    false
+   ],
+   [
+    "HT97a",
+    0,
+    "𐘾𐘘",
+    false
+   ],
+   [
+    "HT97a",
+    10,
+    "𐘾𐘯𐘠",
+    false
+   ],
+   [
+    "HT98a",
+    20,
+    "𐘾𐘭𐙠𐘚",
+    false
+   ],
+   [
+    "HT102",
+    0,
+    "𐘾𐘂",
+    false
+   ],
+   [
+    "HT102",
+    23,
+    "𐘚𐘾",
+    false
+   ],
+   [
+    "HT105",
+    0,
+    "𐘾𐘂𐝫",
+    false
+   ],
+   [
+    "HT111a",
+    4,
+    "𐝫𐘿𐘾",
+    false
+   ],
+   [
+    "HT115a",
+    23,
+    "𐘾𐘊𐘘",
+    false
+   ],
+   [
+    "HT117a",
+    0,
+    "𐙁𐘾𐘭𐘃",
+    false
+   ],
+   [
+    "HT123+124b",
+    23,
+    "𐘾𐘅𐝫",
+    false
+   ],
+   [
+    "HT135a",
+    8,
+    "𐘻𐘾𐝫",
+    false
+   ],
+   [
+    "HT139",
+    8,
+    "𐝫𐘾𐘽𐝫",
+    false
+   ],
+   [
+    "HT140",
+    18,
+    "𐙅𐘤𐙈𐘾",
+    false
+   ],
+   [
+    "HT140",
+    21,
+    "𐘾𐝫",
+    true
+   ],
+   [
+    "HT140",
+    25,
+    "𐝫𐘾𐝫",
+    true
+   ],
+   [
+    "HT140",
+    32,
+    "𐘾",
+    true
+   ],
+   [
+    "HT140",
+    38,
+    "𐝫𐘾",
+    true
+   ],
+   [
+    "HT140",
+    44,
+    "𐘾𐘂",
+    false
+   ],
+   [
+    "HT146",
+    11,
+    "𐘭𐘾𐘳",
+    false
+   ],
+   [
+    "KE1",
+    0,
+    "𐘾𐘞𐝫",
+    false
+   ],
+   [
+    "KH5",
+    0,
+    "𐘇𐘀𐘸𐘤𐘾",
+    false
+   ],
+   [
+    "KH36",
+    0,
+    "𐝫𐘾",
+    true
+   ],
+   [
+    "KH41",
+    2,
+    "𐝫𐘾𐘳𐘙𐝫",
+    false
+   ],
+   [
+    "KH99",
+    4,
+    "𐝫𐙂𐘾𐝫",
+    false
+   ],
+   [
+    "KN32a",
+    4,
+    "𐘇𐘾𐘳𐝫",
+    false
+   ],
+   [
+    "MI2",
+    4,
+    "𐝫𐘬𐘾𐝫",
+    false
+   ],
+   [
+    "MI2",
+    12,
+    "𐘾",
+    true
+   ],
+   [
+    "PE1",
+    0,
+    "𐘉𐘾𐘙𐘇𐘈𐘤𐘅",
+    false
+   ],
+   [
+    "PE1",
+    10,
+    "𐘡𐘾𐝫",
+    false
+   ],
+   [
+    "PK1",
+    5,
+    "𐘾𐘌",
+    false
+   ],
+   [
+    "PK1",
+    21,
+    "𐘵𐘾𐘻𐘍𐘤𐘚𐘅",
+    false
+   ],
+   [
+    "PK1",
+    50,
+    "𐙁𐘾𐘚𐘳",
+    false
+   ],
+   [
+    "TY2",
+    27,
+    "𐙟𐘘𐘾",
+    false
+   ],
+   [
+    "ZA4a",
+    36,
+    "𐘾𐘆",
+    false
+   ],
+   [
+    "ZA5b",
+    7,
+    "𐙁𐘾𐘚𐘳",
+    false
+   ],
+   [
+    "ZA8",
+    18,
+    "𐙁𐘾𐘚𐘈",
+    false
+   ],
+   [
+    "ZA8",
+    26,
+    "𐘾𐘚𐘁",
+    false
+   ],
+   [
+    "ZA10b",
+    31,
+    "𐘾𐙂𐘗𐘃",
+    false
+   ],
+   [
+    "ZA14",
+    6,
+    "𐘫𐘝𐘾𐚗",
+    false
+   ],
+   [
+    "ZA15b",
+    0,
+    "𐘾𐘆",
+    false
+   ],
+   [
+    "ARKH3a",
+    0,
+    "𐝫𐘾𐘗",
+    false
+   ],
+   [
+    "GO2r",
+    4,
+    "𐘾",
+    true
+   ]
+  ],
+  "𐘾𐘳": [
+   [
+    "HT146",
+    11,
+    "𐘭𐘾𐘳",
+    false
+   ],
+   [
+    "KH41",
+    2,
+    "𐝫𐘾𐘳𐘙𐝫",
+    false
+   ],
+   [
+    "KN32a",
+    4,
+    "𐘇𐘾𐘳𐝫",
+    false
+   ]
+  ],
+  "𐘾𐘳𐘙": [
+   [
+    "KH41",
+    2,
+    "𐝫𐘾𐘳𐘙𐝫",
+    true
+   ]
+  ]
+ }
+}
