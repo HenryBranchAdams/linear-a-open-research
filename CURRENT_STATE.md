@@ -1,8 +1,12 @@
 # Current research state
 
-**Research through C061 · 31 December 2026 · C062 and C063 in progress.**
+**Research through C061 · 31 December 2026 · C062–066 in progress.**
 
 **Linear A remains undeciphered.** Our goal is a construction whose action and participant roles have independent support. KU-RO is a useful local aggregation cue with exceptions. The direction of transfer, the meaning of KI-RO and the status of unmarked entries remain open.
+
+## Current investigations
+
+The [working HT 95 interpretation](research/iterations/065/RESUME.md) compares collections against an assessment with issues in standard lots. The clerk lists many of the same labels under different headings. A permanent grain variant and 20 for DA-ME on HT 120 both fail. Neither economic direction follows. At Khania a [proposed edge correspondence](research/iterations/064/RESUME.md) has passed a geometry screen. It is **not an accepted join**. Keep the missing amount on KH 22 unknown. [Seal sequence](research/iterations/062/extension/independent/seals/CHECKPOINT.md) and [ritual setting](research/iterations/066/RESUME.md) tests remain active.
 
 ## An independent prediction for HT 123a
 

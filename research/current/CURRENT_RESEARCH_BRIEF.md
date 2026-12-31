@@ -1,12 +1,15 @@
 # What to investigate next
 
-**Current after C061 · 31 December 2026. C062 and C063 are active. Check the register for available numbers.**
+**Current after C061 · 31 December 2026. C062 through C066 are active. Check the register for available numbers.**
 
 Read [the assessment](CURRENT_RESEARCH_BASELINE.md), [the latest decisions](../iterations/state.json) and [the Z3 workflow](../iterations/SMT.md). Preserve the distinctions in [the earlier research protocol](../campaigns/context/RESEARCH_PROTOCOL.md). The [older queue](../campaigns/registry/research_queue.json) is historical.
 
 ## Highest priority
 
-1. **Resume [C062](../iterations/062/RESUME.md).** Score the masked Linear B payments, revisions, roles and inventories against genuinely competitive controls. Test whether a noncontribution must be deducted from a gross or is already excluded. Apply what survives to independently documented Linear A account blocks. Preserve chronology and negative results.
+Read the [current HT 95 tests](../iterations/065/RESUME.md). Reconcile the two surviving grain lists and HT 86's partly erased face without inferring a third record by sum alone. A possible outcome on a physically different object is more useful than another fit to the overlapping tens. Compare [Khania](../iterations/064/RESUME.md), the [stamp and grip evidence](../iterations/062/extension/independent/seals/CHECKPOINT.md) and [independent settings](../iterations/066/RESUME.md). The [surge decisions](../iterations/reviews/2026-12-31T2319.md) are working judgments only. Maintain the deferred Aa, Ad and Fn tests.
+
+
+1. **Resume [C062](../iterations/062/RESUME.md).** Use the now-scored masked Linear B payments, revisions, roles and inventories as controls. Test whether a noncontribution must be deducted from a gross or is already excluded. Apply what survives to independently documented Linear A account blocks. Preserve chronology and negative results.
 2. **Separate the HT 123a models.** The [C061 test](../iterations/061/RATES.md) needs an independent count on a.4, especially below the first possible unit. Compare the actual stack and a.9 edge against the [physical review](../iterations/061/physical/REVIEW.md). Seek a dated change of custody to distinguish [reversed histories](../iterations/061/REVIEW.md). Layout alone supports a third closing field. A four-entry sum is unconfirmed.
 3. **Continue [C063](../iterations/063/RESUME.md).** Keep both disputed graphs and the entire open comparison set. Test incidence without chart labels in discovery. A mark diagnostic of RI versus RA, or a separately grounded setting for SU versus A, could distinguish the [surviving matches](../iterations/058/REPORT.md). The [positional contrast](../iterations/060/REPORT.md) is a preference only. Do not assume the disputed sign is shared with the jar.
 4. **Check a same-label comparison at Khania.** Compare KH 11 and KH 22, both SU and A626. A right-edge observation would be valuable. First assess whether K and L₂ could be repeated, then consider transfer across different goods signs. Keep the reverse challenge and [conditional thresholds](../iterations/059/REPORT.md).

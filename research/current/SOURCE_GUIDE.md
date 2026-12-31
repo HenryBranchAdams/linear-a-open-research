@@ -2,6 +2,10 @@
 
 **Research through C061 · 31 December 2026.** C056–061 re-examined published reproductions. No autopsy of ancient objects is claimed.
 
+## Investigations in progress
+
+The [reader](../iterations/061/corpus.py) checks the C049 digest before new screens. Read [Pylos](../iterations/062/benchmark/PROTOCOL.md), [Knossos](../iterations/062/flocks/ROLES.md), [the photographs and early autopsy](../iterations/063/physical/ORIGINALS.md), [Khania plates and corrections](../iterations/064/challenge/SIGN_RECORD.md) and [the HT 95 forecast register](../iterations/065/BRIEF.md) with [the corrected museum number and sign](../iterations/065/TE.md). For the ritual test use [the prior I–*301 evidence](../iterations/055/ritual/REPORT.md). No plate or full DĀMOS edition is distributed here.
+
 ## Controlling reports
 
 | Record | Argument | Evidence or review |

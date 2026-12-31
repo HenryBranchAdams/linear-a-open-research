@@ -17,7 +17,7 @@
 | [060](060/REPORT.md) | Outside the selected objects, first-position counts favor the conventional pairing in a two-choice test. The wider control does not single out SU. | [Position profiles](060/profiles.json) |
 | [061](061/REPORT.md) | Layout supports a closing field on HT 123a. Fixed rates and a direct total predict different counts at a.4 under the specified premises. Reversal of economic direction preserves all the recorded quantities. | [Evidence](061/evidence/README.md), [bounds](061/RATES.md), [rivals](061/REVIEW.md) |
 
-In progress with preserved predictions · [062 masked administrative readings](062/RESUME.md) · [063 independent sign evidence](063/RESUME.md).
+In progress with preserved predictions · [062 masked administrative readings](062/RESUME.md) · [063 independent sign evidence](063/RESUME.md) · [064 KH 22 edge](064/RESUME.md) · [065 connected reading of HT 95](065/RESUME.md) · [066 ritual objects](066/RESUME.md).
 
 The [C048 release](../campaigns/PUBLIC_RELEASE.md) remains frozen. Its references to the next campaign describe that checkpoint. Follow the later decisions here when a claim has been revised. The current research record is maintained separately from the live site.
 
