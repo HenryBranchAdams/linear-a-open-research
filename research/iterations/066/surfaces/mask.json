@@ -1,0 +1,827 @@
+{
+ "calls": {
+  "-": 87,
+  "control": 55,
+  "marked": 3,
+  "pair": 13
+ },
+ "hits": {
+  "APZa1": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘱𐘳𐘚𐙕𐘉𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "prior",
+    "features": "I,S,IS,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 0,
+    "groups": 1,
+    "id": "APZa1",
+    "intact": 1,
+    "length": 6,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Apodoulou",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "HTWa1022": {
+   "alternate_compound": true,
+   "alternate_pair": false,
+   "contexts": [
+    [
+     0,
+     "𐛁",
+     "whole"
+    ]
+   ],
+   "hits": [],
+   "summary": {
+    "breaks": 0,
+    "exposure": "prior",
+    "features": "A520",
+    "first": 0,
+    "form": "-",
+    "gaps": 0,
+    "groups": 0,
+    "id": "HTWa1022",
+    "intact": 1,
+    "length": 1,
+    "location": null,
+    "marked": "-",
+    "mask": "-",
+    "site": "Haghia Triada",
+    "support": "Nodule",
+    "surface": "-",
+    "target": "-"
+   }
+  },
+  "IOZa2": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 1,
+    "exposure": "development",
+    "features": "I,S,IS,RA_TE,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 5,
+    "groups": 4,
+    "id": "IOZa2",
+    "intact": 4,
+    "length": 35,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Iouktas",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "IOZa3": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     1,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     1,
+     2,
+     1,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "index",
+    "features": "I,S,IS,opening,first_IS",
+    "first": 1,
+    "form": "table",
+    "gaps": 1,
+    "groups": 1,
+    "id": "IOZa3",
+    "intact": 1,
+    "length": 7,
+    "location": 1,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Iouktas",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "1"
+   }
+  },
+  "IOZa6": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘳𐘅𐘚𐙕𐘉𐘠𐘯",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "development",
+    "features": "I,S,IS,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 0,
+    "groups": 3,
+    "id": "IOZa6",
+    "intact": 3,
+    "length": 20,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Iouktas",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "IOZa7": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "index",
+    "features": "I,S,IS,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 1,
+    "groups": 1,
+    "id": "IOZa7",
+    "intact": 1,
+    "length": 9,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Iouktas",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "KN2": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     6,
+     "𐛁",
+     "whole"
+    ]
+   ],
+   "hits": [],
+   "summary": {
+    "breaks": 3,
+    "exposure": "prior",
+    "features": "A520",
+    "first": 0,
+    "form": "-",
+    "gaps": 3,
+    "groups": 0,
+    "id": "KN2",
+    "intact": 2,
+    "length": 4,
+    "location": null,
+    "marked": "-",
+    "mask": "-",
+    "site": "Knossos",
+    "support": "Tablet",
+    "surface": "-",
+    "target": "-"
+   }
+  },
+  "KOZa1": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 3,
+    "exposure": "development",
+    "features": "I,S,IS,U_NA_KA,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 0,
+    "groups": 7,
+    "id": "KOZa1",
+    "intact": 7,
+    "length": 27,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Kophinas",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "PKZa11": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘡",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 3,
+    "exposure": "prior",
+    "features": "I,S,IS,U_NA_RU_KA,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 5,
+    "groups": 6,
+    "id": "PKZa11",
+    "intact": 7,
+    "length": 42,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Palaikastro",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "PKZa12": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 3,
+    "exposure": "development",
+    "features": "I,S,IS,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 13,
+    "groups": 2,
+    "id": "PKZa12",
+    "intact": 2,
+    "length": 29,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Palaikastro",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "PSZa2": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     2,
+     "𐘳𐘅𐘚𐙕𐘠",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     2,
+     2,
+     2,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 1,
+    "exposure": "prior",
+    "features": "I,S,IS,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 3,
+    "groups": 2,
+    "id": "PSZa2",
+    "intact": 2,
+    "length": 15,
+    "location": 2,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Psykhro",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "2"
+   }
+  },
+  "SYZa1": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐝫𐘇𐘳𐘚𐙕𐘮𐘱",
+     "marked"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     3,
+     0,
+     4,
+     "marked",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "index",
+    "features": "I",
+    "first": 0,
+    "form": "-",
+    "gaps": 2,
+    "groups": 1,
+    "id": "SYZa1",
+    "intact": 1,
+    "length": 10,
+    "location": 2,
+    "marked": "0",
+    "mask": "marked",
+    "site": "Syme",
+    "support": "Stone vessel",
+    "surface": "-",
+    "target": "-"
+   }
+  },
+  "SYZa2": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 2,
+    "exposure": "index",
+    "features": "I,S,IS,U_NA_KA,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 0,
+    "groups": 4,
+    "id": "SYZa2",
+    "intact": 4,
+    "length": 19,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Syme",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "SYZa3": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐝫𐘱",
+     "marked"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "marked",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "development",
+    "features": "-",
+    "first": 0,
+    "form": "-",
+    "gaps": 2,
+    "groups": 1,
+    "id": "SYZa3",
+    "intact": 1,
+    "length": 13,
+    "location": 2,
+    "marked": "0",
+    "mask": "marked",
+    "site": "Syme",
+    "support": "Stone vessel",
+    "surface": "-",
+    "target": "-"
+   }
+  },
+  "SYZa4": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "index",
+    "features": "I,S,IS,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 0,
+    "groups": 3,
+    "id": "SYZa4",
+    "intact": 3,
+    "length": 13,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Syme",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "SYZa8": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐝫𐘚𐙕𐘮𐘱",
+     "marked"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     3,
+     0,
+     4,
+     "marked",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 0,
+    "exposure": "index",
+    "features": "-",
+    "first": 0,
+    "form": "-",
+    "gaps": 2,
+    "groups": 0,
+    "id": "SYZa8",
+    "intact": 0,
+    "length": 8,
+    "location": null,
+    "marked": "0",
+    "mask": "marked",
+    "site": "Syme",
+    "support": "Stone vessel",
+    "surface": "-",
+    "target": "-"
+   }
+  },
+  "TLZa1": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     0,
+     "𐘇𐘳𐘚𐙕𐘮𐘱",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     0,
+     2,
+     0,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 2,
+    "exposure": "development",
+    "features": "I,S,IS,opening,first_IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 3,
+    "groups": 3,
+    "id": "TLZa1",
+    "intact": 3,
+    "length": 26,
+    "location": 0,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Troullos",
+    "support": "Stone vessel",
+    "surface": "L",
+    "target": "0"
+   }
+  },
+  "ZAZb3": {
+   "alternate_compound": false,
+   "alternate_pair": true,
+   "contexts": [
+    [
+     7,
+     "𐘇𐘳𐘚𐙕𐘦𐘾",
+     "whole"
+    ]
+   ],
+   "hits": [
+    [
+     7,
+     2,
+     7,
+     3,
+     "in_token",
+     "-"
+    ]
+   ],
+   "summary": {
+    "breaks": 2,
+    "exposure": "prior",
+    "features": "I,S,IS",
+    "first": 0,
+    "form": "table",
+    "gaps": 0,
+    "groups": 6,
+    "id": "ZAZb3",
+    "intact": 7,
+    "length": 25,
+    "location": 7,
+    "marked": "-",
+    "mask": "pair",
+    "site": "Zakros",
+    "support": "Clay vessel",
+    "surface": "L",
+    "target": "7"
+   }
+  }
+ },
+ "index": "85c4486ee9410617504c2c1411cdc6bddd8c2e676ce491b82fe2f84453762ed0",
+ "metadata": "72f3c13c58804a592583ac2667e0c8f676c9e65fa442ed2cefd8cfc404e13c46",
+ "physical": 158,
+ "reserved": [
+  "HT120",
+  "HT95a",
+  "HT95b",
+  "KH11",
+  "KH22",
+  "KH7a",
+  "KH7b",
+  "KHWc2001",
+  "KHWc2002",
+  "KHWc2003",
+  "KHWc2004",
+  "KHWc2005",
+  "KHWc2006",
+  "KHWc2007",
+  "KHWc2008",
+  "KHWc2009",
+  "KHWc2010",
+  "KHWc2011",
+  "KHWc2012",
+  "KHWc2013",
+  "KHWc2014",
+  "KHWc2015",
+  "KHWc2016",
+  "KHWc2017",
+  "KHWc2018",
+  "KHWc2019",
+  "KHWc2020",
+  "KHWc2021",
+  "KHWc2022",
+  "KHWc2023",
+  "KHWc2024",
+  "KHWc2025",
+  "KHWc2026",
+  "KHWc2027",
+  "KHWc2028",
+  "KHWc2029",
+  "KHWc2030",
+  "KHWc2031",
+  "KHWc2032",
+  "KHWc2033",
+  "KHWc2034",
+  "KHWc2035",
+  "KHWc2036",
+  "KHWc2037",
+  "KHWc2038",
+  "KHWc2039",
+  "KHWc2040",
+  "KHWc2041",
+  "KHWc2042",
+  "KHWc2043",
+  "KHWc2044",
+  "KHWc2045",
+  "KHWc2046",
+  "KHWc2047",
+  "KHWc2048",
+  "KHWc2049",
+  "KHWc2050",
+  "KHWc2051",
+  "KHWc2052",
+  "KHWc2053",
+  "KHWc2054",
+  "KHWc2055",
+  "KHWc2056",
+  "KHWc2057",
+  "KHWc2058",
+  "KHWc2059",
+  "KHWc2060",
+  "KHWc2061",
+  "KHWc2062",
+  "KHWc2063",
+  "KHWc2064",
+  "KHWc2065",
+  "KHWc2066",
+  "KHWc2067",
+  "KHWc2068",
+  "KHWc2069",
+  "KHWc2070",
+  "KHWc2074",
+  "KHWc2079",
+  "KHWc2084",
+  "KHWc2088",
+  "KHWc2089",
+  "KHWc2091",
+  "KHWc2092",
+  "KHWc2095",
+  "KHWc2096",
+  "KHWc2097",
+  "KHWc2098",
+  "KHWc2099",
+  "KHWc2100",
+  "KHWc2101",
+  "KHWc2102",
+  "KHWc2103",
+  "KHWc2104",
+  "KHWc2105",
+  "KHWc2106",
+  "KHWc2109",
+  "KHWc2110",
+  "KHWc2111",
+  "KHWc2113",
+  "KHWc2114",
+  "KHWc2115",
+  "KHWc2117",
+  "KHWc2118",
+  "KHWc2121",
+  "KHWc2122",
+  "KHWc2123",
+  "KHWc2124",
+  "PHWa32"
+ ],
+ "screen": 1612
+}
