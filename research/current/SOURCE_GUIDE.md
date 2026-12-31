@@ -1,11 +1,15 @@
 # Sources, evidence and reproduction
 
-**Research through C055 · 31 December 2026.** Publication does not claim a new inspection of ancient objects or source publications.
+**Research through C060 · 31 December 2026.** C056–060 re-examined published reproductions. No autopsy of ancient objects is claimed.
 
 ## Controlling reports
 
 | Record | Argument | Evidence or review |
 |---|---|---|
+| C056 HT 123a | [Reading correction](../iterations/056/evidence/READING.md) and [balance](../iterations/056/REPORT.md) | [Quota model](../iterations/056/evidence/QUOTAS.md), [measurement code](../iterations/056/evidence/measure.py) |
+| C057 adjustment rules | [Proof](../iterations/057/REPORT.md) | [Scaled amount tests](../iterations/057/prices/results.json) and [rank tests](../iterations/057/rank/results.json) |
+| C058 and C060 sign candidates | [Nodule and jar](../iterations/058/REPORT.md) and [position diagnostic](../iterations/060/REPORT.md) | [Finite joins](../iterations/058/results.json) and [control counts](../iterations/060/profiles.json) |
+| C059 Khania | [Source and models](../iterations/059/REPORT.md) | [Witnesses](../iterations/059/results.json) |
 | C055 formal models | [Accounting](../iterations/055/formal/REPORT.md) and [signs](../iterations/055/formal/SIGNS.md) | [HT 123 review](../iterations/055/formal/sources/HT123.md), [queries](../iterations/055/formal/queries/), [witnesses](../iterations/055/formal/results.json) |
 | C055 independent tests | [Names](../iterations/055/names/README.md) and [formulas](../iterations/055/ritual/REPORT.md) | [Material context](../iterations/055/material/REPORT.md), [readings](../iterations/055/verify/REPORT.md), [roles](../iterations/055/roles/REPORT.md) |
 | C050–054 accounts | [C050](../iterations/050-054/PRIOR_050.md) and [C051–054](../iterations/050-054/REPORT.md) | [Reproduction](../iterations/050-054/README.md), [independent challenges](../iterations/050-054/challenge/REPORT.md) |
@@ -39,7 +43,9 @@ Third-party corpus data retain their licenses. The retained Navarre data include
 
 ## Reproduce the public calculations
 
-Use the [C049–055 setup](../iterations/README.md) and run `python3 -B research/iterations/verify.py`. It verifies the [new manifest](../iterations/SHA256SUMS), rebuilds working inputs and replays selected computations, including the 427 archived SMT queries. The public reader excludes continuous source copies. See [licensing and credits](../../LICENSES.md).
+Run `python3 -B research/iterations/check_056_060.py` to replay the latest 247 cases. It checks each manifest and the recorded witnesses in addition to rerunning the generators. The optional plate measurement needs the local PDF specified in the reading review.
+
+Use the [research setup](../iterations/README.md) and run `python3 -B research/iterations/verify.py`. It verifies the [new manifest](../iterations/SHA256SUMS), rebuilds working inputs and replays selected computations, including the 427 archived SMT queries. The public reader excludes continuous source copies. See [licensing and credits](../../LICENSES.md).
 
 Run `python3 scripts/verify-public-research.py` from the site checkout. It verifies file membership and hashes and reruns selected C042–C048 computations. C047's public analysis includes its 21 internal gates, roundel rival models and comparator calculations. Its historical full recipe additionally requires excluded source HTML and figures; the public check does not claim that source-capture step.
 

@@ -1,12 +1,20 @@
 # Where the Linear A research stands
 
-**Research through C055 · 31 December 2026.**
+**Research through C060 · 31 December 2026.**
 
 The project is trying to establish one construction whose action and relevant participant roles have independent support. That goal remains unmet. The omission studies ask whether the deliberate absence of expected writing marks a recognizable administrative state. No investigated absence has yet been independently identified as paid, exempt, unavailable or another such state.
 
 The work has produced useful constraints. It has corrected source readings, separated genuine written differences from modern transcription gaps, and shown which accounting explanations can and cannot fit selected records. Recovering what must count under a model is distinct from knowing what the ancient account meant.
 
-## Revisions and model tests since C048
+## C056–060 decisions
+
+[The reading review](../iterations/056/evidence/READING.md) corrects C055 on GORILA V p. 74. The tabulations carry qualified E followed by qualified J across HT 123a.3–4. [C056](../iterations/056/REPORT.md) finds a residual greater than ½ under the low-count or linked-tail readings and explicit premises. The [two-quota alternative](../iterations/056/evidence/QUOTAS.md) needs the second KI-RO amount to exceed three under its conditions.
+
+[C057](../iterations/057/REPORT.md) rules out either sign of a uniform proportional correction under the common six-unit scope and stated fraction assumptions. An approximate scheme, a shifted baseline and a separately scoped KI-RO entry remain serious alternatives. The algebra cannot establish the underlying action.
+
+[C058](../iterations/058/REPORT.md) admits two Knossos spellings. [C060](../iterations/060/REPORT.md) gives a conditional first-sign preference for the conventional pairing, with counterexamples to the ordering rule. [C059](../iterations/059/REPORT.md) changes what a future reading on KH 22 could decide under the two-rate model. It leaves all three KH 7a counts open.
+
+## Revisions and model tests from C049 to C055
 
 The [C049–055 record](../iterations/README.md) preserves the sequence of tests and revisions. C049 generated a conditional preference for 38 on KH 7a. C050 examined what would force it. C051–054 withdrew that preference after testing the shared rates and groupings. Keep 18, 28 and 38 live. Distinguish the scope of each section before tying quantities to an individual or a common ration.
 

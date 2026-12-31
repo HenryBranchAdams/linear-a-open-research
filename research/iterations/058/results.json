@@ -1,0 +1,456 @@
+{
+  "KN": {
+    "types": 556,
+    "cases": [
+      {
+        "quartet": [
+          "DE-U-KE-RO",
+          "A-KE-E-TO",
+          "KE-TO-RO",
+          "KA-KE-U"
+        ],
+        "four_sign_extensions": 15,
+        "template_count": 168,
+        "templates_matching": 29,
+        "also_matching_A": 7,
+        "pairings_with_A": 15,
+        "pairs": [],
+        "at_most_one_merger": []
+      },
+      {
+        "quartet": [
+          "SE-TO-I-JA",
+          "DA-I-PI-TA",
+          "I-TA-JA",
+          "PA-I-TO"
+        ],
+        "four_sign_extensions": 13,
+        "template_count": 168,
+        "templates_matching": 38,
+        "also_matching_A": 4,
+        "pairings_with_A": 11,
+        "pairs": [
+          [
+            "A-KI-WA-TA",
+            "KI-DA-RO"
+          ],
+          [
+            "SU-KI-RI-TA",
+            "KI-DA-RO"
+          ]
+        ],
+        "at_most_one_merger": [
+          [
+            "A-KI-WA-TA",
+            "KI-DA-PA"
+          ],
+          [
+            "A-KI-WA-TA",
+            "KI-DA-RO"
+          ],
+          [
+            "SU-KI-RI-TA",
+            "KI-DA-PA"
+          ],
+          [
+            "SU-KI-RI-TA",
+            "KI-DA-RO"
+          ]
+        ]
+      }
+    ],
+    "exact_assignments": 2,
+    "controls_matched_with_A": 11,
+    "all_template_pairings_with_A": 26
+  },
+  "PY": {
+    "types": 702,
+    "cases": [
+      {
+        "quartet": [
+          "PI-TA-KE-U",
+          "JA-KE-TE-RE",
+          "KE-RE-U",
+          "A-KE-TA"
+        ],
+        "four_sign_extensions": 0,
+        "template_count": 168,
+        "templates_matching": 42,
+        "also_matching_A": 3,
+        "pairings_with_A": 52,
+        "pairs": [],
+        "at_most_one_merger": []
+      },
+      {
+        "quartet": [
+          "PI-TA-KE-U",
+          "PA-KE-TE-RE",
+          "KE-RE-U",
+          "A-KE-TA"
+        ],
+        "four_sign_extensions": 0,
+        "template_count": 168,
+        "templates_matching": 30,
+        "also_matching_A": 1,
+        "pairings_with_A": 2,
+        "pairs": [],
+        "at_most_one_merger": []
+      },
+      {
+        "quartet": [
+          "ZE-U-KE-SI",
+          "PU-KE-SE-RO",
+          "KE-RO-SI",
+          "KA-KE-U"
+        ],
+        "four_sign_extensions": 12,
+        "template_count": 168,
+        "templates_matching": 33,
+        "also_matching_A": 4,
+        "pairings_with_A": 14,
+        "pairs": [],
+        "at_most_one_merger": []
+      },
+      {
+        "quartet": [
+          "ZE-U-KE-SI",
+          "PU-KE-SE-RO",
+          "KE-RO-SI",
+          "O-KE-U"
+        ],
+        "four_sign_extensions": 13,
+        "template_count": 168,
+        "templates_matching": 44,
+        "also_matching_A": 5,
+        "pairings_with_A": 13,
+        "pairs": [],
+        "at_most_one_merger": []
+      },
+      {
+        "quartet": [
+          "ZE-U-KE-SI",
+          "PU-KE-SE-RO",
+          "KE-RO-SI",
+          "RA-KE-U"
+        ],
+        "four_sign_extensions": 10,
+        "template_count": 168,
+        "templates_matching": 36,
+        "also_matching_A": 6,
+        "pairings_with_A": 21,
+        "pairs": [],
+        "at_most_one_merger": []
+      },
+      {
+        "quartet": [
+          "ZE-U-KE-SI",
+          "PU-KE-SE-RO",
+          "KE-RO-SI",
+          "TO-KE-U"
+        ],
+        "four_sign_extensions": 10,
+        "template_count": 168,
+        "templates_matching": 36,
+        "also_matching_A": 3,
+        "pairings_with_A": 10,
+        "pairs": [],
+        "at_most_one_merger": []
+      }
+    ],
+    "exact_assignments": 0,
+    "controls_matched_with_A": 22,
+    "all_template_pairings_with_A": 112
+  },
+  "A": {
+    "types": 446,
+    "cases": [
+      {
+        "quartet": [
+          "AB009-AB005-AB028-AB057",
+          "AB001-AB028-AB039-AB059",
+          "AB028-AB059-AB057",
+          "AB003-AB028-AB005"
+        ],
+        "four_sign_extensions": 3,
+        "template_count": 168,
+        "templates_matching": 17,
+        "also_matching_A": 17,
+        "pairings_with_A": 40,
+        "pairs": [
+          [
+            "AB008-AB053-AB030-AB059",
+            "AB053-AB001-AB010"
+          ],
+          [
+            "AB058-AB067-AB053-AB059",
+            "AB067-AB001-AB002"
+          ]
+        ],
+        "at_most_one_merger": [
+          [
+            "AB008-AB053-AB030-AB059",
+            "AB053-AB001-AB010"
+          ],
+          [
+            "AB058-AB067-AB053-AB059",
+            "AB067-AB001-AB002"
+          ],
+          [
+            "AB058-AB067-AB053-AB059",
+            "AB067-AB001-AB059"
+          ]
+        ]
+      }
+    ],
+    "exact_assignments": 2
+  },
+  "B_support": {
+    "ki-da-ro": [
+      [
+        "775",
+        "KN E-(-) 842",
+        4
+      ]
+    ],
+    "su-ki-ri-ta": [
+      [
+        "999",
+        "KN Dn(-) 1092",
+        2
+      ],
+      [
+        "1222",
+        "KN Db(-) 1324",
+        2
+      ],
+      [
+        "1223",
+        "KN Df(-) 1325",
+        2
+      ],
+      [
+        "1224",
+        "KN Db(-) 1327",
+        1
+      ],
+      [
+        "1718",
+        "KN Dv(-) 5232",
+        2
+      ]
+    ],
+    "a-ki-wa-ta": [
+      [
+        "734",
+        "KN Bk(-) 801",
+        6
+      ]
+    ]
+  },
+  "fixed_over_all_maps": {
+    "DA": "AB001",
+    "I": "AB028",
+    "JA": "AB057",
+    "PA": "AB003",
+    "PI": "AB039",
+    "SE": "AB009",
+    "TA": "AB059",
+    "TO": "AB005"
+  },
+  "fixed_with_PH_extension": {
+    "DA": "AB001",
+    "I": "AB028",
+    "JA": "AB057",
+    "KI": "AB067",
+    "PA": "AB003",
+    "PI": "AB039",
+    "RO": "AB002",
+    "SE": "AB009",
+    "TA": "AB059",
+    "TO": "AB005"
+  },
+  "permitted_third_signs": [
+    "A028B",
+    "A100-102",
+    "A301",
+    "A302",
+    "A305",
+    "A306",
+    "A307",
+    "A309A",
+    "A309B",
+    "A309C",
+    "A310",
+    "A312",
+    "A314",
+    "A317",
+    "A319",
+    "A323",
+    "A324",
+    "A325",
+    "A329",
+    "A331",
+    "A333",
+    "A339",
+    "A342",
+    "A349",
+    "A350",
+    "A352",
+    "A353",
+    "A354",
+    "A355",
+    "A363",
+    "A402-VAS",
+    "A415-VAS",
+    "AB006",
+    "AB007",
+    "AB008",
+    "AB010",
+    "AB011",
+    "AB013",
+    "AB016",
+    "AB017",
+    "AB021F",
+    "AB022F",
+    "AB023",
+    "AB024",
+    "AB026",
+    "AB027",
+    "AB029",
+    "AB030",
+    "AB031",
+    "AB034",
+    "AB037",
+    "AB038",
+    "AB040",
+    "AB041",
+    "AB044",
+    "AB045",
+    "AB046",
+    "AB047",
+    "AB048",
+    "AB049",
+    "AB050",
+    "AB051",
+    "AB053",
+    "AB054",
+    "AB055",
+    "AB056",
+    "AB060",
+    "AB061",
+    "AB065",
+    "AB066",
+    "AB069",
+    "AB070",
+    "AB073",
+    "AB076",
+    "AB077",
+    "AB078",
+    "AB079",
+    "AB080",
+    "AB081",
+    "AB085",
+    "AB086",
+    "AB118",
+    "AB120",
+    "AB122",
+    "AB123",
+    "AB164",
+    "AB180",
+    "AB188"
+  ],
+  "sensitivity": {
+    "RI": {
+      "whole_pairs": 2,
+      "six_sign_candidates": [
+        "AB058-AB067-AB053-AB004-AB028-AB057"
+      ],
+      "with_three_link": [
+        "AB058-AB067-AB053-AB059"
+      ],
+      "with_two_link": 1
+    },
+    "RA": {
+      "whole_pairs": 2,
+      "six_sign_candidates": [
+        "AB058-AB067-AB053-AB004-AB028-AB057"
+      ],
+      "with_three_link": [],
+      "with_two_link": 1
+    },
+    "no_PH": {
+      "whole_pairs": 1,
+      "six_sign_candidates": [
+        "AB058-AB067-AB053-AB004-AB028-AB057"
+      ],
+      "with_three_link": [],
+      "with_two_link": 0
+    },
+    "no_jar": {
+      "whole_pairs": 2,
+      "six_sign_candidates": [],
+      "with_three_link": [],
+      "with_two_link": 0
+    },
+    "mask": {
+      "whole_pairs": 90,
+      "six_sign_candidates": [
+        "AB058-AB067-AB053-AB004-AB028-AB057"
+      ],
+      "with_three_link": [
+        "AB058-AB067-AB053-AB059"
+      ],
+      "with_two_link": 88
+    }
+  },
+  "mask_alphabet": 100,
+  "three_sign_link": [
+    [
+      53,
+      53
+    ]
+  ],
+  "two_sign_link": [
+    [
+      53,
+      53
+    ],
+    [
+      60,
+      53
+    ]
+  ],
+  "deletions": {
+    "RA at PH Wa 32": {
+      "r": "53",
+      "h": "53"
+    },
+    "jar third": {
+      "r": "60",
+      "h": "60"
+    },
+    "same third": {
+      "r": "60",
+      "h": "53"
+    }
+  },
+  "other_pairs": {
+    "any": {
+      "total": 34,
+      "first_three": 5,
+      "first_four": 3,
+      "prefixes": 16
+    },
+    "six": {
+      "total": 10,
+      "first_three": 0,
+      "first_four": 0,
+      "prefixes": 4
+    }
+  },
+  "inputs": {
+    "names/shapes.tsv": "36e84d6990a6557920c38ee1ebd88d6ec6524c9d03ccb186898d2511b9d7c97b",
+    "verify/index.json": "a50630acfd7cf527e9b526362e7d0a60aea8640c50fe6bc3017b61492e018adc",
+    "formal/topology.json": "0002cd7258df21294acaf80664926229030464e1d67e9a4f209dc11412fc2cfd"
+  }
+}

@@ -1,4 +1,4 @@
-# Linear A research through C055
+# Linear A research through C060
 
 **31 December 2026.** The project is seeking a construction whose action and participants can be identified from independent evidence. Linear A remains undeciphered. Begin with [the current assessment](../../CURRENT_STATE.md), [the Z3 workflow](SMT.md) and [the next research brief](../current/CURRENT_RESEARCH_BRIEF.md). The machine-readable handoff is [state.json](state.json).
 
@@ -10,6 +10,11 @@
 | [050](050-054/PRIOR_050.md) | The conditions needed to single out 38 remain unconfirmed. The surviving work for 050 is the report. | [Later tests](050-054/challenge/REPORT.md) |
 | [051–054](050-054/REPORT.md) | Keep 18, 28 and 38 open. Withdraw the previous preference for 38. Preserve B as a variable and treat ⅕ as a working hypothesis. Separate account sections until a common unit and scope are justified. | [Calculations](050-054/README.md), [totals](050-054/totals/REPORT.md), [HT 16](050-054/literature.md) |
 | [055](055/README.md) | Test exact row and pooled ratios separately. The reading at the line break changes which models survive. Sign matches remain retrospective. | [Formal results](055/formal/REPORT.md), [sign tests](055/formal/SIGNS.md), [offline report](055/Linear_A_055.html) |
+| [056](056/REPORT.md) | The line break alone cannot rescue the fourfold rule under the low-count or shared-tail conditions. The source audit corrects the inherited account of GORILA V. | [Reading](056/evidence/READING.md), [two quotas](056/evidence/QUOTAS.md), [balance models](056/results.json) |
+| [057](057/REPORT.md) | A uniform proportional adjustment fails in both directions if the four KI-RO entries total at least six under the stated premises. | [Rate tests](057/prices/results.json), [order tests](057/rank/results.json) |
+| [058](058/REPORT.md) | Two Knossos spellings survive the six-group test. The jar comparison requires a decision about prefix length. | [Enumeration and Z3](058/study.py) |
+| [059](059/REPORT.md) | Keep 18, 28 and 38. The KH 7 reverse challenges a common rate cap across different sign combinations. | [Boundary and counterexamples](059/results.json) |
+| [060](060/REPORT.md) | Outside the selected objects, first-position counts favor the conventional pairing in a two-choice test. The wider control does not single out SU. | [Position profiles](060/profiles.json) |
 
 The [C048 release](../campaigns/PUBLIC_RELEASE.md) remains frozen. Its references to the next campaign describe that checkpoint. Follow the later decisions here when a claim has been revised. The current research record is maintained separately from the live site.
 
@@ -23,10 +28,11 @@ python3 -m venv .venv
 python3 -m pip install -r research/iterations/requirements.txt
 python3 -B research/iterations/055/check.py
 python3 -B research/iterations/verify.py
+python3 -B research/iterations/check_056_060.py
 python3 -B scripts/verify-public-research.py
 ```
 
-The quick C055 check regenerates the model families and replays the archived queries. The broader check includes that test, verifies the 954 entries in [SHA256SUMS](SHA256SUMS), rebuilds the reader, reruns selected C049 and C051–054 calculations, checks derived tables and runs the starter. The last command separately checks the older public release through C048. These tests use temporary directories and need no network after dependencies are installed. The reference run used Python 3.12 and the native Z3 4.13.3.0 library. NumPy 2.3.5 was used for optional graphic comparisons.
+The quick C055 check regenerates the model families and replays the archived queries. The C049–055 check includes that test, verifies the 954 entries in [SHA256SUMS](SHA256SUMS), rebuilds the reader, reruns selected C049 and C051–054 calculations, checks derived tables and runs the starter. The [C056–060 verifier](check_056_060.py) checks five individual manifests and replays 247 further queries with 55 reduced conflicts and 365 deletion witnesses. The last command separately checks the older public release through C048. These tests use temporary directories and need no network after dependencies are installed. The reference run used Python 3.12 and the native Z3 4.13.3.0 library. NumPy 2.3.5 was used for optional graphic comparisons.
 
 ## Rebuild and inspect the evidence
 

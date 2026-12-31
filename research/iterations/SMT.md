@@ -8,6 +8,7 @@ Install the [reference environment](README.md) and run the following from the re
 
 ```sh
 python3 -B research/iterations/055/check.py
+python3 -B research/iterations/check_056_060.py
 work=$(mktemp -d)
 python3 -B research/iterations/template/test_hypothesis.py "$work/example"
 cat "$work/example/results.json"
@@ -47,8 +48,14 @@ A necessity claim requires a satisfiable base and an unsatisfiable negation. A d
 - Follow one ID from [the 384-row comparison](055/formal/matrix.csv) into [the queries](055/formal/queries/) and [the model and conflict register](055/formal/results.json). There are 425 core files plus [a jar fit](055/formal/queries/jar_fit.smt2) and [a blocked rival](055/formal/queries/jar_rival.smt2). The 774 core solver calls include internal checks. These are different counts.
 - For sign work, compare [the sign study](055/formal/SIGNS.md) with [the independent enumeration](055/names/model/check.py). Check what disappears when a damaged reading or a selected comparison is removed.
 
+## When unknown rates multiply unknown quantities
+
+See [C057](057/REPORT.md) for a linear relaxation. Prove that every original solution maps into the projected constraints. An impossible projection then excludes the original. For a surviving projection, construct and verify a solution in the original variables before claiming feasibility. The [quota comparison](056/evidence/QUOTAS.md) illustrates a reversible change of variables using the signs of the coefficients.
+
+For a sign comparison, separate the [incidence constraints](058/REPORT.md) from a [position-order preference](060/REPORT.md). If a rule is inferred from variable usage, release it in a control. Report the full candidate set as well as any conditional preference.
+
 ## Leave the next campaign usable
 
-Create a sibling directory such as `research/iterations/056/` only when starting that investigation. Copy [the brief template](template/BRIEF.md) and [starter script](template/test_hypothesis.py) into it. Replace the worked example and predicted statuses. Keep the source record, code, every decision-bearing query, solver versions, witnesses, conflicts, independent checks, exact rerun commands and report together. Store any licensed derivatives with attribution. Leave restricted source material outside Git.
+Create a sibling directory such as `research/iterations/061/` only when starting that investigation. Copy [the brief template](template/BRIEF.md) and [starter script](template/test_hypothesis.py) into it. Replace the worked example and predicted statuses. Keep the source record, code, every decision-bearing query, solver versions, witnesses, conflicts, independent checks, exact rerun commands and report together. Store any licensed derivatives with attribution. Leave restricted source material outside Git.
 
 Keep earlier checkpoints intact. Record corrections and superseded claims explicitly. Give the new campaign its own manifest and regression checks. Update [state.json](state.json), [the index](README.md), [CURRENT_STATE.md](../../CURRENT_STATE.md) and the current brief with the decision, its conditions and next test. Run the existing suites and the new check from a clean checkout. A later agent should be able to challenge the conclusion from these files alone.

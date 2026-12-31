@@ -6,7 +6,7 @@ Read [CURRENT_STATE.md](CURRENT_STATE.md), [the campaign register](research/iter
 
 ## Use SMT with Z3 for formal hypotheses
 
-Follow [the Z3 workflow](research/iterations/SMT.md). Run `python3 -B research/iterations/055/check.py` from the root to establish the reference baseline. [Setup and broader checks](research/iterations/README.md) include a pinned solver dependency. Use the [brief](research/iterations/template/BRIEF.md) and [runnable example](research/iterations/template/test_hypothesis.py) in a new campaign directory.
+Follow [the Z3 workflow](research/iterations/SMT.md). Run `python3 -B research/iterations/055/check.py` from the root to establish the reference baseline. Run `python3 -B research/iterations/check_056_060.py` for the C056–060 archive. [Setup and broader checks](research/iterations/README.md) include a pinned solver dependency. Use the next number in the register. Check the latest decisions before acting on older recommendations. Use the [brief](research/iterations/template/BRIEF.md) and [runnable example](research/iterations/template/test_hypothesis.py) in a new campaign directory.
 
 - Separate physical observations, editorial readings, restorations, model assumptions and interpretations. Preserve alternative readings, damage and uncertainty. Track independent objects across joins and digital editions. An unwritten amount is unknown unless the evidence fixes it.
 - State falsifiable predictions and serious rivals. Use exact SMT-LIB with Z3 for satisfiability, counterexamples and necessity tests. Choose a different logic or complementary method when the question requires it and state why. Check the base case before testing a claim and its negation.

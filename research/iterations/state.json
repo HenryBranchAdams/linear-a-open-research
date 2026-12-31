@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-31",
-  "completed_through": "055",
-  "next_available": "056",
+  "completed_through": "060",
+  "next_available": "061",
   "deciphered": false,
   "goal": "Establish a construction whose action and relevant participant roles have independent support.",
   "path_base": "repository root",
@@ -10,35 +10,159 @@
   "frozen_through_048": "research/campaigns/PUBLISHED_FILES.json",
   "archive_manifest_049_to_055": "research/iterations/SHA256SUMS",
   "campaigns": [
-    {"id":"049","report":"research/iterations/049/REPORT.md"},
-    {"id":"050","report":"research/iterations/050-054/PRIOR_050.md"},
-    {"id":"051-054","report":"research/iterations/050-054/REPORT.md"},
-    {"id":"055","report":"research/iterations/055/README.md"}
+    {
+      "id": "049",
+      "report": "research/iterations/049/REPORT.md"
+    },
+    {
+      "id": "050",
+      "report": "research/iterations/050-054/PRIOR_050.md"
+    },
+    {
+      "id": "051-054",
+      "report": "research/iterations/050-054/REPORT.md"
+    },
+    {
+      "id": "055",
+      "report": "research/iterations/055/README.md"
+    },
+    {
+      "id": "056",
+      "report": "research/iterations/056/REPORT.md",
+      "manifest": "research/iterations/056/SHA256SUMS"
+    },
+    {
+      "id": "057",
+      "report": "research/iterations/057/REPORT.md",
+      "manifest": "research/iterations/057/SHA256SUMS"
+    },
+    {
+      "id": "058",
+      "report": "research/iterations/058/REPORT.md",
+      "manifest": "research/iterations/058/SHA256SUMS"
+    },
+    {
+      "id": "059",
+      "report": "research/iterations/059/REPORT.md",
+      "manifest": "research/iterations/059/SHA256SUMS"
+    },
+    {
+      "id": "060",
+      "report": "research/iterations/060/REPORT.md",
+      "manifest": "research/iterations/060/SHA256SUMS"
+    }
   ],
   "reference": {
-    "method":"SMT-LIB 2",
-    "engine":"Z3",
-    "version":"4.13.3.0",
-    "logic":"QF_LRA",
-    "core_files":425,
-    "additional_jar_files":2,
-    "all_files":{"sat":176,"unsat":251},
-    "matrix_rows":{"sat":158,"unsat":226},
-    "checked_minimal_conflicts":21,
-    "checked_deletion_witnesses":138,
-    "quick_check":"python3 -B research/iterations/055/check.py",
-    "campaign_check":"python3 -B research/iterations/verify.py",
-    "legacy_check":"python3 -B scripts/verify-public-research.py"
+    "method": "SMT-LIB 2",
+    "engine": "Z3",
+    "version": "4.13.3.0",
+    "logic": "QF_LRA",
+    "core_files": 425,
+    "additional_jar_files": 2,
+    "all_files": {
+      "sat": 176,
+      "unsat": 251
+    },
+    "matrix_rows": {
+      "sat": 158,
+      "unsat": 226
+    },
+    "checked_minimal_conflicts": 21,
+    "checked_deletion_witnesses": 138,
+    "quick_check": "python3 -B research/iterations/055/check.py",
+    "campaign_check": "python3 -B research/iterations/verify.py",
+    "legacy_check": "python3 -B scripts/verify-public-research.py",
+    "campaign": "055"
   },
   "decisions": [
-    {"object":"KH 7a","retain":[18,28,38],"superseded":"Preference for 38 from the shared-rate model","source":"research/iterations/050-054/REPORT.md"},
-    {"object":"HT 123a","exclude":"Exact rowwise 4:1 adjustment with a proper additive tail. Exact pooled adjustment under shared J from HT 104, additive EJ, exact 25 + H and exhaustive KI-RO.","rival":"E without the disputed J or changed accounting scope can restore consistency.","source":"research/iterations/055/formal/REPORT.md"},
-    {"object":"PH Wa 32","retain":["RI","RA"],"limit":"The selected Knossos sign matches are retrospective.","source":"research/iterations/055/formal/SIGNS.md"},
-    {"object":"IO Za 6 and IO Za 2","retain":"I–*301 as candidate unit","limit":"Action and grammatical function unestablished.","source":"research/iterations/055/ritual/REPORT.md"}
+    {
+      "object": "KH 7a",
+      "retain": [
+        18,
+        28,
+        38
+      ],
+      "superseded": "Preference for 38 from the shared-rate model",
+      "source": "research/iterations/050-054/REPORT.md"
+    },
+    {
+      "object": "HT 123a",
+      "exclude": "Exact rowwise 4:1 adjustment with a proper additive tail. Exact pooled adjustment under shared J from HT 104, additive EJ, exact 25 + H and exhaustive KI-RO.",
+      "rival": "E without the disputed J or changed accounting scope can restore consistency.",
+      "source": "research/iterations/055/formal/REPORT.md"
+    },
+    {
+      "object": "PH Wa 32",
+      "retain": [
+        "RI",
+        "RA"
+      ],
+      "limit": "The selected Knossos sign matches are retrospective.",
+      "source": "research/iterations/055/formal/SIGNS.md"
+    },
+    {
+      "object": "IO Za 6 and IO Za 2",
+      "retain": "I–*301 as candidate unit",
+      "limit": "Action and grammatical function unestablished.",
+      "source": "research/iterations/055/ritual/REPORT.md"
+    },
+    {
+      "object": "HT 123a.3–4",
+      "correction": "GORILA V p. 74 changes both tabulations to qualified E then qualified J. Keep both marks uncertain.",
+      "source": "research/iterations/056/evidence/READING.md"
+    },
+    {
+      "object": "HT 123a",
+      "exclude": "Fourfold target misses by more than half a unit for the low-count or shared-tail envelope with the C056 premises. This holds even with the second goods tail open.",
+      "rival": "An independent tail, 3 whole units, a changed compound or different scope can permit solutions. No restoration.",
+      "source": "research/iterations/056/REPORT.md"
+    },
+    {
+      "object": "HT 123a",
+      "exclude": "Uniform proportional corrections in either direction when the four KI-RO entries sum to at least six under the C057 fraction assumptions.",
+      "rival": "Changing scope or allowing an intercept may work. Physical transaction direction remains open.",
+      "source": "research/iterations/057/REPORT.md"
+    },
+    {
+      "object": "PH Wa 32",
+      "retain": [
+        "RI",
+        "RA"
+      ],
+      "result": "Two Knossos spellings remain under the six-group pattern. Requiring RI from the jar presupposes the third sign is shared.",
+      "source": "research/iterations/058/REPORT.md"
+    },
+    {
+      "object": "KH 7a",
+      "retain": [
+        18,
+        28,
+        38
+      ],
+      "result": "Continuation defeats a sub-quarter cutoff for KH 22. Under the twofold cap, a compatible T below 7/30 needs 38. T is lost and cross-modifier transfer is insecure.",
+      "source": "research/iterations/059/REPORT.md"
+    },
+    {
+      "object": "PH Wa 32",
+      "result": "AB058 to SU favored within a two-candidate order test only. A-KI-WA-TA remains an exact structural rival.",
+      "source": "research/iterations/060/REPORT.md"
+    }
   ],
   "priorities": [
-    "Evaluate the HT 123a line break independently of the predicted sum.",
-    "Resolve RI versus RA on PH Wa 32 independently of the proposed jar match.",
-    "Freeze any new object or genuinely new reading before using it for prediction. Track prior exposure."
-  ]
+    "Independently establish whether the last KI-RO figure belongs to the preceding four entries. Count the second entry without using model fit.",
+    "Test a new administrative link with externally grounded unit, action or participant. Keep repairs and arithmetic distinct.",
+    "Compare the same modifier and label on KH 11 and KH 22 before pooling unlike categories.",
+    "Seek an independent first-sign correspondence or diagnostic image on PH Wa 32 without imposing a shared jar stem.",
+    "Freeze a new object or reading before scoring. Track previous exposure and preserve counterexamples."
+  ],
+  "series_056_060": {
+    "parent": "96a80b07460e16883330f926d34b973b3b141c2c",
+    "check": "python3 -B research/iterations/check_056_060.py",
+    "files": 247,
+    "sat": 154,
+    "unsat": 93,
+    "minimal_conflicts": 55,
+    "deletion_witnesses": 365,
+    "scope": "Retrospective, overlapping tests. No new object or translation."
+  }
 }

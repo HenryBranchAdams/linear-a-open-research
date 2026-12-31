@@ -1,15 +1,16 @@
 # What to investigate next
 
-**Current after C055 · 31 December 2026. C056 is the next available number.**
+**Current after C060 · 31 December 2026. C061 is the next available number.**
 
 Read [the assessment](CURRENT_RESEARCH_BASELINE.md), [the latest decisions](../iterations/state.json) and [the Z3 workflow](../iterations/SMT.md). Preserve the distinctions in [the earlier research protocol](../campaigns/context/RESEARCH_PROTOCOL.md). The [older queue](../campaigns/registry/research_queue.json) is historical.
 
 ## Highest priority
 
-1. **HT 123a.** Assess whether J follows E across the line break using a documented image, reading or measurement independent of the required sum. Record the physical basis for EJ, E alone or unresolved before comparing [the pooled cases](../iterations/055/formal/REPORT.md). Reconsider the scope of KI-RO separately. A better arithmetic fit cannot settle the epigraphy.
-2. **PH Wa 32.** Compare RI and RA with criteria fixed before testing the [jar correspondence](../iterations/055/formal/SIGNS.md). Preserve either reading if the physical evidence cannot discriminate. Retain both JA and AB56 on HT 117a in sensitivity analyses.
-3. **KH 7a.** Seek an independent reading of the broken tens or a securely joined parallel at KH 22. Test all three candidate counts under identical scope. [The shared-rate model](../iterations/050-054/REPORT.md) cannot justify a preference for 38 on its own.
-4. **Independent prediction.** Freeze an unseen object or a genuinely new reading before fitting. State the predicted observation and the strongest rival. Score both and report failures. Track the identity of the ancient object across all editions.
+1. **Does KI-RO close this list?** Find a parallel with independently secure scope and units. Compare the final KI-RO on HT 123a with a separately scoped entry, an adjustment account and an exhaustive sum. [C057](../iterations/057/REPORT.md) explains why resolving this distinction changes the verdict even without reading the damaged second tail. Use the [corrected source note](../iterations/056/evidence/READING.md).
+2. **Can the second KI-RO entry exceed three?** Only independent stroke evidence can decide whether a compact third numeral or an extra tail was present. [The quota test](../iterations/056/evidence/QUOTAS.md) identifies the leverage of this observation. Do not supply a third stroke from arithmetic.
+3. **Find an independent anchor on PH Wa 32.** A mark diagnostic of RI versus RA, or a separately grounded setting for SU versus A, could distinguish the [surviving matches](../iterations/058/REPORT.md). The [positional contrast](../iterations/060/REPORT.md) is a preference only. Do not assume the disputed sign is shared with the jar.
+4. **Check a same-label comparison at Khania.** Compare KH 11 and KH 22, both SU and A626. A right-edge observation would be valuable. First assess whether K and L₂ could be repeated, then consider transfer across different goods signs. Keep the reverse challenge and [conditional thresholds](../iterations/059/REPORT.md).
+5. **Test a fresh object or genuinely new reading.** Fix the prediction, rival, exclusion criteria and stopping rule before scoring. Look for an independent operation or actor rather than another arithmetic fit. Keep negative and inconclusive outcomes.
 
 ## Additional open contributions
 

@@ -4,11 +4,11 @@ An open, AI-assisted Linear A investigation by Henry Adams and contributors. Thi
 
 ## Research state
 
-**The repository is current through C055, 31 December 2026.** Linear A remains undeciphered. On HT 123a the literal row-by-row 4 to 1 correction fails. A pooled version also fails under stated readings and common fraction assumptions. Removing a disputed J admits a solution. The evidence still leaves the administrative action and participant roles open.
+**The repository is current through C060, 31 December 2026.** Linear A remains undeciphered. The latest HT 123a tests rule out a uniform proportional correction in either direction under a specific reading of KI-RO scope. A seal comparison leaves two Knossos spellings, and the damaged Khania counts remain open.
 
-Start with [the C049–055 research index](research/iterations/README.md) and [the formal analysis](research/iterations/055/formal/REPORT.md). For a new investigation, read [AGENTS.md](AGENTS.md), [the machine-readable checkpoint](research/iterations/state.json) and [the SMT and Z3 guide](research/iterations/SMT.md). The guide includes a working example and tests for competing readings.
+Start with [the campaign index](research/iterations/README.md) and [the HT 123a findings](research/iterations/057/REPORT.md). For a new investigation, read [AGENTS.md](AGENTS.md), [the machine-readable checkpoint](research/iterations/state.json) and [the SMT and Z3 guide](research/iterations/SMT.md). The guide includes a working example and tests for competing readings.
 
-After [installing the pinned solver](research/iterations/README.md), run `python3 -B research/iterations/055/check.py` to reproduce the 427 solver cases or `python3 -B research/iterations/verify.py` for the broader research checks. The site and its historical release have their own verification steps below.
+After [installing the pinned solver](research/iterations/README.md), run `python3 -B research/iterations/check_056_060.py` to check the latest 247 cases and `python3 -B research/iterations/verify.py` to reproduce the earlier archive including 427 C055 cases. The historical site release has separate checks below.
 
 Live site: https://linear-a-open-research.madebyhenry.chatgpt.site
 

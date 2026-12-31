@@ -63,7 +63,7 @@ Your choice does not change the rights in quoted scholarship, linked images, dat
 
 ## Where the research stands
 
-The repository covers research through C055. Read [the current state](CURRENT_STATE.md), [campaign index](research/iterations/README.md) and [SMT and Z3 workflow](research/iterations/SMT.md) to reproduce a result or prepare a competing interpretation. C056 is the next available number. The older vessel research below remains open to new evidence.
+The repository covers research through C060. Read [the current state](CURRENT_STATE.md), [campaign index](research/iterations/README.md) and [SMT and Z3 workflow](research/iterations/SMT.md) to reproduce a result or prepare a competing interpretation. C061 is the next available number. The older vessel research below remains open to new evidence.
 
 One useful source for the C044 vessel question is Duhoux's complete 2003 ceramic comparison, especially §4.1.2. In C044, the inspected shape evidence favored a bronze-cauldron interpretation of HT31's first vessel sign, while a conventional vessel category without a fixed material remained plausible. A ceramic vessel matching the sign's combined features, or evidence of the sign's use across materials, could change that assessment. A meaning exclusive to bronze, an administrative action and participant roles remain unestablished.
 

@@ -1,6 +1,6 @@
 # Public research hub: maintenance
 
-These site maintenance notes describe the C048 release of 22 November 2026. The GitHub research record now extends through [C055](research/iterations/README.md), dated 31 December 2026. A repository update and a live site deployment are separate operations. Keep the frozen C048 manifest and the [C049–055 manifest](research/iterations/SHA256SUMS) distinct.
+These site maintenance notes describe the C048 release of 22 November 2026. The GitHub research record now extends through [C060](research/iterations/README.md), dated 31 December 2026. A repository update and a live site deployment are separate operations. Keep the frozen C048 manifest, [C049–055 manifest](research/iterations/SHA256SUMS) and individual C056–060 manifests distinct.
 
 ## What is published
 
