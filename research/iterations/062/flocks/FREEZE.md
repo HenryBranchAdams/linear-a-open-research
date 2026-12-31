@@ -39,3 +39,12 @@ the same. Printed dividers remain visible. Attached square brackets flag
 even an amount that may merely abut a break. Unknowns are never silently
 assigned zero. A cautious numerical test can require unflagged amounts and
 head tokens and report the effects of any wider reading separately.
+
+Supplementary private commitments received before test release. Check individual (handler), locality (place) and extra party (collector) against direct external attributions, separating lexical extensions and qualifications. A named extra party alone cannot verify a supervisory function. A separate analytical challenge and transfer plan remain private.
+
+| Object | SHA-256 |
+|---|---|
+| roles.json | 1336a8ad8657f6670b7c162c545db5a906e22fef507dfc4bead819048943e562 |
+| roles.py | 3c6dff578ac640a0d2ba6cc406ff68f513946f4fd8aac108cf172108181a1476 |
+| CHALLENGE.md | cb6017dd60193c3d2b80c46c667876cdac6bb0436bebd2c19be646574a9b611f |
+| Supplemental design | efedd8637a13d608f1f8b93e094f7b2f41fadc149fef7e0c1c66dda8171a6afc |
