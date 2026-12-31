@@ -1,0 +1,25 @@
+region,face,index,mark,mark_gap,next_integer,status,face_gap,integers_on_face
+external,HT8b,21,*86+'*188',0,,fraction_group,0,1 2 5
+external,HT16,7,WA,0,,fraction_group,0,
+external,HT20,17,WA,0,,fraction_group,0,
+external,HT30,26,*23M,0,1,indexed,1,1 4 7 8
+external,HT30,40,*23M,0,,qualified_or_gap,1,1 4 7 8
+external,HT38,11,CAP,0,3,indexed,1,1 2 3
+external,HT88,1,VIR+KA,0,20,indexed,0,1 6 7 20
+external,HT96b,5,*516,0,,pictogram_proxy,1,2 4 40
+external,HT97a,4,VIR+KA,0,82,indexed,1,2 3 4 5 6 15 25 33 82
+external,HT100,0,VIR+KA,1,58,mark_gap,1,2 3 5 12 16 58 97
+external,HT113,7,O,0,2,continuation,1,2
+external,HT114a,15,*23M,0,3,indexed,0,1 3 7 10
+external,HT118,2,*516,0,,end,1,1 4 6 10 15 30
+external,HT121,17,*23M,0,3,indexed,0,2 3 4 5 10
+external,HT144,1,O,1,,end,1,
+external,HT154.,0,*516,0,,end,1,
+KH,KH12,14,*516,0,,end,1,2
+KH,KH87,10,*23M,0,1,indexed,1,1
+external,THEtab.4,0,CAP,1,,qualified_or_gap,1,
+external,THEtab.4,3,CAP,1,,qualified_or_gap,1,
+external,ZA1a,0,*516,0,,end,1,5 42
+external,ZA11a,2,*516,0,,end,1,2 4
+external,ZA11b,1,*516,0,,end,1,2 3
+external,ZO1,0,*409-VS,0,217,indexed,0,217

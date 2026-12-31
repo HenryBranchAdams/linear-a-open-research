@@ -1,0 +1,1532 @@
+{
+ "sites": {
+  "KN": [
+   21,
+   5,
+   5
+  ],
+  "other_support": [
+   13,
+   0,
+   0
+  ],
+  "PY": [
+   22,
+   6,
+   5
+  ],
+  "TH": [
+   59,
+   17,
+   16
+  ],
+  "MY": [
+   10,
+   0,
+   0
+  ],
+  "MI": [
+   4,
+   1,
+   1
+  ]
+ },
+ "binary": {
+  "N": 13,
+  "frequency": {
+   "O": 6,
+   "Q": 7
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     11,
+     0,
+     2
+    ],
+    "strict_errors": [],
+    "mode": [
+     11,
+     0,
+     2
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "hand": {
+    "strict": [
+     9,
+     0,
+     4
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     4
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "tentative": {
+    "strict": [
+     10,
+     0,
+     3
+    ],
+    "strict_errors": [],
+    "mode": [
+     10,
+     0,
+     3
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "product": {
+    "strict": [
+     2,
+     4,
+     7
+    ],
+    "strict_errors": [
+     50,
+     53,
+     58,
+     76
+    ],
+    "mode": [
+     8,
+     4,
+     1
+    ],
+    "mode_errors": [
+     50,
+     53,
+     58,
+     76
+    ],
+    "mixed": 6
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     1,
+     12
+    ],
+    "strict_errors": [
+     56
+    ],
+    "mode": [
+     7,
+     3,
+     3
+    ],
+    "mode_errors": [
+     46,
+     56,
+     76
+    ],
+    "mixed": 9
+   },
+   "pair": {
+    "strict": [
+     2,
+     2,
+     9
+    ],
+    "strict_errors": [
+     46,
+     50
+    ],
+    "mode": [
+     2,
+     2,
+     9
+    ],
+    "mode_errors": [
+     46,
+     50
+    ],
+    "mixed": 0
+   },
+   "ancillary": {
+    "strict": [
+     9,
+     0,
+     4
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     4
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     13
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     13
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     11,
+     0,
+     2
+    ],
+    "strict_errors": [],
+    "mode": [
+     11,
+     0,
+     2
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     13
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     13
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "binary_clear": {
+  "N": 12,
+  "frequency": {
+   "O": 6,
+   "Q": 6
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     11,
+     0,
+     1
+    ],
+    "strict_errors": [],
+    "mode": [
+     11,
+     0,
+     1
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "hand": {
+    "strict": [
+     9,
+     0,
+     3
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     3
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "tentative": {
+    "strict": [
+     10,
+     0,
+     2
+    ],
+    "strict_errors": [],
+    "mode": [
+     10,
+     0,
+     2
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "product": {
+    "strict": [
+     2,
+     2,
+     8
+    ],
+    "strict_errors": [
+     50,
+     58
+    ],
+    "mode": [
+     8,
+     2,
+     2
+    ],
+    "mode_errors": [
+     50,
+     58
+    ],
+    "mixed": 6
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     1,
+     11
+    ],
+    "strict_errors": [
+     56
+    ],
+    "mode": [
+     4,
+     3,
+     5
+    ],
+    "mode_errors": [
+     46,
+     56,
+     76
+    ],
+    "mixed": 8
+   },
+   "pair": {
+    "strict": [
+     2,
+     2,
+     8
+    ],
+    "strict_errors": [
+     46,
+     50
+    ],
+    "mode": [
+     2,
+     2,
+     8
+    ],
+    "mode_errors": [
+     46,
+     50
+    ],
+    "mixed": 0
+   },
+   "ancillary": {
+    "strict": [
+     9,
+     0,
+     3
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     3
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     12
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     12
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     11,
+     0,
+     1
+    ],
+    "strict_errors": [],
+    "mode": [
+     11,
+     0,
+     1
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     12
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     12
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "four_types": {
+  "N": 16,
+  "frequency": {
+   "O": 6,
+   "Q": 7,
+   "po-ro-e-ko-to": 2,
+   "a-pu-do-ke": 1
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     10,
+     1,
+     5
+    ],
+    "strict_errors": [
+     89
+    ],
+    "mode": [
+     13,
+     1,
+     2
+    ],
+    "mode_errors": [
+     89
+    ],
+    "mixed": 3
+   },
+   "hand": {
+    "strict": [
+     11,
+     0,
+     5
+    ],
+    "strict_errors": [],
+    "mode": [
+     11,
+     0,
+     5
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "tentative": {
+    "strict": [
+     12,
+     0,
+     4
+    ],
+    "strict_errors": [],
+    "mode": [
+     12,
+     0,
+     4
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "product": {
+    "strict": [
+     0,
+     4,
+     12
+    ],
+    "strict_errors": [
+     53,
+     58,
+     67,
+     76
+    ],
+    "mode": [
+     6,
+     6,
+     4
+    ],
+    "mode_errors": [
+     50,
+     53,
+     58,
+     67,
+     76,
+     92
+    ],
+    "mixed": 10
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     0,
+     16
+    ],
+    "strict_errors": [],
+    "mode": [
+     4,
+     5,
+     7
+    ],
+    "mode_errors": [
+     46,
+     56,
+     67,
+     76,
+     92
+    ],
+    "mixed": 12
+   },
+   "pair": {
+    "strict": [
+     2,
+     6,
+     8
+    ],
+    "strict_errors": [
+     46,
+     49,
+     50,
+     56,
+     67,
+     92
+    ],
+    "mode": [
+     2,
+     6,
+     8
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     56,
+     67,
+     92
+    ],
+    "mixed": 0
+   },
+   "ancillary": {
+    "strict": [
+     9,
+     0,
+     7
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     7
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     16
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     16
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     10,
+     1,
+     5
+    ],
+    "strict_errors": [
+     89
+    ],
+    "mode": [
+     11,
+     1,
+     4
+    ],
+    "mode_errors": [
+     89
+    ],
+    "mixed": 3
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     16
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     16
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "any": {
+  "N": 56,
+  "frequency": {
+   "-": 40,
+   "+": 16
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     31,
+     1,
+     24
+    ],
+    "strict_errors": [
+     53
+    ],
+    "mode": [
+     35,
+     6,
+     15
+    ],
+    "mode_errors": [
+     47,
+     48,
+     53,
+     67,
+     92,
+     94
+    ],
+    "mixed": 16
+   },
+   "hand": {
+    "strict": [
+     23,
+     1,
+     32
+    ],
+    "strict_errors": [
+     94
+    ],
+    "mode": [
+     26,
+     1,
+     29
+    ],
+    "mode_errors": [
+     94
+    ],
+    "mixed": 3
+   },
+   "tentative": {
+    "strict": [
+     24,
+     0,
+     32
+    ],
+    "strict_errors": [],
+    "mode": [
+     24,
+     2,
+     30
+    ],
+    "mode_errors": [
+     47,
+     94
+    ],
+    "mixed": 5
+   },
+   "product": {
+    "strict": [
+     2,
+     1,
+     53
+    ],
+    "strict_errors": [
+     89
+    ],
+    "mode": [
+     39,
+     13,
+     4
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     58,
+     63,
+     65,
+     67,
+     88,
+     89,
+     92,
+     96
+    ],
+    "mixed": 49
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     0,
+     56
+    ],
+    "strict_errors": [],
+    "mode": [
+     23,
+     18,
+     15
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     53,
+     56,
+     61,
+     63,
+     65,
+     67,
+     69,
+     76,
+     90,
+     92,
+     94,
+     96,
+     97,
+     99
+    ],
+    "mixed": 41
+   },
+   "pair": {
+    "strict": [
+     2,
+     3,
+     51
+    ],
+    "strict_errors": [
+     51,
+     61,
+     65
+    ],
+    "mode": [
+     30,
+     9,
+     17
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     61,
+     65,
+     67,
+     92
+    ],
+    "mixed": 34
+   },
+   "ancillary": {
+    "strict": [
+     9,
+     0,
+     47
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     47
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     56
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     56
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     16,
+     1,
+     39
+    ],
+    "strict_errors": [
+     53
+    ],
+    "mode": [
+     23,
+     5,
+     28
+    ],
+    "mode_errors": [
+     48,
+     53,
+     67,
+     92,
+     94
+    ],
+    "mixed": 16
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     56
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     56
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "any_no53": {
+  "N": 55,
+  "frequency": {
+   "-": 40,
+   "+": 15
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     35,
+     0,
+     20
+    ],
+    "strict_errors": [],
+    "mode": [
+     35,
+     5,
+     15
+    ],
+    "mode_errors": [
+     47,
+     48,
+     67,
+     92,
+     94
+    ],
+    "mixed": 12
+   },
+   "hand": {
+    "strict": [
+     23,
+     1,
+     31
+    ],
+    "strict_errors": [
+     94
+    ],
+    "mode": [
+     26,
+     1,
+     28
+    ],
+    "mode_errors": [
+     94
+    ],
+    "mixed": 3
+   },
+   "tentative": {
+    "strict": [
+     24,
+     0,
+     31
+    ],
+    "strict_errors": [],
+    "mode": [
+     24,
+     2,
+     29
+    ],
+    "mode_errors": [
+     47,
+     94
+    ],
+    "mixed": 5
+   },
+   "product": {
+    "strict": [
+     0,
+     1,
+     54
+    ],
+    "strict_errors": [
+     89
+    ],
+    "mode": [
+     37,
+     13,
+     5
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     58,
+     63,
+     65,
+     67,
+     88,
+     89,
+     92,
+     96
+    ],
+    "mixed": 49
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     0,
+     55
+    ],
+    "strict_errors": [],
+    "mode": [
+     23,
+     17,
+     15
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     61,
+     63,
+     65,
+     67,
+     69,
+     76,
+     90,
+     92,
+     94,
+     96,
+     97,
+     99
+    ],
+    "mixed": 40
+   },
+   "pair": {
+    "strict": [
+     2,
+     3,
+     50
+    ],
+    "strict_errors": [
+     51,
+     61,
+     65
+    ],
+    "mode": [
+     30,
+     9,
+     16
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     61,
+     65,
+     67,
+     92
+    ],
+    "mixed": 34
+   },
+   "ancillary": {
+    "strict": [
+     9,
+     0,
+     46
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     46
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     55
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     55
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     20,
+     0,
+     35
+    ],
+    "strict_errors": [],
+    "mode": [
+     23,
+     4,
+     28
+    ],
+    "mode_errors": [
+     48,
+     67,
+     92,
+     94
+    ],
+    "mixed": 12
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     55
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     55
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "any_intact": {
+  "N": 36,
+  "frequency": {
+   "-": 23,
+   "+": 13
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     23,
+     0,
+     13
+    ],
+    "strict_errors": [],
+    "mode": [
+     27,
+     2,
+     7
+    ],
+    "mode_errors": [
+     47,
+     94
+    ],
+    "mixed": 6
+   },
+   "hand": {
+    "strict": [
+     16,
+     1,
+     19
+    ],
+    "strict_errors": [
+     94
+    ],
+    "mode": [
+     19,
+     1,
+     16
+    ],
+    "mode_errors": [
+     94
+    ],
+    "mixed": 3
+   },
+   "tentative": {
+    "strict": [
+     16,
+     0,
+     20
+    ],
+    "strict_errors": [],
+    "mode": [
+     16,
+     2,
+     18
+    ],
+    "mode_errors": [
+     47,
+     94
+    ],
+    "mixed": 5
+   },
+   "product": {
+    "strict": [
+     0,
+     2,
+     34
+    ],
+    "strict_errors": [
+     80,
+     89
+    ],
+    "mode": [
+     15,
+     12,
+     9
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     58,
+     63,
+     65,
+     67,
+     80,
+     89,
+     92,
+     96
+    ],
+    "mixed": 30
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     0,
+     36
+    ],
+    "strict_errors": [],
+    "mode": [
+     21,
+     7,
+     8
+    ],
+    "mode_errors": [
+     49,
+     51,
+     67,
+     69,
+     92,
+     94,
+     97
+    ],
+    "mixed": 28
+   },
+   "pair": {
+    "strict": [
+     2,
+     2,
+     32
+    ],
+    "strict_errors": [
+     51,
+     92
+    ],
+    "mode": [
+     17,
+     6,
+     13
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     67,
+     92
+    ],
+    "mixed": 22
+   },
+   "ancillary": {
+    "strict": [
+     8,
+     0,
+     28
+    ],
+    "strict_errors": [],
+    "mode": [
+     8,
+     0,
+     28
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     36
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     36
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     18,
+     0,
+     18
+    ],
+    "strict_errors": [],
+    "mode": [
+     22,
+     2,
+     12
+    ],
+    "mode_errors": [
+     47,
+     94
+    ],
+    "mixed": 6
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     36
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     36
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "any_59": {
+  "N": 59,
+  "frequency": {
+   "-": 42,
+   "+": 17
+  },
+  "scores": {
+   "seal": {
+    "strict": [
+     31,
+     1,
+     27
+    ],
+    "strict_errors": [
+     53
+    ],
+    "mode": [
+     35,
+     6,
+     18
+    ],
+    "mode_errors": [
+     47,
+     48,
+     53,
+     67,
+     92,
+     94
+    ],
+    "mixed": 16
+   },
+   "hand": {
+    "strict": [
+     23,
+     1,
+     35
+    ],
+    "strict_errors": [
+     94
+    ],
+    "mode": [
+     26,
+     1,
+     32
+    ],
+    "mode_errors": [
+     94
+    ],
+    "mixed": 3
+   },
+   "tentative": {
+    "strict": [
+     24,
+     0,
+     35
+    ],
+    "strict_errors": [],
+    "mode": [
+     24,
+     2,
+     33
+    ],
+    "mode_errors": [
+     47,
+     94
+    ],
+    "mixed": 5
+   },
+   "product": {
+    "strict": [
+     2,
+     1,
+     56
+    ],
+    "strict_errors": [
+     89
+    ],
+    "mode": [
+     40,
+     13,
+     6
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     58,
+     63,
+     65,
+     67,
+     88,
+     89,
+     92,
+     96
+    ],
+    "mixed": 50
+   },
+   "known_sex": {
+    "strict": [
+     0,
+     0,
+     59
+    ],
+    "strict_errors": [],
+    "mode": [
+     24,
+     18,
+     17
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     53,
+     56,
+     61,
+     63,
+     65,
+     67,
+     69,
+     76,
+     90,
+     92,
+     94,
+     96,
+     97,
+     99
+    ],
+    "mixed": 42
+   },
+   "pair": {
+    "strict": [
+     2,
+     3,
+     54
+    ],
+    "strict_errors": [
+     51,
+     61,
+     65
+    ],
+    "mode": [
+     31,
+     9,
+     19
+    ],
+    "mode_errors": [
+     46,
+     49,
+     50,
+     51,
+     56,
+     61,
+     65,
+     67,
+     92
+    ],
+    "mixed": 35
+   },
+   "ancillary": {
+    "strict": [
+     9,
+     0,
+     50
+    ],
+    "strict_errors": [],
+    "mode": [
+     9,
+     0,
+     50
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_hand": {
+    "strict": [
+     0,
+     0,
+     59
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     59
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   },
+   "seal_different_product": {
+    "strict": [
+     16,
+     1,
+     42
+    ],
+    "strict_errors": [
+     53
+    ],
+    "mode": [
+     23,
+     5,
+     31
+    ],
+    "mode_errors": [
+     48,
+     53,
+     67,
+     92,
+     94
+    ],
+    "mixed": 16
+   },
+   "hand_different_seal": {
+    "strict": [
+     0,
+     0,
+     59
+    ],
+    "strict_errors": [],
+    "mode": [
+     0,
+     0,
+     59
+    ],
+    "mode_errors": [],
+    "mixed": 0
+   }
+  }
+ },
+ "assignments": {
+  "all": [
+   1716,
+   3,
+   3
+  ],
+  "product": [
+   32,
+   1,
+   1
+  ],
+  "hand": [
+   6,
+   2,
+   2
+  ],
+  "product+hand": [
+   1,
+   1,
+   1
+  ]
+ },
+ "assignments_clear": {
+  "all": [
+   924,
+   2,
+   2
+  ],
+  "product": [
+   16,
+   1,
+   1
+  ],
+  "hand": [
+   3,
+   1,
+   1
+  ],
+  "product+hand": [
+   1,
+   1,
+   1
+  ]
+ }
+}
