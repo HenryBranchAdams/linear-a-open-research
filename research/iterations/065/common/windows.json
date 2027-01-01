@@ -1,0 +1,676 @@
+{
+ "HT93a": [
+  [
+   5,
+   12,
+   "",
+   "PA3-NI-NA · AB120-PA3 · A515"
+  ],
+  [
+   10,
+   43,
+   "J",
+   "DI-RI-NA · A502"
+  ],
+  [
+   14,
+   5,
+   "JH",
+   "KI-DI-NI"
+  ],
+  [
+   20,
+   26,
+   "W",
+   "A-SE · I A574"
+  ],
+  [
+   24,
+   20,
+   "",
+   "SA-RA2"
+  ],
+  [
+   29,
+   5,
+   "",
+   "QA-QA-RU · I A574"
+  ],
+  [
+   32,
+   6,
+   "",
+   "A100-102 I"
+  ],
+  [
+   35,
+   1,
+   "J",
+   "DE-JU-KU"
+  ],
+  [
+   40,
+   3,
+   "",
+   "O-TI-?"
+  ],
+  [
+   44,
+   2,
+   "",
+   "DA-RI-DA A406"
+  ],
+  [
+   47,
+   2,
+   "",
+   "A343"
+  ],
+  [
+   52,
+   20,
+   "",
+   "PA3-NI-NA[ ]PA-SE-JA"
+  ],
+  [
+   55,
+   10,
+   "F",
+   "A100-102"
+  ],
+  [
+   59,
+   4,
+   "",
+   "]KA"
+  ]
+ ],
+ "HT102": [
+  [
+   4,
+   976,
+   "",
+   "SA-RA2 AB120"
+  ],
+  [
+   8,
+   33,
+   "p",
+   "PA3-NI A574"
+  ],
+  [
+   12,
+   33,
+   "",
+   "]A100-102 A574"
+  ],
+  [
+   15,
+   10,
+   "",
+   "DI-RI-NA"
+  ],
+  [
+   18,
+   3,
+   "",
+   "MA-ZU"
+  ],
+  [
+   21,
+   10,
+   "",
+   "WI"
+  ],
+  [
+   24,
+   5,
+   "",
+   "I-KA"
+  ]
+ ],
+ "windows": [
+  {
+   "face": "HT11a",
+   "slot": 16,
+   "sign": "𐙇𐘚",
+   "context": [
+    "𐘇𐘲𐘱",
+    "𐄇",
+    "𐙇𐘚",
+    "𐄉",
+    "𐘷",
+    "𐄐𐄋"
+   ],
+   "hand": "HT Scribe 24",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=58"
+  },
+  {
+   "face": "HT43",
+   "slot": 4,
+   "sign": "𐘚",
+   "context": [
+    "𐘂𐚂𐘚",
+    "𐄁",
+    "𐘚",
+    "𐄁",
+    "𐛭",
+    "𐄋𐝫"
+   ],
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=118"
+  },
+  {
+   "face": "HT43",
+   "slot": 6,
+   "sign": "𐛭",
+   "context": [
+    "𐘚",
+    "𐄁",
+    "𐛭",
+    "𐄋𐝫"
+   ],
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=118"
+  },
+  {
+   "face": "HT55b",
+   "slot": 8,
+   "sign": "𐘚𐝫",
+   "context": [
+    "𐝫𐘭𐘱",
+    "𐄇",
+    "𐘚𐝫",
+    "𐝫",
+    "𐝫"
+   ],
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=142"
+  },
+  {
+   "face": "HT70",
+   "slot": 9,
+   "sign": "𐝫𐘚",
+   "context": [
+    "𐄈",
+    "𐝃𐝫",
+    "𐝫𐘚",
+    "𐄉𐝫",
+    "𐝫",
+    "𐝫"
+   ],
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=158"
+  },
+  {
+   "face": "HT79+83",
+   "slot": 0,
+   "sign": "𐝫𐘚",
+   "context": [
+    "𐝫𐘚",
+    "𐄁",
+    "𐙙𐝫",
+    "𐝫𐘾"
+   ],
+   "hand": "",
+   "source": "C047 LinearAInscriptions.js HT79+83"
+  },
+  {
+   "face": "HT93a",
+   "slot": 4,
+   "sign": "𐚿",
+   "context": [
+    "𐙉𐘰",
+    "𐄁",
+    "𐚿",
+    "𐄐𐄈",
+    "𐘆𐘭𐘅",
+    "𐄁"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=182"
+  },
+  {
+   "face": "HT93a",
+   "slot": 7,
+   "sign": "𐘆𐘭𐘅",
+   "context": [
+    "𐚿",
+    "𐄐𐄈",
+    "𐘆𐘭𐘅",
+    "𐄁",
+    "𐚴",
+    "𐄓𐄉"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=182"
+  },
+  {
+   "face": "HT93a",
+   "slot": 9,
+   "sign": "𐚴",
+   "context": [
+    "𐘆𐘭𐘅",
+    "𐄁",
+    "𐚴",
+    "𐄓𐄉",
+    "𐝆",
+    "𐘸𐘆𐘝"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=182"
+  },
+  {
+   "face": "HT93a",
+   "slot": 19,
+   "sign": "𐘚𐛭",
+   "context": [
+    "𐘇𐘈",
+    "𐄁",
+    "𐘚𐛭",
+    "𐄑𐄌",
+    "𐝕",
+    "𐘞𐘽"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=182"
+  },
+  {
+   "face": "HT93a",
+   "slot": 28,
+   "sign": "𐘚𐛭",
+   "context": [
+    "𐘌𐘌𐘘",
+    "𐄁",
+    "𐘚𐛭",
+    "𐄋",
+    "𐙇𐘚",
+    "𐄌"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=182"
+  },
+  {
+   "face": "HT93a",
+   "slot": 31,
+   "sign": "𐙇𐘚",
+   "context": [
+    "𐘚𐛭",
+    "𐄋",
+    "𐙇𐘚",
+    "𐄌",
+    "𐘦𐘶𐙂",
+    "𐄇"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=182"
+  },
+  {
+   "face": "HT102",
+   "slot": 7,
+   "sign": "𐛭",
+   "context": [
+    "𐄡𐄖𐄌",
+    "𐘰𐘝",
+    "𐛭",
+    "𐄒𐄉𐝫",
+    "𐝫𐙇",
+    "𐛭"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=204"
+  },
+  {
+   "face": "HT102",
+   "slot": 11,
+   "sign": "𐛭",
+   "context": [
+    "𐄒𐄉𐝫",
+    "𐝫𐙇",
+    "𐛭",
+    "𐄒𐄉",
+    "𐘆𐘭𐘅",
+    "𐄐"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=204"
+  },
+  {
+   "face": "HT102",
+   "slot": 14,
+   "sign": "𐘆𐘭𐘅",
+   "context": [
+    "𐛭",
+    "𐄒𐄉",
+    "𐘆𐘭𐘅",
+    "𐄐",
+    "𐙁𐙀",
+    "𐄉"
+   ],
+   "hand": "HT Scribe 5",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=204"
+  },
+  {
+   "face": "HT115a",
+   "slot": 2,
+   "sign": "𐘚",
+   "context": [
+    "𐘨𐘯𐘴𐘱",
+    "𐄁",
+    "𐘚",
+    "𐄁",
+    "𐛯",
+    "𐘭𐘳𐙁𐘯𐘣"
+   ],
+   "hand": "HT Scribe 8",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=224"
+  },
+  {
+   "face": "HT115b",
+   "slot": 17,
+   "sign": "𐘚",
+   "context": [
+    "𐙂𐘘𐙁",
+    "𐄁",
+    "𐘚",
+    "𐝆",
+    "𐙚𐘹𐘱",
+    "𐄇"
+   ],
+   "hand": "HT Scribe 8",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=224"
+  },
+  {
+   "face": "HT120",
+   "slot": 7,
+   "sign": "𐛭",
+   "context": [
+    "𐛷",
+    "𐄖𐄊",
+    "𐛭",
+    "𐄕𐄈",
+    "𐝆𐝀",
+    "𐘀𐘉𐘪"
+   ],
+   "hand": "HT Scribe 6",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=240"
+  },
+  {
+   "face": "HT120",
+   "slot": 13,
+   "sign": "𐘚𐛭",
+   "context": [
+    "𐘀𐘉𐘪",
+    "𐄁",
+    "𐘚𐛭",
+    "𐄑",
+    "𐘸𐘙𐘳𐘅",
+    "𐛳"
+   ],
+   "hand": "HT Scribe 6",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=240"
+  },
+  {
+   "face": "HT120",
+   "slot": 20,
+   "sign": "𐛭",
+   "context": [
+    "𐛳",
+    "𐄕",
+    "𐛭",
+    "𐄓𐄎",
+    "𐘂𐘚𐘄",
+    "𐄉"
+   ],
+   "hand": "HT Scribe 6",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=240"
+  },
+  {
+   "face": "HT125b",
+   "slot": 7,
+   "sign": "𐛭",
+   "context": [
+    "𐝫𐄑",
+    "𐝫𐘙𐘷",
+    "𐛭",
+    "𐄑",
+    "𐛵",
+    "𐄍"
+   ],
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=250"
+  },
+  {
+   "face": "HT128a",
+   "slot": 14,
+   "sign": "𐛭",
+   "context": [
+    "𐄐𐄈𐝫",
+    "𐝫𐘻𐘳",
+    "𐛭",
+    "𐝆𐝫",
+    "𐛲",
+    "𐄌"
+   ],
+   "hand": "HT Scribe 9",
+   "source": "https://lineara.xyz/papers/GORILA-Vol1.pdf#page=256"
+  },
+  {
+   "face": "KH7a",
+   "slot": 9,
+   "sign": "𐝫𐘚",
+   "context": [
+    "𐜙",
+    "𐄇𐝫",
+    "𐝫𐘚",
+    "𐜚",
+    "𐝇",
+    "𐘡𐘅𐘤"
+   ],
+   "hand": "KH Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=53"
+  },
+  {
+   "face": "KH27",
+   "slot": 4,
+   "sign": "𐝫𐛭",
+   "context": [
+    "𐝫",
+    "𐝫𐘝𐝫",
+    "𐝫𐛭",
+    "𐄊𐝫"
+   ],
+   "hand": "KH Scribe 1",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=82"
+  },
+  {
+   "face": "KH59",
+   "slot": 4,
+   "sign": "𐝫𐘚",
+   "context": [
+    "𐝫",
+    "𐝫𐄇",
+    "𐝫𐘚",
+    "𐄋",
+    "𐝫𐘆𐘅",
+    "𐄋"
+   ],
+   "hand": "",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=104"
+  },
+  {
+   "face": "PE1",
+   "slot": 6,
+   "sign": "𐛭",
+   "context": [
+    "𐙇",
+    "𐄔𐝫",
+    "𐛭",
+    "𐄑𐄌",
+    "𐝆",
+    "𐘡𐘾𐝫"
+   ],
+   "hand": "",
+   "source": "C047 LinearAInscriptions.js PE1"
+  },
+  {
+   "face": "PE1",
+   "slot": 14,
+   "sign": "𐛭",
+   "context": [
+    "𐙇",
+    "𐄖𐄈",
+    "𐛭",
+    "𐄒𐄌"
+   ],
+   "hand": "",
+   "source": "C047 LinearAInscriptions.js PE1"
+  },
+  {
+   "face": "ZA6a",
+   "slot": 16,
+   "sign": "𐘚𐝫",
+   "context": [
+    "𐝫𐙋",
+    "𐄐",
+    "𐘚𐝫",
+    "𐝫𐄈",
+    "𐝫𐘜𐘽",
+    "𐛭𐝫"
+   ],
+   "hand": "ZA Scribe 1",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=180"
+  },
+  {
+   "face": "ZA6a",
+   "slot": 21,
+   "sign": "𐛭𐝫",
+   "context": [
+    "𐝫𐄈",
+    "𐝫𐘜𐘽",
+    "𐛭𐝫",
+    "𐝫𐄑𐝫",
+    "𐄁",
+    "𐙋𐝫"
+   ],
+   "hand": "ZA Scribe 1",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=180"
+  },
+  {
+   "face": "ZA6b",
+   "slot": 1,
+   "sign": "𐛭",
+   "context": [
+    "𐘚𐙂𐘶𐘠𐘛",
+    "𐛭",
+    "𐄔",
+    "𐝃",
+    "𐛿"
+   ],
+   "hand": "ZA Scribe 1",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=180"
+  },
+  {
+   "face": "ZA6b",
+   "slot": 12,
+   "sign": "𐛭",
+   "context": [
+    "𐄐",
+    "𐙢𐘷",
+    "𐛭",
+    "𐄓𐝫",
+    "𐝫𐄑",
+    "—"
+   ],
+   "hand": "ZA Scribe 1",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=180"
+  },
+  {
+   "face": "ZA11a",
+   "slot": 5,
+   "sign": "𐛭𐝫",
+   "context": [
+    "𐛀",
+    "𐄁",
+    "𐛭𐝫",
+    "𐝫𐘴𐙁𐘤",
+    "𐙍",
+    "𐝆𐝫"
+   ],
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=196"
+  },
+  {
+   "face": "ZA11a",
+   "slot": 26,
+   "sign": "𐛭",
+   "context": [
+    "𐙂𐘂",
+    "𐄁",
+    "𐛭",
+    "𐄇𐝫",
+    "𐘢𐙠𐘇𐝫",
+    "𐝫𐙋"
+   ],
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=196"
+  },
+  {
+   "face": "ZA11b",
+   "slot": 6,
+   "sign": "𐛭",
+   "context": [
+    "𐘞𐙕𐘭",
+    "𐄁",
+    "𐛭",
+    "𐄇𐝫",
+    "𐘚𐙋",
+    "𐄇𐝫"
+   ],
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=196"
+  },
+  {
+   "face": "ZA11b",
+   "slot": 19,
+   "sign": "𐛭",
+   "context": [
+    "𐙂𐘂",
+    "𐄁",
+    "𐛭",
+    "𐄉",
+    "𐝫"
+   ],
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=196"
+  },
+  {
+   "face": "ZA18a",
+   "slot": 5,
+   "sign": "𐛭",
+   "context": [
+    "𐙂𐙭",
+    "𐄁",
+    "𐛭",
+    "𐄈",
+    "𐝂𐝂",
+    "𐙉𐝫"
+   ],
+   "hand": "ZA Scribe 1",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=214"
+  },
+  {
+   "face": "ZA28",
+   "slot": 2,
+   "sign": "𐝫𐛭",
+   "context": [
+    "𐝫",
+    "𐝫𐛭",
+    "𐄇𐝫",
+    "𐝫"
+   ],
+   "hand": "ZA Scribe 2",
+   "source": "https://lineara.xyz/papers/GORILA-Vol3.pdf#page=228"
+  }
+ ]
+}
