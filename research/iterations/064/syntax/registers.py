@@ -29,7 +29,7 @@ def links():
     """
     controls = {"A303","A624","A626","A627","AB030","AB120","AB131A","AB122","A100-102","A302","AB077"}
     for key, d in data.items():
-        if d["genre"] != "Tablet" or key == "KH79":
+        if d["genre"] != "Tablet" or key in {"KH79","KH105"}:
             continue
         t = d["tokens"]
         for n,x,alias,_,_ in t:
@@ -86,7 +86,7 @@ def study():
         for j in range(i+1,4):
             part=series[i:j]
             for k,d in data.items():
-                if d["genre"]!="Tablet" or k=="KH79":
+                if d["genre"]!="Tablet" or k in {"KH79","KH105"}:
                     continue
                 for n,x,*_ in d["tokens"]:
                     if part not in x:

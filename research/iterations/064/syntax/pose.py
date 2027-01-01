@@ -65,7 +65,7 @@ def ellipse(m, cx, y):
     return x
 
 
-def limits(m, cx):
+def limits(m, cx, extended=False):
     edge = [transform(m, x, y)[::-1] for y,x in KH41]
     assert all(p[0]<q[0] for p,q in zip(edge,edge[1:]))
     # A short upright crosses the lower arc in the drawing. Include
@@ -73,7 +73,8 @@ def limits(m, cx):
     remnant = [transform(m, p, q) for p in (148,159) for q in (454,485)]
     low_y, high_y = min(y for x,y in remnant), max(y for x,y in remnant)
     walls, hits = {}, []
-    for i in range(180,300):
+    heights = range(171,340) if extended else range(180,300)
+    for i in heights:
         y = i/10
         if not edge[0][0] <= y <= edge[-1][0]:
             continue

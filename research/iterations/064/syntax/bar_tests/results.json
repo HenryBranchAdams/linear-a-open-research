@@ -1,0 +1,862 @@
+{
+  "z3": "4.13.3.0",
+  "logic": "QF_LRA",
+  "variables": "x y shift",
+  "cases": {
+    "catalogue_fit_B_base": {
+      "status": "sat",
+      "values": {
+        "x": "45506",
+        "y": "189",
+        "shift": "4629"
+      }
+    },
+    "catalogue_fit_B_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "45506",
+        "y": "189",
+        "shift": "4629"
+      }
+    },
+    "catalogue_fit_B_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "45115",
+          "y": "199",
+          "shift": "4464"
+        }
+      }
+    },
+    "catalogue_fit_B_at": {
+      "status": "sat",
+      "values": {
+        "x": "43536",
+        "y": "245",
+        "shift": "879"
+      }
+    },
+    "catalogue_fit_B_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44787",
+        "y": "208",
+        "shift": "4140"
+      }
+    },
+    "catalogue_fit_B_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "45115",
+          "y": "199",
+          "shift": "4464"
+        }
+      }
+    },
+    "catalogue_fit_B_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "45506",
+        "y": "189",
+        "shift": "4629"
+      }
+    },
+    "catalogue_fit_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "45662",
+        "y": "223",
+        "shift": "4617"
+      }
+    },
+    "catalogue_fit_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "44092",
+        "y": "266",
+        "shift": "2122"
+      }
+    },
+    "catalogue_fit_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "45662",
+          "y": "223",
+          "shift": "4647"
+        }
+      }
+    },
+    "catalogue_fit_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "44092",
+        "y": "266",
+        "shift": "2110"
+      }
+    },
+    "catalogue_fit_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44544",
+        "y": "253",
+        "shift": "3491"
+      }
+    },
+    "catalogue_fit_K_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "45662",
+          "y": "223",
+          "shift": "4647"
+        }
+      }
+    },
+    "catalogue_fit_K_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44092",
+        "y": "266",
+        "shift": "2122"
+      }
+    },
+    "catalogue_fit_short_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "45702",
+        "y": "222",
+        "shift": "5326"
+      }
+    },
+    "catalogue_fit_short_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "43590",
+        "y": "281",
+        "shift": "324"
+      }
+    },
+    "catalogue_fit_short_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "43590",
+          "y": "281",
+          "shift": "324"
+        }
+      }
+    },
+    "catalogue_fit_short_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "43590",
+        "y": "281",
+        "shift": "297"
+      }
+    },
+    "catalogue_fit_short_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44440",
+        "y": "256",
+        "shift": "3861"
+      }
+    },
+    "catalogue_fit_short_K_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "43590",
+          "y": "281",
+          "shift": "324"
+        }
+      }
+    },
+    "catalogue_fit_short_K_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "43590",
+        "y": "281",
+        "shift": "324"
+      }
+    },
+    "native_fit_B_base": {
+      "status": "sat",
+      "values": {
+        "x": "44648",
+        "y": "212",
+        "shift": "1282"
+      }
+    },
+    "native_fit_B_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "45858",
+        "y": "180",
+        "shift": "4486"
+      }
+    },
+    "native_fit_B_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "44648",
+          "y": "212",
+          "shift": "1282"
+        }
+      }
+    },
+    "native_fit_B_at": {
+      "status": "sat",
+      "values": {
+        "x": "44648",
+        "y": "212",
+        "shift": "1271"
+      }
+    },
+    "native_fit_B_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44649",
+        "y": "212",
+        "shift": "1272"
+      }
+    },
+    "native_fit_B_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "44648",
+          "y": "212",
+          "shift": "1282"
+        }
+      }
+    },
+    "native_fit_B_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "45858",
+        "y": "180",
+        "shift": "4486"
+      }
+    },
+    "native_fit_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "46447",
+        "y": "200",
+        "shift": "4796"
+      }
+    },
+    "native_fit_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "45271",
+        "y": "233",
+        "shift": "3046"
+      }
+    },
+    "native_fit_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "46776",
+          "y": "171",
+          "shift": "2742"
+        }
+      }
+    },
+    "native_fit_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "46776",
+        "y": "171",
+        "shift": "2734"
+      }
+    },
+    "native_fit_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46769",
+        "y": "172",
+        "shift": "2736"
+      }
+    },
+    "native_fit_K_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "46776",
+          "y": "171",
+          "shift": "2742"
+        }
+      }
+    },
+    "native_fit_K_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "45271",
+        "y": "233",
+        "shift": "3041"
+      }
+    },
+    "native_fit_short_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "44718",
+        "y": "248",
+        "shift": "904"
+      }
+    },
+    "native_fit_short_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "46510",
+        "y": "198",
+        "shift": "5498"
+      }
+    },
+    "native_fit_short_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "46776",
+          "y": "171",
+          "shift": "3418"
+        }
+      }
+    },
+    "native_fit_short_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "44718",
+        "y": "248",
+        "shift": "904"
+      }
+    },
+    "native_fit_short_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44752",
+        "y": "248",
+        "shift": "938"
+      }
+    },
+    "native_fit_short_K_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "46776",
+          "y": "171",
+          "shift": "3418"
+        }
+      }
+    },
+    "native_fit_short_K_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46510",
+        "y": "198",
+        "shift": "5498"
+      }
+    },
+    "catalogue_clear_B_base": {
+      "status": "sat",
+      "values": {
+        "x": "45467",
+        "y": "190",
+        "shift": "3924"
+      }
+    },
+    "catalogue_clear_B_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "45467",
+        "y": "190",
+        "shift": "3924"
+      }
+    },
+    "catalogue_clear_B_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "44648",
+          "y": "212",
+          "shift": "3284"
+        }
+      }
+    },
+    "catalogue_clear_B_at": {
+      "status": "sat",
+      "values": {
+        "x": "43509",
+        "y": "246",
+        "shift": "163"
+      }
+    },
+    "catalogue_clear_B_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "43510",
+        "y": "246",
+        "shift": "164"
+      }
+    },
+    "catalogue_clear_B_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "44648",
+          "y": "212",
+          "shift": "3284"
+        }
+      }
+    },
+    "catalogue_clear_B_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "45467",
+        "y": "190",
+        "shift": "3924"
+      }
+    },
+    "catalogue_clear_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "45623",
+        "y": "224",
+        "shift": "3912"
+      }
+    },
+    "catalogue_clear_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "46761",
+        "y": "173",
+        "shift": "2483"
+      }
+    },
+    "catalogue_clear_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "44440",
+          "y": "256",
+          "shift": "2588"
+        }
+      }
+    },
+    "catalogue_clear_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "44057",
+        "y": "267",
+        "shift": "1332"
+      }
+    },
+    "catalogue_clear_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46196",
+        "y": "209",
+        "shift": "3362"
+      }
+    },
+    "catalogue_clear_K_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "44440",
+          "y": "256",
+          "shift": "2588"
+        }
+      }
+    },
+    "catalogue_clear_K_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46761",
+        "y": "173",
+        "shift": "2483"
+      }
+    },
+    "catalogue_clear_short_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "45662",
+        "y": "223",
+        "shift": "4620"
+      }
+    },
+    "catalogue_clear_short_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "45662",
+        "y": "223",
+        "shift": "4620"
+      }
+    },
+    "catalogue_clear_short_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "rightward",
+        "denial"
+      ],
+      "delete_one": {
+        "rightward": {
+          "x": "0",
+          "y": "0",
+          "shift": "-1"
+        },
+        "denial": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        }
+      }
+    },
+    "catalogue_clear_short_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "43917",
+        "y": "279",
+        "shift": "0"
+      }
+    },
+    "catalogue_clear_short_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "43587",
+        "y": "282",
+        "shift": "1/2"
+      }
+    },
+    "native_clear_B_base": {
+      "status": "sat",
+      "values": {
+        "x": "44648",
+        "y": "212",
+        "shift": "150"
+      }
+    },
+    "native_clear_B_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "44648",
+        "y": "212",
+        "shift": "150"
+      }
+    },
+    "native_clear_B_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "rightward",
+        "denial"
+      ],
+      "delete_one": {
+        "rightward": {
+          "x": "0",
+          "y": "0",
+          "shift": "-1"
+        },
+        "denial": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        }
+      }
+    },
+    "native_clear_B_at": {
+      "status": "sat",
+      "values": {
+        "x": "44648",
+        "y": "212",
+        "shift": "0"
+      }
+    },
+    "native_clear_B_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46165",
+        "y": "171",
+        "shift": "3466"
+      }
+    },
+    "native_clear_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "46589",
+        "y": "195",
+        "shift": "3402"
+      }
+    },
+    "native_clear_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "46604",
+        "y": "193",
+        "shift": "3303"
+      }
+    },
+    "native_clear_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "denial"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "denial": {
+          "x": "46541",
+          "y": "197",
+          "shift": "3451"
+        }
+      }
+    },
+    "native_clear_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "46776",
+        "y": "171",
+        "shift": "1424"
+      }
+    },
+    "native_clear_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46776",
+        "y": "171",
+        "shift": "1432"
+      }
+    },
+    "native_clear_K_unmoved": {
+      "status": "unsat",
+      "conflict": [
+        "common_mask",
+        "claim"
+      ],
+      "delete_one": {
+        "common_mask": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        },
+        "claim": {
+          "x": "46541",
+          "y": "197",
+          "shift": "3451"
+        }
+      }
+    },
+    "native_clear_K_unmoved_neg": {
+      "status": "sat",
+      "values": {
+        "x": "46604",
+        "y": "193",
+        "shift": "3303"
+      }
+    },
+    "native_clear_short_K_base": {
+      "status": "sat",
+      "values": {
+        "x": "44961",
+        "y": "241",
+        "shift": "1145"
+      }
+    },
+    "native_clear_short_K_minimum": {
+      "status": "sat",
+      "values": {
+        "x": "44961",
+        "y": "241",
+        "shift": "1145"
+      }
+    },
+    "native_clear_short_K_minimum_neg": {
+      "status": "unsat",
+      "conflict": [
+        "rightward",
+        "denial"
+      ],
+      "delete_one": {
+        "rightward": {
+          "x": "0",
+          "y": "0",
+          "shift": "-1"
+        },
+        "denial": {
+          "x": "0",
+          "y": "0",
+          "shift": "0"
+        }
+      }
+    },
+    "native_clear_short_K_at": {
+      "status": "sat",
+      "values": {
+        "x": "44766",
+        "y": "248",
+        "shift": "0"
+      }
+    },
+    "native_clear_short_K_at_neg": {
+      "status": "sat",
+      "values": {
+        "x": "44822",
+        "y": "245",
+        "shift": "57"
+      }
+    }
+  }
+}
