@@ -1,0 +1,177 @@
+{
+ "coverage": {
+  "faces": 792,
+  "faces_with_groups": 478,
+  "groups": 1362,
+  "grouped_stems": 672
+ },
+ "summary": {
+  "KA-NE": {
+   "exact": 0,
+   "literal_groups": 0,
+   "literal_stems": 0,
+   "encoded_groups": 0
+  },
+  "A-KA-NE": {
+   "exact": 0,
+   "literal_groups": 0,
+   "literal_stems": 0,
+   "encoded_groups": 0
+  },
+  "KI-PI-A314": {
+   "exact": 0,
+   "literal_groups": 0,
+   "literal_stems": 0,
+   "encoded_groups": 0
+  },
+  "KI-PI": {
+   "exact": 0,
+   "literal_groups": 1,
+   "literal_stems": 1,
+   "encoded_groups": 1
+  },
+  "PI-A314": {
+   "exact": 0,
+   "literal_groups": 0,
+   "literal_stems": 0,
+   "encoded_groups": 0
+  },
+  "KA-NA": {
+   "exact": 1,
+   "literal_groups": 3,
+   "literal_stems": 3,
+   "encoded_groups": 3
+  },
+  "A-KA-NA": {
+   "exact": 0,
+   "literal_groups": 0,
+   "literal_stems": 0,
+   "encoded_groups": 0
+  }
+ },
+ "hits": {
+  "KA-NE": [],
+  "A-KA-NE": [],
+  "KI-PI-A314": [],
+  "KI-PI": [
+   {
+    "face": "KH 10",
+    "stem": "KH 10",
+    "genre": "Tablet",
+    "index": 3,
+    "form": "A-KI-PI-E-TE",
+    "classes": [
+     "sure-reading",
+     "sure-reading",
+     "sure-reading",
+     "sure-reading",
+     "sure-reading"
+    ],
+    "signs": [
+     "A",
+     "KI",
+     "PI",
+     "E",
+     "TE"
+    ],
+    "exact": false,
+    "spelling_positions": [
+     1
+    ],
+    "sign_positions": [
+     1
+    ],
+    "previous": [
+     "A"
+    ],
+    "url": "https://sigla.phis.me/document/KH%2010/index-word.html"
+   }
+  ],
+  "PI-A314": [],
+  "KA-NA": [
+   {
+    "face": "HT 123b",
+    "stem": "HT 123",
+    "genre": "Tablet",
+    "index": 5,
+    "form": "KA-NA[",
+    "classes": [
+     "sure-reading",
+     "sure-reading"
+    ],
+    "signs": [
+     "KA",
+     "NA"
+    ],
+    "exact": false,
+    "spelling_positions": [
+     0
+    ],
+    "sign_positions": [
+     0
+    ],
+    "previous": [
+     null
+    ],
+    "url": "https://sigla.phis.me/document/HT%20123b/index-word.html"
+   },
+   {
+    "face": "HT 23a",
+    "stem": "HT 23",
+    "genre": "Tablet",
+    "index": 0,
+    "form": "KA-NA",
+    "classes": [
+     "sure-reading",
+     "sure-reading"
+    ],
+    "signs": [
+     "KA",
+     "NA"
+    ],
+    "exact": true,
+    "spelling_positions": [
+     0
+    ],
+    "sign_positions": [
+     0
+    ],
+    "previous": [
+     null
+    ],
+    "url": "https://sigla.phis.me/document/HT%2023a/index-word.html"
+   },
+   {
+    "face": "KH Wc 2005",
+    "stem": "KH Wc 2005",
+    "genre": "Roundel",
+    "index": 0,
+    "form": "KA-NA-NI-TI",
+    "classes": [
+     "sure-reading",
+     "sure-reading",
+     "sure-reading",
+     "sure-reading"
+    ],
+    "signs": [
+     "KA",
+     "NA",
+     "NI",
+     "TI"
+    ],
+    "exact": false,
+    "spelling_positions": [
+     0
+    ],
+    "sign_positions": [
+     0
+    ],
+    "previous": [
+     null
+    ],
+    "url": "https://sigla.phis.me/document/KH%20Wc%202005/index-word.html"
+   }
+  ],
+  "A-KA-NA": []
+ }
+}
