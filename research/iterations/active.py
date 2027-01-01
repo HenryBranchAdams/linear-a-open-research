@@ -22,8 +22,10 @@ STEPS = """
 062/extension/independent/seals/order.py
 062/extension/independent/seals/paforms.py
 062/extension/independent/seals/paseja.py
+062/extension/independent/seals/sare.py
 062/extension/independent/seals/strokes.py
 062/extension/independent/seals/transfer.py
+062/extension/independent/seals/villa.py
 062/extension/independent/seals/wu_score.py
 062/extension/independent/seals/za.py
 062/extension/independent/test_coverage.py
@@ -51,6 +53,9 @@ STEPS = """
 064/challenge/collation/check.py
 064/challenge/field/check.py
 064/challenge/incidence.py
+064/challenge/revision/compare.py
+064/challenge/revision/pressure.py
+064/challenge/revision/value.py
 064/challenge/units.py
 064/surface/check.py
 064/syntax/bars.py
@@ -62,6 +67,7 @@ STEPS = """
 065/adversary/check.py
 065/adversary/check_sara.py
 065/common/pair.py
+065/common/width.py
 065/contra/compare.py
 065/cross.py
 065/deduct.py
@@ -79,6 +85,7 @@ STEPS = """
 066/surfaces/fr/check.py
 066/surfaces/syme/check.py
 066/surfaces/syme/thera/check.py
+067/affix/verify_affix.py
 """.strip().splitlines()
 
 
