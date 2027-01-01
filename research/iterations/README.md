@@ -4,7 +4,7 @@
 
 ## Current campaigns
 
-One command in the Python 3.12 environment runs the released suites and all integrated active checks from a clean checkout. Use `python3 -B research/iterations/active.py --all`. Omit `--all` for open work alone. A passing replay does not elevate a working hypothesis. The [00:39 UTC review](reviews/2027-01-01T0039.md) distinguishes decisions and pending work.
+One command in the Python 3.12 environment runs the released suites and all integrated active checks from a clean checkout. Use `python3 -B research/iterations/active.py --all`. Omit `--all` for open work alone. A passing replay does not elevate a working hypothesis. The [00:46 UTC review](reviews/2027-01-01T0046.md) distinguishes decisions and pending work.
 
 | Working record | Principal evidence |
 |---|---|

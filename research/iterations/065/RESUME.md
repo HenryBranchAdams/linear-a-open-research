@@ -10,4 +10,4 @@
 
 The [heading test](heading/REPORT.md) supports an initial scope for A-DU. [ZA 10a](heading/ALTERNATIONS.md) drives [C067](../067/RESUME.md). [KH 11](306/REPORT.md) shares a damaged pair with KH 4. Do not restore a number on KH 22.
 
-[HT 93 and HT 102](common/REPORT.md) and the [independent challenge](contra/READING.md) exclude a common exact rate under the stated scopes. A possible [balancing tail](common/WRAP.md) changes with available height. **Next** compare the [separate width test](contra/width/PLAN.md) and [surface traces](contra/width/TRACE_PLAN.md). Seek another account where the two possible dot readings make different predictions.
+[HT 93 and HT 102](common/REPORT.md) and the [independent challenge](contra/READING.md) exclude a common exact rate under the stated scopes. A possible [balancing tail](common/WRAP.md) changes with available height. [The independent placement and trace check](contra/width/REVIEW.md) leaves a compressed entry possible but unrecovered. **Next** check the [named personnel proposal](../062/baskets/LINK.md). Seek another account where the two possible dot readings make different predictions.
