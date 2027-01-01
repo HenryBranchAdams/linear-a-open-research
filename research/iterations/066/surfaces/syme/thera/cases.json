@@ -1,0 +1,1016 @@
+{
+  "queries": {
+    "n12_base": {
+      "assignments": 455,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_block_one100": {
+      "assignments": 0,
+      "core": [
+        "bar_domain",
+        "one_enclosure",
+        "value_first",
+        "value_second",
+        "query",
+        "block0",
+        "block1",
+        "block2",
+        "block3"
+      ],
+      "deletion_witnesses": {
+        "bar_domain": {
+          "b1": "10",
+          "b2": "-10",
+          "c": "4",
+          "q1": "100",
+          "q2": "0"
+        },
+        "block0": {
+          "b1": "0",
+          "b2": "0",
+          "c": "3",
+          "q1": "100",
+          "q2": "0"
+        },
+        "block1": {
+          "b1": "10",
+          "b2": "0",
+          "c": "1",
+          "q1": "100",
+          "q2": "0"
+        },
+        "block2": {
+          "b1": "10",
+          "b2": "0",
+          "c": "2",
+          "q1": "100",
+          "q2": "0"
+        },
+        "block3": {
+          "b1": "10",
+          "b2": "0",
+          "c": "5",
+          "q1": "100",
+          "q2": "0"
+        },
+        "one_enclosure": {
+          "b1": "10",
+          "b2": "0",
+          "c": "9/2",
+          "q1": "100",
+          "q2": "0"
+        },
+        "query": {
+          "b1": "12",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "7",
+          "b2": "0",
+          "c": "5",
+          "q1": "100",
+          "q2": "0"
+        },
+        "value_second": {
+          "b1": "0",
+          "b2": "4",
+          "c": "3",
+          "q1": "100",
+          "q2": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "n12_block_one120": {
+      "assignments": 0,
+      "core": [
+        "bar_domain",
+        "one_enclosure",
+        "value_first",
+        "value_second",
+        "query",
+        "block0",
+        "block1",
+        "block2",
+        "block3"
+      ],
+      "deletion_witnesses": {
+        "bar_domain": {
+          "b1": "12",
+          "b2": "-10",
+          "c": "4",
+          "q1": "120",
+          "q2": "0"
+        },
+        "block0": {
+          "b1": "2",
+          "b2": "0",
+          "c": "3",
+          "q1": "120",
+          "q2": "0"
+        },
+        "block1": {
+          "b1": "12",
+          "b2": "0",
+          "c": "1",
+          "q1": "120",
+          "q2": "0"
+        },
+        "block2": {
+          "b1": "12",
+          "b2": "0",
+          "c": "2",
+          "q1": "120",
+          "q2": "0"
+        },
+        "block3": {
+          "b1": "12",
+          "b2": "0",
+          "c": "5",
+          "q1": "120",
+          "q2": "0"
+        },
+        "one_enclosure": {
+          "b1": "12",
+          "b2": "0",
+          "c": "9/2",
+          "q1": "120",
+          "q2": "0"
+        },
+        "query": {
+          "b1": "12",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "7",
+          "b2": "0",
+          "c": "5",
+          "q1": "120",
+          "q2": "0"
+        },
+        "value_second": {
+          "b1": "2",
+          "b2": "4",
+          "c": "3",
+          "q1": "120",
+          "q2": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "n12_block_replacing100": {
+      "assignments": 0,
+      "core": [
+        "value_first",
+        "value_second",
+        "query",
+        "block0"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "b1": "0",
+          "b2": "0",
+          "c": "3",
+          "q1": "100",
+          "q2": "0"
+        },
+        "query": {
+          "b1": "-1",
+          "b2": "-101/10",
+          "c": "4",
+          "q1": "-10",
+          "q2": "-1"
+        },
+        "value_first": {
+          "b1": "-1",
+          "b2": "0",
+          "c": "3",
+          "q1": "100",
+          "q2": "0"
+        },
+        "value_second": {
+          "b1": "0",
+          "b2": "-1",
+          "c": "3",
+          "q1": "100",
+          "q2": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "n12_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "query"
+      ],
+      "deletion_witnesses": {
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "5",
+          "q1": "0",
+          "q2": "0"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "2",
+          "b2": "0",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n12_one100": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 3,
+        "q1": 100,
+        "q2": 0
+      }
+    },
+    "n12_one120": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "b1": 2,
+        "b2": 0,
+        "c": 3,
+        "q1": 120,
+        "q2": 0
+      }
+    },
+    "n12_replacing100": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 3,
+        "q1": 100,
+        "q2": 0
+      }
+    },
+    "n12_sum220": {
+      "assignments": 26,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 12,
+        "c": 3,
+        "q1": 100,
+        "q2": 120
+      }
+    },
+    "n12_sum_over220": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "query"
+      ],
+      "deletion_witnesses": {
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "5",
+          "q1": "0",
+          "q2": "0"
+        },
+        "use_once": {
+          "b1": "221/10",
+          "b2": "0",
+          "c": "5",
+          "q1": "221",
+          "q2": "0"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "0",
+          "c": "5",
+          "q1": "221",
+          "q2": "0"
+        },
+        "value_second": {
+          "b1": "0",
+          "b2": "0",
+          "c": "4",
+          "q1": "0",
+          "q2": "221"
+        }
+      },
+      "status": "unsat"
+    },
+    "n12_two_positive": {
+      "assignments": 354,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 1,
+        "c": 3,
+        "q1": 100,
+        "q2": 10
+      }
+    },
+    "n12_without_duplicate": {
+      "assignments": 455,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_without_one100": {
+      "assignments": 451,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_without_one120": {
+      "assignments": 451,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_without_replacing100": {
+      "assignments": 454,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_without_sum220": {
+      "assignments": 429,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_without_sum_over220": {
+      "assignments": 455,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n12_without_two_positive": {
+      "assignments": 101,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n13_base": {
+      "assignments": 525,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n13_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "query"
+      ],
+      "deletion_witnesses": {
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "5",
+          "q1": "0",
+          "q2": "0"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "2",
+          "b2": "0",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n13_no_hundred": {
+      "assignments": 315,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n13_no_hundred_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "query"
+      ],
+      "deletion_witnesses": {
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "5",
+          "q1": "0",
+          "q2": "0"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "2",
+          "b2": "0",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n13_no_hundred_free": {
+      "assignments": 315,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n13_without_duplicate": {
+      "assignments": 525,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n14_base": {
+      "assignments": 600,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n14_block_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "query",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "b1": "2",
+          "b2": "12",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        },
+        "block1": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "4",
+          "q1": "0",
+          "q2": "100"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "12",
+          "b2": "0",
+          "c": "7/2",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n14_duplicate": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "b1": 2,
+        "b2": 12,
+        "c": 3,
+        "q1": 120,
+        "q2": 120
+      }
+    },
+    "n14_no_hundred": {
+      "assignments": 360,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n14_no_hundred_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "independent",
+        "query"
+      ],
+      "deletion_witnesses": {
+        "independent": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "1",
+          "q1": "0",
+          "q2": "0"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "12",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "12",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "12",
+          "b2": "0",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n14_no_hundred_free": {
+      "assignments": 360,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n14_without_duplicate": {
+      "assignments": 598,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n23_base": {
+      "assignments": 1500,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n23_block_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "query",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "b1": "2",
+          "b2": "12",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        },
+        "block1": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "4",
+          "q1": "0",
+          "q2": "100"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "12",
+          "b2": "0",
+          "c": "7/2",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n23_duplicate": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "b1": 2,
+        "b2": 12,
+        "c": 3,
+        "q1": 120,
+        "q2": 120
+      }
+    },
+    "n23_no_hundred": {
+      "assignments": 900,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n23_no_hundred_duplicate": {
+      "assignments": 0,
+      "core": [
+        "use_once",
+        "value_first",
+        "value_second",
+        "independent",
+        "query"
+      ],
+      "deletion_witnesses": {
+        "independent": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "1",
+          "q1": "0",
+          "q2": "0"
+        },
+        "use_once": {
+          "b1": "12",
+          "b2": "12",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "12",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "12",
+          "b2": "0",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n23_no_hundred_free": {
+      "assignments": 900,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n23_without_duplicate": {
+      "assignments": 1498,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n24_base": {
+      "assignments": 1625,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n24_block_duplicate": {
+      "assignments": 0,
+      "core": [
+        "one_enclosure",
+        "value_first",
+        "value_second",
+        "query",
+        "block0",
+        "block1",
+        "block2",
+        "block3",
+        "block4"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "b1": "2",
+          "b2": "12",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        },
+        "block1": {
+          "b1": "12",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "block2": {
+          "b1": "12",
+          "b2": "12",
+          "c": "1",
+          "q1": "120",
+          "q2": "120"
+        },
+        "block3": {
+          "b1": "12",
+          "b2": "12",
+          "c": "2",
+          "q1": "120",
+          "q2": "120"
+        },
+        "block4": {
+          "b1": "12",
+          "b2": "12",
+          "c": "5",
+          "q1": "120",
+          "q2": "120"
+        },
+        "one_enclosure": {
+          "b1": "12",
+          "b2": "12",
+          "c": "9/2",
+          "q1": "120",
+          "q2": "120"
+        },
+        "query": {
+          "b1": "0",
+          "b2": "0",
+          "c": "5",
+          "q1": "0",
+          "q2": "0"
+        },
+        "value_first": {
+          "b1": "0",
+          "b2": "2",
+          "c": "4",
+          "q1": "120",
+          "q2": "120"
+        },
+        "value_second": {
+          "b1": "2",
+          "b2": "0",
+          "c": "3",
+          "q1": "120",
+          "q2": "120"
+        }
+      },
+      "status": "unsat"
+    },
+    "n24_duplicate": {
+      "assignments": 5,
+      "status": "sat",
+      "witness": {
+        "b1": 2,
+        "b2": 12,
+        "c": 3,
+        "q1": 120,
+        "q2": 120
+      }
+    },
+    "n24_no_hundred": {
+      "assignments": 975,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n24_no_hundred_duplicate": {
+      "assignments": 3,
+      "status": "sat",
+      "witness": {
+        "b1": 12,
+        "b2": 12,
+        "c": 1,
+        "q1": 120,
+        "q2": 120
+      }
+    },
+    "n24_no_hundred_free": {
+      "assignments": 972,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    },
+    "n24_without_duplicate": {
+      "assignments": 1620,
+      "status": "sat",
+      "witness": {
+        "b1": 0,
+        "b2": 0,
+        "c": 1,
+        "q1": 0,
+        "q2": 0
+      }
+    }
+  },
+  "solver": "4.13.3.0"
+}
