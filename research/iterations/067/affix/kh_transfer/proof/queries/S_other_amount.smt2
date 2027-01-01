@@ -1,0 +1,52 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const X Real)
+(declare-const W Real)
+(declare-const L Real)
+(declare-const R Real)
+(declare-const E Real)
+(declare-const B Real)
+(declare-const M Real)
+(declare-const H Real)
+(declare-const U Real)
+(declare-const V Real)
+(declare-const C Real)
+(declare-const N Real)
+(declare-const D Real)
+(declare-const A Real)
+(declare-const J Real)
+(declare-const T Real)
+(declare-const P Real)
+(declare-const K Real)
+(declare-const S Real)
+(declare-const Y Real)
+; flag_C
+(assert (or (= C 0) (= C 1)))
+; flag_N
+(assert (or (= N 0) (= N 1)))
+; flag_D
+(assert (or (= D 0) (= D 1)))
+; flag_A
+(assert (or (= A 0) (= A 1)))
+; flag_J
+(assert (or (= J 0) (= J 1)))
+; flag_T
+(assert (or (= T 0) (= T 1)))
+; flag_P
+(assert (or (= P 0) (= P 1)))
+; flag_K
+(assert (or (= K 0) (= K 1)))
+; flag_S
+(assert (or (= S 0) (= S 1)))
+; flag_Y
+(assert (or (= Y 0) (= Y 1)))
+; three
+(assert (=> (= T 0) (= P 0)))
+; distinct
+(assert (= S 1))
+; KH7a_B
+(assert (=> (= K 1) (= S 0)))
+; varies
+(assert (= K 0))
+(check-sat)
+(get-value (X W L R E B M H U V C N D A J T P K S Y))
