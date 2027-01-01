@@ -1,0 +1,21 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const k Real)
+(declare-const m Real)
+(declare-const z Real)
+(declare-const d Real)
+(declare-const h Real)
+(declare-const x Real)
+(declare-const t Real)
+(declare-const u Real)
+(declare-const s Real)
+(declare-const r Real)
+(declare-const j Real)
+(declare-const e Real)
+; tens
+(assert (or (= x 0) (= x 10)))
+; units
+(assert (or (= z 0) (= z 2)))
+; all
+(assert (= (+ 62 20 7 18 4 x z) 110))
+(check-sat)

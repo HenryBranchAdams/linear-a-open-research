@@ -1,0 +1,54 @@
+# Did an erased entry survive in a closing figure?
+
+1 January 2027 UTC. Retrospective, registered in PLAN.md with CONTROLS.md, ROUND.md, OFFSET.md and RUB.md. See the [physical record](LEDGER.md), [first photo pass](FIRST.md) and [control inventory](controls.tsv). Run `python3 -B research/iterations/062/baskets/reviewer/cancellation/check.py` with the C049 reader. Its underlying *mwenge/lineara.xyz* derivative (see repository attribution) does not preserve every qualified or erased mark.
+
+## HT 127b.4–7
+
+On the leading GORILA reading the last figure behaves exactly like the sum **including** the erased entry. The photograph does not independently establish that entry’s amount. The autopsy-based apparatus places lines .6–7 on an erasure but leaves the earlier closing text unknown.
+
+|Fields in the lower block|Proposed function|
+|---|---|
+|b.3 ]vacat / b.4 KU-RỌ *307 156|Break, subtotal in class *307, 156|
+|b.4–5 KU 7̣2, *572 24, *545 15|Further postings by class, 72, 24, 15|
+|b.6 *301? 11 ⟦*545? 1̣4̣⟧|11, then an erased entry possibly 14|
+|b.7 KU-RO 292|Combined count, 292|
+
+“Carry 156 for *307. Count 72 under KU, 24 under *572, 15 under KI+MU, 11 under *301 and possibly another 14 under KI+MU. Together 292.” The writer may have struck the last entry after totaling. Alternatively, the writer may have kept the full assessment while canceling a line already dealt with or recopied a gross amount after striking it. The human component of *572 is insufficient to identify a personnel count. [Montecchi 2019](http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf), p. 165, points to fractional postings under KU and *301 elsewhere. Neither direction nor a common unit follows.
+
+1. Let each of the six numbers contribute once or zero times. Of the 64 masks on the leading reading, only all-in reaches 292. Latest visible rows give 278. Reinstating an extra ten for KU gives 288 or 302. Neither replacing 15 by 14 nor replacing 11 by 14 works. The earlier 13[ is above a vacant interval. Adding exactly 13 to the five visible amounts gives 291. Excluding the subtotal 156 leaves 122 or 136. A missing posting or a broken boundary changes the result.
+2. [variants.tsv](variants.tsv) crosses the legacy Peruzzi print with the current edition as a sensitivity test. Mask bits are old prefix 3 if used, 156, KU, 24, first *545, 11, last *545 14. The old printed 3 + 156 + 82 + 24 + 16 + 11 also gives 292. Peruzzi's drawing actually shows five units in place of the print's six, and the joined tablet puts KU-RỌ where the old print had [ ] 3. Mixing sources also lets 82, 16 and the erased 14 close by skipping 11. Early and late sums cannot independently confirm their components.
+3. Z3 checks discrete readings over reals, varying each posting or explicit outside contribution h separately. Even granting a common erasure u before both extant lines, deletion of the distinct .6 item r can occur before or after the gross amount is written at s. Both orders have witnesses. Only a behavioral rule can require a later total to be recomputed solely from live postings.
+
+## Tablet controls
+
+The 33 HT tablet faces with raw AB81–02 in C049 align to C061 editions including 131b with the compound only. In controls.tsv each page is the right-hand page of a pair in GORILA I. Overview photographs and facsimiles were inspected along with normalized apparatus and V 71–74. Only 127b retained doubled brackets in the projected subset. Reported corrections follow explicit notes or marked strokes. The half-tone scans do not generally permit independent depth judgments. Indexed hands distinguish 94a (9), 102 (5) and 118 (3). No hand indexed for 9a or 127b.
+
+* [HT 9a.6](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=55) is the strongest ordering control. The facsimile puts one upright against the last horizontal ten just before the two-part fraction. The apparatus explicitly dates the unit **after** that fraction. Local reconstruction gives KU-RO 30 JE, then KU-RO 31 JE. No intervening business event follows. With equal first and last JE the rows 5 JE, 10, 4, 2, 2 J, 2 J, 4 E give 29 + JE + 2J + E. For positive J,E and J+E < 1 the new amount is impossible since 2J+E < 2. The earlier amount works if 2J+E=1, e.g. J=2/5 and E=1/5. At J=1/2 neither works. At J=1/2 E=1/4 the rows total 31, between 30¾ and 31¾. The later figure is **farther** from that sum. The companion HT 9b's seven integers do give 24.
+* [HT 94a.1–3](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=187) shows 20 after the boat-shaped sign, two erased units and a possible erased ten over the surviving column. With 62, 7, 18, 4 fixed, the surviving count gives 111 against 110. Restoring two units, ten or both gives 113, 121, 123. They need not have coexisted. This particular cancellation cannot explain a one-unit discrepancy.
+* [HT 118.4](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=237) permits a fifth unit or an erased fifth. The four primaries give 35 or 36 against 30, the marked KI side 15 against 15[. On HT 102.3 two qualified uprights under the first two tens of 33 do not specify the previous amount. Likewise HT 123b.6 (possible units under fresh erasure) and HT 11a.1–2 (rewritten labels). On HT 104 the end of .4 has unread erasure. At J=1/2, 45 J + 20 J + 29 = 95, without recovering any earlier posting.
+
+These controls reject a universal latest-state sum on those flat scopes. No second ordered pair of specific cancellation and recomputed closing is independently readable.
+
+## The 14 on a different object
+
+[HT 10a, I 20–21](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=56) has U-*325-ZA 10 ⟦4⟧ in .3 and U-*325-ZA 4 in the cramped interline .2a. The facsimile gives a ten and faint two-by-two uprights, beside a clearer interlinear pair of pairs. The editors identify .2a as later than DA-RE 16 J and allow an underlying amount. Both faces have been reused. Montecchi 2019, pp. 285–286, reconstructs a transfer of four from below *301 6 to above it. The edition secures the cancellation and relative insertion after DA-RE. It does not date the insertion relative to cancellation or prove *301 heads a new account. No aggregate is written. At J=1/2, either the reconstructed 14 before or 10 plus 4 after gives 54 under flat addition. Treating the projected reader's 14 plus 4 as two live amounts gives 58.
+
+On [HT 85a](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=131), U-*325-ZA occurs once for 6. Of the three shared labels, HT 10a DA-RI-DA 8 to HT 85a 12 matches only the interlinear U-*325-ZA 4 to 6 (both 2/3), neither 10 to 6 nor 14 to 6. DA-RE 16 J to 4 defeats that multiplier at any positive J. HT 85a closes at 66 with the seven rows as written, with an apparent seventh unit identified as a nail mark. No evidence of movement of the same quantities between tablets. The apparent count of people versus fractional postings further weakens common units.
+
+A conservative transfer on HT 127b, KU 82 and *545 4 changing to 72 and 14, would keep 292 throughout until erasure. It needs an original 4, a ten inserted on its left and linked reduction in a different label. The inserted amount lacks the independent counterpart seen on HT 10a. Finding a distinctly newer ten beside four older units at b.6 would support that rival. An earlier 302 under 292 would fit an earlier state with 82 and 14. A newly readable canceled number other than 14 defeats the specific 72 gross reading. None of these amounts is supplied to the edition.
+
+## Cancellation on a non-tablet
+
+[Hallager, Godart and Olivier, BCH 113 (1989), 431–437](https://doi.org/10.3406/bch.1989.4733). The online PDF was inaccessible, but the public page images were examined. [Fig. 2](https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733?pageId=T1_432) has six ordinary arrows around HT Wc 3024 and one bracketed arrow below the animal sign. The number is two rows of three uprights. Fig. 6 photographs the obliterated impression. The dark reproduction cannot show all details of the operation. [P. 434](https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733?pageId=T1_434) and [p. 436 n. 25](https://www.persee.fr/doc/bch_0007-4217_1989_num_113_2_4733?pageId=T1_436) give specific autopsy evidence. One of seven impressions of **one** lentoid, Levi type 112, was filled with clay and smoothed. Fine streaks continued from the filler onto the original surface. No impression survives in full. The stamp pressure made writing *21f more difficult, and the writing shows little finger damage. The likely order is sealing before inscription, with the plug after the extra impression. The evidence does not require plugging before writing the six.
+
+A-RA-TU-ṂẸ / *21f 6, “A-RA-TU-ME, six ewes.” The number matches the live count (1/1) and contradicts counting all impressions made (0/1). The leading role could belong to a person or an account. A handler intended six and corrected one extra stamp, or a transaction originally for seven was reduced. No superseded written seven. No KU-RO on this object. This directly supports a live count in one stamping practice, in tension with a general rule that erasures stay in totals. It cannot establish how the scribe of HT 127b treated a canceled written posting.
+
+[GORILA II 94–95](https://lineara.xyz/papers/GORILA-Vol2.pdf#page=154) gives PH Wc 39 (HM 1489) with JA-DI on a and RO on b, no integer. BCH p. 436 n. 26 describes rubbing away an impression with a finger, unlike plugging. The photographs show faces and cannot establish the rim sequence. No numeral to score. Other comparisons in BCH p. 436 are useful limitations.
+
+|Object|Written amount|Impressions and status|
+|---|---|---|
+|GO Wc 1b|*23M 5|Five per BCH and [SigLA](https://phis.me/sigla/document/GO%20Wc%201b/index-0.html), CMS II,6 no. 159. Another integer count match, no ordered correction.|
+|PH Wc 41, HM 1530|VIN 1 J, II 95|One per BCH, two per Montecchi 2019 pp. 228–230, four on [SigLA](https://phis.me/sigla/document/PH%20Wc%2041/index-0.html) citing CMS II,5 no. 97. The published face is inadequate to resolve rim counts. For 0 < J < 1 a strict unit per impression fails for all three.|
+|MA Wc ⟨5⟩|Grain with E, 4, [II 88](https://lineara.xyz/papers/GORILA-Vol2.pdf#page=148)|BCH reports one in Chapouthier but suspects two from the copy and photo. Montecchi takes one. At E=¼, 4E gives one. At E=½ it gives two. The inferred equality is sensitive to choices on both sides. The artifact was unlocated in the 1989 account.|
+
+The catalogs and scholarship are witnesses to the same objects. The 1989 suggestion to take 1 J as a lot, and the 2019 proposal of an unwritten J on a marginal stamp, each require a separate assumption. Next check HM 1530 against unpublished or published rim photographs and the seal catalog. Even a secure stamp count cannot by itself choose who delivered or who received.
