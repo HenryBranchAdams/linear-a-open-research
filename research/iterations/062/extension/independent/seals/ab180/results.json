@@ -1,0 +1,960 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "Q X Y",
+  "cases": {
+    "KN_regular": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_regular_bulk_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "100",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "KN_regular_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_regular_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "6",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_regular_small_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_regular_one_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_regular_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_regular_packet_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "15",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "KN_regular_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_bulk_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_small_no": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_one_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_packet_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "15",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_absent_trace_witnesses_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "7",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_bulk_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_small_no": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_one_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_packet_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "15",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "KN_irregular_witnesses_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "10",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edited": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edited_bulk_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "100",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "2",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edited_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edited_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edited_small_no": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "opposite"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "7",
+          "X": "0",
+          "Y": "0"
+        },
+        "opposite": {
+          "Q": "2",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edited_one_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "1",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "2",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edited_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edited_packet_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "15",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "2",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edited_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edge": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edge_bulk_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "100",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edge_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "8",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edge_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "6",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edge_small_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edge_one_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "1",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edge_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_edge_packet_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "15",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_edge_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified_bulk_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "100",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_qualified_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "6",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified_small_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified_one_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "1",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_qualified_packet_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "15",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "9",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_qualified_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "9",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_bulk_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_bulk_no": {
+      "status": "sat",
+      "values": {
+        "Q": "15",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_small_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_small_no": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_one_yes": {
+      "status": "unsat",
+      "conflict": [
+        "Q_domain",
+        "test"
+      ],
+      "delete_one": {
+        "Q_domain": {
+          "Q": "1",
+          "X": "0",
+          "Y": "0"
+        },
+        "test": {
+          "Q": "105",
+          "X": "0",
+          "Y": "0"
+        }
+      }
+    },
+    "CH_irregular_witnesses_one_no": {
+      "status": "sat",
+      "values": {
+        "Q": "105",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_packet_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "15",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "CH_irregular_witnesses_packet_no": {
+      "status": "sat",
+      "values": {
+        "Q": "2",
+        "X": "0",
+        "Y": "0"
+      }
+    },
+    "edited_a1_a2_yes": {
+      "status": "unsat",
+      "conflict": [
+        "X_domain",
+        "Y_domain",
+        "test"
+      ],
+      "delete_one": {
+        "X_domain": {
+          "Q": "0",
+          "X": "0",
+          "Y": "2"
+        },
+        "Y_domain": {
+          "Q": "0",
+          "X": "2",
+          "Y": "3"
+        },
+        "test": {
+          "Q": "0",
+          "X": "2",
+          "Y": "2"
+        }
+      }
+    },
+    "edited_a1_a2_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "edited_a1_b_yes": {
+      "status": "unsat",
+      "conflict": [
+        "X_domain",
+        "Y_domain",
+        "test"
+      ],
+      "delete_one": {
+        "X_domain": {
+          "Q": "0",
+          "X": "0",
+          "Y": "2"
+        },
+        "Y_domain": {
+          "Q": "0",
+          "X": "2",
+          "Y": "3"
+        },
+        "test": {
+          "Q": "0",
+          "X": "2",
+          "Y": "2"
+        }
+      }
+    },
+    "edited_a1_b_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "edited_c_a2_yes": {
+      "status": "unsat",
+      "conflict": [
+        "X_domain",
+        "Y_domain",
+        "test"
+      ],
+      "delete_one": {
+        "X_domain": {
+          "Q": "0",
+          "X": "0",
+          "Y": "2"
+        },
+        "Y_domain": {
+          "Q": "0",
+          "X": "2",
+          "Y": "3"
+        },
+        "test": {
+          "Q": "0",
+          "X": "2",
+          "Y": "2"
+        }
+      }
+    },
+    "edited_c_a2_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "edited_c_b_yes": {
+      "status": "unsat",
+      "conflict": [
+        "X_domain",
+        "Y_domain",
+        "test"
+      ],
+      "delete_one": {
+        "X_domain": {
+          "Q": "0",
+          "X": "0",
+          "Y": "2"
+        },
+        "Y_domain": {
+          "Q": "0",
+          "X": "2",
+          "Y": "3"
+        },
+        "test": {
+          "Q": "0",
+          "X": "2",
+          "Y": "2"
+        }
+      }
+    },
+    "edited_c_b_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "edited_pair": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "regular_breaks_a1_a2_yes": {
+      "status": "unsat",
+      "conflict": [
+        "X_domain",
+        "Y_domain",
+        "test"
+      ],
+      "delete_one": {
+        "X_domain": {
+          "Q": "0",
+          "X": "0",
+          "Y": "2"
+        },
+        "Y_domain": {
+          "Q": "0",
+          "X": "2",
+          "Y": "3"
+        },
+        "test": {
+          "Q": "0",
+          "X": "2",
+          "Y": "2"
+        }
+      }
+    },
+    "regular_breaks_a1_a2_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "regular_breaks_a1_b_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "3"
+      }
+    },
+    "regular_breaks_a1_b_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "2"
+      }
+    },
+    "regular_breaks_c_a2_yes": {
+      "status": "unsat",
+      "conflict": [
+        "X_domain",
+        "Y_domain",
+        "test"
+      ],
+      "delete_one": {
+        "X_domain": {
+          "Q": "0",
+          "X": "0",
+          "Y": "2"
+        },
+        "Y_domain": {
+          "Q": "0",
+          "X": "8",
+          "Y": "9"
+        },
+        "test": {
+          "Q": "0",
+          "X": "9",
+          "Y": "2"
+        }
+      }
+    },
+    "regular_breaks_c_a2_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "2"
+      }
+    },
+    "regular_breaks_c_b_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "2",
+        "Y": "3"
+      }
+    },
+    "regular_breaks_c_b_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "9"
+      }
+    },
+    "regular_breaks_pair": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "9"
+      }
+    },
+    "regular_all_a1_a2_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "5",
+        "Y": "6"
+      }
+    },
+    "regular_all_a1_a2_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "6"
+      }
+    },
+    "regular_all_a1_b_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "5",
+        "Y": "6"
+      }
+    },
+    "regular_all_a1_b_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "6"
+      }
+    },
+    "regular_all_c_a2_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "5",
+        "Y": "6"
+      }
+    },
+    "regular_all_c_a2_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "6"
+      }
+    },
+    "regular_all_c_b_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "5",
+        "Y": "6"
+      }
+    },
+    "regular_all_c_b_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "6"
+      }
+    },
+    "regular_all_pair": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "X": "9",
+        "Y": "9"
+      }
+    }
+  }
+}

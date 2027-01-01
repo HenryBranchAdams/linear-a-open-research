@@ -1,0 +1,13 @@
+condition,CH164,CH165,assignments,smaller,equal,larger
+edited,a1,a2,1,0,1,0
+edited,a1,b,1,0,1,0
+edited,c,a2,1,0,1,0
+edited,c,b,1,0,1,0
+regular_breaks,a1,a2,1,0,1,0
+regular_breaks,a1,b,8,7,1,0
+regular_breaks,c,a2,8,0,1,7
+regular_breaks,c,b,64,28,8,28
+regular_all,a1,a2,81,36,9,36
+regular_all,a1,b,81,36,9,36
+regular_all,c,a2,81,36,9,36
+regular_all,c,b,81,36,9,36
