@@ -10,10 +10,12 @@ STEPS = """
 062/baskets/intervals.py
 062/baskets/reviewer/audit.py
 062/benchmark/verify_benchmark.py
+062/extension/independent/seals/ab180.py
 062/extension/independent/seals/amend.py
 062/extension/independent/seals/counterpart.py
 062/extension/independent/seals/die112.py
 062/extension/independent/seals/grain.py
+062/extension/independent/seals/ketiro.py
 062/extension/independent/seals/kh.py
 062/extension/independent/seals/kh_score.py
 062/extension/independent/seals/malia.py
@@ -25,6 +27,7 @@ STEPS = """
 062/extension/independent/test_coverage.py
 062/extension/liability.py
 062/flocks/review.py
+062/linked/check_census.py
 062/linked/verify_linked.py
 062/mask_test.py --held
 062/predict.py --held
@@ -41,15 +44,24 @@ STEPS = """
 063/physical/copy/check.py
 063/physical/copy/order_check.py
 064/challenge/check_challenges.py
+064/challenge/collation/check.py
+064/challenge/field/gap.py
 064/challenge/incidence.py
 064/challenge/units.py
 064/surface/check.py
+064/syntax/bars.py
+064/syntax/pose.py
 064/syntax/registers.py
+064/syntax/spacing.py
+065/306/check.py
 065/accounts.py
 065/adversary/check.py
 065/adversary/check_sara.py
 065/cross.py
 065/deduct.py
+065/heading/verify_heading.py
+065/ht125/check.py
+065/khsigns/check.py
 065/new/catalogue.py
 065/oil/verify_oil.py
 065/packages.py
