@@ -16,6 +16,7 @@ STEPS = """
 062/extension/independent/seals/grain.py
 062/extension/independent/seals/kh.py
 062/extension/independent/seals/kh_score.py
+062/extension/independent/seals/malia.py
 062/extension/independent/seals/order.py
 062/extension/independent/seals/strokes.py
 062/extension/independent/seals/transfer.py
@@ -59,6 +60,7 @@ STEPS = """
 065/rate_review/check.py
 065/surface/check.py
 066/surfaces/check.py
+066/surfaces/fr/check.py
 066/surfaces/syme/check.py
 """.strip().splitlines()
 
