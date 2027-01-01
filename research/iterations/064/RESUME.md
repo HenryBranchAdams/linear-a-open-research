@@ -1,5 +1,7 @@
 # C064 · Selected archival candidate, no accepted join
 
+**Latest handoff, 1 January 2027.** KH 60 and 16 require independent register and rival tests. [Review and next tests](../reviews/2027-01-01-wrap.md). This supersedes earlier task lists below.
+
 1 January 2027, 00:39 UTC. Base 41c0e7d. [Brief](BRIEF.md). From the root run `python3 -B research/iterations/active.py 064`. [Geometry shortlist](challenge/SHORTLIST.md), [registration](challenge/REGISTRATION.md), [scale](challenge/SCALE.md), [thickness](challenge/THICKNESS.md), [fabric](challenge/FABRIC.md), [pair audit](challenge/FACES.md). This is a selected pair. Shared copies of a published drawing are a single witness. The KH 22 / KH 41 surface proposal has no demonstrated physical contact. Keep the small stroke and apparent three distinct from a reading of the missing amount.
 
 [Independent challenge](surface/RELIEF.md), [reading and placement](syntax/TEXT.md), [whole-fragment collision](challenge/CROSS.md), [ARKH](challenge/ARKH.md). The scaled B fits 0/15 close and 6/15 wider positions. [Both levels](challenge/field/FIELD.md) admit short strokes in 6/6 strict trials, no full B, K, J or E. [The overwritten signs](challenge/revision/ERASURES.md) on KH 22 remain unidentified. [KH 27](challenge/revision/VALUE.md) gives a different revision. Next test [KH 9 and 16](challenge/second/PLAN.md). [HT 125a](challenge/collation/SCORE.md) has an unclassified mark, not a new reading. Current rates cannot determine contact.

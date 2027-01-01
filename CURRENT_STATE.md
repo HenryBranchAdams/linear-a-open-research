@@ -1,5 +1,7 @@
 # Current research state
 
+[1 January handoff](research/iterations/reviews/2027-01-01-wrap.md). The HT 99a prediction still needs a physical test.
+
 **Research through C061 · 1 January 2027 · C062–067 in progress.**
 
 **Linear A remains undeciphered.** Our goal is a construction whose action and participant roles have independent support. KU-RO is a useful local aggregation cue with exceptions. The direction of transfer, the meaning of KI-RO and the status of unmarked entries remain open.

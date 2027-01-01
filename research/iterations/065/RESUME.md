@@ -1,5 +1,7 @@
 # C065 · Connected reading in progress
 
+**Latest handoff, 1 January 2027.** HT 95 and 86 tie a flat 20 only with an extra scope choice. [Review and next tests](../reviews/2027-01-01-wrap.md). This supersedes earlier task lists below.
+
 1 January 2027, 00:39 UTC. Start 50601601ea7ddddc6cb259972caafbc1d29ca01e. [Brief](BRIEF.md) with the [museum and sign corrections](TE.md). From the repository root run `python3 -B research/iterations/active.py 065`. This is open research. None of the following is an accepted decipherment.
 
 **First result.** [HT 95 and 86](READING.md), [independent rival](adversary/READING.md), [linked records](../062/linked/HT.md), [test of the missing cap](surface/CAP.md). Under the ME and ten readings it takes an extra scope boundary on HT 95b to obtain 5/5 linked twenties. The visible ten of SA-RU otherwise gives 30 against 20. The same five counts survive all 120 exchanges of target labels. The sixth names differ. [HT 120](FRACTIONS.md) defeats a persistent DA-ME class. Stable lots, partial collection and reverse issuance each fail to predict some named entry. Keep the damaged sign before DA-ME open. A possible cap is insufficient. The [Petras drawing and two halftones](petras/WITNESSES.md) do not independently recover the third ten after A574.

@@ -1,5 +1,7 @@
 # C062 · Open account trials
 
+**Latest handoff, 1 January 2027.** The HT 99a forecast is conditional. Check the edge and reverse before scoring. [Review and next tests](../reviews/2027-01-01-wrap.md). This supersedes earlier task lists below.
+
 1 January 2027, 00:57 UTC. Start c8f523d1a69d4d2c52592bf8f6f761f120b7be67. [Design](BRIEF.md), [methods](METHOD.md), [freeze](FREEZE.md). Run `python3 -B research/iterations/active.py 062` from the root. [C065](../065/READING.md) has the two complete HT 95 interpretations.
 
 * Development frozen in 85fc69a. Predictions for 194 KN and ten PY objects had SHA-256 f865052ecdb2446c452dfe274c4b7a3a205e2c63091f137aed7935466f003de9 before opening. Both are scored. The two computed Pylos gross-minus-paid amounts miss. Check [coverage](extension/independent/REVIEW.md). Score the released [Ab forecasts](rations/PROTOCOL.md) with the [correction](rations/CORRECTION.md). **Preserve Aa, Ad and Fn**. No new key or occurrence screen before a separate forecast. Prior published Fn references are flagged [here](../065/PRODUCTS.md).

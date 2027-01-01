@@ -1,5 +1,7 @@
 # Linear A research through C061
 
+[1 January handoff](reviews/2027-01-01-wrap.md). C062–067 remain open.
+
 **1 January 2027.** The project is seeking a construction whose action and participants can be identified from independent evidence. Linear A remains undeciphered. Begin with [the current assessment](../../CURRENT_STATE.md), [the Z3 workflow](SMT.md) and [the next research brief](../current/CURRENT_RESEARCH_BRIEF.md). The machine-readable handoff is [state.json](state.json).
 
 ## Current campaigns

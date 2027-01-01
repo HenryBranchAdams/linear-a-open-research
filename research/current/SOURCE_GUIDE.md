@@ -1,5 +1,7 @@
 # Sources, evidence and reproduction
 
+[1 January handoff](../iterations/reviews/2027-01-01-wrap.md). The handoff links the HT 99 plate measurements, corrected PK concordance and jar provenance evidence.
+
 **Research through C061 · 31 December 2026.** C056–061 re-examined published reproductions. No autopsy of ancient objects is claimed.
 
 ## Further checks on 1 January 2027

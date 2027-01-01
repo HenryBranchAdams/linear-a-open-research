@@ -1,5 +1,7 @@
 # What to investigate next
 
+[1 January handoff](../iterations/reviews/2027-01-01-wrap.md). Resume with the damaged edge on HT 99a and its reverse.
+
 **Current after C061 · 1 January 2027. C062 through C067 are active. Check the register for available numbers.**
 
 Read [the assessment](CURRENT_RESEARCH_BASELINE.md), [the latest decisions](../iterations/state.json) and [the Z3 workflow](../iterations/SMT.md). Preserve the distinctions in [the earlier research protocol](../campaigns/context/RESEARCH_PROTOCOL.md). The [older queue](../campaigns/registry/research_queue.json) is historical.
