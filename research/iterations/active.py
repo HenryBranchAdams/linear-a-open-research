@@ -6,12 +6,14 @@ from replay import run, HERE
 
 # Each line names an offline verifier. No image extraction or network access.
 STEPS = """
+062/baskets/addition.py
 062/baskets/four.py
 062/baskets/intervals.py
 062/baskets/reviewer/audit.py
 062/benchmark/verify_benchmark.py
 062/extension/independent/seals/ab180.py
 062/extension/independent/seals/amend.py
+062/extension/independent/seals/containers/containers.py
 062/extension/independent/seals/counterpart.py
 062/extension/independent/seals/die112.py
 062/extension/independent/seals/grain.py
@@ -92,6 +94,7 @@ STEPS = """
 066/surfaces/syme/thera/ki.py
 066/surfaces/syme/thera/neighbours.py
 066/surfaces/syme/thera/triple.py
+067/affix/kh_transfer/check.py
 067/affix/verify_affix.py
 """.strip().splitlines()
 
