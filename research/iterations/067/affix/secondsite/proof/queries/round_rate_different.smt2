@@ -1,0 +1,32 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const A Real)
+(declare-const B Real)
+(declare-const C Real)
+(declare-const D Real)
+(declare-const E Real)
+(declare-const F Real)
+(declare-const G Real)
+(declare-const K Real)
+(declare-const U Real)
+(declare-const V Real)
+(declare-const X Real)
+(declare-const Y Real)
+(declare-const R Real)
+(declare-const T Real)
+(declare-const M Real)
+(declare-const Z Real)
+(declare-const J Real)
+(declare-const W Real)
+(declare-const H Real)
+; population
+(assert (= K 66))
+; one
+(assert (= X 33))
+; two
+(assert (= Y 33))
+; per_head
+(assert (and (= (* 66 U) X) (= (* 66 U) Y)))
+; other
+(assert (not (= (* 2 U) 1)))
+(check-sat)

@@ -1,0 +1,133 @@
+{
+ "conversion_tests": {
+  "26_2": {
+   "n": 210,
+   "exact": 0,
+   "both": 0,
+   "full": 42,
+   "examples": [
+    {
+     "chart": "JE",
+     "first93": 26,
+     "omit": 0,
+     "extra93": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "extra102": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "d": 0,
+     "w": 1,
+     "scale": "283/254",
+     "charges": 2,
+     "total": 1070,
+     "tail": "191/283",
+     "people": "628980/18869",
+     "exact": false
+    }
+   ]
+  },
+  "26_1": {
+   "n": 0,
+   "exact": 0,
+   "both": 0,
+   "full": 0,
+   "examples": []
+  },
+  "16_2": {
+   "n": 16,
+   "exact": 0,
+   "both": 0,
+   "full": 15,
+   "examples": [
+    {
+     "chart": "JE",
+     "first93": 16,
+     "omit": 0,
+     "extra93": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "extra102": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d": 0,
+     "w": 0,
+     "scale": "479/370",
+     "charges": 2,
+     "total": 1070,
+     "tail": "206/479",
+     "people": "528429/15910",
+     "exact": false
+    }
+   ]
+  },
+  "16_1": {
+   "n": 164,
+   "exact": 0,
+   "both": 128,
+   "full": 34,
+   "examples": [
+    {
+     "chart": "JE",
+     "first93": 16,
+     "omit": 0,
+     "extra93": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "extra102": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "d": 0,
+     "w": 1,
+     "scale": "283/174",
+     "charges": 1,
+     "total": 1060,
+     "tail": "183/283",
+     "people": null,
+     "exact": false
+    }
+   ]
+  }
+ },
+ "upper_rate_and_missing_lower_bounds": {
+  "0": {
+   "upper": "37/31",
+   "one": "347/31",
+   "generous_tail": "10"
+  },
+  "1": {
+   "upper": "39/31",
+   "one": "225/31",
+   "generous_tail": "6"
+  },
+  "2": {
+   "upper": "41/31",
+   "one": "103/31",
+   "generous_tail": "2"
+  }
+ },
+ "single_at_16": {
+  "scale": "56/33",
+  "J": "1/4",
+  "E": "167/1792",
+  "F": "1/32"
+ }
+}

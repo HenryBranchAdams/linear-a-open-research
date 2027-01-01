@@ -1,0 +1,16 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const R Real)
+(declare-const Y Real)
+(declare-const Z Real)
+(declare-const D Real)
+(declare-const W Real)
+(declare-const T Real)
+(declare-const F Real)
+(declare-const X Real)
+(declare-const J Real)
+; sum104
+(assert (= (+ 45 J 20 J 29) 95))
+; other
+(assert (not (= (* 2 J) 1)))
+(check-sat)
