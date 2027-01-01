@@ -12,10 +12,12 @@ STEPS = """
 062/benchmark/verify_benchmark.py
 062/extension/independent/seals/amend.py
 062/extension/independent/seals/counterpart.py
+062/extension/independent/seals/die112.py
 062/extension/independent/seals/grain.py
 062/extension/independent/seals/kh.py
 062/extension/independent/seals/kh_score.py
 062/extension/independent/seals/order.py
+062/extension/independent/seals/strokes.py
 062/extension/independent/seals/transfer.py
 062/extension/independent/seals/wu_score.py
 062/extension/independent/seals/za.py
@@ -38,6 +40,7 @@ STEPS = """
 063/physical/copy/check.py
 063/physical/copy/order_check.py
 064/challenge/check_edges.py
+064/challenge/faces.py
 064/challenge/incidence.py
 064/challenge/scale.py
 064/challenge/thickness.py
@@ -50,7 +53,13 @@ STEPS = """
 065/cross.py
 065/deduct.py
 065/new/catalogue.py
+065/oil/verify_oil.py
+065/packages.py
+065/petras/check.py
+065/rate_review/check.py
+065/surface/check.py
 066/surfaces/check.py
+066/surfaces/syme/check.py
 """.strip().splitlines()
 
 
