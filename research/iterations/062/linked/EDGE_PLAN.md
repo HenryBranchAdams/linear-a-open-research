@@ -1,0 +1,7 @@
+# A departing row at the right break of HT 122a
+
+1 January 2027 UTC. The raw census, GORILA I 207 and the inconsistent HT 9a closure are exposed, along with HT 9b and the source apparatus. This is a retrospective algebraic discovery. No claim of testing an unseen inscription.
+
+PA-DE, *324-DI-RA and *306-TU are the three shared multisign entries in HT 9a, HT 9b and HT 122a. The last amount in HT 122a.6 is 1[ on I 207. The first two determine *306-TU **4** when J is a half and each of the three faces can use its own positive conversion in an exact addition. Check all orientations, open J, broken whole and fractional additions, the equal-unit case, competing label assignments, the putative total and omissions. Use HT 9's other shared entries as a constraint or missing-contribution test even if the other tablet lacks their labels. Do not use the plate to select another rate.
+
+Before further inspection of GORILA I 206, later apparatus or any new plate, require enough surviving or broken space to hold three additional comparable units on the same line or following .7 before the first secure registration. Inspect .6 and .7 and internal comparators independently of whether the total then fits. Check whether a nearby ruling, terminal stroke, trailing divider, surviving blank or sign height can exclude a continuation. Distinguish exclusion by the clay from an implausible numerical relation or lack of evidence of the same unit or operation. The costly scale does not itself justify filling the gap.
