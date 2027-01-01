@@ -19,7 +19,7 @@ and approximate letter identities do not complete either side of a break.
   Left traces precede ]-ZA · SU 7 A626[. The seven are four strokes
   over three. There is a short mark near the disputed right edge,
   without a separately printed value. A626 is over an erasure. The
-  next row has ]SI 4 \*303[, with three strokes over one. The left
+  next row has ]SI 4 \*303[, with two units over two in III p. 55. The left
   break affects the row labels. The number to the right of each
   marked or plain sign remains missing or unestablished.
 * [III pp. 68–69](https://lineara.xyz/papers/GORILA-Vol3.pdf#page=93),
@@ -42,6 +42,8 @@ and approximate letter identities do not complete either side of a break.
   positions. No change has been made to the transcription of either
   object. See the [coordinate conversion](REGISTRATION.md) and
   [independent text test](../syntax/PLAN.md).
+
+**Recheck, 1 January 2027.** The earlier description as three over one assigned one stroke near the left break to the tally. The edited count of four is unchanged. See [the independent correction](../surface/ADJACENCY.md).
 
 ## Other ranked candidates
 
