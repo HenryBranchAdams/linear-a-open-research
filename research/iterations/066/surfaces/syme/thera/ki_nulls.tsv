@@ -1,0 +1,17 @@
+test	two_sign_records	slots	distinct_windows	observed_carriers	chance_at_least_one	tail_at_observed
+middle_raw	23	18	17	1	631/1771	631/1771
+middle_omit_lamp	22	18	17	0	41/231	1
+any_raw	23	54	49	2	37397/48070	7932/24035
+any_omit_lamp	22	54	49	1	7631/12540	7631/12540
+KI_middle_raw	23	1	1	1	1/23	1/23
+KI_middle_omit_lamp	22	1	1	1	1/22	1/22
+KU_middle_raw	23	1	1	0	0	1
+KU_middle_omit_lamp	22	1	1	0	0	1
+both_middle_raw	23	2	2	1	1/23	1/23
+both_middle_omit_lamp	22	2	2	1	1/22	1/22
+both_any_raw	23	6	5	1	1/23	1/23
+both_any_omit_lamp	22	6	5	1	1/22	1/22
+combined_raw	23	60	54	3	2382713/3028410	2141/28980
+combined_omit_lamp	22	60	54	2	41171/65835	2389/13860
+source_controls	21	51	48	0	614/1995	1
+source_combined	21	57	53	1	48847/143640	48847/143640

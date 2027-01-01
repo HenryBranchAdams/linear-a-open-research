@@ -1,0 +1,11 @@
+rule	test	site	other_sites	prediction	form	grade
+discovered_table	IOZa2	IO	PK	table	table	hit
+discovered_table	PKZa15	PK	IO	table	table	hit
+discovered_table	PKZa8	PK	IO	table	table	hit
+pithos	PEZb3	PE	PK,TY	pithos	pithos	hit
+pithos	PKZb21	PK	PE,TY	pithos	pithos	hit
+pithos	TYZb4	TY	PE,PK	pithos	pithos	hit
+table	PKZa11	PK	-	-	table	unscored
+table	PKZa12	PK	-	-	table	unscored
+table	PKZa15	PK	-	-	table	unscored
+table	PKZa8	PK	-	-	table	unscored
