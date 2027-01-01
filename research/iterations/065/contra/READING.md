@@ -212,3 +212,35 @@ their sum gives the 20 on damaged HT 93a.8. There is no corresponding
 grain sign on these two roundels. The seal test fails for a complete
 match. It cannot exclude partial deliveries and cannot establish
 who owned the grain or which way it moved.
+
+## Scholarship and review
+
+* Barbara Montecchi, [*Contare a Haghia Triada* (2019)](http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf#page=127),
+  pp. 21, 68, 116–117, 120, 161, 191, 208, 228, 230, 303, 332.
+  The main arithmetic objection and alternative 65 reading are prior
+  art. She favors a lost seventh ten despite its layout cost, sees a
+  producer or recipient role as possible and proposes a collection.
+* [A. Uchitel, *Minos* 39, pp. 19–21, tables 1 and 4](https://revistas.usal.es/dos/index.php/0544-3733/es/article/download/16605/17238/57298#page=3)
+  supplies the ten, counts both body tens and compares lists. Some
+  correspondences require extending the damaged forms on HT 93a.
+* [D. A. Was, “Some Reflections on the Suggestive Tablet H 6,” pp. 10–11](https://gredos.usal.es/bitstream/handle/10366/73406/Some_Reflections_on_the_Suggestive_Table.pdf?isAllowed=y&sequence=1#page=4)
+  prints the final pair as a single 5 entry in earlier notation
+  (L 28 – noka) and keeps the 10 after diwena. This is precedent for
+  the alternative scope. It does not establish a physical divider.
+* [T. G. Palaima (1994), pp. 319, 322](https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2020/05/1994-TGP-SealUserandScriptUsers.pdf#page=15)
+  records both tens and 1060[, treats A574 in the same measure as
+  GRA and discusses the human sign qualifying grain. His discussion
+  allows produce and rations. These authors reason about the same
+  tablets and do not provide additional independent balances.
+* C049 pairs and C061 storage already expose the large quantities.
+  See SCALES.md for the exact joint test, sensitivity and replay.
+
+The strongest discriminator is to establish the .2 trace and the
+two dots against marks in the same hand under independent lighting.
+A firmly identifiable measurement after the first 33 excludes exact
+whole-unit addition unless a fractional total, conversion or rounding
+is admitted. A verified ten after each label defeats the two six-row
+parses, while an unequivocal seventh ten in the closing makes the
+seven-row parse preferable at unit scale. The history of the erased
+material under 33 remains particularly useful. Neither a common hand
+nor the matching PA-SE-JA seal supplies a directional event.
