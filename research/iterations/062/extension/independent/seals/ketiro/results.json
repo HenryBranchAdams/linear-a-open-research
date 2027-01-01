@@ -1,0 +1,243 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "A B C H",
+  "cases": {
+    "base": {
+      "status": "sat",
+      "values": {
+        "A": "2",
+        "B": "2",
+        "C": "0",
+        "H": "1"
+      }
+    },
+    "role_without_rule_yes": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "role_without_rule_no": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "2",
+        "C": "1",
+        "H": "1"
+      }
+    },
+    "left": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "left_handler_yes": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "left_handler_no": {
+      "status": "unsat",
+      "conflict": [
+        "transfer_left_rule",
+        "opposite"
+      ],
+      "delete_one": {
+        "transfer_left_rule": {
+          "A": "-1",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        },
+        "opposite": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        }
+      }
+    },
+    "left_place_yes": {
+      "status": "unsat",
+      "conflict": [
+        "transfer_left_rule",
+        "test"
+      ],
+      "delete_one": {
+        "transfer_left_rule": {
+          "A": "1",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        },
+        "test": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        }
+      }
+    },
+    "left_place_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "left_collector_yes": {
+      "status": "unsat",
+      "conflict": [
+        "transfer_left_rule",
+        "test"
+      ],
+      "delete_one": {
+        "transfer_left_rule": {
+          "A": "2",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        },
+        "test": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        }
+      }
+    },
+    "left_collector_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "U_person_yes": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "U_person_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "1",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "lexical": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "U_place_yes": {
+      "status": "unsat",
+      "conflict": [
+        "personal_U",
+        "test"
+      ],
+      "delete_one": {
+        "personal_U": {
+          "A": "0",
+          "B": "1",
+          "C": "0",
+          "H": "0"
+        },
+        "test": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "H": "0"
+        }
+      }
+    },
+    "U_place_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "U_same_role_yes": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "0",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "U_same_role_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "U_same_party_yes": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "0",
+        "C": "1",
+        "H": "0"
+      }
+    },
+    "U_same_party_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "2",
+        "C": "0",
+        "H": "0"
+      }
+    },
+    "movement_yes": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "0",
+        "C": "1",
+        "H": "1"
+      }
+    },
+    "movement_no": {
+      "status": "sat",
+      "values": {
+        "A": "0",
+        "B": "0",
+        "C": "1",
+        "H": "0"
+      }
+    }
+  }
+}
