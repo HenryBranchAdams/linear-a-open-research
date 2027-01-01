@@ -1,0 +1,13 @@
+# A carrier distinction and the price of grouping by site
+
+1 January 2027 UTC. Retrospective extension of [the triplet screen](TRIPLE_RESULTS.md). No new ancient outcomes. Run `python3 -B research/iterations/066/surfaces/syme/thera/neighbours.py`. See [eligible neighbours](neighbours.tsv), [exact shuffles](shuffle.tsv), [physical data](ki_objects.tsv).
+
+The earlier three-sign rule 07-67-04 was confined to one site. Relaxing to **adjacent 07 and 67** covers all five known libation tables in the KI ledger. The 67 and 59 pair covers three pithoi. Both statements require an intact window of three and tolerate reversal of the whole group. The prediction abstains on HT Zb 158 and KN Zb 40. Coverage is 8/10 among multi-sign objects with a secure non-cup form. Excluded are the two single signs and two uncertain forms. A simpler substrate rule, stone for table and clay for jar, is right on all ten. This cannot demonstrate a word for either object. It does identify which *written* patterns to challenge on other materials.
+
+How much could the repeated formula contribute? Starting from all eight neighbours of 67 in these objects, enumerate ordered pairs of distinct neighbours that each appear at two sites and never overlap on an object. Only 07 and 59 qualify. For each allocation of the observed numbers of table and jar labels, try **both assignments**. Count a success if either gets every covered instance right. The denominator is whole allocations, with identities fixed and only labels permuted.
+
+* Treating ten objects as independent gives 2/252 perfect allocations. Preserving the numbers of tables and jars at each site leaves just the five Palaikastro placements for the local pithos, one successful.
+* Merging the four local Palaikastro table copies gives one perfect allocation of 21, or **one of two** when keeping each site's counts. Treat the Juktas and Palaikastro sequence as a single formula family too and there is no two-site test for 07.
+* Those exact fractions are stress tests under explicit groupings. The unrestricted shuffle freely assigns jar labels to stone and table labels to clay. All were calculated after selection. There is no calibrated significance level for the broader investigation.
+
+A 67-59 group on a stone libation table or 07-67 on an ordinary storage jar would break the clean association. A stronger test against the material rival is a securely identified clay libation table or stone storage vessel. Independent of the KI pairs, try to recover the joined sequence 57-31-31-60-13 across a new corner. The two previously observed splits supply a direct control on whether apparent short words can be artifacts of layout.
