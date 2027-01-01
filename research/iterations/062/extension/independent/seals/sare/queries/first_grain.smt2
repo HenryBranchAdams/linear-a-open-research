@@ -1,0 +1,11 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const X Real)
+(declare-const Y Real)
+(declare-const Z Real)
+(declare-const K Real)
+(declare-const J Real)
+; first_grain
+(assert (= K 14))
+(check-sat)
+(get-value (X Y Z K J))

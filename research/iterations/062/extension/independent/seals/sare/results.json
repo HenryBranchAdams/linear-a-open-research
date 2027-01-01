@@ -1,0 +1,354 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "X Y Z K J",
+  "cases": {
+    "PA": {
+      "status": "sat",
+      "values": {
+        "X": "4",
+        "Y": "70",
+        "Z": "40",
+        "K": "0",
+        "J": "0"
+      }
+    },
+    "RE_same_SA_yes": {
+      "status": "unsat",
+      "conflict": [
+        "WA_RE",
+        "second_RE",
+        "test"
+      ],
+      "delete_one": {
+        "WA_RE": {
+          "X": "0",
+          "Y": "40",
+          "Z": "40",
+          "K": "0",
+          "J": "0"
+        },
+        "second_RE": {
+          "X": "0",
+          "Y": "70",
+          "Z": "70",
+          "K": "0",
+          "J": "0"
+        },
+        "test": {
+          "X": "0",
+          "Y": "70",
+          "Z": "40",
+          "K": "0",
+          "J": "0"
+        }
+      }
+    },
+    "RE_same_SA_no": {
+      "status": "sat",
+      "values": {
+        "X": "4",
+        "Y": "70",
+        "Z": "40",
+        "K": "0",
+        "J": "0"
+      }
+    },
+    "first_grain": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "0",
+        "K": "14",
+        "J": "0"
+      }
+    },
+    "without_first_grain": {
+      "status": "unsat",
+      "conflict": [
+        "WA",
+        "last_grain"
+      ],
+      "delete_one": {
+        "WA": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "10",
+          "J": "0"
+        },
+        "last_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "35/2",
+          "J": "0"
+        }
+      }
+    },
+    "WA": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "0",
+        "K": "35/2",
+        "J": "0"
+      }
+    },
+    "without_WA": {
+      "status": "unsat",
+      "conflict": [
+        "first_grain",
+        "last_grain"
+      ],
+      "delete_one": {
+        "first_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "10",
+          "J": "0"
+        },
+        "last_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "14",
+          "J": "0"
+        }
+      }
+    },
+    "last_grain": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "0",
+        "K": "10",
+        "J": "0"
+      }
+    },
+    "without_last_grain": {
+      "status": "unsat",
+      "conflict": [
+        "first_grain",
+        "WA"
+      ],
+      "delete_one": {
+        "first_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "35/2",
+          "J": "0"
+        },
+        "WA": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "14",
+          "J": "0"
+        }
+      }
+    },
+    "global_rate": {
+      "status": "unsat",
+      "conflict": [
+        "WA",
+        "last_grain"
+      ],
+      "delete_one": {
+        "WA": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "10",
+          "J": "0"
+        },
+        "last_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "35/2",
+          "J": "0"
+        }
+      }
+    },
+    "reopen": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "10",
+        "K": "14",
+        "J": "0"
+      }
+    },
+    "needed_RE_yes": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "56",
+        "K": "14",
+        "J": "0"
+      }
+    },
+    "needed_RE_no": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "57",
+        "K": "14",
+        "J": "0"
+      }
+    },
+    "needed_RE_56_yes": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "56",
+        "K": "14",
+        "J": "0"
+      }
+    },
+    "needed_RE_56_no": {
+      "status": "unsat",
+      "conflict": [
+        "prior_grain",
+        "link",
+        "opposite"
+      ],
+      "delete_one": {
+        "prior_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "0",
+          "J": "0"
+        },
+        "link": {
+          "X": "0",
+          "Y": "0",
+          "Z": "0",
+          "K": "14",
+          "J": "0"
+        },
+        "opposite": {
+          "X": "0",
+          "Y": "0",
+          "Z": "56",
+          "K": "14",
+          "J": "0"
+        }
+      }
+    },
+    "only_tens_yes": {
+      "status": "unsat",
+      "conflict": [
+        "prior_grain",
+        "tens",
+        "test"
+      ],
+      "delete_one": {
+        "prior_grain": {
+          "X": "0",
+          "Y": "0",
+          "Z": "30",
+          "K": "15/2",
+          "J": "0"
+        },
+        "tens": {
+          "X": "0",
+          "Y": "0",
+          "Z": "56",
+          "K": "14",
+          "J": "0"
+        },
+        "test": {
+          "X": "0",
+          "Y": "0",
+          "Z": "90",
+          "K": "14",
+          "J": "0"
+        }
+      }
+    },
+    "only_tens_no": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "0",
+        "Z": "50",
+        "K": "14",
+        "J": "0"
+      }
+    },
+    "ARKH": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "5",
+        "Z": "0",
+        "K": "0",
+        "J": "0"
+      }
+    },
+    "ARKH_large_yes": {
+      "status": "unsat",
+      "conflict": [
+        "five",
+        "test"
+      ],
+      "delete_one": {
+        "five": {
+          "X": "0",
+          "Y": "10",
+          "Z": "0",
+          "K": "0",
+          "J": "0"
+        },
+        "test": {
+          "X": "0",
+          "Y": "5",
+          "Z": "0",
+          "K": "0",
+          "J": "0"
+        }
+      }
+    },
+    "ARKH_large_no": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "5",
+        "Z": "0",
+        "K": "0",
+        "J": "0"
+      }
+    },
+    "ARKH_uncertain_yes": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "5",
+        "Z": "0",
+        "K": "0",
+        "J": "0"
+      }
+    },
+    "ARKH_uncertain_no": {
+      "status": "sat",
+      "values": {
+        "X": "0",
+        "Y": "5",
+        "Z": "0",
+        "K": "0",
+        "J": "1"
+      }
+    }
+  }
+}
