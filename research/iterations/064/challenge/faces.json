@@ -1,0 +1,267 @@
+{
+ "records": 802,
+ "pair_count": 122,
+ "status_count": {
+  "equal": 117,
+  "incomplete": 2,
+  "span": 1,
+  "thickness": 2
+ },
+ "site_counts": {
+  "ARKH": {
+   "equal": 2,
+   "thickness": 1
+  },
+  "GO": {
+   "equal": 2
+  },
+  "HT": {
+   "equal": 60,
+   "incomplete": 1,
+   "span": 1
+  },
+  "KE": {
+   "equal": 1
+  },
+  "KH": {
+   "equal": 5
+  },
+  "KN": {
+   "equal": 6,
+   "incomplete": 1
+  },
+  "MA": {
+   "equal": 5
+  },
+  "PH": {
+   "equal": 20
+  },
+  "PK": {
+   "equal": 1
+  },
+  "THE": {
+   "equal": 1
+  },
+  "TY": {
+   "equal": 1
+  },
+  "ZA": {
+   "equal": 12,
+   "thickness": 1
+  },
+  "`KE": {
+   "equal": 1
+  }
+ },
+ "stems": {
+  "equal": [
+   "ARKH 1",
+   "ARKH 3",
+   "GO 2",
+   "GO Wc 1",
+   "HT 10",
+   "HT 110",
+   "HT 112",
+   "HT 114",
+   "HT 115",
+   "HT 116",
+   "HT 117",
+   "HT 11",
+   "HT 122",
+   "HT 123",
+   "HT 126",
+   "HT 127",
+   "HT 128",
+   "HT 131",
+   "HT 135",
+   "HT 136",
+   "HT 154J",
+   "HT 23",
+   "HT 24",
+   "HT 25",
+   "HT 26",
+   "HT 27",
+   "HT 28",
+   "HT 41",
+   "HT 44",
+   "HT 45",
+   "HT 46",
+   "HT 47",
+   "HT 49",
+   "HT 50",
+   "HT 51",
+   "HT 52",
+   "HT 53",
+   "HT 54",
+   "HT 55",
+   "HT 56",
+   "HT 57",
+   "HT 6",
+   "HT 7",
+   "HT 85",
+   "HT 86",
+   "HT 8",
+   "HT 93",
+   "HT 94",
+   "HT 95",
+   "HT 96",
+   "HT 97",
+   "HT 98",
+   "HT 99",
+   "HT 9",
+   "HT Wc 3004",
+   "HT Wc 3005",
+   "HT Wc 3006",
+   "HT Wc 3008",
+   "HT Wc 3009",
+   "HT Wc 3012",
+   "HT Wc 3014",
+   "HT Wc 3015",
+   "HT Wc 3016",
+   "HT Wc 3017",
+   "KE 6",
+   "KH 7",
+   "KH 93",
+   "KH 97",
+   "KH Wc 2070",
+   "KH Wc 2117",
+   "KN 1",
+   "KN 22",
+   "KN 28",
+   "KN 32",
+   "KN Wb 33",
+   "KN Wc 26",
+   "MA 10",
+   "MA 1",
+   "MA 2",
+   "MA 4",
+   "MA 6",
+   "PH 12",
+   "PH 13",
+   "PH 14",
+   "PH 15",
+   "PH 16",
+   "PH 17",
+   "PH 18",
+   "PH 1",
+   "PH 22",
+   "PH 28",
+   "PH 29",
+   "PH 31",
+   "PH 3",
+   "PH 7",
+   "PH 8",
+   "PH 9",
+   "PH Wb 33",
+   "PH Wc 37",
+   "PH Wc 39",
+   "PH Wc 40",
+   "PK 1",
+   "THE 7",
+   "TY 3",
+   "ZA 10",
+   "ZA 11",
+   "ZA 12",
+   "ZA 15",
+   "ZA 1",
+   "ZA 21",
+   "ZA 24",
+   "ZA 26",
+   "ZA 4",
+   "ZA 5",
+   "ZA 6",
+   "ZA 7",
+   "`KE Wc 2"
+  ],
+  "incomplete": [
+   "HT Zb 158",
+   "KN Za 10"
+  ],
+  "span": [
+   "HT Wc 3020"
+  ],
+  "thickness": [
+   "ARKH 4",
+   "ZA 18"
+  ]
+ },
+ "exceptions": {
+  "ARKH 4": {
+   "site": "ARKH",
+   "a": [
+    76.5,
+    75.0,
+    12.0
+   ],
+   "b": [
+    55.0,
+    101.0,
+    12.5
+   ],
+   "status": "thickness",
+   "a_other_matches": [],
+   "a_source": "https://sigla.phis.me/document/ARKH%204a/index-word.html",
+   "b_other_matches": [
+    "ARKH 3a",
+    "ARKH 3b"
+   ],
+   "b_source": "https://sigla.phis.me/document/ARKH%204b/index-word.html"
+  },
+  "HT Wc 3020": {
+   "site": "HT",
+   "a": [
+    13.0,
+    18.0,
+    10.0
+   ],
+   "b": [
+    19.0,
+    18.0,
+    10.0
+   ],
+   "status": "span",
+   "a_other_matches": [],
+   "a_source": "https://sigla.phis.me/document/HT%20Wc%203020a/index-word.html",
+   "b_other_matches": [],
+   "b_source": "https://sigla.phis.me/document/HT%20Wc%203020b/index-word.html"
+  },
+  "HT Zb 158": {
+   "site": "HT",
+   "a": [],
+   "b": [],
+   "status": "incomplete",
+   "a_other_matches": [],
+   "a_source": "https://sigla.phis.me/document/HT%20Zb%20158a/index-word.html",
+   "b_other_matches": [],
+   "b_source": "https://sigla.phis.me/document/HT%20Zb%20158b/index-word.html"
+  },
+  "KN Za 10": {
+   "site": "KN",
+   "a": [],
+   "b": [],
+   "status": "incomplete",
+   "a_other_matches": [],
+   "a_source": "https://sigla.phis.me/document/KN%20Za%2010a/index-word.html",
+   "b_other_matches": [],
+   "b_source": "https://sigla.phis.me/document/KN%20Za%2010b/index-word.html"
+  },
+  "ZA 18": {
+   "site": "ZA",
+   "a": [
+    94.0,
+    88.0,
+    5.0
+   ],
+   "b": [
+    43.0,
+    54.0,
+    4.0
+   ],
+   "status": "thickness",
+   "a_other_matches": [],
+   "a_source": "https://sigla.phis.me/document/ZA%2018a/index-word.html",
+   "b_other_matches": [],
+   "b_source": "https://sigla.phis.me/document/ZA%2018b/index-word.html"
+  }
+ }
+}
