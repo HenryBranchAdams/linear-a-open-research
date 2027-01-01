@@ -1,0 +1,250 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "A B C G",
+  "cases": {
+    "quantity": {
+      "status": "sat",
+      "values": {
+        "A": "20",
+        "B": "4",
+        "C": "20",
+        "G": "0"
+      }
+    },
+    "heldout_yes": {
+      "status": "unsat",
+      "conflict": [
+        "HT18",
+        "HT27b",
+        "test"
+      ],
+      "delete_one": {
+        "HT18": {
+          "A": "4",
+          "B": "4",
+          "C": "0",
+          "G": "0"
+        },
+        "HT27b": {
+          "A": "20",
+          "B": "20",
+          "C": "0",
+          "G": "0"
+        },
+        "test": {
+          "A": "20",
+          "B": "4",
+          "C": "0",
+          "G": "0"
+        }
+      }
+    },
+    "heldout_no": {
+      "status": "sat",
+      "values": {
+        "A": "20",
+        "B": "4",
+        "C": "20",
+        "G": "0"
+      }
+    },
+    "seed_yes": {
+      "status": "sat",
+      "values": {
+        "A": "20",
+        "B": "4",
+        "C": "20",
+        "G": "0"
+      }
+    },
+    "seed_no": {
+      "status": "unsat",
+      "conflict": [
+        "HT18",
+        "HT93a",
+        "opposite"
+      ],
+      "delete_one": {
+        "HT18": {
+          "A": "0",
+          "B": "0",
+          "C": "20",
+          "G": "0"
+        },
+        "HT93a": {
+          "A": "20",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        },
+        "opposite": {
+          "A": "20",
+          "B": "0",
+          "C": "20",
+          "G": "0"
+        }
+      }
+    },
+    "first_grain_yes": {
+      "status": "unsat",
+      "conflict": [
+        "HT27b_wine_first",
+        "test"
+      ],
+      "delete_one": {
+        "HT27b_wine_first": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "G": "1"
+        },
+        "test": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        }
+      }
+    },
+    "first_grain_no": {
+      "status": "sat",
+      "values": {
+        "A": "20",
+        "B": "4",
+        "C": "20",
+        "G": "0"
+      }
+    },
+    "roles": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "0",
+        "C": "0",
+        "G": "1"
+      }
+    },
+    "strong_JA_yes": {
+      "status": "unsat",
+      "conflict": [
+        "KU_PA_JA",
+        "test"
+      ],
+      "delete_one": {
+        "KU_PA_JA": {
+          "A": "0",
+          "B": "1",
+          "C": "0",
+          "G": "1"
+        },
+        "test": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        }
+      }
+    },
+    "strong_JA_no": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "0",
+        "C": "0",
+        "G": "1"
+      }
+    },
+    "same_positions_yes": {
+      "status": "unsat",
+      "conflict": [
+        "KU_PA",
+        "KU_PA_JA",
+        "test"
+      ],
+      "delete_one": {
+        "KU_PA": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        },
+        "KU_PA_JA": {
+          "A": "1",
+          "B": "1",
+          "C": "0",
+          "G": "0"
+        },
+        "test": {
+          "A": "1",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        }
+      }
+    },
+    "same_positions_no": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "0",
+        "C": "0",
+        "G": "1"
+      }
+    },
+    "weak_A_SE_yes": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "0",
+        "C": "0",
+        "G": "1"
+      }
+    },
+    "weak_A_SE_no": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "0",
+        "C": "0",
+        "G": "0"
+      }
+    },
+    "reverse_KU_PA_yes": {
+      "status": "sat",
+      "values": {
+        "A": "1",
+        "B": "0",
+        "C": "0",
+        "G": "1"
+      }
+    },
+    "reverse_KU_PA_no": {
+      "status": "unsat",
+      "conflict": [
+        "KU_PA",
+        "KU_PA_JA",
+        "opposite"
+      ],
+      "delete_one": {
+        "KU_PA": {
+          "A": "0",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        },
+        "KU_PA_JA": {
+          "A": "1",
+          "B": "-1",
+          "C": "0",
+          "G": "0"
+        },
+        "opposite": {
+          "A": "1",
+          "B": "0",
+          "C": "0",
+          "G": "0"
+        }
+      }
+    }
+  }
+}

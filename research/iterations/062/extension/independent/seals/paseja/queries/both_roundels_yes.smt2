@@ -1,0 +1,26 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const Q Real)
+(declare-const J Real)
+(declare-const A Real)
+(declare-const B Real)
+(declare-const R Real)
+(declare-const D Real)
+(declare-const S Real)
+(declare-const U Real)
+(declare-const V Real)
+(declare-const E Real)
+(declare-const F Real)
+(declare-const H Real)
+(declare-const D2 Real)
+(declare-const U2 Real)
+(declare-const V2 Real)
+; Wc3001
+(assert (or (= A 11) (= A 57)))
+; Wc3002
+(assert (= B 4))
+; HT93
+(assert (= Q 7))
+; test
+(assert (= A B))
+(check-sat)
