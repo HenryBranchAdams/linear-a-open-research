@@ -1,6 +1,6 @@
 # C065 · Connected reading in progress
 
-1 January 2027, 00:23 UTC. Start 50601601ea7ddddc6cb259972caafbc1d29ca01e. [Brief](BRIEF.md) with the [museum and sign corrections](TE.md). From the repository root run `python3 -B research/iterations/active.py 065`. This is open research. None of the following is an accepted decipherment.
+1 January 2027, 00:39 UTC. Start 50601601ea7ddddc6cb259972caafbc1d29ca01e. [Brief](BRIEF.md) with the [museum and sign corrections](TE.md). From the repository root run `python3 -B research/iterations/active.py 065`. This is open research. None of the following is an accepted decipherment.
 
 **First result.** [HT 95 and 86](READING.md), [independent rival](adversary/READING.md), [linked records](../062/linked/HT.md), [test of the missing cap](surface/CAP.md). Under the ME and ten readings it takes an extra scope boundary on HT 95b to obtain 5/5 linked twenties. The visible ten of SA-RU otherwise gives 30 against 20. The same five counts survive all 120 exchanges of target labels. The sixth names differ. [HT 120](FRACTIONS.md) defeats a persistent DA-ME class. Stable lots, partial collection and reverse issuance each fail to predict some named entry. Keep the damaged sign before DA-ME open. A possible cap is insufficient. The [Petras drawing and two halftones](petras/WITNESSES.md) do not independently recover the third ten after A574.
 
@@ -10,4 +10,4 @@
 
 The [heading test](heading/REPORT.md) supports an initial scope for A-DU. [ZA 10a](heading/ALTERNATIONS.md) drives [C067](../067/RESUME.md). [KH 11](306/REPORT.md) shares a damaged pair with KH 4. Do not restore a number on KH 22.
 
-**Next.** Score [I on HT 93 and 102](I.md) and the [rival](contra/PLAN.md). Compare the independent status and seal evidence before pooling entries.
+[HT 93 and HT 102](common/REPORT.md) and the [independent challenge](contra/READING.md) exclude a common exact rate under the stated scopes. A possible [balancing tail](common/WRAP.md) changes with available height. **Next** compare the [separate width test](contra/width/PLAN.md) and [surface traces](contra/width/TRACE_PLAN.md). Seek another account where the two possible dot readings make different predictions.

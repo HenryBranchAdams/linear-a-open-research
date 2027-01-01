@@ -8,6 +8,8 @@
 
 [HT 125a](../iterations/065/ht125/REVIEW.md) provides the KI and MI comparators. [KH 22](../iterations/064/syntax/TEXT.md) gives the registered reading conditions. [Heading variants](../iterations/065/heading/ALTERNATIONS.md) set out the evidence for ZA and the KH 11 lacuna. [Knossos](../iterations/062/extension/independent/seals/KETIRO.md) preserves the U and flock parallels with local and catalogue readings.
 
+[The physical dot test](../iterations/065/contra/READING.md) covers the uninterrupted and interrupted entries of HT 93 and 102. On I p. 168 read **HM 1310 for HT 102**, confirmed by Montecchi 2019 in the room inventory. HM 1320 in the C046 report applies to HT 95 at I p. 154. This correction leaves the old edition files intact. [HT Wa 1071 and 1072](../iterations/063/physical/omitted/README.md) are an overlay, never new independent editions. The [Thera volume](../iterations/066/surfaces/syme/thera/rim/REPORT.md) gives the corrected printed evidence for A8534. [The KH evidence](../iterations/067/affix/EVIDENCE.md) keeps qualified and supplemented occurrences distinct.
+
 ## Investigations in progress
 
 The [reader](../iterations/061/corpus.py) checks the C049 digest before new screens. Read [Pylos](../iterations/062/benchmark/PROTOCOL.md), [Knossos](../iterations/062/flocks/ROLES.md), [the photographs and early autopsy](../iterations/063/physical/ORIGINALS.md), [Khania plates and corrections](../iterations/064/challenge/SIGN_RECORD.md) and [the HT 95 forecast register](../iterations/065/BRIEF.md) with [the corrected museum number and sign](../iterations/065/TE.md). For the ritual test use [the prior I–*301 evidence](../iterations/055/ritual/REPORT.md). No plate or full DĀMOS edition is distributed here.
