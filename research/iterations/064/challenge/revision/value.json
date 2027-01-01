@@ -1,0 +1,1294 @@
+{
+ "above3-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "WIDE3"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "287/268",
+   "b": "1/4",
+   "p": "1/2",
+   "z": "861/268"
+  }
+ },
+ "above3-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "WIDE3",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "441/536",
+   "b": "331/134",
+   "p": "331/67",
+   "z": "1323/536"
+  }
+ },
+ "above3-SAME_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "WIDE3",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "331/402",
+   "b": "331/134",
+   "p": "331/67",
+   "z": "331/134"
+  }
+ },
+ "above4-BASE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "WIDE4"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "287/268",
+   "b": "1/4",
+   "p": "1/2",
+   "z": "287/67"
+  }
+ },
+ "above4-DIFFERENT_VALUE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "WIDE4",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "551/670",
+   "b": "441/134",
+   "p": "441/67",
+   "z": "1102/335"
+  }
+ },
+ "above4-SAME_VALUE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "WIDE4",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "441/536",
+   "b": "441/134",
+   "p": "441/67",
+   "z": "441/134"
+  }
+ },
+ "bounded3-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "BOUND3"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "287/268",
+   "b": "1/4",
+   "p": "1/2",
+   "z": "861/268"
+  }
+ },
+ "bounded3-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "BOUND3",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "122/67",
+   "b": "165/67",
+   "p": "330/67",
+   "z": "366/67"
+  }
+ },
+ "bounded3-SAME_VALUE": {
+  "core": [
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "BOUND3",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "BOUND3": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "732/67",
+     "z": "366/67"
+    }
+   },
+   "HT102": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "0",
+     "p": "0",
+     "z": "0"
+    }
+   },
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "0",
+     "z": "366/67"
+    }
+   },
+   "K27_THREE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "0",
+     "p": "0",
+     "z": "0"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "0",
+     "p": "0",
+     "z": "366/67"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "HT102",
+   "BOUND3",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "bounded4-BASE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "BOUND4"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "287/268",
+   "b": "1/4",
+   "p": "1/2",
+   "z": "287/67"
+  }
+ },
+ "bounded4-DIFFERENT_VALUE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "BOUND4",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "122/67",
+   "b": "220/67",
+   "p": "440/67",
+   "z": "488/67"
+  }
+ },
+ "bounded4-SAME_VALUE": {
+  "core": [
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "BOUND4",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "BOUND4": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "488/67",
+     "p": "976/67",
+     "z": "488/67"
+    }
+   },
+   "HT102": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "0",
+     "p": "0",
+     "z": "0"
+    }
+   },
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "488/67",
+     "p": "0",
+     "z": "488/67"
+    }
+   },
+   "K27_FOUR": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "0",
+     "p": "0",
+     "z": "0"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "0",
+     "p": "0",
+     "z": "488/67"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_FOUR",
+   "J_HALF",
+   "HT102",
+   "BOUND4",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "capped-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "CAP_TWO",
+   "HT102"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "287/268",
+   "b": "1/4",
+   "p": "1/2",
+   "z": "861/268"
+  }
+ },
+ "capped-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "3/4",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "CAP_TWO",
+   "HT102",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "3/2",
+   "p": "2",
+   "z": "531/134"
+  }
+ },
+ "capped-SAME_VALUE": {
+  "core": [
+   "K27_THREE",
+   "OLD_FRACTION",
+   "CAP_TWO",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "CAP_TWO": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "433/67",
+     "z": "366/67"
+    }
+   },
+   "HT102": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "0",
+     "p": "1/2",
+     "z": "0"
+    }
+   },
+   "K27_THREE": {
+    "status": "sat",
+    "values": {
+     "a": "177/134",
+     "b": "0",
+     "p": "1/2",
+     "z": "0"
+    }
+   },
+   "OLD_FRACTION": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "0",
+     "z": "366/67"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "177/134",
+     "b": "0",
+     "p": "1/2",
+     "z": "531/134"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "CAP_TWO",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "damaged-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/2",
+   "b": "1/2",
+   "p": "1/2",
+   "z": "3/2"
+  }
+ },
+ "damaged-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "4",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/2",
+   "b": "2",
+   "p": "1/2",
+   "z": "3/2"
+  }
+ },
+ "damaged-SAME_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "3",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/2",
+   "b": "3/2",
+   "p": "1/2",
+   "z": "3/2"
+  }
+ },
+ "eighth4-BASE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "EIGHTH"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/8",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/2"
+  }
+ },
+ "eighth4-DIFFERENT_VALUE": {
+  "core": [
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "EIGHTH",
+   "DIFFERENT_VALUE"
+  ],
+  "omit": {
+   "DIFFERENT_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "1/8",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "EIGHTH": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "1/2",
+     "p": "1",
+     "z": "0"
+    }
+   },
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "1/8",
+     "b": "3/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "K27_EXACT4": {
+    "status": "sat",
+    "values": {
+     "a": "1/8",
+     "b": "1/2",
+     "p": "1",
+     "z": "0"
+    }
+   },
+   "SHARED": {
+    "status": "sat",
+    "values": {
+     "a": "1/8",
+     "b": "3/2",
+     "p": "3",
+     "z": "1/2"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "EIGHTH",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "eighth4-SAME_VALUE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "EIGHTH",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/8",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/2"
+  }
+ },
+ "fraction-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/2",
+   "b": "1/2",
+   "p": "1",
+   "z": "3/2"
+  }
+ },
+ "fraction-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "4/5",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/5",
+   "b": "4/5",
+   "p": "1",
+   "z": "3/5"
+  }
+ },
+ "fraction-SAME_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "3/4",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/4",
+   "b": "3/4",
+   "p": "1",
+   "z": "3/4"
+  }
+ },
+ "full-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "FULL"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1",
+   "b": "1/2",
+   "p": "1",
+   "z": "3"
+  }
+ },
+ "full-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "FULL",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1",
+   "b": "1/2",
+   "p": "1",
+   "z": "3"
+  }
+ },
+ "full-SAME_VALUE": {
+  "core": [
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "FULL",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "FULL": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "1",
+     "b": "3",
+     "p": "1",
+     "z": "3"
+    }
+   },
+   "K27_THREE": {
+    "status": "sat",
+    "values": {
+     "a": "1",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "1",
+     "b": "1/2",
+     "p": "1",
+     "z": "3"
+    }
+   },
+   "SHARED": {
+    "status": "sat",
+    "values": {
+     "a": "1",
+     "b": "3",
+     "p": "6",
+     "z": "3"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "FULL",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "half-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "HT102"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "122/67",
+   "b": "1/2",
+   "p": "1",
+   "z": "366/67"
+  }
+ },
+ "half-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "HT102",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "122/67",
+   "b": "1/2",
+   "p": "1",
+   "z": "366/67"
+  }
+ },
+ "half-SAME_VALUE": {
+  "core": [
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "HT102": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "1",
+     "z": "366/67"
+    }
+   },
+   "K27_THREE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "1/2",
+     "p": "1",
+     "z": "366/67"
+    }
+   },
+   "SHARED": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "732/67",
+     "z": "366/67"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "import-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED",
+   "HT102"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "1/2",
+   "p": "1",
+   "z": "531/134"
+  }
+ },
+ "import-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED",
+   "HT102",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "1/2",
+   "p": "1",
+   "z": "531/134"
+  }
+ },
+ "import-SAME_VALUE": {
+  "core": [
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "HT102": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "0",
+     "p": "1",
+     "z": "0"
+    }
+   },
+   "K27_THREE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "0",
+     "p": "1",
+     "z": "0"
+    }
+   },
+   "OLD_FRACTION": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "1",
+     "z": "366/67"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "0",
+     "p": "1",
+     "z": "366/67"
+    }
+   },
+   "SHARED": {
+    "status": "sat",
+    "values": {
+     "a": "122/67",
+     "b": "366/67",
+     "p": "433/67",
+     "z": "366/67"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "SHARED",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "no_fraction-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "SHARED",
+   "HT102"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "1/2",
+   "p": "1",
+   "z": "531/134"
+  }
+ },
+ "no_fraction-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "299/67",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "SHARED",
+   "HT102",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "299/67",
+   "p": "1",
+   "z": "531/134"
+  }
+ },
+ "no_fraction-SAME_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "366/67",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "SHARED",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "122/67",
+   "b": "366/67",
+   "p": "1",
+   "z": "366/67"
+  }
+ },
+ "no_link-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "HT102"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "287/268",
+   "b": "1/4",
+   "p": "1/2",
+   "z": "861/268"
+  }
+ },
+ "no_link-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "598/665",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "HT102",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "299/67",
+   "p": "665/134",
+   "z": "531/134"
+  }
+ },
+ "no_link-SAME_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "531/598",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "OLD_FRACTION",
+   "HT102",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "177/134",
+   "b": "531/134",
+   "p": "299/67",
+   "z": "531/134"
+  }
+ },
+ "sixth3-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT3",
+   "J_HALF",
+   "SHARED",
+   "SIXTH"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/6",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/2"
+  }
+ },
+ "sixth3-DIFFERENT_VALUE": {
+  "core": [
+   "K27_EXACT3",
+   "J_HALF",
+   "SHARED",
+   "SIXTH",
+   "DIFFERENT_VALUE"
+  ],
+  "omit": {
+   "DIFFERENT_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "1/6",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "1/6",
+     "b": "3/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "K27_EXACT3": {
+    "status": "sat",
+    "values": {
+     "a": "1/6",
+     "b": "1/2",
+     "p": "1",
+     "z": "0"
+    }
+   },
+   "SHARED": {
+    "status": "sat",
+    "values": {
+     "a": "1/6",
+     "b": "3/2",
+     "p": "3",
+     "z": "1/2"
+    }
+   },
+   "SIXTH": {
+    "status": "sat",
+    "values": {
+     "a": "0",
+     "b": "1/2",
+     "p": "1",
+     "z": "0"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT3",
+   "J_HALF",
+   "SHARED",
+   "SIXTH",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "unsat"
+ },
+ "sixth3-SAME_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT3",
+   "J_HALF",
+   "SHARED",
+   "SIXTH",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/6",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/2"
+  }
+ },
+ "twentieth-BASE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/20",
+   "b": "1/2",
+   "p": "1",
+   "z": "3/20"
+  }
+ },
+ "twentieth-DIFFERENT_VALUE": {
+  "new_total": "3",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/20",
+   "b": "1/2",
+   "p": "1",
+   "z": "3/20"
+  }
+ },
+ "twentieth-SAME_VALUE": {
+  "new_total": "10",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_THREE",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH",
+   "SAME_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/20",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/2"
+  }
+ },
+ "twentieth4-BASE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/20",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/5"
+  }
+ },
+ "twentieth4-DIFFERENT_VALUE": {
+  "new_total": "4",
+  "old_fraction_or_total": "1/2",
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH",
+   "DIFFERENT_VALUE"
+  ],
+  "status": "sat",
+  "values": {
+   "a": "1/20",
+   "b": "1/2",
+   "p": "1",
+   "z": "1/5"
+  }
+ },
+ "twentieth4-SAME_VALUE": {
+  "core": [
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH",
+   "SAME_VALUE"
+  ],
+  "omit": {
+   "J_HALF": {
+    "status": "sat",
+    "values": {
+     "a": "1/20",
+     "b": "1/5",
+     "p": "1",
+     "z": "1/5"
+    }
+   },
+   "K27_EXACT4": {
+    "status": "sat",
+    "values": {
+     "a": "1/20",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   },
+   "SAME_VALUE": {
+    "status": "sat",
+    "values": {
+     "a": "1/20",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/5"
+    }
+   },
+   "SHARED": {
+    "status": "sat",
+    "values": {
+     "a": "1/20",
+     "b": "1/5",
+     "p": "2/5",
+     "z": "1/5"
+    }
+   },
+   "TWENTIETH": {
+    "status": "sat",
+    "values": {
+     "a": "1/8",
+     "b": "1/2",
+     "p": "1",
+     "z": "1/2"
+    }
+   }
+  },
+  "premises": [
+   "DOMAIN",
+   "K27_EXACT4",
+   "J_HALF",
+   "SHARED",
+   "TWENTIETH",
+   "SAME_VALUE"
+  ],
+  "status": "unsat"
+ }
+}
