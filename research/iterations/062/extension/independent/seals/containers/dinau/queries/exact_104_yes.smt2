@@ -1,0 +1,31 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const A Real)
+(declare-const B Real)
+(declare-const C Real)
+(declare-const F Real)
+(declare-const J Real)
+(declare-const T Real)
+(declare-const X Real)
+(declare-const Y Real)
+(declare-const Z Real)
+(declare-const U0 Real)
+(declare-const U1 Real)
+(declare-const U2 Real)
+(declare-const U3 Real)
+(declare-const U4 Real)
+(declare-const U5 Real)
+(declare-const U6 Real)
+(declare-const U7 Real)
+(declare-const U8 Real)
+; observed
+(assert (= A 106))
+; missing
+(assert (>= C 0))
+; back
+(assert (>= B 104))
+; end
+(assert (= B 104))
+; test
+(assert (= (+ A C) B))
+(check-sat)
