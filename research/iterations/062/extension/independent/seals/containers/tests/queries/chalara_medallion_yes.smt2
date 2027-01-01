@@ -1,0 +1,23 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const A Real)
+(declare-const B Real)
+(declare-const S Real)
+(declare-const L Real)
+(declare-const W Real)
+(declare-const X Real)
+(declare-const F Real)
+(declare-const I Real)
+(declare-const U Real)
+(declare-const D Real)
+(declare-const K Real)
+(declare-const Z Real)
+(declare-const V Real)
+(declare-const N Real)
+; candidate
+(assert (and (>= U 17) (<= U 18)))
+; capacity
+(assert (and (>= V 516) (<= V 516)))
+; test
+(assert (= V (* 100 U)))
+(check-sat)
