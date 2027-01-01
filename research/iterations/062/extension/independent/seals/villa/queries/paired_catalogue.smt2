@@ -1,0 +1,25 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const G Real)
+(declare-const A Real)
+(declare-const B Real)
+(declare-const T Real)
+(declare-const J Real)
+(declare-const E Real)
+(declare-const K Real)
+(declare-const P Real)
+(declare-const R Real)
+(declare-const D Real)
+(declare-const X Real)
+(declare-const Y Real)
+(declare-const U Real)
+(declare-const V Real)
+; scale_positive
+(assert (> K 0))
+; PA
+(assert (= (* 2 K) 3))
+; TA
+(assert (= (* 2 K) 4))
+; WA
+(assert (= (* 2 K) 3))
+(check-sat)

@@ -1,0 +1,32 @@
+# No common fractional dispatch from HT 21 to HT 50a
+
+[Design, 1d9ca4f](VILLA_CALL.md) · [item ledger](villa/items.csv) · [all candidate row matches](villa/overlap.csv) · [exact checks](villa.py). 1 January 2027. The register comparison is retrospective. The fixed one-tenth quantity forecast and room comparison were recorded before opening the detailed entries for this test. The proportional comparisons below exploit the failed forecast and are post hoc. The initial independent result was sent before inspecting [C065 oil rates](../../../../065/oil/RATES.md) and [product constructions](../../../../065/PRODUCTS.md). Those analyses agree about the sign identities, the corrected 45, the ordered fields and the limited scope of shared ratios.
+
+## What would the two rooms have done?
+
+Montecchi, [*Contare a Haghia Triada*, pp. 72–73 and discussion of HT Ua 14, 18, 21, 50](http://eprints.bice.rm.cnr.it/23866/1/IG107_9788880803492_testo.pdf#page=84), **tentatively** assigns the first three tablets to villa storeroom 59 and the fourth to 72. Her proposed movement from collections to distributions rests partly on the numbers. No score is awarded for recovering that size contrast.
+
+The independent architecture supports a possible functional difference. [Privitera 2025 pp. 101–102, 106](https://cris.unibo.it/retrieve/handle/11585/991238/d035cccf-b1bb-41ea-869e-f6ba1ff9db3c/IG_109_COLORI_Privitera.pdf#page=117) describes at least three doorways and three pithoi in room 59. Tablets and sealed clay objects were found in and between the two eastern vessels. The space could handle loading, decanting and accounting for movement **both ways**. Room 72 contained an overturned pithos and incense burners and may have supported the residential or reception quarter. Later construction obscures the route. A store supplying a residential unit is plausible. Neither container preserves a named consignment, and even the assignment of these particular tablets to those rooms is uncertain.
+
+[HT 21.1–4](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=75) reads **PI-TA-KA-SE · TE · AB120 161 / A610 11 / A613 3 JE / *304 7 JE / AB122 1 E**. “Enter against PI-TA-KA-SE, TE [function unknown], 161 grain, eleven of one oil class, three and JE of another, seven and JE of *304, one and E olives.” Grain, oil and olives are conventional identifications. The forecast of 16.1 oil fails for either class, and for the pooled amount 14 + JE if JE is a proper fraction. No exact same-modifier one-tenth opportunity survives. [HT 50a.1–4](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=133) has broken grain and amount, then A618 E, A622[ ]J, A613 J, *304 1 J[, ]AB122 3 and A587 EF. No comparable first grain count and no matched written heading. The b fragment is retained separately.
+
+## A stronger comparison uses both shared labels
+
+Let T stand for the graphic JE group and let J, E and T each be strictly between zero and one. No conversion between commodities is required. If HT 50a is the same fraction of HT 21 for A613 and *304, its scale must be J/(3 + T). Applied to *304 it predicts J(7 + T)/(3 + T). Keeping even the lower bound 1 + J requires
+
+**4J ≥ 3 + T.**
+
+The multiplication is reversible because 3 + T is positive and the JT terms cancel. Thus any T ≥ J rules it out, as does J = ½ alone. This includes an additive JE. Without either constraint, J = ⅞ and T = ½ reproduce exactly the observed two values at scale ¼. The [finite check](villa/ratios.csv) also evaluates all 1,331 combinations of nonzero proper twelfths. If ]AB122 3 really is the same product as AB122 1 E on HT 21, even a common increasing rescaling across fields fails. A613 is larger there, smaller here. The two-field result does not depend on that damaged olive field.
+
+* [HT 18 PA-SE](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=71) gives A618 2 and *304 3. To reach E and at least 1 + J requires 3E ≥ 2 + 2J. Impossible with J ≥ ¼ and E + J ≤ 1. Taking E = ⅚ and J = ¼ shows the effect of dropping the second bound.
+* [HT 14](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=65) gives A622 3 and *304 9 in its first row. If A622[ ]J has no missing units, an exact match to J and 1 + J **forces J = ½** and scale ⅙. But the same scale predicts 13/6 olives against three. Even allowing an additional fractional tail after *304, an olive fit would force *304 to 27/13, above a regular count with one whole and a proper tail. The second row's A622 5 and *304 6 cannot fit J and 1 + J either under the no-missing-units condition. [GORILA V p. 71](https://lineara.xyz/papers/GORILA-Vol5.pdf#page=124) corrects its AB120 quantity from 47 to 45.
+
+These failures still allow different allocations by commodity, partial issues from other stores and unrelated entries. The ordinary pre-/post-stock calculation in [rooms.smt2](villa/queries/rooms.smt2) fixes the proposed locations and separates them from chronology. Let X = 3 + T and Y = J. Starting both at eight, receiving X at 59 and sending Y to 72, or reversing both transfers, leaves all stocks nonnegative and the two written amounts identical. A secure gain in sealed inventory at 72 with all other flows excluded would choose the former history. The pithos and incense burners alone do not measure that gain.
+
+## The other relevant archives
+
+Do the five fly-seal roundels from 4–49–12 consistently anticipate smaller amounts than the seven pooled across 11 and 57a? [Catalogue totals](villa/splits.csv) are 14 versus 19. Means reverse at 14/5 versus 19/7. Montecchi's alternative table gives 17 versus 20, also reversed by mean. The 20 includes multiple unrelated labels and omits one PA-SE-JA carrier. It cannot identify [the twenty at HT 93a.8](PASEJA.md).
+
+[Three repeated first labels](villa/paired.csv) have 2:3, 2:4 and 2:3 across the two groups. Among 224 cuts splitting exactly three repeated-label pairs, seven put all three lower counts in the five-record group, seven the reverse. Conditioning on writer totals, one of eight does each. In the alternate table the three ratios become 3:3, 2:5 and 4:3. No common factor works even dropping PA-SE-JA and its J. The conditional counts are diagnostics, not independent probabilities or evidence for an ancient order.
+
+Run `python3 -B villa.py` here to check [50 cases](villa/results.json), sixteen minimal conflicts and 53 deletion witnesses. Sources for the seal counts, hands and catalogue rights are in [PASEJA.md](PASEJA.md).
