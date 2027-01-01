@@ -1,0 +1,590 @@
+{
+ "census": {
+  "A578": {
+   "HT18": [
+    1
+   ],
+   "HT28a": [
+    5
+   ],
+   "HT36": [
+    1
+   ],
+   "HT99a": [
+    14
+   ],
+   "HT101": [
+    1
+   ]
+  },
+  "A622": {
+   "HT14": [
+    7,
+    23
+   ],
+   "HT28a": [
+    14
+   ],
+   "HT42+59": [
+    26
+   ],
+   "HT50a": [
+    11
+   ],
+   "HT58": [
+    7
+   ],
+   "HT90": [
+    19
+   ],
+   "HT91": [
+    17,
+    34
+   ],
+   "HT100": [
+    38
+   ],
+   "HT101": [
+    7
+   ],
+   "HT116a": [
+    24,
+    37
+   ],
+   "HT125a": [
+    10
+   ],
+   "HT137": [
+    6
+   ],
+   "TY3a": [
+    15,
+    49
+   ],
+   "TY3b": [
+    1,
+    10,
+    18
+   ]
+  },
+  "integer_repeated": {
+   "GRA/NI=1": [
+    [
+     "HT18",
+     11,
+     14
+    ],
+    [
+     "HT90",
+     13,
+     16
+    ]
+   ],
+   "GRA+QE/OLE+MI=5": [
+    [
+     "HT28a",
+     5,
+     14
+    ],
+    [
+     "HT101",
+     1,
+     7
+    ]
+   ],
+   "GRA/NI=10": [
+    [
+     "HT28b",
+     6,
+     12
+    ],
+    [
+     "HT114a",
+     3,
+     9
+    ]
+   ],
+   "GRA/*304=1": [
+    [
+     "HT90",
+     13,
+     22
+    ],
+    [
+     "HT116a",
+     44,
+     47
+    ]
+   ]
+  },
+  "anchors": [
+   {
+    "key": "HT18",
+    "grain": 20,
+    "oil": {
+     "KI": 2
+    },
+    "hits": []
+   },
+   {
+    "key": "HT28a",
+    "grain": 5,
+    "oil": {
+     "U": 2,
+     "KI": "J",
+     "MI": 1,
+     "TU": "L"
+    },
+    "hits": [
+     "MI"
+    ]
+   },
+   {
+    "key": "HT101",
+    "grain": 40,
+    "oil": {
+     "U": 8,
+     "MI": 8,
+     "KI": 2
+    },
+    "hits": [
+     "U",
+     "MI"
+    ]
+   }
+  ]
+ },
+ "all_oils": {
+  "assignments": 72,
+  "mi": 12,
+  "any": 36,
+  "given_first": 12,
+  "first_matches": 18
+ },
+ "keep_whole": {
+  "assignments": 12,
+  "mi": 4,
+  "any": 8,
+  "given_first": 4,
+  "first_matches": 6
+ },
+ "reassign": {
+  "sara": {
+   "n": 6,
+   "common_rate": 0,
+   "same_delta": 0,
+   "a_upper": 0,
+   "b_upper": 4
+  },
+  "face": {
+   "n": 3,
+   "common_rate": 0,
+   "same_delta": 0,
+   "a_upper": 0,
+   "b_upper": 0
+  },
+  "face_strict_grain": {
+   "n": 12,
+   "common_rate": 0,
+   "same_delta": 0,
+   "a_upper": 0,
+   "b_upper": 1
+  },
+  "exclude_last": {
+   "n": 3,
+   "common_rate": 0,
+   "same_delta": 0,
+   "a_upper": 0,
+   "b_upper": 1
+  },
+  "keep_14_order": {
+   "n": 120,
+   "common_rate": 0,
+   "same_delta": 0,
+   "a_upper": 0,
+   "b_upper": 0
+  }
+ },
+ "plain_grain": [
+  {
+   "row": "14_1",
+   "G": 30,
+   "MI": 3,
+   "DI": 3,
+   "remainder": "0",
+   "unseen_nonnegative": true,
+   "zero_missing": true
+  },
+  {
+   "row": "14_2",
+   "G": 45,
+   "MI": 5,
+   "DI": 4,
+   "remainder": "0",
+   "unseen_nonnegative": true,
+   "zero_missing": true
+  },
+  {
+   "row": "28a_ARUDARA",
+   "G": 5,
+   "MI": null,
+   "DI": 3,
+   "remainder": "-2",
+   "unseen_nonnegative": false,
+   "zero_missing": false
+  },
+  {
+   "row": "28b_SARA",
+   "G": 20,
+   "MI": null,
+   "DI": 5,
+   "remainder": "-1",
+   "unseen_nonnegative": false,
+   "zero_missing": false
+  },
+  {
+   "row": "90_SARA",
+   "G": 20,
+   "MI": null,
+   "DI": 3,
+   "remainder": "1",
+   "unseen_nonnegative": true,
+   "zero_missing": false
+  },
+  {
+   "row": "90_SIRUMARITA",
+   "G": 1,
+   "MI": 1,
+   "DI": null,
+   "remainder": "-4/5",
+   "unseen_nonnegative": false,
+   "zero_missing": false
+  },
+  {
+   "row": "116a_PURA",
+   "G": 40,
+   "MI": null,
+   "DI": 5,
+   "remainder": "3",
+   "unseen_nonnegative": true,
+   "zero_missing": false
+  },
+  {
+   "row": "116a_SI_SE",
+   "G": 16,
+   "MI": 5,
+   "DI": null,
+   "remainder": "-9/5",
+   "unseen_nonnegative": false,
+   "zero_missing": false
+  },
+  {
+   "row": "116a_SI_SE_old6",
+   "G": 16,
+   "MI": 6,
+   "DI": null,
+   "remainder": "-14/5",
+   "unseen_nonnegative": false,
+   "zero_missing": false
+  },
+  {
+   "row": "116a_PI",
+   "G": 5,
+   "MI": 1,
+   "DI": null,
+   "remainder": "0",
+   "unseen_nonnegative": true,
+   "zero_missing": true
+  }
+ ],
+ "revisions": [
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": false,
+   "A568_VIN_6": false,
+   "a": [
+    4,
+    2,
+    3
+   ],
+   "b": [
+    "8",
+    "8",
+    "13"
+   ],
+   "a_covers": false,
+   "b_covers": true
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": false,
+   "A568_VIN_6": true,
+   "a": [
+    4,
+    2,
+    9
+   ],
+   "b": [
+    "8",
+    "8",
+    "13"
+   ],
+   "a_covers": false,
+   "b_covers": true
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": true,
+   "A568_VIN_6": false,
+   "a": [
+    4,
+    2,
+    3
+   ],
+   "b": [
+    "8",
+    "8",
+    "53/4"
+   ],
+   "a_covers": false,
+   "b_covers": true
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": true,
+   "A568_VIN_6": true,
+   "a": [
+    4,
+    2,
+    9
+   ],
+   "b": [
+    "8",
+    "8",
+    "53/4"
+   ],
+   "a_covers": false,
+   "b_covers": true
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": false,
+   "A568_VIN_6": false,
+   "a": [
+    4,
+    2,
+    3
+   ],
+   "b": [
+    "10",
+    "8",
+    "7"
+   ],
+   "a_covers": false,
+   "b_covers": true
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": false,
+   "A568_VIN_6": true,
+   "a": [
+    4,
+    2,
+    9
+   ],
+   "b": [
+    "10",
+    "8",
+    "7"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": true,
+   "A568_VIN_6": false,
+   "a": [
+    4,
+    2,
+    3
+   ],
+   "b": [
+    "10",
+    "8",
+    "29/4"
+   ],
+   "a_covers": false,
+   "b_covers": true
+  },
+  {
+   "I_TA_JA": false,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": true,
+   "A568_VIN_6": true,
+   "a": [
+    4,
+    2,
+    9
+   ],
+   "b": [
+    "10",
+    "8",
+    "29/4"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": false,
+   "A568_VIN_6": false,
+   "a": [
+    14,
+    2,
+    3
+   ],
+   "b": [
+    "8",
+    "8",
+    "13"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": false,
+   "A568_VIN_6": true,
+   "a": [
+    14,
+    2,
+    9
+   ],
+   "b": [
+    "8",
+    "8",
+    "13"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": true,
+   "A568_VIN_6": false,
+   "a": [
+    14,
+    2,
+    3
+   ],
+   "b": [
+    "8",
+    "8",
+    "53/4"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": false,
+   "attach_E_quarter": true,
+   "A568_VIN_6": true,
+   "a": [
+    14,
+    2,
+    9
+   ],
+   "b": [
+    "8",
+    "8",
+    "53/4"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": false,
+   "A568_VIN_6": false,
+   "a": [
+    14,
+    2,
+    3
+   ],
+   "b": [
+    "10",
+    "8",
+    "7"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": false,
+   "A568_VIN_6": true,
+   "a": [
+    14,
+    2,
+    9
+   ],
+   "b": [
+    "10",
+    "8",
+    "7"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": true,
+   "A568_VIN_6": false,
+   "a": [
+    14,
+    2,
+    3
+   ],
+   "b": [
+    "10",
+    "8",
+    "29/4"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  },
+  {
+   "I_TA_JA": true,
+   "replace_b4_with_DI_2": true,
+   "attach_E_quarter": true,
+   "A568_VIN_6": true,
+   "a": [
+    14,
+    2,
+    9
+   ],
+   "b": [
+    "10",
+    "8",
+    "29/4"
+   ],
+   "a_covers": false,
+   "b_covers": false
+  }
+ ]
+}
