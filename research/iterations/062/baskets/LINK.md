@@ -1,0 +1,8 @@
+# Can the 66 be used twice?
+
+1 January 2027 UTC. After [the roster plan](HEADER.md). HT 85a has A-DU, doubled *307 (A638), a human classifier and seven named counts summing to 66. The first two are DA-RI-DA and PA₃-NI with 12 each. HT 93a has DA-RI-DA A406 2 A343 2 and HT 102 has PA₃-NI A574 33[ and a human-shaped sign with A574 33. Montecchi assigns the three to Casa del Lebete room 7. All are exposed. The two 33s caught my attention after seeing the 66. Control both coincidences explicitly.
+
+1. 66 × ½ of A574 gives a single 33. As just one of seven proportional groups, PA₃-NI should get 6 at this rate, or 12 if both postings together are the distribution. As agent receiving on behalf of all it might get 33. A second 33 may duplicate the account from another perspective. Test whether counting only once survives the KU-RO close on 102. Compare [the separate Petras half-rate proposal](../../065/petras/WITNESSES.md), other rosters and the KA-PA context. A personal half-share need not transfer across sites or products. Confirm the full spelling of PA₃-NI, especially the longer PA₃-NI-NA.
+2. HT 127b *307 156 decomposes into HT 27a's first 90 and HT 85a's 66. This requires a change of archive, one initial row and one total, and treating a doubled sign as equivalent. Count rival two-source constructions using the same roles, then relax site and spelling restrictions. Test against other legible KU-RO figures. No erased figure to be read from a preferred sum.
+
+The comparisons must account for selection after seeing most of the corpus. Leave *307 and *572 as graphic labels. Do not posit people on the basis of a successful arithmetic match.

@@ -43,6 +43,7 @@ STEPS = """
 062/score.py
 062/transfer/frames.py
 063/incidence/verify.py
+063/physical/animal/check.py
 063/physical/check.py
 063/physical/control/review.py
 063/physical/copy/a_select.py
@@ -70,6 +71,7 @@ STEPS = """
 065/common/pair.py
 065/common/width.py
 065/contra/compare.py
+065/contra/width/check.py
 065/cross.py
 065/deduct.py
 065/heading/verify_heading.py
@@ -84,9 +86,11 @@ STEPS = """
 065/surface/check.py
 066/surfaces/check.py
 066/surfaces/fr/check.py
+066/surfaces/other307/screen.py
 066/surfaces/syme/check.py
 066/surfaces/syme/thera/check.py
 066/surfaces/syme/thera/ki.py
+066/surfaces/syme/thera/neighbours.py
 066/surfaces/syme/thera/triple.py
 067/affix/verify_affix.py
 """.strip().splitlines()
