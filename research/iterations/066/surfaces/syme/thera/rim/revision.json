@@ -1,0 +1,1448 @@
+{
+  "queries": {
+    "batch": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 2,
+        "seal1": 3,
+        "seal2": 4
+      }
+    },
+    "chronology": {
+      "assignments": 6,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 2,
+        "seal1": 3,
+        "seal2": 4
+      }
+    },
+    "interleaved": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 3,
+        "seal1": 2,
+        "seal2": 4
+      }
+    },
+    "interleaved_batch": {
+      "assignments": 0,
+      "core": [
+        "interleaved",
+        "batch"
+      ],
+      "deletion_witnesses": {
+        "batch": {
+          "cut1": "-1",
+          "cut2": "0",
+          "seal1": "-1/2",
+          "seal2": "1/2"
+        },
+        "interleaved": {
+          "cut1": "0",
+          "cut2": "-1",
+          "seal1": "0",
+          "seal2": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_12_all_120": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 12,
+        "seals": 13,
+        "value": 120
+      }
+    },
+    "one_extra_12_all_blocked": {
+      "assignments": 0,
+      "core": [
+        "top_and_side",
+        "read_enclosure",
+        "units",
+        "paired",
+        "valid",
+        "yes",
+        "block0"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "13",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "2",
+          "circle": "100",
+          "kept": "2",
+          "seals": "19",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "18",
+          "circle": "-60",
+          "kept": "18",
+          "seals": "19",
+          "value": "120"
+        },
+        "top_and_side": {
+          "bars": "2",
+          "circle": "100",
+          "kept": "2",
+          "seals": "3",
+          "value": "120"
+        },
+        "units": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "13",
+          "seals": "14",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "13",
+          "circle": "100",
+          "kept": "2",
+          "seals": "14",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "13",
+          "seals": "14",
+          "value": "130"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_12_all_other": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 100,
+        "kept": 12,
+        "seals": 13,
+        "value": 220
+      }
+    },
+    "one_extra_12_base": {
+      "assignments": 338,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_12_rival": {
+      "assignments": 312,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 0,
+        "seals": 14,
+        "value": 0
+      }
+    },
+    "one_extra_12_rule": {
+      "assignments": 26,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_12_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 100,
+        "kept": 2,
+        "seals": 13,
+        "value": 120
+      }
+    },
+    "one_extra_12_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "12",
+          "circle": "100",
+          "kept": "2",
+          "seals": "13",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "13",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "12",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "12",
+          "circle": "-5",
+          "kept": "25/2",
+          "seals": "13",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "1",
+          "value": "120"
+        },
+        "units": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "0",
+          "seals": "13",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "0",
+          "seals": "13",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_12_subset_other": {
+      "assignments": 24,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_13_all_120": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "valid",
+        "yes"
+      ],
+      "deletion_witnesses": {
+        "read_enclosure": {
+          "bars": "13",
+          "circle": "-10",
+          "kept": "13",
+          "seals": "0",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "0",
+          "value": "120"
+        },
+        "units": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "13",
+          "seals": "0",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "12",
+          "seals": "0",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "13",
+          "seals": "0",
+          "value": "130"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_13_all_other": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 13,
+        "seals": 14,
+        "value": 130
+      }
+    },
+    "one_extra_13_base": {
+      "assignments": 364,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_13_rival": {
+      "assignments": 336,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_13_rule": {
+      "assignments": 28,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 14,
+        "value": 0
+      }
+    },
+    "one_extra_13_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 100,
+        "kept": 2,
+        "seals": 14,
+        "value": 120
+      }
+    },
+    "one_extra_13_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "13",
+          "circle": "100",
+          "kept": "2",
+          "seals": "14",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "12",
+          "seals": "14",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "13",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "13",
+          "circle": "-5",
+          "kept": "25/2",
+          "seals": "14",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "1",
+          "value": "120"
+        },
+        "units": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "0",
+          "seals": "14",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "0",
+          "seals": "14",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_13_subset_other": {
+      "assignments": 26,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 14,
+        "value": 0
+      }
+    },
+    "one_extra_14_all_120": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "valid",
+        "yes"
+      ],
+      "deletion_witnesses": {
+        "read_enclosure": {
+          "bars": "14",
+          "circle": "-20",
+          "kept": "14",
+          "seals": "0",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "0",
+          "value": "120"
+        },
+        "units": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "14",
+          "seals": "0",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "12",
+          "seals": "0",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "14",
+          "seals": "0",
+          "value": "140"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_14_all_other": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 14,
+        "seals": 15,
+        "value": 140
+      }
+    },
+    "one_extra_14_base": {
+      "assignments": 390,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_14_rival": {
+      "assignments": 360,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_14_rule": {
+      "assignments": 30,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 15,
+        "value": 0
+      }
+    },
+    "one_extra_14_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 100,
+        "kept": 2,
+        "seals": 15,
+        "value": 120
+      }
+    },
+    "one_extra_14_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "14",
+          "circle": "100",
+          "kept": "2",
+          "seals": "15",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "12",
+          "seals": "15",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "14",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "14",
+          "circle": "-10",
+          "kept": "13",
+          "seals": "15",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "1",
+          "value": "120"
+        },
+        "units": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "0",
+          "seals": "15",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "0",
+          "seals": "15",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_14_subset_other": {
+      "assignments": 28,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 15,
+        "value": 0
+      }
+    },
+    "one_extra_24_all_120": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "valid",
+        "yes"
+      ],
+      "deletion_witnesses": {
+        "read_enclosure": {
+          "bars": "24",
+          "circle": "-120",
+          "kept": "24",
+          "seals": "0",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "0",
+          "value": "120"
+        },
+        "units": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "24",
+          "seals": "0",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "12",
+          "seals": "0",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "24",
+          "seals": "0",
+          "value": "240"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_24_all_other": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 24,
+        "seals": 25,
+        "value": 240
+      }
+    },
+    "one_extra_24_base": {
+      "assignments": 650,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_24_rival": {
+      "assignments": 600,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "one_extra_24_rule": {
+      "assignments": 50,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 25,
+        "value": 0
+      }
+    },
+    "one_extra_24_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 100,
+        "kept": 2,
+        "seals": 25,
+        "value": 120
+      }
+    },
+    "one_extra_24_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "24",
+          "circle": "100",
+          "kept": "2",
+          "seals": "25",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "24",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "24",
+          "circle": "-10",
+          "kept": "13",
+          "seals": "25",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "1",
+          "value": "120"
+        },
+        "units": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "0",
+          "seals": "25",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "0",
+          "seals": "25",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "one_extra_24_subset_other": {
+      "assignments": 48,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 25,
+        "value": 0
+      }
+    },
+    "paired_12_base": {
+      "assignments": 338,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_12_rival": {
+      "assignments": 338,
+      "status": "sat",
+      "witness": {
+        "bars": 12,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_12_rule": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "top_and_side",
+        "paired"
+      ],
+      "deletion_witnesses": {
+        "paired": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "0",
+          "seals": "25",
+          "value": "0"
+        },
+        "reported_or_test": {
+          "bars": "23",
+          "circle": "0",
+          "kept": "0",
+          "seals": "23",
+          "value": "0"
+        },
+        "top_and_side": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "0",
+          "seals": "12",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_13_all_120": {
+      "assignments": 0,
+      "core": [
+        "top_and_side",
+        "read_enclosure",
+        "units",
+        "paired",
+        "valid",
+        "yes"
+      ],
+      "deletion_witnesses": {
+        "paired": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "25",
+          "circle": "-130",
+          "kept": "25",
+          "seals": "25",
+          "value": "120"
+        },
+        "top_and_side": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "12",
+          "value": "120"
+        },
+        "units": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "25",
+          "seals": "25",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "25",
+          "seals": "25",
+          "value": "250"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_13_all_other": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 13,
+        "seals": 13,
+        "value": 130
+      }
+    },
+    "paired_13_base": {
+      "assignments": 364,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_13_rival": {
+      "assignments": 336,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 14,
+        "value": 0
+      }
+    },
+    "paired_13_rule": {
+      "assignments": 28,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_13_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 100,
+        "kept": 2,
+        "seals": 13,
+        "value": 120
+      }
+    },
+    "paired_13_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "13",
+          "circle": "100",
+          "kept": "2",
+          "seals": "13",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "12",
+          "seals": "13",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "13",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "13",
+          "circle": "-5",
+          "kept": "25/2",
+          "seals": "13",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "units": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "0",
+          "seals": "13",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "13",
+          "circle": "0",
+          "kept": "0",
+          "seals": "13",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_13_subset_other": {
+      "assignments": 26,
+      "status": "sat",
+      "witness": {
+        "bars": 13,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_14_all_120": {
+      "assignments": 0,
+      "core": [
+        "top_and_side",
+        "read_enclosure",
+        "units",
+        "paired",
+        "valid",
+        "yes"
+      ],
+      "deletion_witnesses": {
+        "paired": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "25",
+          "circle": "-130",
+          "kept": "25",
+          "seals": "25",
+          "value": "120"
+        },
+        "top_and_side": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "12",
+          "value": "120"
+        },
+        "units": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "25",
+          "seals": "25",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "25",
+          "seals": "25",
+          "value": "250"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_14_all_other": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 14,
+        "seals": 14,
+        "value": 140
+      }
+    },
+    "paired_14_base": {
+      "assignments": 390,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_14_rival": {
+      "assignments": 360,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_14_rule": {
+      "assignments": 30,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 14,
+        "value": 0
+      }
+    },
+    "paired_14_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 100,
+        "kept": 2,
+        "seals": 14,
+        "value": 120
+      }
+    },
+    "paired_14_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "14",
+          "circle": "100",
+          "kept": "2",
+          "seals": "14",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "12",
+          "seals": "14",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "14",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "14",
+          "circle": "-10",
+          "kept": "13",
+          "seals": "14",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "units": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "0",
+          "seals": "14",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "14",
+          "circle": "0",
+          "kept": "0",
+          "seals": "14",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_14_subset_other": {
+      "assignments": 28,
+      "status": "sat",
+      "witness": {
+        "bars": 14,
+        "circle": 0,
+        "kept": 0,
+        "seals": 14,
+        "value": 0
+      }
+    },
+    "paired_24_all_120": {
+      "assignments": 0,
+      "core": [
+        "top_and_side",
+        "read_enclosure",
+        "units",
+        "paired",
+        "valid",
+        "yes"
+      ],
+      "deletion_witnesses": {
+        "paired": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "25",
+          "circle": "-130",
+          "kept": "25",
+          "seals": "25",
+          "value": "120"
+        },
+        "top_and_side": {
+          "bars": "12",
+          "circle": "0",
+          "kept": "12",
+          "seals": "12",
+          "value": "120"
+        },
+        "units": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "25",
+          "seals": "25",
+          "value": "120"
+        },
+        "valid": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "12",
+          "seals": "25",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "25",
+          "circle": "0",
+          "kept": "25",
+          "seals": "25",
+          "value": "250"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_24_all_other": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 24,
+        "seals": 24,
+        "value": 240
+      }
+    },
+    "paired_24_base": {
+      "assignments": 650,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_24_rival": {
+      "assignments": 600,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 13,
+        "value": 0
+      }
+    },
+    "paired_24_rule": {
+      "assignments": 50,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 24,
+        "value": 0
+      }
+    },
+    "paired_24_subset_120": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 100,
+        "kept": 2,
+        "seals": 24,
+        "value": 120
+      }
+    },
+    "paired_24_subset_blocked": {
+      "assignments": 0,
+      "core": [
+        "reported_or_test",
+        "read_enclosure",
+        "units",
+        "paired",
+        "yes",
+        "block0",
+        "block1"
+      ],
+      "deletion_witnesses": {
+        "block0": {
+          "bars": "24",
+          "circle": "100",
+          "kept": "2",
+          "seals": "24",
+          "value": "120"
+        },
+        "block1": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "12",
+          "seals": "24",
+          "value": "120"
+        },
+        "paired": {
+          "bars": "24",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "read_enclosure": {
+          "bars": "24",
+          "circle": "-10",
+          "kept": "13",
+          "seals": "24",
+          "value": "120"
+        },
+        "reported_or_test": {
+          "bars": "0",
+          "circle": "100",
+          "kept": "2",
+          "seals": "0",
+          "value": "120"
+        },
+        "units": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "0",
+          "seals": "24",
+          "value": "120"
+        },
+        "yes": {
+          "bars": "24",
+          "circle": "0",
+          "kept": "0",
+          "seals": "24",
+          "value": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "paired_24_subset_other": {
+      "assignments": 48,
+      "status": "sat",
+      "witness": {
+        "bars": 24,
+        "circle": 0,
+        "kept": 0,
+        "seals": 24,
+        "value": 0
+      }
+    },
+    "same_order": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 2,
+        "seal1": 3,
+        "seal2": 4
+      }
+    },
+    "without_batch": {
+      "assignments": 5,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 3,
+        "seal1": 2,
+        "seal2": 4
+      }
+    },
+    "without_interleaved": {
+      "assignments": 5,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 2,
+        "seal1": 3,
+        "seal2": 4
+      }
+    },
+    "without_same_order": {
+      "assignments": 4,
+      "status": "sat",
+      "witness": {
+        "cut1": 1,
+        "cut2": 4,
+        "seal1": 2,
+        "seal2": 3
+      }
+    }
+  },
+  "solver": "4.13.3.0"
+}

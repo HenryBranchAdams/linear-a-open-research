@@ -112,3 +112,5 @@ if __name__ == "__main__":
     assert scores() == (HERE / "scores.tsv").read_text()
     print("Thera: one new A-TA shoulder hit ties form. Four local controls, two selected, two open starts.")
     verify()
+    import subprocess
+    subprocess.run([sys.executable, "-B", str(HERE / "rim/replay.py")], check=True)

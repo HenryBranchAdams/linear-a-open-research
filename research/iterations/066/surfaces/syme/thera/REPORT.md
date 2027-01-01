@@ -1,6 +1,8 @@
 # One wine tally at Akrotiri and two different openings
 
-1 January 2027 UTC. [Surface mask](PLAN.md) at `889da7e`, [shell](TRITON.md) at `b07df9e`, [circle](CIRCLE.md) at `79ff954` and [Tiryns](TIRYNS.md) at `e65cb78`. Registrations refer to the main research history. These are published readings, several already in the derivative. What was held back locally was the physical evidence specified in each mask. The dot count on the disputed rim was known before proposing a new comparison.
+1 January 2027 UTC. **[New plate and seal study](rim/REPORT.md) supersedes the unidentified rim and fixed twelve-bar assumptions below.** The drawing fails the triangular-dot prediction. The excavator describes at least twelve strokes, at least thirteen impressions and an exterior vertical lip. Retain this first pass to audit what changed.
+
+ [Surface mask](PLAN.md) at `889da7e`, [shell](TRITON.md) at `b07df9e`, [circle](CIRCLE.md) at `79ff954` and [Tiryns](TIRYNS.md) at `e65cb78`. Registrations refer to the main research history. These are published readings, several already in the derivative. What was held back locally was the physical evidence specified in each mask. The dot count on the disputed rim was known before proposing a new comparison.
 
 Run `python3 -B research/iterations/066/surfaces/syme/thera/check.py` with the standard environment. [Observations and crosswalk](evidence.tsv) separate C047 tokens from the adopted reading. The source keys below are part of that ledger. Missing marks, a doubtful sign and an uncertain object match are different problems.
 
