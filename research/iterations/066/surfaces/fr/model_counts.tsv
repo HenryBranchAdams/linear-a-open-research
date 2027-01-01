@@ -1,0 +1,13 @@
+scope	anchor	all	cost	optima	forced	hist_core_hits
+every	free	2344	7	24	po-ti-ni-ja	"{""3"":2,""4"":4,""5"":4,""6"":6,""7"":6,""8"":2}"
+every	product	2240	7	16	po-ro-wi-to po-se-da-o-ne po-ti-ni-ja	"{""5"":2,""6"":6,""7"":6,""8"":2}"
+every	correction	560	7	16	po-ro-wi-to po-se-da-o-ne po-ti-ni-ja	"{""5"":2,""6"":6,""7"":6,""8"":2}"
+every	both	560	7	16	po-ro-wi-to po-se-da-o-ne po-ti-ni-ja	"{""5"":2,""6"":6,""7"":6,""8"":2}"
+keyed	free	8712	5	12	po-ti-ni-ja	"{""3"":1,""4"":2,""5"":2,""6"":3,""7"":3,""8"":1}"
+keyed	product	8400	5	8	po-se-da-o-ne po-ti-ni-ja	"{""5"":1,""6"":3,""7"":3,""8"":1}"
+keyed	correction	2100	5	8	po-se-da-o-ne po-ti-ni-ja	"{""5"":1,""6"":3,""7"":3,""8"":1}"
+keyed	both	2100	5	8	po-se-da-o-ne po-ti-ni-ja	"{""5"":1,""6"":3,""7"":3,""8"":1}"
+optional	free	158301	0	1	-	"{""0"":1}"
+optional	product	154305	0	1	-	"{""0"":1}"
+optional	correction	17145	1	1	po-se-da-o-ne	"{""2"":1}"
+optional	both	17145	1	1	po-se-da-o-ne	"{""2"":1}"
