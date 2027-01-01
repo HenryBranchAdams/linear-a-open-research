@@ -67,6 +67,7 @@ STEPS = """
 065/packages.py
 065/petras/check.py
 065/rate_review/check.py
+065/rate_review/units/check.py
 065/surface/check.py
 066/surfaces/check.py
 066/surfaces/fr/check.py

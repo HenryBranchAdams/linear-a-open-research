@@ -1,7 +1,7 @@
 {
   "as_of": "2027-01-01",
   "completed_through": "061",
-  "next_available": "067",
+  "next_available": "068",
   "deciphered": false,
   "goal": "Establish a construction whose action and relevant participant roles have independent support.",
   "path_base": "repository root",
@@ -191,17 +191,22 @@
     {
       "id": "064",
       "checkpoint": "research/iterations/064/RESUME.md",
-      "interim": "KH 22 / 41 selected contact. Scale sensitivity, unverified fracture, no joined reading."
+      "interim": "27/27 visible *303 transitions introduce amounts. A scaled B fits none of 15 close placements, 6 wider. No accepted join."
     },
     {
       "id": "065",
       "checkpoint": "research/iterations/065/RESUME.md",
-      "interim": "Three selected account switches to SA-RA₂. Two oil proportions do not generalize. Opposite premises give KH 7a 18 or 38. All three candidates retained."
+      "interim": "A-DU 7/7 non-direct openings in HT. Three exposed switches to SA-RA₂. No economic direction. All three KH 7a counts open."
     },
     {
       "id": "066",
       "checkpoint": "research/iterations/066/RESUME.md",
       "interim": "SY Za 2a punctuation. Fr word rule 5/8 on two spellings, two abstentions."
+    },
+    {
+      "id": "067",
+      "checkpoint": "research/iterations/067/RESUME.md",
+      "interim": "External SE role challenge opened. No morphological conclusion."
     }
   ],
   "series_061": {
@@ -216,5 +221,5 @@
   },
   "all_checks": "python3 -B research/iterations/replay.py --all",
   "open_checks": "python3 -B research/iterations/active.py --all",
-  "latest_review": "research/iterations/reviews/2027-01-01T0007.md"
+  "latest_review": "research/iterations/reviews/2027-01-01T0023.md"
 }

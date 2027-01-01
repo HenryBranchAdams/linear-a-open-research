@@ -1,6 +1,6 @@
 # Current research state
 
-**Research through C061 · 1 January 2027 · C062–066 in progress.**
+**Research through C061 · 1 January 2027 · C062–067 in progress.**
 
 **Linear A remains undeciphered.** Our goal is a construction whose action and participant roles have independent support. KU-RO is a useful local aggregation cue with exceptions. The direction of transfer, the meaning of KI-RO and the status of unmarked entries remain open.
 
@@ -8,7 +8,9 @@
 
 The strongest new **structural** reading is a change of account on [HT 18, HT 28a and HT 101](research/iterations/065/PRODUCTS.md). After QE-marked grain and at least one marked oil the clerk begins the next group with SA-RA₂. Three exposed cases, no independent confirmation yet. Two ratios fit only a narrower selection. [HT 95 and HT 86](research/iterations/065/READING.md) give five twenties with a proposed scope boundary, the same score as a constant 20. Payment and allotment remain indistinguishable.
 
-The possible [KH 22 / KH 41 contact](research/iterations/064/RESUME.md) remains unverified. [Two distinct comparator choices](research/iterations/065/rate_review/REPORT.md) change a conditional reading from 38 to 18. Keep 18, 28 and 38 in play. [Seal continuity](research/iterations/062/extension/independent/seals/DIE112.md) refutes a proposed transfer of three applications. [The Syme edition](research/iterations/066/surfaces/syme/REPORT.md) classifies both marks in SY Za 2a as punctuation. [Decisions and next tests](research/iterations/reviews/2027-01-01T0007.md).
+[A-DU](research/iterations/065/heading/REPORT.md) opens a register in seven HT examples. Another sign intervenes in every case before the first quantity. The [C067 test](research/iterations/067/BRIEF.md) asks whether expanded spellings change what gets entered.
+
+The possible [KH 22 / KH 41 contact](research/iterations/064/RESUME.md) remains unverified. [Two distinct comparator choices](research/iterations/065/rate_review/REPORT.md) change a conditional reading from 38 to 18. Keep 18, 28 and 38 in play. [Seal continuity](research/iterations/062/extension/independent/seals/DIE112.md) refutes a proposed transfer of three applications. [The Syme edition](research/iterations/066/surfaces/syme/REPORT.md) classifies both marks in SY Za 2a as punctuation. [Decisions and next tests](research/iterations/reviews/2027-01-01T0023.md).
 
 ## An independent prediction for HT 123a
 

@@ -4,7 +4,7 @@
 
 ## Current campaigns
 
-One command in the Python 3.12 environment runs the released suites and all integrated active checks from a clean checkout. Use `python3 -B research/iterations/active.py --all`. Omit `--all` for open work alone. A passing replay does not elevate a working hypothesis. The [00:07 UTC review](reviews/2027-01-01T0007.md) distinguishes decisions and pending work.
+One command in the Python 3.12 environment runs the released suites and all integrated active checks from a clean checkout. Use `python3 -B research/iterations/active.py --all`. Omit `--all` for open work alone. A passing replay does not elevate a working hypothesis. The [00:23 UTC review](reviews/2027-01-01T0023.md) distinguishes decisions and pending work.
 
 | Working record | Principal evidence |
 |---|---|
@@ -13,6 +13,7 @@ One command in the Python 3.12 environment runs the released suites and all inte
 | [C064 · Khania](064/RESUME.md) | [Contact sensitivity](064/challenge/SCALE.md), [dimensions](064/challenge/FACES.md) |
 | [C065 · reading](065/RESUME.md) | [HT 95 and HT 86](065/READING.md), [HT 120](065/FRACTIONS.md), [account switch](065/PRODUCTS.md), [competing rates](065/rate_review/REPORT.md) |
 | [C066 · ritual setting](066/RESUME.md) | [Surface](066/surfaces/REPORT.md), [Syme](066/surfaces/syme/REPORT.md), [Pylos control](066/surfaces/fr/KEY.md) |
+| [C067 · role changes](067/RESUME.md) | [External SE](067/affix/PLAN.md) |
 
 ## What changed
 

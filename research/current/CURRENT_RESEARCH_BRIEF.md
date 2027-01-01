@@ -1,12 +1,12 @@
 # What to investigate next
 
-**Current after C061 · 1 January 2027. C062 through C066 are active. Check the register for available numbers.**
+**Current after C061 · 1 January 2027. C062 through C067 are active. Check the register for available numbers.**
 
 Read [the assessment](CURRENT_RESEARCH_BASELINE.md), [the latest decisions](../iterations/state.json) and [the Z3 workflow](../iterations/SMT.md). Preserve the distinctions in [the earlier research protocol](../campaigns/context/RESEARCH_PROTOCOL.md). The [older queue](../campaigns/registry/research_queue.json) is historical.
 
 ## Highest priority
 
-Start at the [00:07 review](../iterations/reviews/2027-01-01T0007.md) and [C065](../iterations/065/RESUME.md). Test the operation of writing I before A574 on HT 93 and HT 102. Check the alleged total independently, preserving unmarked and qualified figures. Compare the [A-DU positions](../iterations/065/heading/PLAN.md) and [A306 sequences](../iterations/065/306/PLAN.md) on separate carriers. New evidence must be able to overturn a specific reading. Keep [Khania contact](../iterations/064/RESUME.md) independent of numerical expectations. Continue the [seal](../iterations/062/RESUME.md) and [writing surface](../iterations/066/RESUME.md) challenges. Preserve Aa, Ad and Fn. Run `python3 -B research/iterations/active.py --all`.
+Start at the [00:23 review](../iterations/reviews/2027-01-01T0023.md) and [C065](../iterations/065/RESUME.md). Test the operation of writing I before A574 on HT 93 and HT 102. Check the alleged total independently, preserving unmarked and qualified figures. Compare the [A-DU positions](../iterations/065/heading/REPORT.md), [extended groups](../iterations/067/BRIEF.md) and [A306 sequences](../iterations/065/306/REPORT.md) on separate carriers. New evidence must be able to overturn a specific reading. Keep [Khania contact](../iterations/064/RESUME.md) independent of numerical expectations. Continue the [seal](../iterations/062/RESUME.md) and [writing surface](../iterations/066/RESUME.md) challenges. Preserve Aa, Ad and Fn. Run `python3 -B research/iterations/active.py --all`.
 
 1. **Resume [C062](../iterations/062/RESUME.md).** Use the now-scored masked Linear B payments, revisions, roles and inventories as controls. Test whether a noncontribution must be deducted from a gross or is already excluded. Apply what survives to independently documented Linear A account blocks. Preserve chronology and negative results.
 2. **Separate the HT 123a models.** The [C061 test](../iterations/061/RATES.md) needs an independent count on a.4, especially below the first possible unit. Compare the actual stack and a.9 edge against the [physical review](../iterations/061/physical/REVIEW.md). Seek a dated change of custody to distinguish [reversed histories](../iterations/061/REVIEW.md). Layout alone supports a third closing field. A four-entry sum is unconfirmed.
