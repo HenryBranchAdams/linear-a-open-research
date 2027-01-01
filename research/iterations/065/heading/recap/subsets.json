@@ -1,0 +1,285 @@
+{
+ "full": {
+  "counts": {
+   "vectors": 4096,
+   "A304_12": 256,
+   "both": 0,
+   "open_tail_ratios": 39,
+   "G680": 4
+  },
+  "bounds": {
+   "grain_under_cap": "654",
+   "grain_when_12": "523",
+   "minimum_second_for_at_least_680": "67/4"
+  },
+  "grain_only": [
+   [
+    [
+     "14_PU",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_PU",
+     "116_SI",
+     "116_PI",
+     "116_SK",
+     "116_QA",
+     "133"
+    ],
+    31,
+    1
+   ],
+   [
+    [
+     "14_PU",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_KU",
+     "116_PU",
+     "116_PI",
+     "116_SK",
+     "116_QA",
+     "133"
+    ],
+    31,
+    1
+   ],
+   [
+    [
+     "14_PU",
+     "14_AP",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_SI",
+     "116_SK",
+     "116_QA",
+     "133"
+    ],
+    37,
+    1
+   ],
+   [
+    [
+     "14_PU",
+     "14_AP",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_KU",
+     "116_SK",
+     "116_QA",
+     "133"
+    ],
+    37,
+    1
+   ]
+  ],
+  "nominal_shared_scale": [
+   [
+    [
+     "40_KI",
+     "116_SI",
+     "116_QA"
+    ],
+    170,
+    "3",
+    "4"
+   ],
+   [
+    [
+     "40_KI",
+     "116_KU",
+     "116_QA"
+    ],
+    170,
+    "3",
+    "4"
+   ]
+  ]
+ },
+ "plain": {
+  "counts": {
+   "vectors": 2048,
+   "A304_12": 128,
+   "both": 0,
+   "open_tail_ratios": 17
+  },
+  "bounds": {
+   "grain_under_cap": "599",
+   "grain_when_12": "468",
+   "minimum_second_for_at_least_680": "151/4"
+  },
+  "grain_only": [],
+  "nominal_shared_scale": [
+   [
+    [
+     "40_KI",
+     "116_SI",
+     "116_QA"
+    ],
+    170,
+    "3",
+    "4"
+   ],
+   [
+    [
+     "40_KI",
+     "116_KU",
+     "116_QA"
+    ],
+    170,
+    "3",
+    "4"
+   ]
+  ]
+ },
+ "no_40_KI": {
+  "counts": {
+   "vectors": 2048,
+   "A304_12": 128,
+   "both": 0,
+   "open_tail_ratios": 16
+  },
+  "bounds": {
+   "grain_under_cap": "520",
+   "grain_when_12": "389"
+  },
+  "grain_only": [],
+  "nominal_shared_scale": []
+ },
+ "old47": {
+  "counts": {
+   "vectors": 4096,
+   "A304_12": 256,
+   "both": 0,
+   "open_tail_ratios": 39,
+   "G680": 4
+  },
+  "bounds": {
+   "grain_under_cap": "654",
+   "grain_when_12": "523",
+   "minimum_second_for_at_least_680": "55/4"
+  },
+  "grain_only": [
+   [
+    [
+     "14_AP",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_PU",
+     "116_SI",
+     "116_QA",
+     "133"
+    ],
+    16,
+    1
+   ],
+   [
+    [
+     "14_AP",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_KU",
+     "116_PU",
+     "116_QA",
+     "133"
+    ],
+    16,
+    1
+   ],
+   [
+    [
+     "14_PU",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_PU",
+     "116_SI",
+     "116_PI",
+     "116_SK",
+     "116_QA",
+     "133"
+    ],
+    31,
+    1
+   ],
+   [
+    [
+     "14_PU",
+     "21",
+     "40_NU",
+     "40_KI",
+     "116_KU",
+     "116_PU",
+     "116_PI",
+     "116_SK",
+     "116_QA",
+     "133"
+    ],
+    31,
+    1
+   ]
+  ],
+  "nominal_shared_scale": [
+   [
+    [
+     "40_KI",
+     "116_SI",
+     "116_QA"
+    ],
+    170,
+    "3",
+    "4"
+   ],
+   [
+    [
+     "40_KI",
+     "116_KU",
+     "116_QA"
+    ],
+    170,
+    "3",
+    "4"
+   ]
+  ]
+ },
+ "whole_faces": {
+  "counts": {
+   "vectors": 32
+  },
+  "bounds": {
+   "grain_under_cap": "557",
+   "minimum_second_for_at_least_680": "151/4"
+  },
+  "grain_only": [],
+  "nominal_shared_scale": []
+ },
+ "room_7_9": {
+  "counts": {
+   "vectors": 128,
+   "A304_12": 32,
+   "both": 0
+  },
+  "bounds": {
+   "grain_under_cap": "152",
+   "grain_when_12": "144"
+  },
+  "grain_only": [],
+  "nominal_shared_scale": []
+ },
+ "first_only": {
+  "counts": {
+   "vectors": 32,
+   "open_tail_ratios": 2
+  },
+  "bounds": {
+   "grain_under_cap": "439"
+  },
+  "grain_only": [],
+  "nominal_shared_scale": []
+ }
+}
