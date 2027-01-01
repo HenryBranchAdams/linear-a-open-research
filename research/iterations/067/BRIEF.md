@@ -1,0 +1,5 @@
+# C067 · Can a change in spelling predict a role?
+
+1 January 2027, 00:21 UTC. Base ec8d764a2a6586caa0ac13c6063569e160c07a14. C065's [heading test](../065/heading/REPORT.md) and [source challenge](../065/heading/ALTERNATIONS.md) bring a potentially portable construction into focus. ZA 10a numbers both shorter and longer related groups. Do they encode different operations, parties or scopes? Frequency of a spelling alone cannot establish inflection. Compare mutually exclusive roles to recurrences under the same treatment and to spelling families selected without a sound chart. Keep the physical carrier as the unit, examine alternate line joins, and charge each lost or reinterpreted sign to the proposed analysis.
+
+First compare the [external sign SE](affix/PLAN.md) and then a separate affix or unsegmented spelling under the same burden. Do not assign the sound or language from a sign alias. The strongest rival is an expanded personal or place name in the same unmarked role. Test what the clerk enters next and what can be known about it outside that word. No new A or B keys may be opened merely because this campaign has begun.
