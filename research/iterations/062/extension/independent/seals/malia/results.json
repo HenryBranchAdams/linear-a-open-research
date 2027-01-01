@@ -1,0 +1,937 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "Q N D J R F P",
+  "cases": {
+    "base": {
+      "status": "sat",
+      "values": {
+        "Q": "1/2",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_units_yes": {
+      "status": "unsat",
+      "conflict": [
+        "six_impressions",
+        "MA4b_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "six_impressions": {
+          "Q": "100",
+          "N": "100",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "MA4b_high_place": {
+          "Q": "6",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "test": {
+          "Q": "100",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA4b_units_no": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_dies_yes": {
+      "status": "unsat",
+      "conflict": [
+        "one_matrix",
+        "MA4b_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "one_matrix": {
+          "Q": "100",
+          "N": "0",
+          "D": "100",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "MA4b_high_place": {
+          "Q": "1",
+          "N": "0",
+          "D": "1",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "test": {
+          "Q": "100",
+          "N": "0",
+          "D": "1",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA4b_dies_no": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_alternative_yes": {
+      "status": "unsat",
+      "conflict": [
+        "five_variant",
+        "MA4b_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "five_variant": {
+          "Q": "100",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "100",
+          "P": "0"
+        },
+        "MA4b_high_place": {
+          "Q": "5",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "5",
+          "P": "0"
+        },
+        "test": {
+          "Q": "100",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "5",
+          "P": "0"
+        }
+      }
+    },
+    "MA4b_alternative_no": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_sum": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "94",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_included_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "94",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_included_no": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "100",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_other_bound_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "94",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_other_bound_no": {
+      "status": "unsat",
+      "conflict": [
+        "six_impressions",
+        "MA4b_high_place",
+        "aggregate",
+        "opposite"
+      ],
+      "delete_one": {
+        "six_impressions": {
+          "Q": "100",
+          "N": "7",
+          "D": "0",
+          "J": "1",
+          "R": "93",
+          "F": "0",
+          "P": "0"
+        },
+        "MA4b_high_place": {
+          "Q": "6",
+          "N": "6",
+          "D": "0",
+          "J": "1",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "aggregate": {
+          "Q": "100",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "opposite": {
+          "Q": "100",
+          "N": "6",
+          "D": "0",
+          "J": "1",
+          "R": "94",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA4b_bound_attainable_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "100",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "94",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA4b_bound_attainable_no": {
+      "status": "sat",
+      "values": {
+        "Q": "101",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "95",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_units_yes": {
+      "status": "unsat",
+      "conflict": [
+        "six_impressions",
+        "MA6b_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "six_impressions": {
+          "Q": "600",
+          "N": "600",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "MA6b_high_place": {
+          "Q": "6",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "test": {
+          "Q": "600",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA6b_units_no": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_dies_yes": {
+      "status": "unsat",
+      "conflict": [
+        "one_matrix",
+        "MA6b_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "one_matrix": {
+          "Q": "600",
+          "N": "0",
+          "D": "600",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "MA6b_high_place": {
+          "Q": "1",
+          "N": "0",
+          "D": "1",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "test": {
+          "Q": "600",
+          "N": "0",
+          "D": "1",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA6b_dies_no": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_alternative_yes": {
+      "status": "unsat",
+      "conflict": [
+        "five_variant",
+        "MA6b_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "five_variant": {
+          "Q": "600",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "600",
+          "P": "0"
+        },
+        "MA6b_high_place": {
+          "Q": "5",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "5",
+          "P": "0"
+        },
+        "test": {
+          "Q": "600",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "5",
+          "P": "0"
+        }
+      }
+    },
+    "MA6b_alternative_no": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_sum": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "594",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_included_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "594",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_included_no": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "600",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_other_bound_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "594",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_other_bound_no": {
+      "status": "unsat",
+      "conflict": [
+        "six_impressions",
+        "MA6b_high_place",
+        "aggregate",
+        "opposite"
+      ],
+      "delete_one": {
+        "six_impressions": {
+          "Q": "600",
+          "N": "7",
+          "D": "0",
+          "J": "1",
+          "R": "593",
+          "F": "0",
+          "P": "0"
+        },
+        "MA6b_high_place": {
+          "Q": "6",
+          "N": "6",
+          "D": "0",
+          "J": "1",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "aggregate": {
+          "Q": "600",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "opposite": {
+          "Q": "600",
+          "N": "6",
+          "D": "0",
+          "J": "1",
+          "R": "594",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA6b_bound_attainable_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "600",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "594",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6b_bound_attainable_no": {
+      "status": "sat",
+      "values": {
+        "Q": "601",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "595",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_units_yes": {
+      "status": "unsat",
+      "conflict": [
+        "six_impressions",
+        "MA6d_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "six_impressions": {
+          "Q": "200",
+          "N": "200",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "MA6d_high_place": {
+          "Q": "6",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "test": {
+          "Q": "200",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA6d_units_no": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_dies_yes": {
+      "status": "unsat",
+      "conflict": [
+        "one_matrix",
+        "MA6d_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "one_matrix": {
+          "Q": "200",
+          "N": "0",
+          "D": "200",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "MA6d_high_place": {
+          "Q": "1",
+          "N": "0",
+          "D": "1",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "test": {
+          "Q": "200",
+          "N": "0",
+          "D": "1",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA6d_dies_no": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_alternative_yes": {
+      "status": "unsat",
+      "conflict": [
+        "five_variant",
+        "MA6d_high_place",
+        "test"
+      ],
+      "delete_one": {
+        "five_variant": {
+          "Q": "200",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "200",
+          "P": "0"
+        },
+        "MA6d_high_place": {
+          "Q": "5",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "5",
+          "P": "0"
+        },
+        "test": {
+          "Q": "200",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "5",
+          "P": "0"
+        }
+      }
+    },
+    "MA6d_alternative_no": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_sum": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "194",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_included_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "194",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_included_no": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "200",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_other_bound_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "194",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_other_bound_no": {
+      "status": "unsat",
+      "conflict": [
+        "six_impressions",
+        "MA6d_high_place",
+        "aggregate",
+        "opposite"
+      ],
+      "delete_one": {
+        "six_impressions": {
+          "Q": "200",
+          "N": "7",
+          "D": "0",
+          "J": "1",
+          "R": "193",
+          "F": "0",
+          "P": "0"
+        },
+        "MA6d_high_place": {
+          "Q": "6",
+          "N": "6",
+          "D": "0",
+          "J": "1",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "aggregate": {
+          "Q": "200",
+          "N": "6",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "opposite": {
+          "Q": "200",
+          "N": "6",
+          "D": "0",
+          "J": "1",
+          "R": "194",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA6d_bound_attainable_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "200",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "194",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA6d_bound_attainable_no": {
+      "status": "sat",
+      "values": {
+        "Q": "201",
+        "N": "6",
+        "D": "1",
+        "J": "1",
+        "R": "195",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "no_binding_high_place_yes": {
+      "status": "sat",
+      "values": {
+        "Q": "6",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "no_binding_high_place_no": {
+      "status": "sat",
+      "values": {
+        "Q": "1/2",
+        "N": "6",
+        "D": "1",
+        "J": "0",
+        "R": "0",
+        "F": "5",
+        "P": "0"
+      }
+    },
+    "MA12": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "N": "4",
+        "D": "0",
+        "J": "0",
+        "R": "0",
+        "F": "0",
+        "P": "0"
+      }
+    },
+    "MA12_visible_count_yes": {
+      "status": "unsat",
+      "conflict": [
+        "preserved_impressions",
+        "no_visible_numeral",
+        "test"
+      ],
+      "delete_one": {
+        "preserved_impressions": {
+          "Q": "0",
+          "N": "0",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        },
+        "no_visible_numeral": {
+          "Q": "0",
+          "N": "4",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "1"
+        },
+        "test": {
+          "Q": "0",
+          "N": "4",
+          "D": "0",
+          "J": "0",
+          "R": "0",
+          "F": "0",
+          "P": "0"
+        }
+      }
+    },
+    "MA12_visible_count_no": {
+      "status": "sat",
+      "values": {
+        "Q": "0",
+        "N": "4",
+        "D": "0",
+        "J": "0",
+        "R": "0",
+        "F": "0",
+        "P": "0"
+      }
+    }
+  }
+}

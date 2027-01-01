@@ -1,0 +1,18 @@
+face,offset,reader_sign,reader_label,next_token,next_class,class_V,volume_I,after_V,conditional_minimum
+MA4a,0,𐘳𐜅,TA-HIDE+B,15,integer,TA A602,15,15,15
+MA4a,3,𐜆,HIDE+L,120,integer,A603,120,120,120
+MA4a,6,𐜄,HIDE+SA+L,53,integer,A601,53,53,53
+MA4a,9,𐜃,HIDE+SA+B,30,integer,A600,30,30,30
+MA4b,1,𐙒,HIDE+[?],123,integer,AB180,[[137?]],[[137?]],100
+MA6a,0,𐝫𐙒𐝫,HIDE+[?],941,integer,A599,941?,941?,100
+MA6a,3,𐜅,HIDE+B,35,integer,A602,35,45,45
+MA6b,0,𐝫𐙒,HIDE+[?],620,qualified_or_gap,AB180,620[,620[,600
+MA6c,0,𐝫𐜅,HIDE+B,4,qualified_or_gap,A602,4[ ],4[ ],4
+MA6c,3,𐙒𐝫,HIDE+[?],87,qualified_or_gap,A599,87[,87[,80
+MA6c,6,𐝫𐙒𐝫,HIDE+[?],233,qualified_or_gap,A599,233[,233[,200
+MA6d,0,𐝫𐙒,HIDE+[?],200,qualified_or_gap,AB180,200[,200[,200
+MAWc7,0,𐙒,HIDE+[?],,,AB180,,,
+PH10,1,𐙒,HIDE+[?],𐝈𐝈,fraction_group,Phaistos in-group,,,
+PH12a,0,𐙇𐙿𐙒,VIR+[?]-*339-HIDE+[?],10,qualified_or_gap,Phaistos in-group,,,
+PH13a,0,𐝫𐙒𐙴,HIDE+[?]-*328,𐝫𐝃𐝃,qualified_or_gap,Phaistos in-group,,,
+PH15b,1,𐙒𐝫,HIDE+[?],,,Phaistos in-group,,,

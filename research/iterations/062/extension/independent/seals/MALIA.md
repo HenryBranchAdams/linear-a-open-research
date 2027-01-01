@@ -1,0 +1,37 @@
+# Six impressions at Malia do not predict a tablet entry of six
+
+[First registration](MA12_CALL.md) · [second registration](MA7_CALL.md) · [recorded variants](MA7_VARIANT.md) · [edition ledger](malia/edition.csv) · [calls](malia/calls.csv) · [48 queries](malia/queries) · [checker](malia.py). From this directory run `python3 -B malia.py`. The checker reconstructs the ledger and evaluates 42 deletion witnesses across 13 minimal conflicts, with [results](malia/results.json).
+
+## What was actually held back
+
+On 31 December 2026, a name-only extraction identified MA Wc 12 as a chance to go beyond the exposed C049 counts. The [Malia catalogue](https://doi.org/10.3406/bch.1993.1671), E. Hallager and J. Weingarten, *BCH* 117 (1993) pp. 4–5, fig. 3, describes HM 567 as fragmentary, uninscribed, polished on both faces, with **four surviving impressions** of the same MA-Rc seal, MM III(B?) in the archive under discussion. A claim that every preserved multi-stamp carrier displays a visible count fails. Neither numerical equality nor A-initiality is scorable. A possible missing portion is not a proven ancient omission.
+
+The same article p. 2 pointed to a repeated sign between MA Wc 7 and a tablet in this archive. This was an author-selected match. No specific tablet or amount was opened for this comparison before the six-unit forecast at [bbad5b4](https://github.com/HenryBranchAdams/linear-a-open-research/commit/bbad5b4). The study is a within-team separation of the forecast from its score. Previous users of the index may have seen the figures. No inference about the odds of finding an archive match is licensed. The primary forecast is **six** from impressions. The rival is one if counting matrices.
+
+[Hallager and Weingarten](https://www.academia.edu/1584060/) pp. 4, 9, figs. 2, 7 and 12 describe HM 1401, MA Wc 7, as a complete roundel with six impressions from one seal MA-Rb. They report polishing and prints on both faces, a deeply incised AB180 on one side, a blank reverse and no disturbance of the signs, from which they infer writing last. The [SigLA](https://sigla.phis.me/) record gives six and CMS II,6 no. 170. The GORILA II [p. 88](https://lineara.xyz/papers/GORILA-Vol2.pdf#page=148) photograph and drawing show the face, not six independent views of the matrix. The functional reading is **“Register AB180, [six impressed units].”** Only AB180 is written on the face. Neither a hide nor six hides, deliveries, owners or transfers can be asserted.
+
+An important source inconsistency deserves explicit separation. J. Phillips, [*Aegyptiaca on the Island of Crete*, vol. II, cat. 370](https://www.austriaca.at/0xc1aa5572%200x001bd0f1.pdf#page=36) marks this object as not personally inspected. The dimensions line describes the seal design preserved across **six** impressions, the next paragraph mentions **five** of the same seal. The item points to Hallager 1996 II p. 178 and CMS II,6 no. 170, p. 435. Higher weight goes to the explicit primary catalogue count. Five was noted to the lead before reading the tablet amounts but formally committed after the reader opened them. It remains a sensitivity only.
+
+## Compare every candidate before choosing a value
+
+The shared provenance is independently defensible for both tablets. Hallager and Weingarten p. 9 specifically cite MA 4 and offer collection into summaries as a possibility. V. Petrakis [2017 pp. 81–83, fig. 5.2](https://www.aegeussociety.org/wp-content/uploads/2021/12/Petrakis-2017-Reconstructing.pdf#page=31) identifies MA 4 and MA 6 with the Malia Dépôt Hiéroglyphique. This is an MM III archive with both scripts, conventionally assigned to or near IIIB. Phillips places the documents probably in the vestibule. The archive name cannot physically link one seal to a specific posting. Treat MA 6's four faces as one object.
+
+| Source | Observation | Decision on the forecast |
+|---|---|---|
+| MA 4b.1, GORILA I [pp. 272–273](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=308) | Erased sequence with uncertain signs, AB180 and 137̣ (the **final 7** is dotted in the original), separate erased 160. The reader gives 123 and 160. | The preserved hundred alone excludes six, five and one if this is the relevant number. An erased line cannot independently certify a live posting. |
+| MA 6b and 6d, I [pp. 274–277](https://lineara.xyz/papers/GORILA-Vol1.pdf#page=310) | Plain AB180 under the sign index, then 620[ and 200[. Damage affects the context and ends. | Both **conditional lower bounds** exceed six. No precise total restored. |
+| MA 4a, I p. 273 | TA, A602 15, A603 120, A601 53, A600 30 | Different labels. None yields six. |
+| MA 6a and 6c | A599? 941? and A602 45 after correction. On c, A602 4[ ], A599 87[ and A599 233[. | A damaged four cannot be made into a six by analogy. The A599 variants are not additional plain cases. |
+| PH 10, 12a, 13a and 15b | Other site. In a group, with fractions, or damaged. | No additional complete AB180 with a clear attached whole count of six. |
+
+**Corrigenda.** Volume V [p. 75](https://lineara.xyz/papers/GORILA-Vol5.pdf#page=128) marks a small stroke in the MA 4b.1 normalized column. This is not a revised amount of 123. On MA 6a the revised tabulation has four dots and five units and explicitly gives **45**, replacing the 35 in I p. 275 and in the reader. Two uprights are indicated over the first damaged sign. Volume V [p. 280](https://lineara.xyz/papers/GORILA-Vol5.pdf#page=333) classifies the b and d occurrences as AB180, a and c under A599 and A602, and distinguishes A600–603 on MA 4a. The reader frequently encodes A599 as AB180 plus gap characters. The coversheet name HIDE+[?] is a search aid. Hallager and Weingarten explicitly consider the meaning uncertain. No older release was modified.
+
+## Outcome
+
+**The exact six-unit transfer fails on the cited correspondence** under any reading retaining its hundred. Conditional on the archive comparison, it fails on both MA 4 and MA 6, with only one tablet explicitly nominated by the source. The second is a census extension. The one-matrix rival and secondary five fail on the same terms. Fully intact, live, physically paired postings are zero, so this is not a clean estimate of the performance of matching a roundel to its original counterpart.
+
+The broader summary model survives. Put N=6 and D=1. Let Q be the posted quantity, J indicate whether this roundel is included, R the remaining other units. Then Q = R + JN. Without other restrictions, each of J=0 and J=1 is feasible even when the hundred is certain. The minimum unrelated remainders compatible with the deliberately weak bounds are 94 on MA 4b and 594 or 194 on the two MA 6 faces under inclusion. They are mathematical minima, not actual account readings. The two sides of MA 6 are never added together. If a separate roundel batch with explicit custody could be shown exhaustive for one surviving line, R could be constrained. Fitting an unknown aggregate after the fact would make the failed prediction untestable.
+
+The surviving operational alternatives are counting independently marked sublots, recording responsibility instead of commodity quantity or entering only an archive-wide category. The shared sign and scale motivate a separate test of AB180 with its modifiers. Neither the reversal of transfer nor a numerical quantity per custodian is established.
+
+Local derivative comparison of SigLA, Ester Salgarella and Simon Castellan, under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), via the repository's pinned extract.

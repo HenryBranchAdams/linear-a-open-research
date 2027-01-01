@@ -1,0 +1,22 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const Q Real)
+(declare-const N Real)
+(declare-const D Real)
+(declare-const J Real)
+(declare-const R Real)
+(declare-const F Real)
+(declare-const P Real)
+; six_impressions
+(assert (= N 6))
+; one_matrix
+(assert (= D 1))
+; five_variant
+(assert (= F 5))
+; positive_quantity
+(assert (> Q 0))
+; MA6b_high_place
+(assert (>= Q 600))
+; test
+(assert (= Q D))
+(check-sat)
