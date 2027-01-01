@@ -40,11 +40,8 @@ STEPS = """
 063/physical/copy/a_select.py
 063/physical/copy/check.py
 063/physical/copy/order_check.py
-064/challenge/check_edges.py
-064/challenge/faces.py
+064/challenge/check_challenges.py
 064/challenge/incidence.py
-064/challenge/scale.py
-064/challenge/thickness.py
 064/challenge/units.py
 064/surface/check.py
 064/syntax/registers.py
