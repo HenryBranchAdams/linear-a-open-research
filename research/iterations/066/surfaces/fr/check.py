@@ -1,18 +1,41 @@
 """Replay the fixed masks, calls, controls and finite role search without network."""
+from fractions import Fraction
 import json
 from pathlib import Path
 import sys
 
+from alternate import crosswalk, variants
 from grade import HERE, check_source, products, table
 from model import run
 from sensitivity import sensitivity
 from transfer import result
 
 
+def stored_deletions(text, queries):
+    """Check published reduced-core witnesses independently of Z3 model choice."""
+    from formal import engine
+    sections = [q.strip().splitlines() for q in text.split("(reset)") if q.strip()]
+    assert len(sections) == len(queries)
+    for lines in sections:
+        label = lines[0].removeprefix("; ")
+        q = queries[label]
+        if q["status"] != "unsat":
+            continue
+        pairs = {lines[i-1].removeprefix("; "): engine.read(line)[1]
+                 for i, line in enumerate(lines) if line.startswith("(assert ")}
+        assert set(q["core"]) == set(q["deletion_witnesses"])
+        for dropped, witness in q["deletion_witnesses"].items():
+            env = {n: Fraction(v) for n, v in witness.items()}
+            for field in q["core"]:
+                assert engine.ev(pairs[field], env) == (field != dropped), (label, field)
+
+
 def main():
     if len(sys.argv) > 1:
         check_source(Path(sys.argv[1]))
-    expected = products() | sensitivity() | {"transfer.tsv": result()}
+    if len(sys.argv) > 2:
+        crosswalk(Path(sys.argv[1]), Path(sys.argv[2]))
+    expected = products() | sensitivity() | variants() | {"transfer.tsv": result()}
     for name, text in expected.items():
         assert text == (HERE / name).read_text(), name
     base = [r for r in table("results.tsv") if r["run"] == "base" and r["key"] == "core"]
@@ -35,6 +58,7 @@ def main():
             assert set(latest["queries"]) == set(stored["queries"])
         else:
             assert text == (HERE / name).read_text(), name
+    stored_deletions(archive["roles.smt2"], stored["queries"])
     queries = latest["queries"]
     print("Fr formal:", len(queries), "cases,", sum(q["status"] == "unsat" for q in queries.values()),
           "conflicts,", sum(len(q.get("deletion_witnesses", [])) for q in queries.values()),
