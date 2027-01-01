@@ -2,6 +2,10 @@
 
 **Research through C061 · 31 December 2026.** C056–061 re-examined published reproductions. No autopsy of ancient objects is claimed.
 
+## Further checks on 1 January 2027
+
+[Products and variants](../iterations/065/PRODUCTS.md) collates GORILA I with V and Montecchi 2019 pp. 128 and 332. [Petras](../iterations/065/petras/WITNESSES.md) separates the 1996 facsimile from two published views. [Khania](../iterations/065/rate_review/SOURCES.md) records the full subject and modifier alternatives. See [the dimensional corrections](../iterations/064/challenge/FACES.md) before fitting faces, [stamp subjects](../iterations/062/extension/independent/seals/DIE112.md) and [the Malia control](../iterations/062/extension/independent/seals/MALIA.md) before identifying parties. [Syme](../iterations/066/surfaces/syme/REPORT.md) checks the 2008 publication. [Pylos Fr](../iterations/066/surfaces/fr/KEY.md) gives the external identifications behind the masked calls. Transformed DĀMOS and SigLA derivatives retain source attribution and licences in their respective studies. Use the [open replay](../iterations/active.py) without downloads.
+
 ## Investigations in progress
 
 The [reader](../iterations/061/corpus.py) checks the C049 digest before new screens. Read [Pylos](../iterations/062/benchmark/PROTOCOL.md), [Knossos](../iterations/062/flocks/ROLES.md), [the photographs and early autopsy](../iterations/063/physical/ORIGINALS.md), [Khania plates and corrections](../iterations/064/challenge/SIGN_RECORD.md) and [the HT 95 forecast register](../iterations/065/BRIEF.md) with [the corrected museum number and sign](../iterations/065/TE.md). For the ritual test use [the prior I–*301 evidence](../iterations/055/ritual/REPORT.md). No plate or full DĀMOS edition is distributed here.

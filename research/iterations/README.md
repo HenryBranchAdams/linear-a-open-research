@@ -1,6 +1,18 @@
 # Linear A research through C061
 
-**31 December 2026.** The project is seeking a construction whose action and participants can be identified from independent evidence. Linear A remains undeciphered. Begin with [the current assessment](../../CURRENT_STATE.md), [the Z3 workflow](SMT.md) and [the next research brief](../current/CURRENT_RESEARCH_BRIEF.md). The machine-readable handoff is [state.json](state.json).
+**1 January 2027.** The project is seeking a construction whose action and participants can be identified from independent evidence. Linear A remains undeciphered. Begin with [the current assessment](../../CURRENT_STATE.md), [the Z3 workflow](SMT.md) and [the next research brief](../current/CURRENT_RESEARCH_BRIEF.md). The machine-readable handoff is [state.json](state.json).
+
+## Current campaigns
+
+One command in the Python 3.12 environment runs the released suites and all integrated active checks from a clean checkout. Use `python3 -B research/iterations/active.py --all`. Omit `--all` for open work alone. A passing replay does not elevate a working hypothesis. The [00:07 UTC review](reviews/2027-01-01T0007.md) distinguishes decisions and pending work.
+
+| Working record | Principal evidence |
+|---|---|
+| [C062 · transactions](062/RESUME.md) | [Seal continuity](062/extension/independent/seals/DIE112.md), [Malia](062/extension/independent/seals/MALIA.md), [linkage](062/linked/HT.md) |
+| [C063 · signs](063/RESUME.md) | [A three-label order at Zakros](063/physical/copy/ORDER.md) |
+| [C064 · Khania](064/RESUME.md) | [Contact sensitivity](064/challenge/SCALE.md), [dimensions](064/challenge/FACES.md) |
+| [C065 · reading](065/RESUME.md) | [HT 95 and HT 86](065/READING.md), [HT 120](065/FRACTIONS.md), [account switch](065/PRODUCTS.md), [competing rates](065/rate_review/REPORT.md) |
+| [C066 · ritual setting](066/RESUME.md) | [Surface](066/surfaces/REPORT.md), [Syme](066/surfaces/syme/REPORT.md), [Pylos control](066/surfaces/fr/KEY.md) |
 
 ## What changed
 

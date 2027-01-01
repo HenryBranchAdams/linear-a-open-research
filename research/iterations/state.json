@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "completed_through": "061",
   "next_available": "067",
   "deciphered": false,
@@ -159,11 +159,11 @@
     }
   ],
   "priorities": [
-    "C065. Read the two faces of HT 95 and test opposed transactions against HT 86 and HT 120 and the A-DU family.",
-    "C064. Challenge the possible KH 22 to 41 contact and the intervening marks using independent geometry and controls.",
-    "C062. Seek actual sequencing of grips, stamps and entries, and transfers between identified parties. Keep Aa, Ad and Fn withheld.",
-    "C063. Solve the chart-free incidence mapping and test full families against economically equal alternatives.",
-    "C066. Challenge I–*301 using a separate family of objects and writing surfaces.",
+    "Test the A-DU and TE headings, repeated labels at Zakros and A306 at Khania. Keep the HT 95b boundary open.",
+    "Compare KH 22 / 41 registered marks and space for a missing numeral. No positive join or restored number.",
+    "Find independently witnessed custody, compare the Malia AB180 subjects and continue the linked lists. Keep Aa, Ad and Fn withheld.",
+    "Check chart-free predictions with families and complete head spellings removed.",
+    "Require an external ritual role after the Syme punctuation correction and the Fr controls.",
     "Seek an independent first-sign correspondence or diagnostic image on PH Wa 32 without imposing a shared jar stem.",
     "Freeze a new object or reading before scoring. Track previous exposure and preserve counterexamples."
   ],
@@ -180,23 +180,28 @@
   "active": [
     {
       "id": "062",
-      "checkpoint": "research/iterations/062/RESUME.md"
+      "checkpoint": "research/iterations/062/RESUME.md",
+      "interim": "A same-archive seal count fails on the preserved Malia hundreds. The HT 1+2=3 candidate cannot conserve the dies."
     },
     {
       "id": "063",
-      "checkpoint": "research/iterations/063/RESUME.md"
+      "checkpoint": "research/iterations/063/RESUME.md",
+      "interim": "Conditional order transfer across ZA 4, 5, 15. No confirmed place name."
     },
     {
       "id": "064",
-      "checkpoint": "research/iterations/064/RESUME.md"
+      "checkpoint": "research/iterations/064/RESUME.md",
+      "interim": "KH 22 / 41 selected contact. Scale sensitivity, unverified fracture, no joined reading."
     },
     {
       "id": "065",
-      "checkpoint": "research/iterations/065/RESUME.md"
+      "checkpoint": "research/iterations/065/RESUME.md",
+      "interim": "Three selected account switches to SA-RA₂. Two oil proportions do not generalize. Opposite premises give KH 7a 18 or 38. All three candidates retained."
     },
     {
       "id": "066",
-      "checkpoint": "research/iterations/066/RESUME.md"
+      "checkpoint": "research/iterations/066/RESUME.md",
+      "interim": "SY Za 2a punctuation. Fr word rule 5/8 on two spellings, two abstentions."
     }
   ],
   "series_061": {
@@ -209,5 +214,7 @@
     "deletion_witnesses": 1324,
     "scope": "Exposed observations. Conditional scope, fixed rates, opposed histories, storage and observation tests."
   },
-  "all_checks": "python3 -B research/iterations/replay.py --all"
+  "all_checks": "python3 -B research/iterations/replay.py --all",
+  "open_checks": "python3 -B research/iterations/active.py --all",
+  "latest_review": "research/iterations/reviews/2027-01-01T0007.md"
 }

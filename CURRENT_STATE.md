@@ -1,18 +1,20 @@
 # Current research state
 
-**Research through C061 · 31 December 2026 · C062–066 in progress.**
+**Research through C061 · 1 January 2027 · C062–066 in progress.**
 
 **Linear A remains undeciphered.** Our goal is a construction whose action and participant roles have independent support. KU-RO is a useful local aggregation cue with exceptions. The direction of transfer, the meaning of KI-RO and the status of unmarked entries remain open.
 
 ## Current investigations
 
-The [working HT 95 interpretation](research/iterations/065/RESUME.md) compares collections against an assessment with issues in standard lots. The clerk lists many of the same labels under different headings. A permanent grain variant and 20 for DA-ME on HT 120 both fail. Neither economic direction follows. At Khania a [proposed edge correspondence](research/iterations/064/RESUME.md) has passed a geometry screen. It is **not an accepted join**. Keep the missing amount on KH 22 unknown. [Seal sequence](research/iterations/062/extension/independent/seals/CHECKPOINT.md) and [ritual setting](research/iterations/066/RESUME.md) tests remain active.
+The strongest new **structural** reading is a change of account on [HT 18, HT 28a and HT 101](research/iterations/065/PRODUCTS.md). After QE-marked grain and at least one marked oil the clerk begins the next group with SA-RA₂. Three exposed cases, no independent confirmation yet. Two ratios fit only a narrower selection. [HT 95 and HT 86](research/iterations/065/READING.md) give five twenties with a proposed scope boundary, the same score as a constant 20. Payment and allotment remain indistinguishable.
+
+The possible [KH 22 / KH 41 contact](research/iterations/064/RESUME.md) remains unverified. [Two distinct comparator choices](research/iterations/065/rate_review/REPORT.md) change a conditional reading from 38 to 18. Keep 18, 28 and 38 in play. [Seal continuity](research/iterations/062/extension/independent/seals/DIE112.md) refutes a proposed transfer of three applications. [The Syme edition](research/iterations/066/surfaces/syme/REPORT.md) classifies both marks in SY Za 2a as punctuation. [Decisions and next tests](research/iterations/reviews/2027-01-01T0007.md).
 
 ## An independent prediction for HT 123a
 
 Read the final KI-RO provisionally as the third field of the closing. Whether it adds exactly four entries remains open. The disputed quantity after PU-*131a on line 4 could decide between two accounts. Fixed proportional rates in either direction require one whole unit and a positive remainder under the [additive-tail and goods premises](research/iterations/061/RATES.md). An exhaustive sum reaching six requires two whole units if there are at most two and the stated remainders are proper. Earlier balances, separate accounts, different sign values and rounded figures remain possible. [C061 passage and alternatives](research/iterations/061/REPORT.md)
 
-[Run all checks](research/iterations/README.md) with `python3 -B research/iterations/replay.py --all`. Active work on [masked administrative roles](research/iterations/062/RESUME.md) and [sign incidence](research/iterations/063/RESUME.md) is provisional.
+[Run all checks](research/iterations/README.md) with `python3 -B research/iterations/active.py --all`. Active work on [masked administrative roles](research/iterations/062/RESUME.md) and [sign incidence](research/iterations/063/RESUME.md) is provisional.
 
 ## What changed in C056–060
 
