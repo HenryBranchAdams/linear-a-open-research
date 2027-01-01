@@ -1,0 +1,1956 @@
+{
+  "z3": "4.13.3.0",
+  "variables": "B E U",
+  "cases": {
+    "proper": {
+      "status": "sat",
+      "values": {
+        "B": "1/2",
+        "E": "1/2",
+        "U": "0"
+      }
+    },
+    "single_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/2",
+        "E": "1/2",
+        "U": "0"
+      }
+    },
+    "single_no": {
+      "status": "sat",
+      "values": {
+        "B": "2/3",
+        "E": "1/3",
+        "U": "0"
+      }
+    },
+    "distinct_yes": {
+      "status": "unsat",
+      "conflict": [
+        "distinct_values",
+        "test"
+      ],
+      "delete_one": {
+        "distinct_values": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/2",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "distinct_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "2/3",
+        "U": "0"
+      }
+    },
+    "untyped_yes": {
+      "status": "sat",
+      "values": {
+        "B": "2",
+        "E": "0",
+        "U": "0"
+      }
+    },
+    "untyped_no": {
+      "status": "sat",
+      "values": {
+        "B": "0",
+        "E": "0",
+        "U": "0"
+      }
+    },
+    "missing_after_e_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/2",
+        "E": "1/2",
+        "U": "2"
+      }
+    },
+    "missing_after_e_no": {
+      "status": "unsat",
+      "conflict": [
+        "posting",
+        "opposite"
+      ],
+      "delete_one": {
+        "posting": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "opposite": {
+          "B": "0",
+          "E": "0",
+          "U": "2"
+        }
+      }
+    },
+    "fixed": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0000_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0000_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0000_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0000_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0000_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "-2",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0000_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0000_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "-3",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0000_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0001_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0001_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0001_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "1",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0001_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0001_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "-1",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0001_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0001_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "-2",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0001_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0010_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0010_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0010_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "2",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0010_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0010_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0010_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0010_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "-1",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0010_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0011_three_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0011_three_no": {
+      "status": "unsat",
+      "conflict": [
+        "opposite"
+      ],
+      "delete_one": {
+        "opposite": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0011_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "3",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0011_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0011_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "1",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0011_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0011_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0011_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0100_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "3",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0100_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0100_oneE_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0100_oneE_no": {
+      "status": "unsat",
+      "conflict": [
+        "opposite"
+      ],
+      "delete_one": {
+        "opposite": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0100_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0100_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0100_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0100_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0101_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "2",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0101_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0101_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0101_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0101_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0101_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0101_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0101_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0110_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "1",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0110_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0110_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0110_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0110_replace_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0110_replace_no": {
+      "status": "unsat",
+      "conflict": [
+        "opposite"
+      ],
+      "delete_one": {
+        "opposite": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0110_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0110_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0111_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "E_quarter": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "0",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v0111_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0111_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0111_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0111_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "test"
+      ],
+      "delete_one": {
+        "test": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v0111_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0111_add_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v0111_add_no": {
+      "status": "unsat",
+      "conflict": [
+        "opposite"
+      ],
+      "delete_one": {
+        "opposite": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1000_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "3",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1000_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1000_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "1/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "1/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1000_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1000_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "9/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "-5/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1000_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1000_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "13/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "-8/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1000_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1001_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "2",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1001_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1001_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-3/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "4/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1001_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1001_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "5/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "-2/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1001_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1001_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "9/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "-5/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1001_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1010_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "1",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1010_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1010_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-7/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "7/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1010_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1010_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "1/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "1/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1010_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1010_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "5/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "-2/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1010_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1011_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1011_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1011_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-11/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "10/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1011_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1011_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-3/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "4/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1011_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1011_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "1/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "1/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1011_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1100_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "11/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "8/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1100_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1100_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1100_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1100_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "2",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1100_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1100_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "3",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1100_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1101_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "7/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "5/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1101_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1101_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-1",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1101_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1101_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "1",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1101_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1101_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "2",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1101_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1110_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "3/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "2/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1110_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1110_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-2",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1110_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1110_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1110_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1110_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "1",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1110_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1111_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "E_quarter",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-1/4",
+          "E": "1/4",
+          "U": "0"
+        },
+        "E_quarter": {
+          "B": "1/3",
+          "E": "-1/3",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "1/4",
+          "U": "0"
+        }
+      }
+    },
+    "v1111_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1111_oneE_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-3",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1111_oneE_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1111_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "-1",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1111_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "v1111_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "B_third",
+        "test"
+      ],
+      "delete_one": {
+        "B_third": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/3",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "v1111_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/3",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "plain_three_yes": {
+      "status": "unsat",
+      "conflict": [
+        "b",
+        "e",
+        "test"
+      ],
+      "delete_one": {
+        "b": {
+          "B": "3",
+          "E": "1/2",
+          "U": "0"
+        },
+        "e": {
+          "B": "1/2",
+          "E": "5/2",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/2",
+          "E": "1/2",
+          "U": "0"
+        }
+      }
+    },
+    "plain_three_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/4",
+        "E": "1/4",
+        "U": "0"
+      }
+    },
+    "plain_oneE_yes": {
+      "status": "sat",
+      "values": {
+        "B": "1/2",
+        "E": "1/2",
+        "U": "0"
+      }
+    },
+    "plain_oneE_no": {
+      "status": "unsat",
+      "conflict": [
+        "opposite"
+      ],
+      "delete_one": {
+        "opposite": {
+          "B": "0",
+          "E": "0",
+          "U": "0"
+        }
+      }
+    },
+    "plain_replace_yes": {
+      "status": "unsat",
+      "conflict": [
+        "b",
+        "e",
+        "test"
+      ],
+      "delete_one": {
+        "b": {
+          "B": "5/2",
+          "E": "1/2",
+          "U": "0"
+        },
+        "e": {
+          "B": "1/2",
+          "E": "-3/2",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/2",
+          "E": "1/2",
+          "U": "0"
+        }
+      }
+    },
+    "plain_replace_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/2",
+        "E": "1/2",
+        "U": "0"
+      }
+    },
+    "plain_add_yes": {
+      "status": "unsat",
+      "conflict": [
+        "b",
+        "e",
+        "test"
+      ],
+      "delete_one": {
+        "b": {
+          "B": "7/2",
+          "E": "1/2",
+          "U": "0"
+        },
+        "e": {
+          "B": "1/2",
+          "E": "-5/2",
+          "U": "0"
+        },
+        "test": {
+          "B": "1/2",
+          "E": "1/2",
+          "U": "0"
+        }
+      }
+    },
+    "plain_add_no": {
+      "status": "sat",
+      "values": {
+        "B": "1/2",
+        "E": "1/2",
+        "U": "0"
+      }
+    }
+  }
+}

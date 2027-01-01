@@ -1,0 +1,12 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const B Real)
+(declare-const E Real)
+(declare-const U Real)
+; B_third
+(assert (= (* 3 B) 1))
+; E_quarter
+(assert (= (* 4 E) 1))
+; test
+(assert (= (+ 0 B 0 2 1) 3))
+(check-sat)
