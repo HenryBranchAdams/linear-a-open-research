@@ -1,0 +1,15 @@
+(set-option :produce-models true)
+(set-logic QF_LRA)
+(declare-const B Real)
+(declare-const Z Real)
+(declare-const J Real)
+(declare-const C Real)
+(declare-const E Real)
+(declare-const F Real)
+(declare-const X Real)
+; B_unit
+(assert (> B 0))
+; Z_unit
+(assert (> Z 0))
+(check-sat)
+(get-value (B Z J C E F X))
