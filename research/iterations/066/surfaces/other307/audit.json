@@ -1,0 +1,2440 @@
+{
+  "queries": {
+    "back_count_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 2,
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "back_count_function": {
+      "assignments": 0,
+      "core": [
+        "W3020_in",
+        "W3020_out",
+        "W3016_in",
+        "W3016_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "2",
+          "x": "1",
+          "y": "1",
+          "z": "0"
+        },
+        "W3016_out": {
+          "w": "1",
+          "x": "1",
+          "y": "1",
+          "z": "1"
+        },
+        "W3020_in": {
+          "w": "2",
+          "x": "0",
+          "y": "1",
+          "z": "1"
+        },
+        "W3020_out": {
+          "w": "2",
+          "x": "1",
+          "y": "2",
+          "z": "1"
+        },
+        "one_to_one_way": {
+          "w": "2",
+          "x": "1",
+          "y": "1",
+          "z": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "back_count_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 2,
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "back_matrix_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 112,
+        "x": 1,
+        "y": 15,
+        "z": 1
+      }
+    },
+    "back_matrix_function": {
+      "assignments": 0,
+      "core": [
+        "W3020_in",
+        "W3020_out",
+        "W3016_in",
+        "W3016_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "112",
+          "x": "1",
+          "y": "15",
+          "z": "0"
+        },
+        "W3016_out": {
+          "w": "15",
+          "x": "1",
+          "y": "15",
+          "z": "1"
+        },
+        "W3020_in": {
+          "w": "112",
+          "x": "0",
+          "y": "15",
+          "z": "1"
+        },
+        "W3020_out": {
+          "w": "112",
+          "x": "1",
+          "y": "112",
+          "z": "1"
+        },
+        "one_to_one_way": {
+          "w": "112",
+          "x": "1",
+          "y": "15",
+          "z": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "back_matrix_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 112,
+        "x": 1,
+        "y": 15,
+        "z": 1
+      }
+    },
+    "different_owner": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "m1": 107,
+        "m2": 15,
+        "owner1": 1,
+        "owner2": 2
+      }
+    },
+    "front_back_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 1,
+        "x": 1,
+        "y": 3,
+        "z": 1
+      }
+    },
+    "front_back_function": {
+      "assignments": 0,
+      "core": [
+        "W1021_in",
+        "W1021_out",
+        "W3020_in",
+        "W3020_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W1021_in": {
+          "w": "1",
+          "x": "0",
+          "y": "3",
+          "z": "1"
+        },
+        "W1021_out": {
+          "w": "1",
+          "x": "1",
+          "y": "1",
+          "z": "1"
+        },
+        "W3020_in": {
+          "w": "1",
+          "x": "1",
+          "y": "3",
+          "z": "0"
+        },
+        "W3020_out": {
+          "w": "3",
+          "x": "1",
+          "y": "3",
+          "z": "1"
+        },
+        "one_to_one_way": {
+          "w": "1",
+          "x": "1",
+          "y": "3",
+          "z": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "front_back_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 1,
+        "x": 1,
+        "y": 3,
+        "z": 1
+      }
+    },
+    "front_matrix_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 15,
+        "x": 1,
+        "y": 107,
+        "z": 1
+      }
+    },
+    "front_matrix_function": {
+      "assignments": 0,
+      "core": [
+        "W1021_in",
+        "W1021_out",
+        "W3020_in",
+        "W3020_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W1021_in": {
+          "w": "15",
+          "x": "0",
+          "y": "107",
+          "z": "1"
+        },
+        "W1021_out": {
+          "w": "15",
+          "x": "1",
+          "y": "15",
+          "z": "1"
+        },
+        "W3020_in": {
+          "w": "15",
+          "x": "1",
+          "y": "107",
+          "z": "0"
+        },
+        "W3020_out": {
+          "w": "107",
+          "x": "1",
+          "y": "107",
+          "z": "1"
+        },
+        "one_to_one_way": {
+          "w": "15",
+          "x": "1",
+          "y": "107",
+          "z": "1"
+        }
+      },
+      "status": "unsat"
+    },
+    "front_matrix_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 15,
+        "x": 1,
+        "y": 107,
+        "z": 1
+      }
+    },
+    "kn32_117_za21_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "5365/5477",
+        "u": "8896/16431"
+      }
+    },
+    "kn32_117_za21_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "5365/5477",
+          "u": "8896/16431"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za21_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "5365/5477",
+          "u": "25327/16431"
+        },
+        "ZA3_low": {
+          "e": "5365/5477",
+          "u": "0"
+        },
+        "test": {
+          "e": "5365/5477",
+          "u": "8896/16431"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za21_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "5365/5477",
+          "u": "8896/16431"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za22_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "16087/16439",
+        "u": "8896/16439"
+      }
+    },
+    "kn32_117_za22_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "16087/16439",
+          "u": "8896/16439"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za22_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "16087/16439",
+          "u": "25335/16439"
+        },
+        "ZA3_low": {
+          "e": "16087/16439",
+          "u": "0"
+        },
+        "test": {
+          "e": "16087/16439",
+          "u": "8896/16439"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za22_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "16087/16439",
+          "u": "8896/16439"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m60_n0_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "301/10541",
+        "u": "8896/31623"
+      }
+    },
+    "kn32_117_za32_m60_n0_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/480"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "301/10541",
+          "u": "8896/31623"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m60_n0_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "301/10541",
+          "u": "40519/31623"
+        },
+        "ZA3_low": {
+          "e": "301/10541",
+          "u": "0"
+        },
+        "test": {
+          "e": "301/10541",
+          "u": "8896/31623"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m60_n0_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/480"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "301/10541",
+          "u": "8896/31623"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m60_n18_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "301/10541",
+        "u": "8896/31623"
+      }
+    },
+    "kn32_117_za32_m60_n18_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/480"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "301/10541",
+          "u": "8896/31623"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m60_n18_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "301/10541",
+          "u": "40519/31623"
+        },
+        "ZA3_low": {
+          "e": "301/10541",
+          "u": "0"
+        },
+        "test": {
+          "e": "301/10541",
+          "u": "8896/31623"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m60_n18_exact": {
+      "assignments": 0,
+      "core": [
+        "ZA3_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_high": {
+          "e": "0",
+          "u": "139/480"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "7/1383",
+          "u": "5977/20745"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m63_n0_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "15/3599",
+        "u": "8896/32391"
+      }
+    },
+    "kn32_117_za32_m63_n0_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/504"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "15/3599",
+          "u": "8896/32391"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m63_n0_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "15/3599",
+          "u": "41287/32391"
+        },
+        "ZA3_low": {
+          "e": "15/3599",
+          "u": "0"
+        },
+        "test": {
+          "e": "15/3599",
+          "u": "8896/32391"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m63_n0_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/504"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "15/3599",
+          "u": "8896/32391"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m63_n19_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "1009/131041",
+        "u": "35862/131041"
+      }
+    },
+    "kn32_117_za32_m63_n19_better": {
+      "assignments": 0,
+      "core": [
+        "ZA3_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_high": {
+          "e": "0",
+          "u": "139/504"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "1009/131041",
+          "u": "35862/131041"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m63_n19_block": {
+      "assignments": 0,
+      "core": [
+        "ZA3_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_high": {
+          "e": "1009/131041",
+          "u": "166903/131041"
+        },
+        "ZA3_low": {
+          "e": "1009/131041",
+          "u": "0"
+        },
+        "test": {
+          "e": "1009/131041",
+          "u": "35862/131041"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m63_n19_exact": {
+      "assignments": 0,
+      "core": [
+        "ZA3_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_high": {
+          "e": "0",
+          "u": "139/504"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "1009/131041",
+          "u": "35862/131041"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m64_n0_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "121/32647",
+        "u": "8896/32647"
+      }
+    },
+    "kn32_117_za32_m64_n0_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "32/117"
+        },
+        "test": {
+          "e": "121/32647",
+          "u": "8896/32647"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m64_n0_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "121/32647",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "121/32647",
+          "u": "41543/32647"
+        },
+        "test": {
+          "e": "121/32647",
+          "u": "8896/32647"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m64_n0_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "32/117"
+        },
+        "test": {
+          "e": "121/32647",
+          "u": "8896/32647"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m64_n19_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "121/32647",
+        "u": "8896/32647"
+      }
+    },
+    "kn32_117_za32_m64_n19_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "32/117"
+        },
+        "test": {
+          "e": "121/32647",
+          "u": "8896/32647"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m64_n19_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "121/32647",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "121/32647",
+          "u": "41543/32647"
+        },
+        "test": {
+          "e": "121/32647",
+          "u": "8896/32647"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_m64_n19_exact": {
+      "assignments": 0,
+      "core": [
+        "ZA3_high",
+        "KN35_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "129/475"
+        },
+        "test": {
+          "e": "23/132073",
+          "u": "35862/132073"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "16007/16519",
+        "u": "8896/16519"
+      }
+    },
+    "kn32_117_za32_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "16007/16519",
+          "u": "8896/16519"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "16007/16519",
+          "u": "25415/16519"
+        },
+        "ZA3_low": {
+          "e": "16007/16519",
+          "u": "0"
+        },
+        "test": {
+          "e": "16007/16519",
+          "u": "8896/16519"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_117_za32_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "16007/16519",
+          "u": "8896/16519"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za21_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "2195/2531",
+        "u": "8896/2531"
+      }
+    },
+    "kn32_17_za21_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "2195/2531",
+          "u": "8896/2531"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za21_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "2195/2531",
+          "u": "11427/2531"
+        },
+        "ZA3_low": {
+          "e": "2195/2531",
+          "u": "0"
+        },
+        "test": {
+          "e": "2195/2531",
+          "u": "8896/2531"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za21_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "2195/2531",
+          "u": "8896/2531"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za22_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "2187/2539",
+        "u": "8896/2539"
+      }
+    },
+    "kn32_17_za22_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "2187/2539",
+          "u": "8896/2539"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za22_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "2187/2539",
+          "u": "11435/2539"
+        },
+        "ZA3_low": {
+          "e": "2187/2539",
+          "u": "0"
+        },
+        "test": {
+          "e": "2187/2539",
+          "u": "8896/2539"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za22_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "2187/2539",
+          "u": "8896/2539"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za32_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "2107/2619",
+        "u": "8896/2619"
+      }
+    },
+    "kn32_17_za32_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "2107/2619",
+          "u": "8896/2619"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za32_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "2107/2619",
+          "u": "11515/2619"
+        },
+        "ZA3_low": {
+          "e": "2107/2619",
+          "u": "0"
+        },
+        "test": {
+          "e": "2107/2619",
+          "u": "8896/2619"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn32_17_za32_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "2107/2619",
+          "u": "8896/2619"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za21_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "10723/10961",
+        "u": "18904/32883"
+      }
+    },
+    "kn34_117_za21_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "10723/10961",
+          "u": "18904/32883"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za21_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "10723/10961",
+          "u": "51787/32883"
+        },
+        "ZA3_low": {
+          "e": "10723/10961",
+          "u": "0"
+        },
+        "test": {
+          "e": "10723/10961",
+          "u": "18904/32883"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za21_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "10723/10961",
+          "u": "18904/32883"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za22_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "8038/8225",
+        "u": "4726/8225"
+      }
+    },
+    "kn34_117_za22_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "8038/8225",
+          "u": "4726/8225"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za22_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "8038/8225",
+          "u": "12951/8225"
+        },
+        "ZA3_low": {
+          "e": "8038/8225",
+          "u": "0"
+        },
+        "test": {
+          "e": "8038/8225",
+          "u": "4726/8225"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za22_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "8038/8225",
+          "u": "4726/8225"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m59_n0_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "215/32311",
+        "u": "9452/32311"
+      }
+    },
+    "kn34_117_za32_m59_n0_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/472"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "215/32311",
+          "u": "9452/32311"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m59_n0_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "215/32311",
+          "u": "41763/32311"
+        },
+        "ZA3_low": {
+          "e": "215/32311",
+          "u": "0"
+        },
+        "test": {
+          "e": "215/32311",
+          "u": "9452/32311"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m59_n0_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/472"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "215/32311",
+          "u": "9452/32311"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m60_n0_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "19/10861",
+        "u": "9452/32583"
+      }
+    },
+    "kn34_117_za32_m60_n0_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "34/117"
+        },
+        "test": {
+          "e": "19/10861",
+          "u": "9452/32583"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m60_n0_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "19/10861",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "19/10861",
+          "u": "42035/32583"
+        },
+        "test": {
+          "e": "19/10861",
+          "u": "9452/32583"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m60_n0_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "34/117"
+        },
+        "test": {
+          "e": "19/10861",
+          "u": "9452/32583"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m60_n18_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "23/3377",
+        "u": "2924/10131"
+      }
+    },
+    "kn34_117_za32_m60_n18_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "KN35_high": {
+          "e": "0",
+          "u": "34/117"
+        },
+        "test": {
+          "e": "23/3377",
+          "u": "2924/10131"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m60_n18_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "23/3377",
+          "u": "0"
+        },
+        "KN35_high": {
+          "e": "23/3377",
+          "u": "13055/10131"
+        },
+        "test": {
+          "e": "23/3377",
+          "u": "2924/10131"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m60_n18_exact": {
+      "assignments": 0,
+      "core": [
+        "ZA3_low",
+        "KN35_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_high": {
+          "e": "0",
+          "u": "139/480"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "7/1383",
+          "u": "5977/20745"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m61_n18_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "329/32855",
+        "u": "9452/32855"
+      }
+    },
+    "kn34_117_za32_m61_n18_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "34/117"
+        },
+        "test": {
+          "e": "329/32855",
+          "u": "9452/32855"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m61_n18_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_low",
+        "ZA3_high",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_low": {
+          "e": "329/32855",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "329/32855",
+          "u": "42307/32855"
+        },
+        "test": {
+          "e": "329/32855",
+          "u": "9452/32855"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_m61_n18_exact": {
+      "assignments": 0,
+      "core": [
+        "ZA3_high",
+        "KN35_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN35_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "ZA3_high": {
+          "e": "0",
+          "u": "43/150"
+        },
+        "test": {
+          "e": "67/20917",
+          "u": "5977/20917"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "15991/16535",
+        "u": "9452/16535"
+      }
+    },
+    "kn34_117_za32_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "15991/16535",
+          "u": "9452/16535"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "15991/16535",
+          "u": "25987/16535"
+        },
+        "ZA3_low": {
+          "e": "15991/16535",
+          "u": "0"
+        },
+        "test": {
+          "e": "15991/16535",
+          "u": "9452/16535"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_117_za32_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "15991/16535",
+          "u": "9452/16535"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za21_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "257/299",
+        "u": "1112/299"
+      }
+    },
+    "kn34_17_za21_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "257/299",
+          "u": "1112/299"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za21_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "257/299",
+          "u": "1411/299"
+        },
+        "ZA3_low": {
+          "e": "257/299",
+          "u": "0"
+        },
+        "test": {
+          "e": "257/299",
+          "u": "1112/299"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za21_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "556/21"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "257/299",
+          "u": "1112/299"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za22_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "64/75",
+        "u": "278/75"
+      }
+    },
+    "kn34_17_za22_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "64/75",
+          "u": "278/75"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za22_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "64/75",
+          "u": "353/75"
+        },
+        "ZA3_low": {
+          "e": "64/75",
+          "u": "0"
+        },
+        "test": {
+          "e": "64/75",
+          "u": "278/75"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za22_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "278/11"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "64/75",
+          "u": "278/75"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za32_single_attain": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "e": "123/155",
+        "u": "556/155"
+      }
+    },
+    "kn34_17_za32_single_better": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "123/155",
+          "u": "556/155"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za32_single_block": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "123/155",
+          "u": "711/155"
+        },
+        "ZA3_low": {
+          "e": "123/155",
+          "u": "0"
+        },
+        "test": {
+          "e": "123/155",
+          "u": "556/155"
+        }
+      },
+      "status": "unsat"
+    },
+    "kn34_17_za32_single_exact": {
+      "assignments": 0,
+      "core": [
+        "KN27_high",
+        "ZA3_low",
+        "test"
+      ],
+      "deletion_witnesses": {
+        "KN27_high": {
+          "e": "0",
+          "u": "139/8"
+        },
+        "ZA3_low": {
+          "e": "0",
+          "u": "0"
+        },
+        "test": {
+          "e": "123/155",
+          "u": "556/155"
+        }
+      },
+      "status": "unsat"
+    },
+    "matrix_count_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 1,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_count_function": {
+      "assignments": 0,
+      "core": [
+        "W3016_in",
+        "W3016_out",
+        "W3017_in",
+        "W3017_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "1",
+          "x": "0",
+          "y": "2",
+          "z": "112"
+        },
+        "W3016_out": {
+          "w": "1",
+          "x": "112",
+          "y": "1",
+          "z": "112"
+        },
+        "W3017_in": {
+          "w": "1",
+          "x": "112",
+          "y": "2",
+          "z": "0"
+        },
+        "W3017_out": {
+          "w": "2",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        },
+        "one_to_one_way": {
+          "w": "1",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        }
+      },
+      "status": "unsat"
+    },
+    "matrix_count_levi_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 5,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_count_levi_function": {
+      "assignments": 0,
+      "core": [
+        "W3016_in",
+        "W3016_out",
+        "W3017_levi_in",
+        "W3017_levi_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "5",
+          "x": "0",
+          "y": "2",
+          "z": "112"
+        },
+        "W3016_out": {
+          "w": "5",
+          "x": "112",
+          "y": "5",
+          "z": "112"
+        },
+        "W3017_levi_in": {
+          "w": "5",
+          "x": "112",
+          "y": "2",
+          "z": "0"
+        },
+        "W3017_levi_out": {
+          "w": "2",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        },
+        "one_to_one_way": {
+          "w": "5",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        }
+      },
+      "status": "unsat"
+    },
+    "matrix_count_levi_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 5,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_count_table_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 4,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_count_table_function": {
+      "assignments": 0,
+      "core": [
+        "W3016_in",
+        "W3016_out",
+        "W3017_tbl_in",
+        "W3017_tbl_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "4",
+          "x": "0",
+          "y": "2",
+          "z": "112"
+        },
+        "W3016_out": {
+          "w": "4",
+          "x": "112",
+          "y": "4",
+          "z": "112"
+        },
+        "W3017_tbl_in": {
+          "w": "4",
+          "x": "112",
+          "y": "2",
+          "z": "0"
+        },
+        "W3017_tbl_out": {
+          "w": "2",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        },
+        "one_to_one_way": {
+          "w": "4",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        }
+      },
+      "status": "unsat"
+    },
+    "matrix_count_table_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 4,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_count_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 1,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_front_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 3,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_front_function": {
+      "assignments": 0,
+      "core": [
+        "W3016_in",
+        "W3016_out",
+        "W3017_in",
+        "W3017_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "3",
+          "x": "0",
+          "y": "2",
+          "z": "112"
+        },
+        "W3016_out": {
+          "w": "3",
+          "x": "112",
+          "y": "3",
+          "z": "112"
+        },
+        "W3017_in": {
+          "w": "3",
+          "x": "112",
+          "y": "2",
+          "z": "0"
+        },
+        "W3017_out": {
+          "w": "2",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        },
+        "one_to_one_way": {
+          "w": "3",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        }
+      },
+      "status": "unsat"
+    },
+    "matrix_front_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 3,
+        "x": 112,
+        "y": 2,
+        "z": 112
+      }
+    },
+    "matrix_order_base": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 2,
+        "x": 112,
+        "y": 1,
+        "z": 112
+      }
+    },
+    "matrix_order_function": {
+      "assignments": 0,
+      "core": [
+        "W3016_in",
+        "W3016_out",
+        "W3017_in",
+        "W3017_out",
+        "one_to_one_way"
+      ],
+      "deletion_witnesses": {
+        "W3016_in": {
+          "w": "2",
+          "x": "0",
+          "y": "1",
+          "z": "112"
+        },
+        "W3016_out": {
+          "w": "2",
+          "x": "112",
+          "y": "2",
+          "z": "112"
+        },
+        "W3017_in": {
+          "w": "2",
+          "x": "112",
+          "y": "1",
+          "z": "0"
+        },
+        "W3017_out": {
+          "w": "1",
+          "x": "112",
+          "y": "1",
+          "z": "112"
+        },
+        "one_to_one_way": {
+          "w": "2",
+          "x": "112",
+          "y": "1",
+          "z": "112"
+        }
+      },
+      "status": "unsat"
+    },
+    "matrix_order_violation": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "w": 2,
+        "x": 112,
+        "y": 1,
+        "z": 112
+      }
+    },
+    "one_seal_owner": {
+      "assignments": 0,
+      "core": [
+        "W1021",
+        "W3020",
+        "same_person",
+        "one_matrix_each"
+      ],
+      "deletion_witnesses": {
+        "W1021": {
+          "m1": "15",
+          "m2": "15",
+          "owner1": "0",
+          "owner2": "0"
+        },
+        "W3020": {
+          "m1": "107",
+          "m2": "107",
+          "owner1": "0",
+          "owner2": "0"
+        },
+        "one_matrix_each": {
+          "m1": "107",
+          "m2": "15",
+          "owner1": "0",
+          "owner2": "0"
+        },
+        "same_person": {
+          "m1": "107",
+          "m2": "15",
+          "owner1": "0",
+          "owner2": "-1/2"
+        }
+      },
+      "status": "unsat"
+    },
+    "owners": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "m1": 107,
+        "m2": 15,
+        "owner1": 1,
+        "owner2": 1
+      }
+    },
+    "same_owner": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "m1": 107,
+        "m2": 15,
+        "owner1": 1,
+        "owner2": 1
+      }
+    },
+    "zakros": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "copies": 1,
+        "erase73": 1,
+        "reads_two": 0,
+        "rows": 2,
+        "stamps": 2
+      }
+    },
+    "zakros_copy_each_line": {
+      "assignments": 0,
+      "core": [
+        "GORILA_lines",
+        "layout",
+        "copy_each_line"
+      ],
+      "deletion_witnesses": {
+        "GORILA_lines": {
+          "copies": "1",
+          "erase73": "0",
+          "reads_two": "0",
+          "rows": "1",
+          "stamps": "0"
+        },
+        "copy_each_line": {
+          "copies": "1",
+          "erase73": "0",
+          "reads_two": "0",
+          "rows": "2",
+          "stamps": "0"
+        },
+        "layout": {
+          "copies": "2",
+          "erase73": "0",
+          "reads_two": "0",
+          "rows": "2",
+          "stamps": "0"
+        }
+      },
+      "status": "unsat"
+    },
+    "zakros_copy_each_stamp": {
+      "assignments": 0,
+      "core": [
+        "Perna_stamps",
+        "layout",
+        "copy_each_stamp"
+      ],
+      "deletion_witnesses": {
+        "Perna_stamps": {
+          "copies": "1",
+          "erase73": "0",
+          "reads_two": "0",
+          "rows": "0",
+          "stamps": "1"
+        },
+        "copy_each_stamp": {
+          "copies": "1",
+          "erase73": "0",
+          "reads_two": "0",
+          "rows": "0",
+          "stamps": "2"
+        },
+        "layout": {
+          "copies": "2",
+          "erase73": "0",
+          "reads_two": "0",
+          "rows": "0",
+          "stamps": "2"
+        }
+      },
+      "status": "unsat"
+    },
+    "zakros_erasure": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "copies": 1,
+        "erase73": 1,
+        "reads_two": 0,
+        "rows": 2,
+        "stamps": 2
+      }
+    },
+    "zakros_one_posting": {
+      "assignments": 2,
+      "status": "sat",
+      "witness": {
+        "copies": 1,
+        "erase73": 1,
+        "reads_two": 0,
+        "rows": 2,
+        "stamps": 2
+      }
+    },
+    "zakros_two_strokes": {
+      "assignments": 1,
+      "status": "sat",
+      "witness": {
+        "copies": 1,
+        "erase73": 0,
+        "reads_two": 1,
+        "rows": 2,
+        "stamps": 2
+      }
+    }
+  },
+  "solver": "4.13.3.0"
+}

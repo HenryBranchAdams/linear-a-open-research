@@ -1,0 +1,374 @@
+{
+  "z3": "4.13.3.0",
+  "logic": "QF_NRA",
+  "variables": "a t",
+  "cases": {
+    "E_DD_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "2",
+          "t": "19/8"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "2"
+        },
+        "wine94": {
+          "a": "-1",
+          "t": "0"
+        },
+        "min89": {
+          "a": "39/64",
+          "t": "5/16"
+        }
+      }
+    },
+    "E_DDDD_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "4",
+          "t": "1525/256"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "2"
+        },
+        "wine94": {
+          "a": "-1",
+          "t": "0"
+        },
+        "min89": {
+          "a": "9/16",
+          "t": "1/4"
+        }
+      }
+    },
+    "E_EF_minimum": {
+      "status": "sat",
+      "values": {
+        "a": "761/1024",
+        "t": "9/16"
+      }
+    },
+    "E_EF_two": {
+      "status": "sat",
+      "values": {
+        "a": "99/137",
+        "t": "17/32"
+      }
+    },
+    "E_J_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "9/8",
+          "t": "1"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "2"
+        },
+        "wine94": {
+          "a": "-2",
+          "t": "-1"
+        },
+        "min89": {
+          "a": "19/32",
+          "t": "1/4"
+        }
+      }
+    },
+    "E_EL3_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "19/16",
+          "t": "1"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "3"
+        },
+        "wine94": {
+          "a": "-2",
+          "t": "-1"
+        },
+        "min89": {
+          "a": "45/64",
+          "t": "1/2"
+        }
+      }
+    },
+    "E_third_minimum": {
+      "status": "sat",
+      "values": {
+        "a": "93/128",
+        "t": "17/32"
+      }
+    },
+    "E_third_two": {
+      "status": "sat",
+      "values": {
+        "a": "2015/2832",
+        "t": "33/64"
+      }
+    },
+    "E_wider_D": {
+      "status": "sat",
+      "values": {
+        "a": "33/32",
+        "t": "1"
+      }
+    },
+    "E_wider_J": {
+      "status": "sat",
+      "values": {
+        "a": "119/158",
+        "t": "9/16"
+      }
+    },
+    "E_larger_NI": {
+      "status": "sat",
+      "values": {
+        "a": "31151/43904",
+        "t": "33/64"
+      }
+    },
+    "J_DD_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "2",
+          "t": "19/8"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "2"
+        },
+        "wine94": {
+          "a": "-1",
+          "t": "0"
+        },
+        "min89": {
+          "a": "39/64",
+          "t": "5/16"
+        }
+      }
+    },
+    "J_DDDD_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "4",
+          "t": "1525/256"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "2"
+        },
+        "wine94": {
+          "a": "-1",
+          "t": "0"
+        },
+        "min89": {
+          "a": "9/16",
+          "t": "1/4"
+        }
+      }
+    },
+    "J_EF_minimum": {
+      "status": "sat",
+      "values": {
+        "a": "761/1024",
+        "t": "9/16"
+      }
+    },
+    "J_EF_two": {
+      "status": "unsat",
+      "conflict": [
+        "Hlow",
+        "Hhigh",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Hlow": {
+          "a": "0",
+          "t": "1"
+        },
+        "Hhigh": {
+          "a": "704/135",
+          "t": "5"
+        },
+        "wine94": {
+          "a": "19/16",
+          "t": "1"
+        },
+        "min89": {
+          "a": "32/45",
+          "t": "1/2"
+        }
+      }
+    },
+    "J_J_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "9/8",
+          "t": "1"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "3"
+        },
+        "wine94": {
+          "a": "-2",
+          "t": "-1"
+        },
+        "min89": {
+          "a": "19/32",
+          "t": "1/4"
+        }
+      }
+    },
+    "J_EL3_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "19/16",
+          "t": "1"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "4"
+        },
+        "wine94": {
+          "a": "-2",
+          "t": "-1"
+        },
+        "min89": {
+          "a": "45/64",
+          "t": "1/2"
+        }
+      }
+    },
+    "J_third_minimum": {
+      "status": "unsat",
+      "conflict": [
+        "Dupper",
+        "Hlow",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Dupper": {
+          "a": "19/16",
+          "t": "1"
+        },
+        "Hlow": {
+          "a": "0",
+          "t": "4"
+        },
+        "wine94": {
+          "a": "-2",
+          "t": "-1"
+        },
+        "min89": {
+          "a": "91/128",
+          "t": "1/2"
+        }
+      }
+    },
+    "J_wider_D": {
+      "status": "sat",
+      "values": {
+        "a": "33/32",
+        "t": "1"
+      }
+    },
+    "J_wider_J": {
+      "status": "sat",
+      "values": {
+        "a": "455/596",
+        "t": "19/32"
+      }
+    },
+    "J_larger_NI": {
+      "status": "unsat",
+      "conflict": [
+        "Hlow",
+        "Hhigh",
+        "wine94",
+        "min89"
+      ],
+      "delete_one": {
+        "Hlow": {
+          "a": "-1/2",
+          "t": "1"
+        },
+        "Hhigh": {
+          "a": "377/70",
+          "t": "5"
+        },
+        "wine94": {
+          "a": "19/16",
+          "t": "1"
+        },
+        "min89": {
+          "a": "31/44",
+          "t": "1/2"
+        }
+      }
+    }
+  }
+}

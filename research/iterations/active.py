@@ -7,13 +7,18 @@ from replay import run, HERE
 # Each line names an offline verifier. No image extraction or network access.
 STEPS = """
 062/baskets/addition.py
+062/baskets/fifth.py
 062/baskets/four.py
 062/baskets/intervals.py
 062/baskets/reviewer/audit.py
+062/baskets/reviewer/cancellation/check.py
+062/baskets/tails.py
 062/benchmark/verify_benchmark.py
 062/extension/independent/seals/ab180.py
 062/extension/independent/seals/amend.py
 062/extension/independent/seals/containers/containers.py
+062/extension/independent/seals/containers/dinau.py
+062/extension/independent/seals/containers/kadi.py
 062/extension/independent/seals/counterpart.py
 062/extension/independent/seals/die112.py
 062/extension/independent/seals/grain.py
@@ -46,6 +51,7 @@ STEPS = """
 062/transfer/frames.py
 063/incidence/verify.py
 063/physical/animal/check.py
+063/physical/animal/qe/check.py
 063/physical/check.py
 063/physical/control/review.py
 063/physical/copy/a_select.py
@@ -88,6 +94,7 @@ STEPS = """
 065/surface/check.py
 066/surfaces/check.py
 066/surfaces/fr/check.py
+066/surfaces/other307/audit.py
 066/surfaces/other307/screen.py
 066/surfaces/syme/check.py
 066/surfaces/syme/thera/check.py
@@ -95,6 +102,7 @@ STEPS = """
 066/surfaces/syme/thera/neighbours.py
 066/surfaces/syme/thera/triple.py
 067/affix/kh_transfer/check.py
+067/affix/secondsite/check.py
 067/affix/verify_affix.py
 """.strip().splitlines()
 
