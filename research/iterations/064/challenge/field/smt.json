@@ -1,0 +1,3551 @@
+{
+ "affine_clear-0-B11-0": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-0-B11-1": {
+  "omit_LEFT_22": [
+   176,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-0-B12-0": {
+  "n_xy": 17,
+  "status": "sat",
+  "xy": [
+   183,
+   79
+  ]
+ },
+ "affine_clear-0-B12-1": {
+  "n_xy": 147,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "affine_clear-0-B13-0": {
+  "n_xy": 3,
+  "status": "sat",
+  "xy": [
+   183,
+   72
+  ]
+ },
+ "affine_clear-0-B13-1": {
+  "n_xy": 115,
+  "status": "sat",
+  "xy": [
+   179,
+   72
+  ]
+ },
+ "affine_clear-0-J12b-0": {
+  "n_xy": 120,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "affine_clear-0-J12b-1": {
+  "n_xy": 230,
+  "status": "sat",
+  "xy": [
+   177,
+   72
+  ]
+ },
+ "affine_clear-0-J15a-0": {
+  "n_xy": 3,
+  "status": "sat",
+  "xy": [
+   176,
+   72
+  ]
+ },
+ "affine_clear-0-J15a-1": {
+  "n_xy": 42,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "affine_clear-0-J29-0": {
+  "n_xy": 354,
+  "status": "sat",
+  "xy": [
+   183,
+   77
+  ]
+ },
+ "affine_clear-0-J29-1": {
+  "n_xy": 551,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "affine_clear-0-K14-0": {
+  "omit_LEFT_22": [
+   175,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-0-K14-1": {
+  "omit_LEFT_22": [
+   179,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-0-K16-0": {
+  "omit_LEFT_22": [
+   176,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-0-K16-1": {
+  "omit_LEFT_22": [
+   180,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-0-unit22-0": {
+  "n_xy": 471,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "affine_clear-0-unit22-1": {
+  "n_xy": 646,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "affine_clear-81-B11-0": {
+  "omit_LEFT_22": [
+   151,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-B11-1": {
+  "omit_LEFT_22": [
+   151,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-B12-0": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-B12-1": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-B13-0": {
+  "omit_LEFT_22": [
+   158,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-B13-1": {
+  "omit_LEFT_22": [
+   158,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-J12b-0": {
+  "omit_LEFT_22": [
+   160,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-J12b-1": {
+  "omit_LEFT_22": [
+   160,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-J15a-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-J15a-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   172,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-J29-0": {
+  "n_xy": 8,
+  "status": "sat",
+  "xy": [
+   173,
+   107
+  ]
+ },
+ "affine_clear-81-J29-1": {
+  "n_xy": 25,
+  "status": "sat",
+  "xy": [
+   170,
+   104
+  ]
+ },
+ "affine_clear-81-K14-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-K14-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-K16-0": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-K16-1": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-81-unit22-0": {
+  "n_xy": 22,
+  "status": "sat",
+  "xy": [
+   177,
+   104
+  ]
+ },
+ "affine_clear-81-unit22-1": {
+  "n_xy": 62,
+  "status": "sat",
+  "xy": [
+   175,
+   95
+  ]
+ },
+ "affine_clear-84-B11-0": {
+  "omit_LEFT_22": [
+   155,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-B11-1": {
+  "omit_LEFT_22": [
+   155,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-B12-0": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-B12-1": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-B13-0": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-B13-1": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-J12b-0": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-J12b-1": {
+  "n_xy": 1,
+  "status": "sat",
+  "xy": [
+   168,
+   100
+  ]
+ },
+ "affine_clear-84-J15a-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-J15a-1": {
+  "n_xy": 21,
+  "status": "sat",
+  "xy": [
+   171,
+   74
+  ]
+ },
+ "affine_clear-84-J29-0": {
+  "n_xy": 19,
+  "status": "sat",
+  "xy": [
+   174,
+   104
+  ]
+ },
+ "affine_clear-84-J29-1": {
+  "n_xy": 74,
+  "status": "sat",
+  "xy": [
+   176,
+   85
+  ]
+ },
+ "affine_clear-84-K14-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-K14-1": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-K16-0": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-K16-1": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-84-unit22-0": {
+  "n_xy": 54,
+  "status": "sat",
+  "xy": [
+   179,
+   95
+  ]
+ },
+ "affine_clear-84-unit22-1": {
+  "n_xy": 173,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "affine_clear-87-B11-0": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-B11-1": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-B12-0": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-B12-1": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-B13-0": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-B13-1": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-J12b-0": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-J12b-1": {
+  "n_xy": 39,
+  "status": "sat",
+  "xy": [
+   173,
+   85
+  ]
+ },
+ "affine_clear-87-J15a-0": {
+  "n_xy": 1,
+  "status": "sat",
+  "xy": [
+   175,
+   74
+  ]
+ },
+ "affine_clear-87-J15a-1": {
+  "n_xy": 36,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "affine_clear-87-J29-0": {
+  "n_xy": 53,
+  "status": "sat",
+  "xy": [
+   180,
+   85
+  ]
+ },
+ "affine_clear-87-J29-1": {
+  "n_xy": 187,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "affine_clear-87-K14-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-K14-1": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-K16-0": {
+  "omit_LEFT_22": [
+   176,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-K16-1": {
+  "omit_LEFT_22": [
+   176,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_clear-87-unit22-0": {
+  "n_xy": 150,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "affine_clear-87-unit22-1": {
+  "n_xy": 293,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "affine_shift-0-B11-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-B11-1": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-B12-0": {
+  "n_xy": 2,
+  "status": "sat",
+  "xy": [
+   182,
+   82
+  ]
+ },
+ "affine_shift-0-B12-1": {
+  "n_xy": 86,
+  "status": "sat",
+  "xy": [
+   181,
+   73
+  ]
+ },
+ "affine_shift-0-B13-0": {
+  "omit_LEFT_22": [
+   181,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-B13-1": {
+  "n_xy": 67,
+  "status": "sat",
+  "xy": [
+   179,
+   72
+  ]
+ },
+ "affine_shift-0-J12b-0": {
+  "n_xy": 78,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "affine_shift-0-J12b-1": {
+  "n_xy": 156,
+  "status": "sat",
+  "xy": [
+   177,
+   72
+  ]
+ },
+ "affine_shift-0-J15a-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-J15a-1": {
+  "n_xy": 11,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "affine_shift-0-J29-0": {
+  "n_xy": 262,
+  "status": "sat",
+  "xy": [
+   183,
+   77
+  ]
+ },
+ "affine_shift-0-J29-1": {
+  "n_xy": 458,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "affine_shift-0-K14-0": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-K14-1": {
+  "omit_LEFT_22": [
+   176,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-K16-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-K16-1": {
+  "omit_LEFT_22": [
+   177,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-0-unit22-0": {
+  "n_xy": 382,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "affine_shift-0-unit22-1": {
+  "n_xy": 557,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "affine_shift-81-B11-0": {
+  "omit_LEFT_22": [
+   148,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-B11-1": {
+  "omit_LEFT_22": [
+   148,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-B12-0": {
+  "omit_LEFT_22": [
+   156,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-B12-1": {
+  "omit_LEFT_22": [
+   156,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-B13-0": {
+  "omit_LEFT_22": [
+   155,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-B13-1": {
+  "omit_LEFT_22": [
+   155,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-J12b-0": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-J12b-1": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-J15a-0": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-J15a-1": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   172,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-J29-0": {
+  "n_xy": 2,
+  "status": "sat",
+  "xy": [
+   173,
+   108
+  ]
+ },
+ "affine_shift-81-J29-1": {
+  "n_xy": 13,
+  "status": "sat",
+  "xy": [
+   170,
+   105
+  ]
+ },
+ "affine_shift-81-K14-0": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-K14-1": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-K16-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-K16-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-81-unit22-0": {
+  "n_xy": 10,
+  "status": "sat",
+  "xy": [
+   176,
+   105
+  ]
+ },
+ "affine_shift-81-unit22-1": {
+  "n_xy": 33,
+  "status": "sat",
+  "xy": [
+   173,
+   102
+  ]
+ },
+ "affine_shift-84-B11-0": {
+  "omit_LEFT_22": [
+   152,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-B11-1": {
+  "omit_LEFT_22": [
+   152,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-B12-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-B12-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-B13-0": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-B13-1": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-J12b-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-J12b-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-J15a-0": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-J15a-1": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   172,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-J29-0": {
+  "n_xy": 8,
+  "status": "sat",
+  "xy": [
+   174,
+   106
+  ]
+ },
+ "affine_shift-84-J29-1": {
+  "n_xy": 34,
+  "status": "sat",
+  "xy": [
+   171,
+   101
+  ]
+ },
+ "affine_shift-84-K14-0": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-K14-1": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-K16-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-K16-1": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-84-unit22-0": {
+  "n_xy": 23,
+  "status": "sat",
+  "xy": [
+   177,
+   102
+  ]
+ },
+ "affine_shift-84-unit22-1": {
+  "n_xy": 84,
+  "status": "sat",
+  "xy": [
+   178,
+   86
+  ]
+ },
+ "affine_shift-87-B11-0": {
+  "omit_LEFT_22": [
+   156,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-B11-1": {
+  "omit_LEFT_22": [
+   156,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-B12-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-B12-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-B13-0": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-B13-1": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-J12b-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-J12b-1": {
+  "n_xy": 2,
+  "status": "sat",
+  "xy": [
+   173,
+   86
+  ]
+ },
+ "affine_shift-87-J15a-0": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-J15a-1": {
+  "n_xy": 8,
+  "status": "sat",
+  "xy": [
+   172,
+   73
+  ]
+ },
+ "affine_shift-87-J29-0": {
+  "n_xy": 14,
+  "status": "sat",
+  "xy": [
+   175,
+   101
+  ]
+ },
+ "affine_shift-87-J29-1": {
+  "n_xy": 101,
+  "status": "sat",
+  "xy": [
+   177,
+   82
+  ]
+ },
+ "affine_shift-87-K14-0": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-K14-1": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-K16-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-K16-1": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "affine_shift-87-unit22-0": {
+  "n_xy": 63,
+  "status": "sat",
+  "xy": [
+   182,
+   86
+  ]
+ },
+ "affine_shift-87-unit22-1": {
+  "n_xy": 205,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "drawing-0-B11-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-B11-1": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-B12-0": {
+  "n_xy": 2,
+  "status": "sat",
+  "xy": [
+   182,
+   80
+  ]
+ },
+ "drawing-0-B12-1": {
+  "n_xy": 87,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "drawing-0-B13-0": {
+  "omit_LEFT_22": [
+   180,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-B13-1": {
+  "n_xy": 62,
+  "status": "sat",
+  "xy": [
+   179,
+   72
+  ]
+ },
+ "drawing-0-J12b-0": {
+  "n_xy": 64,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "drawing-0-J12b-1": {
+  "n_xy": 134,
+  "status": "sat",
+  "xy": [
+   177,
+   72
+  ]
+ },
+ "drawing-0-J15a-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-J15a-1": {
+  "n_xy": 9,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "drawing-0-J29-0": {
+  "n_xy": 260,
+  "status": "sat",
+  "xy": [
+   183,
+   77
+  ]
+ },
+ "drawing-0-J29-1": {
+  "n_xy": 463,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "drawing-0-K14-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-K14-1": {
+  "omit_LEFT_22": [
+   177,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-K16-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-K16-1": {
+  "omit_LEFT_22": [
+   177,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-0-unit22-0": {
+  "n_xy": 381,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "drawing-0-unit22-1": {
+  "n_xy": 560,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "drawing-81-B11-0": {
+  "omit_LEFT_22": [
+   148,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-B11-1": {
+  "omit_LEFT_22": [
+   148,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-B12-0": {
+  "omit_LEFT_22": [
+   155,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-B12-1": {
+  "omit_LEFT_22": [
+   155,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-B13-0": {
+  "omit_LEFT_22": [
+   154,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-B13-1": {
+  "omit_LEFT_22": [
+   154,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-J12b-0": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-J12b-1": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-J15a-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-J15a-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   172,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-J29-0": {
+  "n_xy": 8,
+  "status": "sat",
+  "xy": [
+   173,
+   107
+  ]
+ },
+ "drawing-81-J29-1": {
+  "n_xy": 23,
+  "status": "sat",
+  "xy": [
+   170,
+   104
+  ]
+ },
+ "drawing-81-K14-0": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-K14-1": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-K16-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-K16-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-81-unit22-0": {
+  "n_xy": 17,
+  "status": "sat",
+  "xy": [
+   176,
+   105
+  ]
+ },
+ "drawing-81-unit22-1": {
+  "n_xy": 46,
+  "status": "sat",
+  "xy": [
+   173,
+   102
+  ]
+ },
+ "drawing-84-B11-0": {
+  "omit_LEFT_22": [
+   152,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-B11-1": {
+  "omit_LEFT_22": [
+   152,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-B12-0": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-B12-1": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-B13-0": {
+  "omit_LEFT_22": [
+   158,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-B13-1": {
+  "omit_LEFT_22": [
+   158,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-J12b-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-J12b-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-J15a-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-J15a-1": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   172,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-J29-0": {
+  "n_xy": 13,
+  "status": "sat",
+  "xy": [
+   174,
+   104
+  ]
+ },
+ "drawing-84-J29-1": {
+  "n_xy": 49,
+  "status": "sat",
+  "xy": [
+   171,
+   101
+  ]
+ },
+ "drawing-84-K14-0": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-K14-1": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-K16-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-K16-1": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-84-unit22-0": {
+  "n_xy": 31,
+  "status": "sat",
+  "xy": [
+   177,
+   102
+  ]
+ },
+ "drawing-84-unit22-1": {
+  "n_xy": 97,
+  "status": "sat",
+  "xy": [
+   177,
+   89
+  ]
+ },
+ "drawing-87-B11-0": {
+  "omit_LEFT_22": [
+   156,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-B11-1": {
+  "omit_LEFT_22": [
+   156,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-B12-0": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-B12-1": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-B13-0": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-B13-1": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-J12b-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-J12b-1": {
+  "n_xy": 1,
+  "status": "sat",
+  "xy": [
+   168,
+   100
+  ]
+ },
+ "drawing-87-J15a-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-J15a-1": {
+  "n_xy": 9,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "drawing-87-J29-0": {
+  "n_xy": 19,
+  "status": "sat",
+  "xy": [
+   175,
+   101
+  ]
+ },
+ "drawing-87-J29-1": {
+  "n_xy": 109,
+  "status": "sat",
+  "xy": [
+   177,
+   82
+  ]
+ },
+ "drawing-87-K14-0": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-K14-1": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-K16-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-K16-1": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "drawing-87-unit22-0": {
+  "n_xy": 66,
+  "status": "sat",
+  "xy": [
+   181,
+   89
+  ]
+ },
+ "drawing-87-unit22-1": {
+  "n_xy": 211,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_clear-0-B11-0": {
+  "omit_LEFT_22": [
+   174,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-0-B11-1": {
+  "n_xy": 6,
+  "status": "sat",
+  "xy": [
+   178,
+   72
+  ]
+ },
+ "similarity_clear-0-B12-0": {
+  "n_xy": 33,
+  "status": "sat",
+  "xy": [
+   183,
+   77
+  ]
+ },
+ "similarity_clear-0-B12-1": {
+  "n_xy": 186,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "similarity_clear-0-B13-0": {
+  "n_xy": 18,
+  "status": "sat",
+  "xy": [
+   183,
+   72
+  ]
+ },
+ "similarity_clear-0-B13-1": {
+  "n_xy": 148,
+  "status": "sat",
+  "xy": [
+   179,
+   72
+  ]
+ },
+ "similarity_clear-0-J12b-0": {
+  "n_xy": 164,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "similarity_clear-0-J12b-1": {
+  "n_xy": 303,
+  "status": "sat",
+  "xy": [
+   177,
+   72
+  ]
+ },
+ "similarity_clear-0-J15a-0": {
+  "n_xy": 12,
+  "status": "sat",
+  "xy": [
+   176,
+   72
+  ]
+ },
+ "similarity_clear-0-J15a-1": {
+  "n_xy": 72,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "similarity_clear-0-J29-0": {
+  "n_xy": 415,
+  "status": "sat",
+  "xy": [
+   183,
+   77
+  ]
+ },
+ "similarity_clear-0-J29-1": {
+  "n_xy": 607,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "similarity_clear-0-K14-0": {
+  "omit_LEFT_22": [
+   176,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-0-K14-1": {
+  "n_xy": 2,
+  "status": "sat",
+  "xy": [
+   181,
+   80
+  ]
+ },
+ "similarity_clear-0-K16-0": {
+  "omit_LEFT_22": [
+   177,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-0-K16-1": {
+  "n_xy": 1,
+  "status": "sat",
+  "xy": [
+   180,
+   89
+  ]
+ },
+ "similarity_clear-0-unit22-0": {
+  "n_xy": 538,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "similarity_clear-0-unit22-1": {
+  "n_xy": 706,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_clear-81-B11-0": {
+  "omit_LEFT_22": [
+   153,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-B11-1": {
+  "omit_LEFT_22": [
+   153,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-B12-0": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-B12-1": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-B13-0": {
+  "omit_LEFT_22": [
+   160,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-B13-1": {
+  "omit_LEFT_22": [
+   160,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-J12b-0": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-J12b-1": {
+  "omit_LEFT_22": [
+   162,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-J15a-0": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-J15a-1": {
+  "n_xy": 4,
+  "status": "sat",
+  "xy": [
+   170,
+   77
+  ]
+ },
+ "similarity_clear-81-J29-0": {
+  "n_xy": 5,
+  "status": "sat",
+  "xy": [
+   173,
+   107
+  ]
+ },
+ "similarity_clear-81-J29-1": {
+  "n_xy": 24,
+  "status": "sat",
+  "xy": [
+   171,
+   102
+  ]
+ },
+ "similarity_clear-81-K14-0": {
+  "omit_LEFT_22": [
+   167,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-K14-1": {
+  "omit_LEFT_22": [
+   167,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-K16-0": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-K16-1": {
+  "omit_LEFT_22": [
+   170,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-81-unit22-0": {
+  "n_xy": 22,
+  "status": "sat",
+  "xy": [
+   177,
+   102
+  ]
+ },
+ "similarity_clear-81-unit22-1": {
+  "n_xy": 87,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_clear-84-B11-0": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-B11-1": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-B12-0": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-B12-1": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-B13-0": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-B13-1": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-J12b-0": {
+  "omit_LEFT_22": [
+   166,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-J12b-1": {
+  "n_xy": 13,
+  "status": "sat",
+  "xy": [
+   173,
+   87
+  ]
+ },
+ "similarity_clear-84-J15a-0": {
+  "omit_LEFT_22": [
+   167,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-J15a-1": {
+  "n_xy": 41,
+  "status": "sat",
+  "xy": [
+   171,
+   74
+  ]
+ },
+ "similarity_clear-84-J29-0": {
+  "n_xy": 23,
+  "status": "sat",
+  "xy": [
+   175,
+   102
+  ]
+ },
+ "similarity_clear-84-J29-1": {
+  "n_xy": 105,
+  "status": "sat",
+  "xy": [
+   178,
+   78
+  ]
+ },
+ "similarity_clear-84-K14-0": {
+  "omit_LEFT_22": [
+   171,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-K14-1": {
+  "omit_LEFT_22": [
+   171,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-K16-0": {
+  "omit_LEFT_22": [
+   174,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-K16-1": {
+  "omit_LEFT_22": [
+   174,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-84-unit22-0": {
+  "n_xy": 83,
+  "status": "sat",
+  "xy": [
+   184,
+   78
+  ]
+ },
+ "similarity_clear-84-unit22-1": {
+  "n_xy": 212,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_clear-87-B11-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-B11-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-B12-0": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-B12-1": {
+  "n_xy": 4,
+  "status": "sat",
+  "xy": [
+   173,
+   98
+  ]
+ },
+ "similarity_clear-87-B13-0": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-B13-1": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-J12b-0": {
+  "n_xy": 3,
+  "status": "sat",
+  "xy": [
+   176,
+   88
+  ]
+ },
+ "similarity_clear-87-J12b-1": {
+  "n_xy": 64,
+  "status": "sat",
+  "xy": [
+   173,
+   85
+  ]
+ },
+ "similarity_clear-87-J15a-0": {
+  "n_xy": 6,
+  "status": "sat",
+  "xy": [
+   175,
+   74
+  ]
+ },
+ "similarity_clear-87-J15a-1": {
+  "n_xy": 60,
+  "status": "sat",
+  "xy": [
+   172,
+   73
+  ]
+ },
+ "similarity_clear-87-J29-0": {
+  "n_xy": 91,
+  "status": "sat",
+  "xy": [
+   182,
+   78
+  ]
+ },
+ "similarity_clear-87-J29-1": {
+  "n_xy": 230,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "similarity_clear-87-K14-0": {
+  "omit_LEFT_22": [
+   175,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-K14-1": {
+  "omit_LEFT_22": [
+   175,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-K16-0": {
+  "omit_LEFT_22": [
+   177,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-K16-1": {
+  "omit_LEFT_22": [
+   178,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_clear-87-unit22-0": {
+  "n_xy": 201,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "similarity_clear-87-unit22-1": {
+  "n_xy": 338,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_shift-0-B11-0": {
+  "omit_LEFT_22": [
+   171,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-B11-1": {
+  "omit_LEFT_22": [
+   175,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-B12-0": {
+  "n_xy": 9,
+  "status": "sat",
+  "xy": [
+   182,
+   81
+  ]
+ },
+ "similarity_shift-0-B12-1": {
+  "n_xy": 123,
+  "status": "sat",
+  "xy": [
+   181,
+   73
+  ]
+ },
+ "similarity_shift-0-B13-0": {
+  "omit_LEFT_22": [
+   182,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-B13-1": {
+  "n_xy": 97,
+  "status": "sat",
+  "xy": [
+   179,
+   72
+  ]
+ },
+ "similarity_shift-0-J12b-0": {
+  "n_xy": 111,
+  "status": "sat",
+  "xy": [
+   181,
+   72
+  ]
+ },
+ "similarity_shift-0-J12b-1": {
+  "n_xy": 220,
+  "status": "sat",
+  "xy": [
+   177,
+   72
+  ]
+ },
+ "similarity_shift-0-J15a-0": {
+  "omit_LEFT_22": [
+   175,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-J15a-1": {
+  "n_xy": 34,
+  "status": "sat",
+  "xy": [
+   172,
+   72
+  ]
+ },
+ "similarity_shift-0-J29-0": {
+  "n_xy": 327,
+  "status": "sat",
+  "xy": [
+   183,
+   77
+  ]
+ },
+ "similarity_shift-0-J29-1": {
+  "n_xy": 520,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "similarity_shift-0-K14-0": {
+  "omit_LEFT_22": [
+   173,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-K14-1": {
+  "omit_LEFT_22": [
+   177,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-K16-0": {
+  "omit_LEFT_22": [
+   174,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-K16-1": {
+  "omit_LEFT_22": [
+   178,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-0-unit22-0": {
+  "n_xy": 442,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "similarity_shift-0-unit22-1": {
+  "n_xy": 611,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_shift-81-B11-0": {
+  "omit_LEFT_22": [
+   150,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-B11-1": {
+  "omit_LEFT_22": [
+   150,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-B12-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-B12-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-B13-0": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-B13-1": {
+  "omit_LEFT_22": [
+   157,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-J12b-0": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-J12b-1": {
+  "omit_LEFT_22": [
+   159,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-J15a-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-J15a-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   172,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-J29-0": {
+  "n_xy": 1,
+  "status": "sat",
+  "xy": [
+   173,
+   108
+  ]
+ },
+ "similarity_shift-81-J29-1": {
+  "n_xy": 12,
+  "status": "sat",
+  "xy": [
+   170,
+   105
+  ]
+ },
+ "similarity_shift-81-K14-0": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-K14-1": {
+  "omit_LEFT_22": [
+   164,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-K16-0": {
+  "omit_LEFT_22": [
+   167,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-K16-1": {
+  "omit_LEFT_22": [
+   167,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-81-unit22-0": {
+  "n_xy": 10,
+  "status": "sat",
+  "xy": [
+   176,
+   105
+  ]
+ },
+ "similarity_shift-81-unit22-1": {
+  "n_xy": 34,
+  "status": "sat",
+  "xy": [
+   174,
+   101
+  ]
+ },
+ "similarity_shift-84-B11-0": {
+  "omit_LEFT_22": [
+   154,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-B11-1": {
+  "omit_LEFT_22": [
+   154,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-B12-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-B12-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-B13-0": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-B13-1": {
+  "omit_LEFT_22": [
+   161,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-J12b-0": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-J12b-1": {
+  "omit_LEFT_22": [
+   163,
+   72
+  ],
+  "omit_RIGHT_41": [
+   177,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-J15a-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-J15a-1": {
+  "n_xy": 11,
+  "status": "sat",
+  "xy": [
+   171,
+   75
+  ]
+ },
+ "similarity_shift-84-J29-0": {
+  "n_xy": 8,
+  "status": "sat",
+  "xy": [
+   174,
+   106
+  ]
+ },
+ "similarity_shift-84-J29-1": {
+  "n_xy": 36,
+  "status": "sat",
+  "xy": [
+   175,
+   88
+  ]
+ },
+ "similarity_shift-84-K14-0": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-K14-1": {
+  "omit_LEFT_22": [
+   168,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-K16-0": {
+  "omit_LEFT_22": [
+   171,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-K16-1": {
+  "omit_LEFT_22": [
+   171,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-84-unit22-0": {
+  "n_xy": 30,
+  "status": "sat",
+  "xy": [
+   178,
+   101
+  ]
+ },
+ "similarity_shift-84-unit22-1": {
+  "n_xy": 124,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ },
+ "similarity_shift-87-B11-0": {
+  "omit_LEFT_22": [
+   158,
+   72
+  ],
+  "omit_RIGHT_41": [
+   182,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-B11-1": {
+  "omit_LEFT_22": [
+   158,
+   72
+  ],
+  "omit_RIGHT_41": [
+   178,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-B12-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   185,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-B12-1": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-B13-0": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-B13-1": {
+  "omit_LEFT_22": [
+   165,
+   72
+  ],
+  "omit_RIGHT_41": [
+   179,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-J12b-0": {
+  "omit_LEFT_22": [
+   167,
+   72
+  ],
+  "omit_RIGHT_41": [
+   181,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-J12b-1": {
+  "n_xy": 23,
+  "status": "sat",
+  "xy": [
+   173,
+   87
+  ]
+ },
+ "similarity_shift-87-J15a-0": {
+  "omit_LEFT_22": [
+   169,
+   72
+  ],
+  "omit_RIGHT_41": [
+   176,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-J15a-1": {
+  "n_xy": 26,
+  "status": "sat",
+  "xy": [
+   171,
+   74
+  ]
+ },
+ "similarity_shift-87-J29-0": {
+  "n_xy": 25,
+  "status": "sat",
+  "xy": [
+   179,
+   88
+  ]
+ },
+ "similarity_shift-87-J29-1": {
+  "n_xy": 141,
+  "status": "sat",
+  "xy": [
+   179,
+   77
+  ]
+ },
+ "similarity_shift-87-K14-0": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   187,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-K14-1": {
+  "omit_LEFT_22": [
+   172,
+   72
+  ],
+  "omit_RIGHT_41": [
+   183,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-K16-0": {
+  "omit_LEFT_22": [
+   174,
+   72
+  ],
+  "omit_RIGHT_41": [
+   188,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-K16-1": {
+  "omit_LEFT_22": [
+   175,
+   72
+  ],
+  "omit_RIGHT_41": [
+   184,
+   72
+  ],
+  "status": "unsat"
+ },
+ "similarity_shift-87-unit22-0": {
+  "n_xy": 112,
+  "status": "sat",
+  "xy": [
+   185,
+   77
+  ]
+ },
+ "similarity_shift-87-unit22-1": {
+  "n_xy": 249,
+  "status": "sat",
+  "xy": [
+   181,
+   77
+  ]
+ }
+}

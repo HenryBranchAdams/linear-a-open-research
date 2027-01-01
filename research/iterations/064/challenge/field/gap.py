@@ -35,8 +35,8 @@ def ranges(paths):
     return min(xs),min(ys),max(xs),max(ys)
 
 
-def shape(name, scale=1, native=False):
-    r = MEAS[name]
+def shape(name, scale=1, native=False, records=MEAS):
+    r = records[name]
     kh = r["kh"]
     crop = PATCH[kh]
     x0 = y0 = 0
@@ -63,15 +63,6 @@ def placements():
 
 def edges(paths):
     return [(p,q) for line in paths for p,q in zip(line,line[1:])]
-
-
-def between(v,p,q):
-    return min(p,q)-1e-8 <= v <= max(p,q)+1e-8
-
-
-def at(p,q,y):
-    # Non-horizontal segment only.
-    return p[0] + (q[0]-p[0])*(y-p[1])/(q[1]-p[1])
 
 
 def segment(a,b,c,d):
